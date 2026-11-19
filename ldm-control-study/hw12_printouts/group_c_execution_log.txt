@@ -1,0 +1,194 @@
+
+============================================================
+[SESSION START] 2026-03-29T21:08:28.180254
+============================================================
+[GROUP C] Started: 2026-03-29 21:08:28
+[GROUP C] CUDA available: True
+[GROUP C] GPU: NVIDIA H100 80GB HBM3
+[GROUP C] VRAM: 85.0 GB
+[GROUP C] Experiments dir: /content/drive/MyDrive/kamp_hw12/hw12_experiments
+
+✅ Modules imported, console capture started.
+
+============================================================
+[GROUP C] Loading SDXL Base 1.0 + Compel...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:94: UserWarning: 
+The secret `HF_TOKEN` does not exist in your Colab secrets.
+To authenticate with the Hugging Face Hub, create a token in your settings tab (https://huggingface.co/settings/tokens), set it as secret in your Google Colab and restart your session.
+You will be able to reuse this secret in all of your notebooks.
+Please note that authentication is recommended but still optional to access public models or datasets.
+  warnings.warn(
+Deprecation warning: passing multiple tokenizers/text encoders to Compel is deprecated and will be removed in v3.0. Use one of the CompelFor* classes in multi_model_wrappers instead
+[GROUP C] Model + Compel loaded.
+
+[GROUP C] Exp 1: GA17C Baseline (3 prompts)
+/usr/local/lib/python3.12/dist-packages/diffusers/pipelines/stable_diffusion_xl/pipeline_stable_diffusion_xl.py:748: FutureWarning: `upcast_vae` is deprecated and will be removed in version 1.0.0. `upcast_vae` is deprecated. Please use `pipe.vae.to(torch.float32)`. For more details, please refer to: https://github.com/huggingface/diffusers/pull/12619#issue-3606633695.
+  deprecate(
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=42: 2.627s
+[IMG] ga17c_baseline_c1_seed42.png: ga17c_baseline_c1_seed42.png (1240.0 KB)
+[TIMER] GA17C prompt='a humanoid+++ robot eating pasta...' seed=42: 1.622s
+[IMG] ga17c_baseline_c2_seed42.png: ga17c_baseline_c2_seed42.png (1252.8 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.621s
+[IMG] ga17c_baseline_c3_seed42.png: ga17c_baseline_c3_seed42.png (1586.3 KB)
+
+[GROUP C] Exp 4: Prompt weighting experiments
+[CSV] Initialized: /content/drive/MyDrive/kamp_hw12/hw12_experiments/exp4_ga17c_compel/exp4_ga17c_compel.csv
+  [4A] Token emphasis: 9 levels x 3 seeds
+[TIMER] GA17C prompt='a humanoid--- robot eating pasta...' seed=42: 1.621s
+[IMG] ga17c_4a_---_seed42.png: ga17c_4a_---_seed42.png (1239.1 KB)
+[TIMER] GA17C prompt='a humanoid--- robot eating pasta...' seed=123: 1.627s
+[IMG] ga17c_4a_---_seed123.png: ga17c_4a_---_seed123.png (1255.8 KB)
+[TIMER] GA17C prompt='a humanoid--- robot eating pasta...' seed=456: 1.620s
+[IMG] ga17c_4a_---_seed456.png: ga17c_4a_---_seed456.png (1456.1 KB)
+[TIMER] GA17C prompt='a humanoid-- robot eating pasta...' seed=42: 1.622s
+[IMG] ga17c_4a_--_seed42.png: ga17c_4a_--_seed42.png (1230.3 KB)
+[TIMER] GA17C prompt='a humanoid-- robot eating pasta...' seed=123: 1.624s
+[IMG] ga17c_4a_--_seed123.png: ga17c_4a_--_seed123.png (1248.8 KB)
+[TIMER] GA17C prompt='a humanoid-- robot eating pasta...' seed=456: 1.627s
+[IMG] ga17c_4a_--_seed456.png: ga17c_4a_--_seed456.png (1394.6 KB)
+[TIMER] GA17C prompt='a humanoid- robot eating pasta...' seed=42: 1.623s
+[IMG] ga17c_4a_-_seed42.png: ga17c_4a_-_seed42.png (1237.4 KB)
+[TIMER] GA17C prompt='a humanoid- robot eating pasta...' seed=123: 1.629s
+[IMG] ga17c_4a_-_seed123.png: ga17c_4a_-_seed123.png (1238.8 KB)
+[TIMER] GA17C prompt='a humanoid- robot eating pasta...' seed=456: 1.620s
+[IMG] ga17c_4a_-_seed456.png: ga17c_4a_-_seed456.png (1329.7 KB)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=42: 1.623s
+[IMG] ga17c_4a_baseline_seed42.png: ga17c_4a_baseline_seed42.png (1240.0 KB)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=123: 1.618s
+[IMG] ga17c_4a_baseline_seed123.png: ga17c_4a_baseline_seed123.png (1231.0 KB)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=456: 1.623s
+[IMG] ga17c_4a_baseline_seed456.png: ga17c_4a_baseline_seed456.png (1297.1 KB)
+[TIMER] GA17C prompt='a humanoid+ robot eating pasta...' seed=42: 1.619s
+[IMG] ga17c_4a_+_seed42.png: ga17c_4a_+_seed42.png (1238.8 KB)
+[TIMER] GA17C prompt='a humanoid+ robot eating pasta...' seed=123: 1.621s
+[IMG] ga17c_4a_+_seed123.png: ga17c_4a_+_seed123.png (1237.3 KB)
+[TIMER] GA17C prompt='a humanoid+ robot eating pasta...' seed=456: 1.620s
+[IMG] ga17c_4a_+_seed456.png: ga17c_4a_+_seed456.png (1280.2 KB)
+[TIMER] GA17C prompt='a humanoid++ robot eating pasta...' seed=42: 1.624s
+[IMG] ga17c_4a_++_seed42.png: ga17c_4a_++_seed42.png (1241.6 KB)
+[TIMER] GA17C prompt='a humanoid++ robot eating pasta...' seed=123: 1.622s
+[IMG] ga17c_4a_++_seed123.png: ga17c_4a_++_seed123.png (1240.2 KB)
+[TIMER] GA17C prompt='a humanoid++ robot eating pasta...' seed=456: 1.622s
+[IMG] ga17c_4a_++_seed456.png: ga17c_4a_++_seed456.png (1268.4 KB)
+[TIMER] GA17C prompt='a humanoid+++ robot eating pasta...' seed=42: 1.622s
+[IMG] ga17c_4a_+++_seed42.png: ga17c_4a_+++_seed42.png (1252.8 KB)
+[TIMER] GA17C prompt='a humanoid+++ robot eating pasta...' seed=123: 1.615s
+[IMG] ga17c_4a_+++_seed123.png: ga17c_4a_+++_seed123.png (1228.8 KB)
+[TIMER] GA17C prompt='a humanoid+++ robot eating pasta...' seed=456: 1.621s
+[IMG] ga17c_4a_+++_seed456.png: ga17c_4a_+++_seed456.png (1266.1 KB)
+[TIMER] GA17C prompt='a humanoid++++ robot eating pasta...' seed=42: 1.620s
+[IMG] ga17c_4a_++++_seed42.png: ga17c_4a_++++_seed42.png (1247.8 KB)
+[TIMER] GA17C prompt='a humanoid++++ robot eating pasta...' seed=123: 1.623s
+[IMG] ga17c_4a_++++_seed123.png: ga17c_4a_++++_seed123.png (1234.9 KB)
+[TIMER] GA17C prompt='a humanoid++++ robot eating pasta...' seed=456: 1.627s
+[IMG] ga17c_4a_++++_seed456.png: ga17c_4a_++++_seed456.png (1318.0 KB)
+[TIMER] GA17C prompt='a humanoid+++++ robot eating pasta...' seed=42: 1.623s
+[IMG] ga17c_4a_+++++_seed42.png: ga17c_4a_+++++_seed42.png (1263.3 KB)
+[TIMER] GA17C prompt='a humanoid+++++ robot eating pasta...' seed=123: 1.620s
+[IMG] ga17c_4a_+++++_seed123.png: ga17c_4a_+++++_seed123.png (1226.3 KB)
+[TIMER] GA17C prompt='a humanoid+++++ robot eating pasta...' seed=456: 1.622s
+[IMG] ga17c_4a_+++++_seed456.png: ga17c_4a_+++++_seed456.png (1348.5 KB)
+  [4B] Blending ratio sweep: 9 ratios x 2 seeds
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.620s
+[IMG] ga17c_4b_w1.0_seed42.png: ga17c_4b_w1.0_seed42.png (1613.7 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=123: 1.625s
+[IMG] ga17c_4b_w1.0_seed123.png: ga17c_4b_w1.0_seed123.png (1651.1 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.623s
+[IMG] ga17c_4b_w0.9_seed42.png: ga17c_4b_w0.9_seed42.png (1592.8 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=123: 1.621s
+[IMG] ga17c_4b_w0.9_seed123.png: ga17c_4b_w0.9_seed123.png (1661.7 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.624s
+[IMG] ga17c_4b_w0.8_seed42.png: ga17c_4b_w0.8_seed42.png (1586.3 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=123: 1.620s
+[IMG] ga17c_4b_w0.8_seed123.png: ga17c_4b_w0.8_seed123.png (1638.4 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.620s
+[IMG] ga17c_4b_w0.7_seed42.png: ga17c_4b_w0.7_seed42.png (1594.8 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=123: 1.623s
+[IMG] ga17c_4b_w0.7_seed123.png: ga17c_4b_w0.7_seed123.png (1644.8 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.620s
+[IMG] ga17c_4b_w0.6_seed42.png: ga17c_4b_w0.6_seed42.png (1593.7 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=123: 1.618s
+[IMG] ga17c_4b_w0.6_seed123.png: ga17c_4b_w0.6_seed123.png (1646.5 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.620s
+[IMG] ga17c_4b_w0.5_seed42.png: ga17c_4b_w0.5_seed42.png (1610.4 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=123: 1.616s
+[IMG] ga17c_4b_w0.5_seed123.png: ga17c_4b_w0.5_seed123.png (1650.8 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.620s
+[IMG] ga17c_4b_w0.4_seed42.png: ga17c_4b_w0.4_seed42.png (1581.9 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=123: 1.637s
+[IMG] ga17c_4b_w0.4_seed123.png: ga17c_4b_w0.4_seed123.png (1630.2 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.622s
+[IMG] ga17c_4b_w0.3_seed42.png: ga17c_4b_w0.3_seed42.png (1594.5 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=123: 1.624s
+[IMG] ga17c_4b_w0.3_seed123.png: ga17c_4b_w0.3_seed123.png (1645.2 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.621s
+[IMG] ga17c_4b_w0.2_seed42.png: ga17c_4b_w0.2_seed42.png (1597.2 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=123: 1.619s
+[IMG] ga17c_4b_w0.2_seed123.png: ga17c_4b_w0.2_seed123.png (1632.4 KB)
+  [4C] Alternative styles: 3 styles x 3 ratios x 2 seeds
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.624s
+[IMG] ga17c_4c_a van _0.8_seed42.png: ga17c_4c_a van _0.8_seed42.png (1586.3 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=123: 1.622s
+[IMG] ga17c_4c_a van _0.8_seed123.png: ga17c_4c_a van _0.8_seed123.png (1638.4 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.623s
+[IMG] ga17c_4c_a van _0.5_seed42.png: ga17c_4c_a van _0.5_seed42.png (1610.4 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=123: 1.622s
+[IMG] ga17c_4c_a van _0.5_seed123.png: ga17c_4c_a van _0.5_seed123.png (1650.8 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=42: 1.621s
+[IMG] ga17c_4c_a van _0.2_seed42.png: ga17c_4c_a van _0.2_seed42.png (1597.2 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a van...' seed=123: 1.621s
+[IMG] ga17c_4c_a van _0.2_seed123.png: ga17c_4c_a van _0.2_seed123.png (1632.4 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a pen...' seed=42: 1.644s
+[IMG] ga17c_4c_a penc_0.8_seed42.png: ga17c_4c_a penc_0.8_seed42.png (1626.4 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a pen...' seed=123: 1.628s
+[IMG] ga17c_4c_a penc_0.8_seed123.png: ga17c_4c_a penc_0.8_seed123.png (1600.4 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a pen...' seed=42: 1.628s
+[IMG] ga17c_4c_a penc_0.5_seed42.png: ga17c_4c_a penc_0.5_seed42.png (1660.8 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a pen...' seed=123: 1.618s
+[IMG] ga17c_4c_a penc_0.5_seed123.png: ga17c_4c_a penc_0.5_seed123.png (1620.4 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a pen...' seed=42: 1.621s
+[IMG] ga17c_4c_a penc_0.2_seed42.png: ga17c_4c_a penc_0.2_seed42.png (1630.1 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a pen...' seed=123: 1.621s
+[IMG] ga17c_4c_a penc_0.2_seed123.png: ga17c_4c_a penc_0.2_seed123.png (1523.0 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a wat...' seed=42: 1.623s
+[IMG] ga17c_4c_a wate_0.8_seed42.png: ga17c_4c_a wate_0.8_seed42.png (1700.3 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a wat...' seed=123: 1.613s
+[IMG] ga17c_4c_a wate_0.8_seed123.png: ga17c_4c_a wate_0.8_seed123.png (1637.1 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a wat...' seed=42: 1.616s
+[IMG] ga17c_4c_a wate_0.5_seed42.png: ga17c_4c_a wate_0.5_seed42.png (1701.2 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a wat...' seed=123: 1.619s
+[IMG] ga17c_4c_a wate_0.5_seed123.png: ga17c_4c_a wate_0.5_seed123.png (1635.6 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a wat...' seed=42: 1.629s
+[IMG] ga17c_4c_a wate_0.2_seed42.png: ga17c_4c_a wate_0.2_seed42.png (1713.3 KB)
+[TIMER] GA17C prompt='["a humanoid robot eating pasta", "a wat...' seed=123: 1.626s
+[IMG] ga17c_4c_a wate_0.2_seed123.png: ga17c_4c_a wate_0.2_seed123.png (1634.5 KB)
+
+[GROUP C] Exp 7: Seed sensitivity (GA17C)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=42: 1.620s
+[IMG] ga17c_seed_seed42.png: ga17c_seed_seed42.png (1240.0 KB)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=123: 1.620s
+[IMG] ga17c_seed_seed123.png: ga17c_seed_seed123.png (1231.0 KB)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=456: 1.622s
+[IMG] ga17c_seed_seed456.png: ga17c_seed_seed456.png (1297.1 KB)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=789: 1.623s
+[IMG] ga17c_seed_seed789.png: ga17c_seed_seed789.png (1293.6 KB)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=1024: 1.621s
+[IMG] ga17c_seed_seed1024.png: ga17c_seed_seed1024.png (1353.2 KB)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=2048: 1.624s
+[IMG] ga17c_seed_seed2048.png: ga17c_seed_seed2048.png (1252.9 KB)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=3000: 1.624s
+[IMG] ga17c_seed_seed3000.png: ga17c_seed_seed3000.png (1269.6 KB)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=4096: 1.621s
+[IMG] ga17c_seed_seed4096.png: ga17c_seed_seed4096.png (1180.4 KB)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=5555: 1.619s
+[IMG] ga17c_seed_seed5555.png: ga17c_seed_seed5555.png (1312.0 KB)
+[TIMER] GA17C prompt='a humanoid robot eating pasta...' seed=9999: 1.623s
+[IMG] ga17c_seed_seed9999.png: ga17c_seed_seed9999.png (1285.4 KB)
+[VRAM] Unloaded: SDXL Base 1.0 (Compel)
+[GROUP C] Complete.
+
+✅ Group C execution complete: 2026-03-29 21:11:30
+
+============================================================
+[SESSION END] 2026-03-29T21:11:30.682617
+============================================================

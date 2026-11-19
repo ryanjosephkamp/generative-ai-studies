@@ -1,0 +1,41 @@
+\section{Methods}
+\label{sec:methods}
+
+\subsection{The grid}
+
+The grid ran in February 2026 on one NVIDIA T4 in Google Colab. Every setting used the prompt ``Acrylic palette knife painting of a flower,'' seed 42, $512 \times 512$ pixels, float16, and SD~1.5 with PNDM and leading spacing. Steps ran from 0 to 30 and guidance from 0 to 30, both in steps of 1, for \N{grid_n} settings. The loop is the course script's: it encodes the prompt and the empty prompt, runs the UNet on a batch of the two at each step, combines them as in Section~\ref{sec:background}, and decodes the final latent with the VAE. At 0 steps, the VAE decodes the starting noise. Generation took \N{grid_gen_s}~s in all (\N{grid_gen_min}~minutes). The time per run includes decoding up to three intermediate latents and saving up to five image files.
+
+Six pixel statistics were computed on each final image, with color values in $[0, 1]$: the mean and the standard deviation of all values, the \textit{clipped share} (the percentage of color-channel values below 0.02 or above 0.98, called ``saturation'' in the code; it counts values, not pixels), the dynamic range, the \textit{channel spread} (the standard deviation of the three channel means, called ``colorfulness'' in the code), and the entropy of a 256-bin histogram of all values, in bits.
+
+The pixel statistics and times come from the February run, which recorded all \N{grid_n} settings. Its final images survive for \N{grid_feb_n} settings (\N{grid_feb_test_n} of them, all at 0 steps, from a February test run). The other \N{t4_fill} were made again in November 2026 on a T4 with the February code and the same torch, Diffusers, and Transformers versions. The CLIP scoring of the grid (Section~\ref{sec:guidance}) and \N{p7_fill_n} of Prediction~7's \N{p7_shared} comparisons use them. Ten control settings, rerun in the same session, gave files byte-identical to February's, so the refilled images are taken as February's; \N{t4_fill_same} of the \N{t4_fill} also match February's metrics exactly, and the rest differ by at most \N{t4_fill_maxdiff_ub}.
+
+\subsection{The assignment cases at guidance 7.5}
+
+The grid's guidance values are whole numbers, so it has no runs at the common default of 7.5. The same November T4 session ran 10 and 30 steps at guidance 7.5 and at 0. At guidance 0, the two runs' pixel statistics equal February's.
+
+\subsection{The follow-up}
+
+The follow-up ran on November 11, 2026, on one NVIDIA A10 (\N{vram}~MiB) in a cloud machine. It used four prompts: the grid's prompt (prompt 0), ``A photograph of a red fox sitting in fresh snow'' (1), ``An isometric illustration of a lighthouse on a rocky island at sunset'' (2), and ``A close-up photo of a ceramic teapot on a wooden table'' (3); and three seeds, 42, 7, and 1234. These give 12 prompt-seed pairs. The starting noise is drawn on the CPU, so seed 42's noise is the grid's.
+
+Five arms (Table~\ref{tab:arms}) cover the two schedulers and the two spacings. Arm A, PNDM with leading spacing, is SD~1.5's default and the reference. It ran 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30, and 50 steps at guidance 0, 1, 2, 4, 7.5, 12, 20, and 30. Arm B, PNDM with trailing spacing, ran 1 to 5, 8, and 10 steps at the same guidance values. Arms C and D, DDIM with leading and trailing spacing, ran the same step counts at guidance 0, 2, 7.5, and 12. Arm E decoded each seed's starting noise. Each scheduler takes SD~1.5's configuration with only the spacing changed; DDIM uses its default $\eta = 0$. Each step count is a separate run with its own timesteps, not a later point of one run. The run made \N{conv_n} images with \N{conv_passes} UNet passes in \N{conv_wall}~s (\N{conv_min}~minutes). Unlike the grid, it loaded SD~1.5's float16 weight files at revision \texttt{451f4fe}~\cite{sd15}; the grid loaded the float32 files and cast them to float16. Whether the two sets of weights are equal was not checked.
+
+\begin{table}[t]
+\centering
+\caption{The follow-up's arms: timesteps for $N$ steps, with UNet passes in parentheses, and the number of images (all 12 pairs). For $N \geq 2$, PNDM runs its second timestep twice. Arm E adds \N{arm_noise} decoded noise images.}
+\label{tab:arms}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{\input{table_arms.tex}}
+\end{table}
+
+\textit{Measures.} Each image gets a CLIP score from each judge (OpenAI's \texttt{clip-vit-large-patch14} and LAION's \texttt{CLIP-ViT-L-14-laion2B-s32B-b82K}, at pinned revisions~\cite{radford2021,ilharco2021}). The \textit{noise baseline} is the CLIP score of the same seed's decoded noise against the same prompt. Two images are compared by the cosine of their CLIP image embeddings, by SSIM~\cite{wang2004} on grayscale at full size (scikit-image~\cite{vanderwalt2014}), and by the mean absolute difference (MAD) of their 8-bit color values. From these:
+\begin{itemize}
+\item $N_c$, the first step count from which every step count arm A ran (up to 30) stays at an image cosine of at least 0.95 to the 50-step image, and $N_p$, the same with SSIM at least 0.90. ``Never'' counts as 50.
+\item $G_\mathrm{sat}$, the lowest guidance whose 50-step CLIP score is within 1 point of that pair's best.
+\item A calibration at 50 steps: the similarity of two seeds of one prompt, and of two prompts with one seed.
+\end{itemize}
+The 50-step image is a reference, not a limit; nothing past 50 steps was run.
+
+\textit{Predictions.} Seven predictions were written down before the run (Table~\ref{tab:predictions}). Before any follow-up image existed, the second judge, the calibration, and counts of pairs ($k$ of 12) were added. When all of these were written down is recorded outside this repository. Predictions 5 and 6, which concern guidance, are decided by LAION's judge, because guidance acts through the text encoder that OpenAI's judge shares; the rest are decided by OpenAI's. Table~\ref{tab:predictions} gives the other judge's value beside each.
+
+\textit{Analysis.} Results are medians over the 12 pairs, at guidance 7.5 unless stated. For the paired differences of Predictions 1 to 3, the analysis also gives 95\% percentile bootstrap intervals from 10,000 resamples of the pairs~\cite{efron1979}; the text prints those for Prediction 2 at 2 steps. Next to a median of differences are $k$, the number of pairs with a positive difference, and the per-prompt medians where they disagree. The pairs share prompts and seeds, so they are not independent, and the intervals describe the spread rather than test anything. The predictions are thresholds fixed in advance, not significance tests. The grid's statistics are given twice, over all \N{grid_n} runs and over the \N{grid_den_n} runs at 3 to 30 steps; the other \N{grid_noise_n} (\N{grid_noise_pct}\%) did not remove the noise (Section~\ref{sec:noise}).

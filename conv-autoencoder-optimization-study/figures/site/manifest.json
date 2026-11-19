@@ -1,0 +1,292 @@
+{
+  "project": "conv-autoencoder-optimization-study",
+  "made_by": "figures/site/make_site_figures.py",
+  "style": {
+    "fonts": "Bricolage Grotesque (opsz 14, weights 400 and 650), from docs/assets/themes/specimen/fonts",
+    "ink": {
+      "light": "#285cc2",
+      "dark": "#9bbeff"
+    },
+    "named_hues": {
+      "blue": {
+        "light": "#285cc2",
+        "dark": "#9bbeff"
+      },
+      "orange": {
+        "light": "#ce710d",
+        "dark": "#fca864"
+      }
+    },
+    "background": "transparent",
+    "light_mount": "#fcfcfa",
+    "dark_mount": "#20201e",
+    "mat": {
+      "light": "#fcfcfa",
+      "dark": "#f6f6f2",
+      "border_px_at_1x": 16
+    }
+  },
+  "figures": [
+    {
+      "name": "exp1_reconstructions",
+      "kind": "image grid",
+      "chapter_figure": "results/figures/exp1_reconstructions.png",
+      "source_script": "scripts/make_figures.py (figure_reconstructions)",
+      "data": [
+        "results/figures/exp1_reconstructions.png (the committed figure; the tiles are cut from it because the saved models it was drawn from, one model per batch size, and the MNIST test images are not in the repository)"
+      ],
+      "outputs": {
+        "light": "exp1_reconstructions.light.webp",
+        "dark": "exp1_reconstructions.dark.webp"
+      },
+      "bytes": {
+        "light": 22504,
+        "dark": 21928
+      },
+      "check": {
+        "light": {
+          "layout_matches_committed_figure": true,
+          "panels_are_nearest_neighbor_enlargements": true,
+          "tiles": 32,
+          "expected": 32,
+          "match": true,
+          "mismatched": []
+        },
+        "dark": {
+          "layout_matches_committed_figure": true,
+          "panels_are_nearest_neighbor_enlargements": true,
+          "tiles": 32,
+          "expected": 32,
+          "match": true,
+          "mismatched": []
+        },
+        "method": "Ran figure_reconstructions on coded stand-in images, writing to a temporary folder, to find the 32 panels (159 x 160 px, height x width), the source pixel behind every panel pixel, and which cell of the original's 4 x 8 grid each panel is (each cell drawn at its own gray level); outside the panels its render equals the committed figure pixel for pixel. Every committed panel is uniform within each source pixel's block (5 or 6 px a side), so it is an exact nearest-neighbor enlargement of a 28 x 28 image. The panels are pasted unchanged. The written file is read back, and each of the 32 cells, at the position a separate geometry function gives it, is compared with that cell's panel pixel for pixel (site_style.check_tiles, which also requires all 32)."
+      }
+    },
+    {
+      "name": "exp2_reconstructions",
+      "kind": "image grid",
+      "chapter_figure": "results/figures/exp2_reconstructions.png",
+      "source_script": "scripts/make_figures.py (figure_reconstructions)",
+      "data": [
+        "results/figures/exp2_reconstructions.png (the committed figure; the tiles are cut from it because the saved models it was drawn from, one checkpoint per epoch, and the MNIST test images are not in the repository)"
+      ],
+      "outputs": {
+        "light": "exp2_reconstructions.light.webp",
+        "dark": "exp2_reconstructions.dark.webp"
+      },
+      "bytes": {
+        "light": 19682,
+        "dark": 19338
+      },
+      "check": {
+        "light": {
+          "layout_matches_committed_figure": true,
+          "panels_are_nearest_neighbor_enlargements": true,
+          "tiles": 32,
+          "expected": 32,
+          "match": true,
+          "mismatched": []
+        },
+        "dark": {
+          "layout_matches_committed_figure": true,
+          "panels_are_nearest_neighbor_enlargements": true,
+          "tiles": 32,
+          "expected": 32,
+          "match": true,
+          "mismatched": []
+        },
+        "method": "Ran figure_reconstructions on coded stand-in images, writing to a temporary folder, to find the 32 panels (162 x 163 and 163 x 163 px, height x width), the source pixel behind every panel pixel, and which cell of the original's 4 x 8 grid each panel is (each cell drawn at its own gray level); outside the panels its render equals the committed figure pixel for pixel. Every committed panel is uniform within each source pixel's block (5 or 6 px a side), so it is an exact nearest-neighbor enlargement of a 28 x 28 image. The panels are pasted unchanged. The written file is read back, and each of the 32 cells, at the position a separate geometry function gives it, is compared with that cell's panel pixel for pixel (site_style.check_tiles, which also requires all 32)."
+      }
+    },
+    {
+      "name": "exp1_batch_size",
+      "kind": "chart",
+      "chapter_figure": "results/figures/exp1_batch_size.png",
+      "source_script": "scripts/make_figures.py (figure_exp1)",
+      "data": [
+        "results/exp1_20260123_100554/experiment1_results_20260123_100554.csv",
+        "results/exp1_20260123_100554/batch_64/training_log_bs64_20260123_100554.csv",
+        "results/exp1_20260123_100554/batch_128/training_log_bs128_20260123_100554.csv",
+        "results/exp1_20260123_100554/batch_256/training_log_bs256_20260123_100554.csv"
+      ],
+      "colors": {
+        "chapter ink": "every bar",
+        "why": "the alt text and caption name no color"
+      },
+      "outputs": {
+        "light": "exp1_batch_size.light.svg",
+        "dark": "exp1_batch_size.dark.svg"
+      },
+      "bytes": {
+        "light": 89150,
+        "dark": 89150
+      },
+      "check": {
+        "light": {
+          "series": 12,
+          "points": 48,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "3a3bda225b262329e7230af3122e34d8505debd6793f231420c0aa052f9a3766",
+          "match": true
+        },
+        "dark": {
+          "series": 12,
+          "points": 48,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "3a3bda225b262329e7230af3122e34d8505debd6793f231420c0aa052f9a3766",
+          "match": true
+        },
+        "method": "Ran figure_exp1 without writing its files and compared its first figure (exp1_batch_size) with the site version (site_style.compare): every bar, the axis limits, scales, and explicitly set ticks, the bars' style, and every word."
+      }
+    },
+    {
+      "name": "exp2_epochs",
+      "kind": "chart",
+      "chapter_figure": "results/figures/exp2_epochs.png",
+      "source_script": "scripts/make_figures.py (figure_exp2)",
+      "data": [
+        "results/exp2_20260123_105916/epoch_results_20260123_105916.csv",
+        "results/exp2_20260123_105916/training_log_20260123_105916.csv"
+      ],
+      "colors": {
+        "blue": "training loss: the per-batch trace (68% opacity by day, 50% by night), its moving average, and the last-100-batch squares",
+        "orange": "test MSE circles; by day #ce710d, Chapter VIII's orange raised to chart strength (its ink, #944f04, reads as brown at marker size)",
+        "why": "the alt text says \"blue squares above orange circles\"",
+        "second cue": "test MSE is circles and training loss squares",
+        "palette": {
+          "light": [
+            "#285cc2",
+            "#ce710d"
+          ],
+          "dark": [
+            "#9bbeff",
+            "#fca864"
+          ]
+        }
+      },
+      "outputs": {
+        "light": "exp2_epochs.light.svg",
+        "dark": "exp2_epochs.dark.svg"
+      },
+      "bytes": {
+        "light": 177429,
+        "dark": 177427
+      },
+      "check": {
+        "light": {
+          "series": 6,
+          "points": 11178,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "e723a51b13bc8ae8d5321642da04825b864ecabe6148320d7286468391d9056e",
+          "match": true
+        },
+        "dark": {
+          "series": 6,
+          "points": 11178,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "e723a51b13bc8ae8d5321642da04825b864ecabe6148320d7286468391d9056e",
+          "match": true
+        },
+        "method": "Ran figure_exp2 without writing its file and compared it with the site version (site_style.compare): every series it draws (the per-batch trace, the moving average, the two epoch lines, and both per-epoch lines), the axis limits, scales, and explicitly set ticks, each series' style against its legend entry, and every word."
+      }
+    },
+    {
+      "name": "exp3_runs",
+      "kind": "chart",
+      "chapter_figure": "results/figures/exp3_runs.png",
+      "source_script": "scripts/make_figures.py (figure_exp3)",
+      "data": [
+        "results/exp3_20260123_175305/experiment3_results_20260123_175305.csv"
+      ],
+      "colors": {
+        "chapter ink": "changed settings",
+        "gray": "replicates, their range, and the mean line",
+        "why": "the caption says \"Replicates are gray\"; no other color word"
+      },
+      "outputs": {
+        "light": "exp3_runs.light.svg",
+        "dark": "exp3_runs.dark.svg"
+      },
+      "bytes": {
+        "light": 133029,
+        "dark": 133029
+      },
+      "check": {
+        "light": {
+          "series": 34,
+          "points": 136,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "77e3ffec110f3cfd54db211e6c386326f0c53bfcd97d3fbbc8e9c4795976784b",
+          "match": true
+        },
+        "dark": {
+          "series": 34,
+          "points": 136,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "77e3ffec110f3cfd54db211e6c386326f0c53bfcd97d3fbbc8e9c4795976784b",
+          "match": true
+        },
+        "method": "Ran figure_exp3 without writing its file and compared it with the site version (site_style.compare): every bar, the replicate band, and the mean line, the axis limits, scales, and explicitly set ticks, that each original style maps to one site style (changed settings and replicates stay apart), and every word."
+      }
+    },
+    {
+      "name": "idea1_2d_latent_space_visualization",
+      "kind": "chart, no saved data",
+      "chapter_figure": "results/exp3_20260123_175305/hw4_exp3_figs/idea1_2d_latent_space_visualization.png",
+      "source": "results/exp3_20260123_175305/hw4_exp3_figs/idea1_2d_latent_space_visualization.png (the committed figure)",
+      "source_script": "not in the repository as such: the Experiment 3 results came from a notebook version of scripts/kamp_hw4_3.py that was not saved (see the README), and the script's save_latent_space_plot draws a similar scatter with a different title, resolution, and file name",
+      "data": [],
+      "why_on_a_mat": "The 2-number codes behind the scatter, and a model that would give them, are not in the repository, so the scatter cannot be redrawn. The committed figure keeps its pixels (100 dpi, so 1x) on a mat.",
+      "outputs": {
+        "light": "idea1_2d_latent_space_visualization.light.webp",
+        "dark": "idea1_2d_latent_space_visualization.dark.webp"
+      },
+      "bytes": {
+        "light": 293614,
+        "dark": 293940
+      },
+      "check": {
+        "light": {
+          "size": [
+            957,
+            822
+          ],
+          "size_is_original_plus_border": true,
+          "inner_pixels_match": true,
+          "border_is_mat_color": true,
+          "match": true
+        },
+        "dark": {
+          "size": [
+            957,
+            822
+          ],
+          "size_is_original_plus_border": true,
+          "inner_pixels_match": true,
+          "border_is_mat_color": true,
+          "match": true
+        },
+        "method": "Read the written file back: it is exactly 957 x 822 px (the original's 925 x 790 plus 16 px on every side), the inner 925 x 790 px equal the original PNG pixel for pixel, and the border is the mat color."
+      }
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+
+============================================================
+[SESSION START] 2026-03-29T19:21:09.981963
+============================================================
+[ORCHESTRATOR] Started: 2026-03-29 19:21:09
+[ORCHESTRATOR] CUDA available: True
+[ORCHESTRATOR] GPU: NVIDIA H100 80GB HBM3
+[ORCHESTRATOR] VRAM: 85.0 GB
+[ORCHESTRATOR] Experiments dir: /content/drive/MyDrive/kamp_hw12/hw12_experiments
+
+✅ Modules imported, console capture started.
+
+============================================================
+[GROUP A] Loading SDXL Refiner 1.0...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:94: UserWarning: 
+The secret `HF_TOKEN` does not exist in your Colab secrets.
+To authenticate with the Hugging Face Hub, create a token in your settings tab (https://huggingface.co/settings/tokens), set it as secret in your Google Colab and restart your session.
+You will be able to reuse this secret in all of your notebooks.
+Please note that authentication is recommended but still optional to access public models or datasets.
+  warnings.warn(
+[GROUP A] Model loaded.
+
+[GROUP A] Exp 1: GA17A Baseline
+[CSV] Initialized: /content/drive/MyDrive/kamp_hw12/hw12_experiments/exp1_baselines/exp1_baselines.csv
+/usr/local/lib/python3.12/dist-packages/diffusers/pipelines/stable_diffusion_xl/pipeline_stable_diffusion_xl_img2img.py:896: FutureWarning: `upcast_vae` is deprecated and will be removed in version 1.0.0. `upcast_vae` is deprecated. Please use `pipe.vae.to(torch.float32)`. For more details, please refer to: https://github.com/huggingface/diffusers/pull/12619#issue-3606633695.
+  deprecate(
+[TIMER] GA17A s=0.5 seed=42: 3.116s
+[IMG] ga17a_baseline_strength_0.50_seed42.png: ga17a_baseline_strength_0.50_seed42.png (806.2 KB)
+
+[GROUP A] Exp 2: Strength sweep
+[CSV] Initialized: /content/drive/MyDrive/kamp_hw12/hw12_experiments/exp2_ga17a_strength/exp2_ga17a_strength.csv
+  [2A] Strength sweep: 10 values x 3 seeds
+[TIMER] GA17A s=0.1 seed=42: 0.543s
+[IMG] ga17a_2a_strength_0.10_seed42.png: ga17a_2a_strength_0.10_seed42.png (789.2 KB)
+[TIMER] GA17A s=0.1 seed=123: 0.546s
+[IMG] ga17a_2a_strength_0.10_seed123.png: ga17a_2a_strength_0.10_seed123.png (789.8 KB)
+[TIMER] GA17A s=0.1 seed=456: 0.544s
+[IMG] ga17a_2a_strength_0.10_seed456.png: ga17a_2a_strength_0.10_seed456.png (793.4 KB)
+[TIMER] GA17A s=0.2 seed=42: 0.812s
+[IMG] ga17a_2a_strength_0.20_seed42.png: ga17a_2a_strength_0.20_seed42.png (788.0 KB)
+[TIMER] GA17A s=0.2 seed=123: 0.809s
+[IMG] ga17a_2a_strength_0.20_seed123.png: ga17a_2a_strength_0.20_seed123.png (779.1 KB)
+[TIMER] GA17A s=0.2 seed=456: 0.813s
+[IMG] ga17a_2a_strength_0.20_seed456.png: ga17a_2a_strength_0.20_seed456.png (784.8 KB)
+[TIMER] GA17A s=0.3 seed=42: 1.079s
+[IMG] ga17a_2a_strength_0.30_seed42.png: ga17a_2a_strength_0.30_seed42.png (777.9 KB)
+[TIMER] GA17A s=0.3 seed=123: 1.082s
+[IMG] ga17a_2a_strength_0.30_seed123.png: ga17a_2a_strength_0.30_seed123.png (780.7 KB)
+[TIMER] GA17A s=0.3 seed=456: 1.076s
+[IMG] ga17a_2a_strength_0.30_seed456.png: ga17a_2a_strength_0.30_seed456.png (778.7 KB)
+[TIMER] GA17A s=0.4 seed=42: 1.348s
+[IMG] ga17a_2a_strength_0.40_seed42.png: ga17a_2a_strength_0.40_seed42.png (787.2 KB)
+[TIMER] GA17A s=0.4 seed=123: 1.346s
+[IMG] ga17a_2a_strength_0.40_seed123.png: ga17a_2a_strength_0.40_seed123.png (804.5 KB)
+[TIMER] GA17A s=0.4 seed=456: 1.344s
+[IMG] ga17a_2a_strength_0.40_seed456.png: ga17a_2a_strength_0.40_seed456.png (787.7 KB)
+[TIMER] GA17A s=0.5 seed=42: 1.614s
+[IMG] ga17a_2a_strength_0.50_seed42.png: ga17a_2a_strength_0.50_seed42.png (806.2 KB)
+[TIMER] GA17A s=0.5 seed=123: 1.613s
+[IMG] ga17a_2a_strength_0.50_seed123.png: ga17a_2a_strength_0.50_seed123.png (826.6 KB)
+[TIMER] GA17A s=0.5 seed=456: 1.613s
+[IMG] ga17a_2a_strength_0.50_seed456.png: ga17a_2a_strength_0.50_seed456.png (815.3 KB)
+[TIMER] GA17A s=0.6 seed=42: 1.880s
+[IMG] ga17a_2a_strength_0.60_seed42.png: ga17a_2a_strength_0.60_seed42.png (756.3 KB)
+[TIMER] GA17A s=0.6 seed=123: 1.888s
+[IMG] ga17a_2a_strength_0.60_seed123.png: ga17a_2a_strength_0.60_seed123.png (863.0 KB)
+[TIMER] GA17A s=0.6 seed=456: 1.882s
+[IMG] ga17a_2a_strength_0.60_seed456.png: ga17a_2a_strength_0.60_seed456.png (864.3 KB)
+[TIMER] GA17A s=0.7 seed=42: 2.145s
+[IMG] ga17a_2a_strength_0.70_seed42.png: ga17a_2a_strength_0.70_seed42.png (653.6 KB)
+[TIMER] GA17A s=0.7 seed=123: 2.150s
+[IMG] ga17a_2a_strength_0.70_seed123.png: ga17a_2a_strength_0.70_seed123.png (872.8 KB)
+[TIMER] GA17A s=0.7 seed=456: 2.152s
+[IMG] ga17a_2a_strength_0.70_seed456.png: ga17a_2a_strength_0.70_seed456.png (830.9 KB)
+[TIMER] GA17A s=0.8 seed=42: 2.419s
+[IMG] ga17a_2a_strength_0.80_seed42.png: ga17a_2a_strength_0.80_seed42.png (602.8 KB)
+[TIMER] GA17A s=0.8 seed=123: 2.418s
+[IMG] ga17a_2a_strength_0.80_seed123.png: ga17a_2a_strength_0.80_seed123.png (836.3 KB)
+[TIMER] GA17A s=0.8 seed=456: 2.412s
+[IMG] ga17a_2a_strength_0.80_seed456.png: ga17a_2a_strength_0.80_seed456.png (927.7 KB)
+[TIMER] GA17A s=0.9 seed=42: 2.687s
+[IMG] ga17a_2a_strength_0.90_seed42.png: ga17a_2a_strength_0.90_seed42.png (593.5 KB)
+[TIMER] GA17A s=0.9 seed=123: 2.687s
+[IMG] ga17a_2a_strength_0.90_seed123.png: ga17a_2a_strength_0.90_seed123.png (871.5 KB)
+[TIMER] GA17A s=0.9 seed=456: 2.682s
+[IMG] ga17a_2a_strength_0.90_seed456.png: ga17a_2a_strength_0.90_seed456.png (943.5 KB)
+[TIMER] GA17A s=1.0 seed=42: 2.950s
+[IMG] ga17a_2a_strength_1.00_seed42.png: ga17a_2a_strength_1.00_seed42.png (840.1 KB)
+[TIMER] GA17A s=1.0 seed=123: 2.949s
+[IMG] ga17a_2a_strength_1.00_seed123.png: ga17a_2a_strength_1.00_seed123.png (839.2 KB)
+[TIMER] GA17A s=1.0 seed=456: 2.951s
+[IMG] ga17a_2a_strength_1.00_seed456.png: ga17a_2a_strength_1.00_seed456.png (956.9 KB)
+  [2B] Prompt variation: 3 prompts x 3 strengths x 2 seeds
+[TIMER] GA17A s=0.3 seed=42: 1.076s
+[IMG] ga17a_2b_minimal_strength_0.30_seed42.png: ga17a_2b_minimal_strength_0.30_seed42.png (809.2 KB)
+[TIMER] GA17A s=0.3 seed=123: 1.077s
+[IMG] ga17a_2b_minimal_strength_0.30_seed123.png: ga17a_2b_minimal_strength_0.30_seed123.png (813.8 KB)
+[TIMER] GA17A s=0.5 seed=42: 1.615s
+[IMG] ga17a_2b_minimal_strength_0.50_seed42.png: ga17a_2b_minimal_strength_0.50_seed42.png (842.5 KB)
+[TIMER] GA17A s=0.5 seed=123: 1.613s
+[IMG] ga17a_2b_minimal_strength_0.50_seed123.png: ga17a_2b_minimal_strength_0.50_seed123.png (880.4 KB)
+[TIMER] GA17A s=0.7 seed=42: 2.147s
+[IMG] ga17a_2b_minimal_strength_0.70_seed42.png: ga17a_2b_minimal_strength_0.70_seed42.png (938.5 KB)
+[TIMER] GA17A s=0.7 seed=123: 2.149s
+[IMG] ga17a_2b_minimal_strength_0.70_seed123.png: ga17a_2b_minimal_strength_0.70_seed123.png (1002.4 KB)
+[TIMER] GA17A s=0.3 seed=42: 1.074s
+[IMG] ga17a_2b_default_strength_0.30_seed42.png: ga17a_2b_default_strength_0.30_seed42.png (777.9 KB)
+[TIMER] GA17A s=0.3 seed=123: 1.077s
+[IMG] ga17a_2b_default_strength_0.30_seed123.png: ga17a_2b_default_strength_0.30_seed123.png (780.7 KB)
+[TIMER] GA17A s=0.5 seed=42: 1.615s
+[IMG] ga17a_2b_default_strength_0.50_seed42.png: ga17a_2b_default_strength_0.50_seed42.png (806.2 KB)
+[TIMER] GA17A s=0.5 seed=123: 1.615s
+[IMG] ga17a_2b_default_strength_0.50_seed123.png: ga17a_2b_default_strength_0.50_seed123.png (826.6 KB)
+[TIMER] GA17A s=0.7 seed=42: 2.146s
+[IMG] ga17a_2b_default_strength_0.70_seed42.png: ga17a_2b_default_strength_0.70_seed42.png (653.6 KB)
+[TIMER] GA17A s=0.7 seed=123: 2.152s
+[IMG] ga17a_2b_default_strength_0.70_seed123.png: ga17a_2b_default_strength_0.70_seed123.png (872.8 KB)
+[TIMER] GA17A s=0.3 seed=42: 1.077s
+[IMG] ga17a_2b_detailed_strength_0.30_seed42.png: ga17a_2b_detailed_strength_0.30_seed42.png (783.7 KB)
+[TIMER] GA17A s=0.3 seed=123: 1.081s
+[IMG] ga17a_2b_detailed_strength_0.30_seed123.png: ga17a_2b_detailed_strength_0.30_seed123.png (795.1 KB)
+[TIMER] GA17A s=0.5 seed=42: 1.615s
+[IMG] ga17a_2b_detailed_strength_0.50_seed42.png: ga17a_2b_detailed_strength_0.50_seed42.png (851.5 KB)
+[TIMER] GA17A s=0.5 seed=123: 1.616s
+[IMG] ga17a_2b_detailed_strength_0.50_seed123.png: ga17a_2b_detailed_strength_0.50_seed123.png (860.1 KB)
+[TIMER] GA17A s=0.7 seed=42: 2.149s
+[IMG] ga17a_2b_detailed_strength_0.70_seed42.png: ga17a_2b_detailed_strength_0.70_seed42.png (944.0 KB)
+[TIMER] GA17A s=0.7 seed=123: 2.150s
+[IMG] ga17a_2b_detailed_strength_0.70_seed123.png: ga17a_2b_detailed_strength_0.70_seed123.png (958.5 KB)
+  [2C] Alternative input: 4 strengths x 2 seeds
+[TIMER] GA17A s=0.3 seed=42: 0.731s
+[IMG] ga17a_2c_strength_0.30_seed42.png: ga17a_2c_strength_0.30_seed42.png (376.8 KB)
+[TIMER] GA17A s=0.3 seed=123: 0.581s
+[IMG] ga17a_2c_strength_0.30_seed123.png: ga17a_2c_strength_0.30_seed123.png (374.0 KB)
+[TIMER] GA17A s=0.5 seed=42: 0.909s
+[IMG] ga17a_2c_strength_0.50_seed42.png: ga17a_2c_strength_0.50_seed42.png (368.7 KB)
+[TIMER] GA17A s=0.5 seed=123: 0.987s
+[IMG] ga17a_2c_strength_0.50_seed123.png: ga17a_2c_strength_0.50_seed123.png (354.4 KB)
+[TIMER] GA17A s=0.7 seed=42: 1.263s
+[IMG] ga17a_2c_strength_0.70_seed42.png: ga17a_2c_strength_0.70_seed42.png (370.6 KB)
+[TIMER] GA17A s=0.7 seed=123: 1.251s
+[IMG] ga17a_2c_strength_0.70_seed123.png: ga17a_2c_strength_0.70_seed123.png (343.7 KB)
+[TIMER] GA17A s=0.9 seed=42: 1.625s
+[IMG] ga17a_2c_strength_0.90_seed42.png: ga17a_2c_strength_0.90_seed42.png (280.8 KB)
+[TIMER] GA17A s=0.9 seed=123: 1.606s
+[IMG] ga17a_2c_strength_0.90_seed123.png: ga17a_2c_strength_0.90_seed123.png (352.1 KB)
+
+[GROUP A] Exp 7: Seed sensitivity (GA17A)
+[CSV] Initialized: /content/drive/MyDrive/kamp_hw12/hw12_experiments/exp7_seed_sensitivity/exp7_seed_sensitivity.csv
+[TIMER] GA17A s=0.5 seed=42: 1.609s
+[IMG] ga17a_seed_strength_0.50_seed42.png: ga17a_seed_strength_0.50_seed42.png (806.2 KB)
+[TIMER] GA17A s=0.5 seed=123: 1.609s
+[IMG] ga17a_seed_strength_0.50_seed123.png: ga17a_seed_strength_0.50_seed123.png (826.6 KB)
+[TIMER] GA17A s=0.5 seed=456: 1.615s
+[IMG] ga17a_seed_strength_0.50_seed456.png: ga17a_seed_strength_0.50_seed456.png (815.3 KB)
+[TIMER] GA17A s=0.5 seed=789: 1.615s
+[IMG] ga17a_seed_strength_0.50_seed789.png: ga17a_seed_strength_0.50_seed789.png (804.7 KB)
+[TIMER] GA17A s=0.5 seed=1024: 1.614s
+[IMG] ga17a_seed_strength_0.50_seed1024.png: ga17a_seed_strength_0.50_seed1024.png (836.5 KB)
+[TIMER] GA17A s=0.5 seed=2048: 1.615s
+[IMG] ga17a_seed_strength_0.50_seed2048.png: ga17a_seed_strength_0.50_seed2048.png (803.0 KB)
+[TIMER] GA17A s=0.5 seed=3000: 1.613s
+[IMG] ga17a_seed_strength_0.50_seed3000.png: ga17a_seed_strength_0.50_seed3000.png (828.1 KB)
+[TIMER] GA17A s=0.5 seed=4096: 1.614s
+[IMG] ga17a_seed_strength_0.50_seed4096.png: ga17a_seed_strength_0.50_seed4096.png (830.6 KB)
+[TIMER] GA17A s=0.5 seed=5555: 1.613s
+[IMG] ga17a_seed_strength_0.50_seed5555.png: ga17a_seed_strength_0.50_seed5555.png (803.8 KB)
+[TIMER] GA17A s=0.5 seed=9999: 1.615s
+[IMG] ga17a_seed_strength_0.50_seed9999.png: ga17a_seed_strength_0.50_seed9999.png (810.5 KB)
+[VRAM] Unloaded: SDXL Refiner 1.0
+[GROUP A] Complete.
+
+✅ Group A execution complete: 2026-03-29 19:23:51
+
+============================================================
+[SESSION END] 2026-03-29T19:23:51.863386
+============================================================

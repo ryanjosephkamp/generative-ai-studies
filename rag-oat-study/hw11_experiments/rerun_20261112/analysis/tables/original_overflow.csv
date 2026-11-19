@@ -1,0 +1,49 @@
+run,doc,top_k,rows,sequence_over,prompt_min,prompt_max
+colab,2021 proposal,1,3,0,144,170
+colab,2021 proposal,2,51,0,134,670
+colab,2021 proposal,3,3,0,321,397
+colab,2021 proposal,5,3,0,491,574
+colab,2021 proposal,7,3,0,683,748
+colab,2021 proposal,10,3,0,982,1045
+colab,2021 proposal,15,3,0,1410,1570
+colab,2021 proposal,20,3,3,1912,2022
+colab,Council text,1,3,0,165,191
+colab,Council text,2,51,0,142,747
+colab,Council text,3,3,0,299,455
+colab,Council text,5,3,0,428,644
+colab,Council text,7,3,0,650,819
+colab,Council text,10,3,0,939,1108
+colab,Council text,15,3,0,1474,1600
+colab,Council text,20,3,3,1970,2140
+colab,KYC paper (arXiv),1,3,0,141,151
+colab,KYC paper (arXiv),2,51,0,106,680
+colab,KYC paper (arXiv),3,3,0,320,363
+colab,KYC paper (arXiv),5,3,0,508,528
+colab,KYC paper (arXiv),7,3,0,706,750
+colab,KYC paper (arXiv),10,3,0,976,1066
+colab,KYC paper (arXiv),15,3,0,1416,1533
+colab,KYC paper (arXiv),20,3,3,1845,1975
+local,2021 proposal,1,3,0,144,170
+local,2021 proposal,2,51,0,134,670
+local,2021 proposal,3,3,0,321,397
+local,2021 proposal,5,3,0,491,574
+local,2021 proposal,7,3,0,683,748
+local,2021 proposal,10,3,0,982,1045
+local,2021 proposal,15,3,0,1410,1570
+local,2021 proposal,20,3,2,1912,2022
+local,Council text,1,3,0,165,191
+local,Council text,2,51,0,142,747
+local,Council text,3,3,0,299,455
+local,Council text,5,3,0,428,644
+local,Council text,7,3,0,650,819
+local,Council text,10,3,0,939,1108
+local,Council text,15,3,0,1474,1600
+local,Council text,20,3,3,1970,2140
+local,KYC paper (arXiv),1,3,0,141,151
+local,KYC paper (arXiv),2,51,0,106,680
+local,KYC paper (arXiv),3,3,0,320,363
+local,KYC paper (arXiv),5,3,0,508,528
+local,KYC paper (arXiv),7,3,0,706,750
+local,KYC paper (arXiv),10,3,0,976,1066
+local,KYC paper (arXiv),15,3,0,1416,1533
+local,KYC paper (arXiv),20,3,3,1845,1975

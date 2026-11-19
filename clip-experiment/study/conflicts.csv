@@ -1,0 +1,162 @@
+photo_id,caption,reason,caption_belongs_to
+animals_img_0,a photo of a cat.,a lion is a big cat,animals_img_3:L2
+animals_img_1,a photo of a landscape.,savanna landscape,nature_img_0:L1; nature_img_1:L1; nature_img_2:L1; nature_img_3:L1; nature_img_4:L1; nature_img_5:L1; nature_img_6:L1; nature_img_7:L1; nature_img_8:L1; nature_img_9:L1
+animals_img_1,a photo of the sky.,the sky fills much of the frame,space_img_5:L1; space_img_9:L1
+animals_img_4,a photo of a beach.,on a beach,nature_img_2:L2
+animals_img_4,a photo of a coast.,sea behind,nature_img_6:L2
+animals_img_5,a photo of water.,underwater,vehicles_img_4:L1
+animals_img_5,a photo of the ocean.,may be a reef or an aquarium,vehicles_img_4:L2
+animals_img_8,a photo of a lion.,two lionesses,animals_img_0:L2
+animals_img_8,a photo of a cat.,lions are big cats,animals_img_3:L2
+animals_img_9,a photo of water.,swimming in water,vehicles_img_4:L1
+animals_img_9,a photo of the ocean.,sea turtle at sea,vehicles_img_4:L2
+vehicles_img_2,a photo of a landscape.,snowy mountains behind,nature_img_0:L1; nature_img_1:L1; nature_img_2:L1; nature_img_3:L1; nature_img_4:L1; nature_img_5:L1; nature_img_6:L1; nature_img_7:L1; nature_img_8:L1; nature_img_9:L1
+vehicles_img_2,a photo of mountains.,snowy mountains behind,nature_img_3:L2
+vehicles_img_2,a photo of the sky.,the sky fills much of the frame,space_img_5:L1; space_img_9:L1
+vehicles_img_5,a photo of the sky.,clouds and sky,space_img_5:L1; space_img_9:L1
+vehicles_img_5,a photo of a landscape.,cloudscape,nature_img_0:L1; nature_img_1:L1; nature_img_2:L1; nature_img_3:L1; nature_img_4:L1; nature_img_5:L1; nature_img_6:L1; nature_img_7:L1; nature_img_8:L1; nature_img_9:L1
+food_img_2,a photo of a Buddha bowl.,a mixed bowl of protein and vegetables,food_img_6:L3
+food_img_2,a photo of a green salad.,lettuce in the bowl,food_img_7:L3
+food_img_6,a photo of a green salad.,lettuce in the bowl,food_img_7:L3
+architecture_img_0,a photo of skyscrapers.,skyline of skyscrapers,architecture_img_3:L2; architecture_img_8:L2
+architecture_img_0,a photo of glass skyscrapers.,skyline of skyscrapers,architecture_img_3:L3; architecture_img_8:L3
+architecture_img_0,a photo of the sky.,the sky fills much of the frame,space_img_5:L1; space_img_9:L1
+architecture_img_1,a photo of a landscape.,house on a grassy hill,nature_img_0:L1; nature_img_1:L1; nature_img_2:L1; nature_img_3:L1; nature_img_4:L1; nature_img_5:L1; nature_img_6:L1; nature_img_7:L1; nature_img_8:L1; nature_img_9:L1
+architecture_img_1,a photo of hills.,grassy hill,nature_img_5:L2
+architecture_img_1,a photo of the sky.,the sky fills much of the frame,space_img_5:L1; space_img_9:L1
+architecture_img_2,a photo of a vehicle.,boats in view,vehicles_img_0:L1; vehicles_img_2:L1; vehicles_img_3:L1; vehicles_img_5:L1; vehicles_img_6:L1; vehicles_img_7:L1; vehicles_img_8:L1; space_img_7:L1
+architecture_img_2,a photo of water.,river in view,vehicles_img_4:L1
+architecture_img_2,a photo of a river.,the Douro,nature_img_0:L2
+architecture_img_4,a photo of water.,swimming pool,vehicles_img_4:L1
+architecture_img_4,a photo of a resort.,pool and palms,architecture_img_9:L2
+architecture_img_4,a photo of a tropical resort.,pool and palms,architecture_img_9:L3
+architecture_img_4,a photo of a modern house.,modern extension,architecture_img_7:L3
+architecture_img_4,a photo of a modern white house by a pool.,white house by a pool,architecture_img_7:L4
+architecture_img_5,a photo of skyscrapers.,skyline of skyscrapers,architecture_img_3:L2; architecture_img_8:L2
+architecture_img_5,a photo of glass skyscrapers.,skyline of skyscrapers,architecture_img_3:L3; architecture_img_8:L3
+architecture_img_6,a photo of skyscrapers.,skyline of skyscrapers,architecture_img_3:L2; architecture_img_8:L2
+architecture_img_6,a photo of glass skyscrapers.,skyline of skyscrapers,architecture_img_3:L3; architecture_img_8:L3
+architecture_img_6,a photo of a waterfront.,lakefront,architecture_img_2:L2
+architecture_img_7,a photo of water.,swimming pool,vehicles_img_4:L1
+architecture_img_7,a photo of a resort.,pool and palms,architecture_img_9:L2
+architecture_img_7,a photo of a tropical resort.,pool and palms,architecture_img_9:L3
+architecture_img_7,a photo of a two-story white house with a pool.,may be two stories,architecture_img_4:L4
+architecture_img_8,a photo of the sky.,fog and sky between towers,space_img_5:L1; space_img_9:L1
+architecture_img_9,a photo of water.,swimming pool,vehicles_img_4:L1
+architecture_img_9,a photo of a landscape.,mountains and palms,nature_img_0:L1; nature_img_1:L1; nature_img_2:L1; nature_img_3:L1; nature_img_4:L1; nature_img_5:L1; nature_img_6:L1; nature_img_7:L1; nature_img_8:L1; nature_img_9:L1
+architecture_img_9,a photo of mountains.,limestone peaks behind,nature_img_3:L2
+nature_img_0,a photo of mountains.,granite cliffs,nature_img_3:L2
+nature_img_0,a photo of a forest.,conifers,nature_img_1:L2; nature_img_7:L2
+nature_img_0,a photo of a valley.,a valley floor,nature_img_8:L2
+nature_img_0,a photo of an evergreen forest.,conifers,nature_img_7:L3
+nature_img_0,a photo of the sky.,the sky fills much of the frame,space_img_5:L1; space_img_9:L1
+nature_img_1,a photo of an evergreen forest.,tree species unclear,nature_img_7:L3
+nature_img_2,a photo of a coast.,a beach is a coast,nature_img_6:L2
+nature_img_2,a photo of the ocean.,sea in view,vehicles_img_4:L2
+nature_img_2,a photo of the sky.,the sky fills much of the frame,space_img_5:L1; space_img_9:L1
+nature_img_3,a photo of a valley.,valley between ridges,nature_img_8:L2
+nature_img_3,a photo of hills.,green ridges,nature_img_5:L2
+nature_img_4,a photo of a valley.,Monument Valley,nature_img_8:L2
+nature_img_4,a photo of the sky.,the sky fills much of the frame,space_img_5:L1; space_img_9:L1
+nature_img_5,a photo of mountains.,steep green ridges,nature_img_3:L2
+nature_img_5,a photo of a valley.,valleys between hills,nature_img_8:L2
+nature_img_6,a photo of a beach.,sand and waves,nature_img_2:L2
+nature_img_6,a photo of the ocean.,sea in view,vehicles_img_4:L2
+nature_img_6,a photo of a sandy beach.,sand in view,nature_img_2:L3
+nature_img_6,a photo of the sky.,the sky fills much of the frame,space_img_5:L1; space_img_9:L1
+nature_img_8,a photo of mountains.,escarpment,nature_img_3:L2
+nature_img_8,a photo of hills.,green hills,nature_img_5:L2
+nature_img_8,a photo of the sky.,the sky fills much of the frame,space_img_5:L1; space_img_9:L1
+nature_img_9,a photo of a forest.,forested gorge,nature_img_1:L2; nature_img_7:L2
+sports_img_2,a photo of water.,swimming pool,vehicles_img_4:L1
+sports_img_2,a photo of a person.,one swimmer,sports_img_8:L1; space_img_1:L1
+sports_img_3,a photo of a person.,one player,sports_img_8:L1; space_img_1:L1
+sports_img_4,a photo of a vehicle.,bicycles,vehicles_img_0:L1; vehicles_img_2:L1; vehicles_img_3:L1; vehicles_img_5:L1; vehicles_img_6:L1; vehicles_img_7:L1; vehicles_img_8:L1; space_img_7:L1
+sports_img_4,a photo of a bicycle.,bicycles,vehicles_img_6:L2; vehicles_img_7:L2
+sports_img_4,a photo of a road bike.,road bikes,vehicles_img_6:L3; vehicles_img_7:L3
+sports_img_4,a photo of sports equipment.,road bikes,sports_img_0:L1; sports_img_1:L1
+sports_img_4,a photo of people.,many riders,sports_img_7:L1; instruments_img_8:L1
+sports_img_4,a photo of a person.,riders,sports_img_8:L1; space_img_1:L1
+sports_img_5,a photo of a person.,one golfer,sports_img_8:L1; space_img_1:L1
+sports_img_5,a photo of a landscape.,golf course and trees,nature_img_0:L1; nature_img_1:L1; nature_img_2:L1; nature_img_3:L1; nature_img_4:L1; nature_img_5:L1; nature_img_6:L1; nature_img_7:L1; nature_img_8:L1; nature_img_9:L1
+sports_img_5,a photo of the sky.,the sky fills much of the frame,space_img_5:L1; space_img_9:L1
+sports_img_6,a photo of people.,three runners,sports_img_7:L1; instruments_img_8:L1
+sports_img_6,a photo of a person.,runners,sports_img_8:L1; space_img_1:L1
+sports_img_6,a photo of the sky.,blue sky behind,space_img_5:L1; space_img_9:L1
+sports_img_7,a photo of a person.,trainer and client,sports_img_8:L1; space_img_1:L1
+sports_img_8,a photo of a landscape.,sea and sky at sunset,nature_img_0:L1; nature_img_1:L1; nature_img_2:L1; nature_img_3:L1; nature_img_4:L1; nature_img_5:L1; nature_img_6:L1; nature_img_7:L1; nature_img_8:L1; nature_img_9:L1
+sports_img_8,a photo of the sky.,the sky fills much of the frame,space_img_5:L1; space_img_9:L1
+sports_img_8,a photo of the ocean.,sea behind,vehicles_img_4:L2
+sports_img_8,a photo of a coast.,shore behind,nature_img_6:L2
+sports_img_9,a photo of a person.,one sprinter,sports_img_8:L1; space_img_1:L1
+sports_img_9,a photo of runners.,a sprinter is a runner,sports_img_6:L2
+technology_img_0,a photo of a computer.,a laptop is a computer,technology_img_3:L2
+technology_img_0,a photo of a desk.,on a wooden desk,technology_img_4:L2
+technology_img_1,a photo of a laptop.,laptop keyboard in view,technology_img_0:L2; technology_img_6:L2
+technology_img_1,a photo of a desk.,white desk,technology_img_4:L2
+technology_img_1,a photo of a MacBook.,MacBook keyboard in view,technology_img_0:L3
+technology_img_4,a photo of a laptop.,laptop on the desk,technology_img_0:L2; technology_img_6:L2
+technology_img_4,a photo of a computer.,laptop and monitor,technology_img_3:L2
+technology_img_4,a photo of a MacBook.,"silver laptop, brand unclear",technology_img_0:L3
+technology_img_4,a photo of a silver MacBook on a wooden desk.,silver laptop on a wooden desk,technology_img_0:L4
+technology_img_6,a photo of a computer.,a laptop is a computer,technology_img_3:L2
+technology_img_6,a photo of a MacBook.,probably a MacBook,technology_img_0:L3
+technology_img_7,a photo of a laptop.,several laptops,technology_img_0:L2; technology_img_6:L2
+technology_img_7,a photo of a computer.,laptops,technology_img_3:L2
+technology_img_7,a photo of a desk.,work table,technology_img_4:L2
+technology_img_7,a photo of a smartphone.,phones on the table,technology_img_1:L2; technology_img_9:L2
+technology_img_7,a photo of a MacBook.,MacBooks on the table,technology_img_0:L3
+technology_img_7,a photo of a silver MacBook on a wooden desk.,silver MacBooks on a wooden table,technology_img_0:L4
+technology_img_7,a photo of people.,"several people, hands only",sports_img_7:L1; instruments_img_8:L1
+technology_img_7,a photo of a person.,hands in view,sports_img_8:L1; space_img_1:L1
+technology_img_7,a photo of a book.,notebooks on the table,instruments_img_5:L1
+technology_img_7,a photo of food.,snacks on the table,food_img_0:L1; food_img_1:L1; food_img_2:L1; food_img_3:L1; food_img_4:L1; food_img_5:L1; food_img_6:L1; food_img_7:L1; food_img_8:L1; food_img_9:L1
+instruments_img_0,a photo of a person.,hands of a player,sports_img_8:L1; space_img_1:L1
+instruments_img_0,a photo of a guitarist.,someone playing,instruments_img_9:L2
+instruments_img_3,a photo of an acoustic guitar.,a twelve-string acoustic guitar,instruments_img_0:L3
+instruments_img_4,a photo of a person.,hand of a player,sports_img_8:L1; space_img_1:L1
+instruments_img_6,a photo of sheet music.,open music on the piano,instruments_img_5:L2
+instruments_img_6,a photo of open sheet music in a book.,open book of music,instruments_img_5:L4
+instruments_img_6,a photo of a dark wooden piano in soft light.,wooden piano in warm light,instruments_img_1:L4
+instruments_img_7,a photo of a person.,one singer,sports_img_8:L1; space_img_1:L1
+instruments_img_7,a photo of a concert.,singer on stage,instruments_img_8:L2
+instruments_img_8,a photo of a person.,crowd,sports_img_8:L1; space_img_1:L1
+instruments_img_9,a photo of a person.,guitarist,sports_img_8:L1; space_img_1:L1
+instruments_img_9,a photo of people.,guitarist and drummer,sports_img_7:L1; instruments_img_8:L1
+instruments_img_9,a photo of a guitar.,electric guitar,instruments_img_0:L2; instruments_img_3:L2
+instruments_img_9,a photo of a concert.,on stage,instruments_img_8:L2
+instruments_img_9,a photo of a singer.,at a microphone,instruments_img_7:L2
+instruments_img_9,a photo of drums.,drum kit behind,instruments_img_2:L2
+instruments_img_9,a photo of a drum kit.,drum kit behind,instruments_img_2:L3
+clothing_img_0,a photo of a shirt.,T-shirts are shirts,clothing_img_3:L2
+clothing_img_0,a photo of a clothing store.,may be a store rack,clothing_img_5:L2
+clothing_img_4,a photo of a shirt.,T-shirts are shirts,clothing_img_3:L2
+clothing_img_4,a photo of a clothing store.,may be a store,clothing_img_5:L2
+clothing_img_5,a photo of blouses.,blouses on the racks,clothing_img_6:L2
+clothing_img_5,a photo of light blouses on a hanging rail.,light blouses on rails,clothing_img_6:L4
+clothing_img_6,a photo of a shirt.,blouses are shirts,clothing_img_3:L2
+clothing_img_7,a photo of a person.,a hand and arm in view,sports_img_8:L1; space_img_1:L1
+clothing_img_8,a photo of a clothing store.,store display,clothing_img_5:L2
+clothing_img_9,a photo of T-shirts.,one white T-shirt,clothing_img_0:L2; clothing_img_4:L2
+clothing_img_9,a photo of jeans.,gray jeans,clothing_img_2:L2; clothing_img_8:L2
+clothing_img_9,a photo of a shirt.,a T-shirt,clothing_img_3:L2
+space_img_1,a photo of space.,in space,space_img_0:L1; space_img_2:L1; space_img_3:L1; space_img_4:L1; space_img_6:L1; space_img_8:L1
+space_img_1,a photo of a planet.,Earth below,space_img_0:L2; space_img_4:L2
+space_img_1,a photo of the Earth.,Earth below,space_img_0:L3; space_img_4:L3; space_img_6:L2
+space_img_1,a photo of the cloudy Earth seen from orbit.,cloudy Earth below,space_img_0:L4
+space_img_2,a photo of a star.,stars in view,space_img_8:L2
+space_img_3,a photo of a star.,stars in view,space_img_8:L2
+space_img_4,a photo of a city.,city lights,architecture_img_0:L1; architecture_img_2:L1; architecture_img_5:L1; architecture_img_6:L1
+space_img_4,a photo of the cloudy Earth seen from orbit.,some clouds,space_img_0:L4
+space_img_5,a photo of a star.,stars in view,space_img_8:L2
+space_img_5,a photo of mountains.,mountain silhouettes,nature_img_3:L2
+space_img_5,a photo of a landscape.,mountains at the bottom,nature_img_0:L1; nature_img_1:L1; nature_img_2:L1; nature_img_3:L1; nature_img_4:L1; nature_img_5:L1; nature_img_6:L1; nature_img_7:L1; nature_img_8:L1; nature_img_9:L1
+space_img_5,a photo of a starry night sky over a dark hill.,stars over dark ridges,space_img_9:L4
+space_img_6,a photo of a planet.,part of the planet,space_img_0:L2; space_img_4:L2
+space_img_6,a photo of a city.,city lights,architecture_img_0:L1; architecture_img_2:L1; architecture_img_5:L1; architecture_img_6:L1
+space_img_6,a photo of the Earth at night with city lights.,night lights from orbit,space_img_4:L4
+space_img_9,a photo of a star.,stars in view,space_img_8:L2
+space_img_9,a photo of hills.,a hill,nature_img_5:L2
+space_img_9,a photo of a landscape.,hill silhouette,nature_img_0:L1; nature_img_1:L1; nature_img_2:L1; nature_img_3:L1; nature_img_4:L1; nature_img_5:L1; nature_img_6:L1; nature_img_7:L1; nature_img_8:L1; nature_img_9:L1
+vehicles_img_6,a photo of sports equipment.,a road bike is sports equipment (same reason as sports_img_4),sports_img_0:L1; sports_img_1:L1
+vehicles_img_7,a photo of sports equipment.,a road bike is sports equipment (same reason as sports_img_4),sports_img_0:L1; sports_img_1:L1

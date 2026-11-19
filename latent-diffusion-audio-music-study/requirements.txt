@@ -1,0 +1,17 @@
+# Versions used for the November 11, 2026 MusicLDM rerun (NVIDIA A10, CUDA 12.8,
+# Python 3.10) and for the analysis, tables, and figures (CPU, Python 3.11).
+# The April 2026 Colab run of AudioLDM 2 and AudioLDM did not log its versions
+# (transformers 5.x).
+torch==2.9.1
+diffusers==0.36.0
+transformers==5.3.0
+accelerate==1.12.0
+huggingface_hub==1.7.1
+safetensors==0.7.0
+tokenizers==0.22.2
+numpy==1.26.4
+scipy==1.15.3; python_version < "3.11"
+scipy==1.16.3; python_version >= "3.11"
+matplotlib==3.10.7
+pandas==2.3.3  # musicldm_rerun_analysis.py
+librosa==0.11.0  # musicldm_rerun_analysis.py (onset and flatness measures)

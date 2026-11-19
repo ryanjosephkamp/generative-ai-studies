@@ -1,0 +1,70 @@
+\section{The uniform scale}\label{sec:scale}
+
+\begin{figure}[t]
+\centering
+% Crops of the two image panels of hw13_reports/figures/exp1_baseline_gallery.png (pixel coordinates of the
+% 3578 x 3046 PNG, measured from the bottom left); the figure's other two panels are not shown.
+\newsavebox{\gallerybox}%
+\setlength{\gpx}{\dimexpr 0.48\columnwidth/1277\relax}%
+\sbox{\gallerybox}{\includegraphics[width=3578\gpx]{exp1_baseline_gallery.png}}%
+\clipbox*{210\gpx{} 1516\gpx{} 1487\gpx{} 2793\gpx}{\usebox{\gallerybox}}\hfill
+\clipbox*{2093\gpx{} 1516\gpx{} 3370\gpx{} 2793\gpx}{\usebox{\gallerybox}}
+\caption{The two defaults at seed 42. Left: GA18B, the photo as reference, scale 0.8 on every layer, empty prompt. Right: GA18C, the painting as reference, the adapter on one attention layer, prompt ``a cat inside of a box''. Crops of \texttt{exp1\_baseline\_gallery.png}.}
+\label{fig:defaults}
+\end{figure}
+
+Fig.~\ref{fig:defaults} shows the two scripts' defaults. In Experiment~2A, GA18B's scale ran from 0.0 to 1.0 in steps of 0.1 with the photo as reference and an empty prompt, at three seeds (Fig.~\ref{fig:grid}).
+
+\begin{figure*}[t]
+\centering
+% Row crops of hw13_reports/figures/ga18b_scale_sweep_grid.png (2421 x 8981 pixels; image tiles from x = 326
+% to 2398). Each \gridrow gives a row's bottom and top in pixels from the bottom of the PNG.
+\setlength{\gpx}{\dimexpr 0.295\textwidth/2072\relax}%
+\sbox{\gridbox}{\includegraphics[width=2421\gpx]{ga18b_scale_sweep_grid.png}}%
+\newcommand{\gridrow}[2]{\clipbox*{326\gpx{} #1\gpx{} 2398\gpx{} #2\gpx}{\usebox{\gridbox}}}%
+\footnotesize
+\setlength{\tabcolsep}{1.5pt}%
+\begin{tabular}{@{}r c r c r c@{}}
+ & seeds 42, 123, 456 & & seeds 42, 123, 456 & & seeds 42, 123, 456 \\
+0.0 & \raisebox{-.5\height}{\gridrow{7947}{8638}} & 0.4 & \raisebox{-.5\height}{\gridrow{4777}{5469}} & 0.8 & \raisebox{-.5\height}{\gridrow{1607}{2299}} \\
+0.1 & \raisebox{-.5\height}{\gridrow{7154}{7846}} & 0.5 & \raisebox{-.5\height}{\gridrow{3984}{4676}} & 0.9 & \raisebox{-.5\height}{\gridrow{814}{1506}} \\
+0.2 & \raisebox{-.5\height}{\gridrow{6362}{7053}} & 0.6 & \raisebox{-.5\height}{\gridrow{3192}{3884}} & 1.0 & \raisebox{-.5\height}{\gridrow{22}{714}} \\
+0.3 & \raisebox{-.5\height}{\gridrow{5569}{6261}} & 0.7 & \raisebox{-.5\height}{\gridrow{2399}{3091}} & & \\
+\end{tabular}
+\caption{Experiment 2A: GA18B's uniform scale (left of each row) from 0.0 to 1.0 with the photo as reference and an empty prompt, at seeds 42, 123, and 456 (left to right in each row). Rows of \texttt{ga18b\_scale\_sweep\_grid.png}, rearranged into three columns.}
+\label{fig:grid}
+\end{figure*}
+
+\textbf{Scale 0 ignores the reference.} At scale 0.0, the outputs for the photo (2A) and for the painting (2B) are the same files at both seeds the two sweeps share, so the reference has no effect there. By eye, they are unrelated to either reference: a floral pattern, a tree landscape, and a sketched interior at seeds 42, 123, and 456.
+
+\textbf{By eye, the reference's objects come in early.} By eye, seed 123 already shows a teacup and flowers on pink fabric at 0.1, and all three seeds show some of the photo's objects (cup, camera, flowers, and blanket) by 0.3 or 0.4. The change between neighboring scales, averaged over the three seeds, is \N{a_step_low_lo} to \N{a_step_low_hi} levels per 0.1 step from 0.0 to 0.4 and \N{a_step_high_lo} to \N{a_step_high_hi} from 0.6 to 1.0 (Fig.~\ref{fig:sweep}, top: the mean change from the same seed's output at 1.0 falls from \N{2a_top_00} at 0.0 to \N{2a_top_06} at 0.6 and \N{2a_top_09} at 0.9). By eye, objects still change above 0.6: seed 42's camera is gone from 0.7, and seed 123's cup merges with a camera from 0.7.
+
+\textbf{Colors converge; by eye, the layout does not.} The mean histogram overlap with the photo rises from \N{2a_hist_00} at 0.0 to \N{2a_hist_05} at 0.5 and \N{2a_hist_10} at 1.0 (Fig.~\ref{fig:sweep}, bottom), while the mean change from the photo ranges from \N{2a_dref_lo} to \N{2a_dref_hi} across the scales. By eye, each seed settles on its own picture: at 1.0, a cup with roses (seed 42), a camera merged with a cup beside a second cup (123), and a camera with a rose (456), none arranged like the photo. SSIM with the photo falls from \N{2a_ssim_00} at 0.0 to \N{2a_ssim_10} at 1.0, with one small rise (0.4 to 0.5); a low SSIM cannot show what an image's layout is, so the layout statement rests on the eye.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[name=top, width=\columnwidth, height=3.6cm, xmin=-0.03, xmax=1.03, ymin=0, ymax=70,
+  ylabel={Change from 1.0}, xticklabels={}, ylabel style={font=\scriptsize}, tick label style={font=\scriptsize}]
+\addplot[mark=*, mark size=1.2pt, black] coordinates {\sweepAtop};
+\addplot[mark=square*, mark size=1.2pt, gray] coordinates {\sweepBtop};
+\addplot[mark=triangle*, mark size=1.6pt, black, dashed] coordinates {\sweepDtop};
+\end{axis}
+\begin{axis}[at={(top.south west)}, anchor=north west, yshift=-0.15cm, width=\columnwidth, height=3.6cm, xmin=-0.03, xmax=1.03, ymin=0, ymax=0.7,
+  xlabel={IP-Adapter scale}, ylabel={Histogram overlap}, xlabel style={font=\scriptsize}, ylabel style={font=\scriptsize}, tick label style={font=\scriptsize},
+  legend style={font=\scriptsize, at={(0.98,0.03)}, anchor=south east, draw=none, fill=none}, legend cell align=left]
+\addplot[mark=*, mark size=1.2pt, black] coordinates {\sweepAhist};
+\addplot[mark=square*, mark size=1.2pt, gray] coordinates {\sweepBhist};
+\addplot[mark=triangle*, mark size=1.6pt, black, dashed] coordinates {\sweepDhist};
+\legend{2A photo, 2B painting, 4A photo + sunset prompt}
+\end{axis}
+\end{tikzpicture}
+\caption{The three uniform-scale sweeps, each point a mean over the sweep's seeds (three in 2A, two in 2B and 4A). Top: change (0 to 255 scale, at 256 by 256 pixels) from the same seed's output at scale 1.0. Bottom: color-histogram overlap with the reference. Data: \texttt{hw13\_experiments/\allowbreak measures/\allowbreak image\_comparisons.csv} and \texttt{image\_measures.csv}.}
+\label{fig:sweep}
+\end{figure}
+
+\textbf{By eye, the painting's content also comes in early.} In Experiment~2B (the painting, scales 0.0 to 1.0 in steps of 0.2, two seeds), the histogram overlap with the painting rises from \N{2b_hist_00} to \N{2b_hist_10}. By eye, on the contact sheets, the painting's content appears at 0.2 in a realistic style (houses and people at both seeds, a river and a bridge at seed 42), its flat style from 0.4, and from 0.6 to 1.0, the outputs are re-paintings of its village, trees, and figures, and of its footbridge from 0.6 at seed 42 and from 0.8 at seed 123.
+
+\textbf{Steps.} At scale 0.8 with the photo (2C), 10, 25, and 50 steps took \N{t_steps10}, \N{t_steps25}, and \N{t_steps50}~s per image, about \N{t_per_step}~s per step by a line fit. By eye at 300 pixels, all six images are clean; 25 and 50 steps give the same layout at both seeds, while 10 steps kept the layout at seed 42 (with the cup's contents changed) and changed it at seed 123. That rests on the eye alone: from the same seed's 25-step image, the 10- and 50-step images change by \N{c2_d_lo} to \N{c2_d_hi} levels, and SSIM does not set the changed one apart. The mean absolute Laplacian of the full-size image is higher at 10 steps (\N{lap_42_10} and \N{lap_123_10} at seeds 42 and 123, against \N{lap_later_lo} to \N{lap_later_hi} at 25 and 50 steps), but it rises with leftover noise as well as with fine detail, so whether 10 steps lose detail is not settled here.
+
+\textbf{Time.} A 2A image took \N{t2a_mean}~s on average. Scale 0.0 was the fastest setting (\N{t2a_zero}~s), likely because the attention processor skips the image branch where the scale is 0 (a reading of the code, not tested); the other scales averaged \N{t2a_pos_lo} to \N{t2a_pos_hi}~s, with no steady trend. The first image of the run took \N{t_first_b}~s.

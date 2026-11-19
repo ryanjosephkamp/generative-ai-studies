@@ -1,0 +1,16 @@
+\section{Models, training, and evaluation}
+\label{sec:models}
+Two models are used. Results are compared within one run. The one comparison of errors across models (Section~\ref{sec:single}) is labeled as such, and the course model's run-to-run spread is used below only as a rough yardstick for the comparison model, whose own spread was not measured.
+\begin{itemize}
+\item \textbf{Comparison model} (the seven filters; \N{params_comparison} parameters). The encoder has four blocks of a 3$\times$3 convolution, batch normalization~\cite{ioffe2015}, ReLU, and max pooling (32, 64, 128, and 256 channels) and a linear layer to 16 numbers. The decoder is a linear layer, three transposed convolutions with batch normalization and ReLU between them, and a sigmoid output. Each filter has one fresh model, trained for \N{epochs} epochs of \N{batches_per_epoch} batches on an NVIDIA A100 GPU, in \N{train_per_filter_s}~s per filter on average.
+\item \textbf{Course model} (the single-filter run, Section~\ref{sec:single}; \N{params_course} parameters). It is the course's autoencoder~\cite{sanseviero2024}, with four stride-2 convolution blocks of 128 to 1,024 channels, a 16-number code, and a sigmoid output. It ran on a CPU.
+\end{itemize}
+Both train with Adam~\cite{kingma2015} at a learning rate of $10^{-4}$, a batch size of 64, and a mean-squared-error loss averaged over pixels, and no random seed is set. Each comparison model was trained once; the course model was trained four times for one epoch on FIND\_EDGES (Section~\ref{sec:single}). No setting was tuned, so no validation split is used.
+
+Every model is scored on all \N{n_test} test images in evaluation mode. The test MSE and the mean absolute error (MAE) are per-pixel means averaged over images. Three baselines use no trained model.
+\begin{itemize}
+\item \textbf{Identity:} return the input digit unchanged.
+\item \textbf{Affine input:} return $a\cdot\mathrm{input}+b$, with $a$ and $b$ fitted by least squares on the 60,000 training pairs. This is a fairer copy of the input when the filter rescales or offsets the image.
+\item \textbf{Mean image:} return the per-pixel mean of the filtered training images for every input. It is the least-squares prediction, fitted on the training set, that ignores the input.
+\end{itemize}
+The identity is a fair baseline only where the filter keeps the input's scale. For EMBOSS and CONTOUR, Pillow adds 128 or 255 to every interior pixel, so the identity there is a straw baseline and says nothing about learning. The normalized measure used most below is model MSE divided by mean-image MSE, the share of the input-dependent error that is left over. The model MSE divided by the global variance is shown only to explain a reordering.

@@ -1,0 +1,433 @@
+run,doc_label,row,sweep_param,query,top_k,chunk_size,chunk_overlap,max_new_tokens,context_length_chars,answer_tokens,answer_length_words,context_chars_equal,chunk_count_equal,score_abs_diff,prompt_tokens,answer_at_budget,sequence_tokens,prompt_over_window,sequence_over_window
+colab,The-AI-Act,1,top_k,What are prohibited ai practices?,1,500,100,300,445,301,250,True,True,0.00e+00,166,True,467,False,False
+colab,The-AI-Act,2,top_k,What are the requirements for high-risk AI systems?,1,500,100,300,425,301,239,True,True,5.96e-08,144,True,445,False,False
+colab,The-AI-Act,3,top_k,How does the Act define transparency obligations for AI?,1,500,100,300,448,300,229,True,True,5.96e-08,170,True,470,False,False
+colab,The-AI-Act,4,top_k,What are prohibited ai practices?,2,500,100,300,818,300,226,True,True,5.96e-08,238,True,538,False,False
+colab,The-AI-Act,5,top_k,What are the requirements for high-risk AI systems?,2,500,100,300,844,300,236,True,True,5.96e-08,229,True,529,False,False
+colab,The-AI-Act,6,top_k,How does the Act define transparency obligations for AI?,2,500,100,300,923,301,231,True,True,5.96e-08,289,True,590,False,False
+colab,The-AI-Act,7,top_k,What are prohibited ai practices?,3,500,100,300,1317,301,220,True,True,1.99e-08,366,True,667,False,False
+colab,The-AI-Act,8,top_k,What are the requirements for high-risk AI systems?,3,500,100,300,1284,260,197,True,True,5.96e-08,321,False,582,False,False
+colab,The-AI-Act,9,top_k,How does the Act define transparency obligations for AI?,3,500,100,300,1384,302,234,True,True,5.96e-08,397,True,699,False,False
+colab,The-AI-Act,10,top_k,What are prohibited ai practices?,5,500,100,300,2275,11,7,True,True,0.00e+00,570,False,582,False,False
+colab,The-AI-Act,11,top_k,What are the requirements for high-risk AI systems?,5,500,100,300,2122,300,199,True,True,1.19e-07,491,True,791,False,False
+colab,The-AI-Act,12,top_k,How does the Act define transparency obligations for AI?,5,500,100,300,2307,301,235,True,True,5.96e-08,574,True,875,False,False
+colab,The-AI-Act,13,top_k,What are prohibited ai practices?,7,500,100,300,3132,300,239,True,True,8.51e-09,748,True,1048,False,False
+colab,The-AI-Act,14,top_k,What are the requirements for high-risk AI systems?,7,500,100,300,3026,301,208,True,True,1.19e-07,683,True,984,False,False
+colab,The-AI-Act,15,top_k,How does the Act define transparency obligations for AI?,7,500,100,300,3197,300,260,True,True,5.96e-08,741,True,1041,False,False
+colab,The-AI-Act,16,top_k,What are prohibited ai practices?,10,500,100,300,4527,301,222,True,True,1.19e-08,1045,True,1346,False,False
+colab,The-AI-Act,17,top_k,What are the requirements for high-risk AI systems?,10,500,100,300,4455,302,210,True,True,5.96e-08,982,True,1284,False,False
+colab,The-AI-Act,18,top_k,How does the Act define transparency obligations for AI?,10,500,100,300,4615,300,270,True,True,5.96e-08,1022,True,1322,False,False
+colab,The-AI-Act,19,top_k,What are prohibited ai practices?,15,500,100,300,6839,301,212,True,True,3.97e-09,1570,True,1871,False,False
+colab,The-AI-Act,20,top_k,What are the requirements for high-risk AI systems?,15,500,100,300,6486,301,218,True,True,1.19e-07,1410,True,1711,False,False
+colab,The-AI-Act,21,top_k,How does the Act define transparency obligations for AI?,15,500,100,300,6696,300,99,True,True,5.96e-08,1467,True,1767,False,False
+colab,The-AI-Act,22,top_k,What are prohibited ai practices?,20,500,100,300,9089,300,212,True,True,5.96e-09,2022,True,2322,False,True
+colab,The-AI-Act,23,top_k,What are the requirements for high-risk AI systems?,20,500,100,300,8783,301,235,True,True,5.96e-08,1912,True,2213,False,True
+colab,The-AI-Act,24,top_k,How does the Act define transparency obligations for AI?,20,500,100,300,8953,301,250,True,True,5.96e-08,1943,True,2244,False,True
+colab,The-AI-Act,25,chunk_size,What are prohibited ai practices?,2,200,100,300,289,300,226,True,True,5.96e-08,144,True,444,False,False
+colab,The-AI-Act,26,chunk_size,What are the requirements for high-risk AI systems?,2,200,100,300,299,304,199,True,True,5.96e-08,134,True,438,False,False
+colab,The-AI-Act,27,chunk_size,How does the Act define transparency obligations for AI?,2,200,100,300,278,300,152,True,True,1.19e-07,139,True,439,False,False
+colab,The-AI-Act,28,chunk_size,What are prohibited ai practices?,2,300,100,300,548,295,240,True,True,0.00e+00,183,False,479,False,False
+colab,The-AI-Act,29,chunk_size,What are the requirements for high-risk AI systems?,2,300,100,300,549,94,75,True,True,1.19e-07,179,False,274,False,False
+colab,The-AI-Act,30,chunk_size,How does the Act define transparency obligations for AI?,2,300,100,300,511,297,247,True,True,1.19e-07,200,False,498,False,False
+colab,The-AI-Act,31,chunk_size,What are prohibited ai practices?,2,500,100,300,818,302,213,True,True,5.96e-08,238,True,540,False,False
+colab,The-AI-Act,32,chunk_size,What are the requirements for high-risk AI systems?,2,500,100,300,844,185,130,True,True,5.96e-08,229,False,415,False,False
+colab,The-AI-Act,33,chunk_size,How does the Act define transparency obligations for AI?,2,500,100,300,923,300,266,True,True,5.96e-08,289,True,589,False,False
+colab,The-AI-Act,34,chunk_size,What are prohibited ai practices?,2,750,100,300,1317,290,197,True,True,5.96e-08,366,False,657,False,False
+colab,The-AI-Act,35,chunk_size,What are the requirements for high-risk AI systems?,2,750,100,300,899,300,231,True,True,5.96e-08,258,True,558,False,False
+colab,The-AI-Act,36,chunk_size,How does the Act define transparency obligations for AI?,2,750,100,300,1372,227,185,True,True,5.96e-08,379,False,607,False,False
+colab,The-AI-Act,37,chunk_size,What are prohibited ai practices?,2,1000,100,300,1903,302,214,True,True,1.19e-07,475,True,777,False,False
+colab,The-AI-Act,38,chunk_size,What are the requirements for high-risk AI systems?,2,1000,100,300,1130,95,78,True,True,1.79e-07,307,False,403,False,False
+colab,The-AI-Act,39,chunk_size,How does the Act define transparency obligations for AI?,2,1000,100,300,1942,300,238,True,True,1.19e-07,502,True,802,False,False
+colab,The-AI-Act,40,chunk_size,What are prohibited ai practices?,2,1500,100,300,2547,261,216,True,True,1.19e-07,616,False,878,False,False
+colab,The-AI-Act,41,chunk_size,What are the requirements for high-risk AI systems?,2,1500,100,300,2915,301,227,True,True,0.00e+00,670,True,971,False,False
+colab,The-AI-Act,42,chunk_size,How does the Act define transparency obligations for AI?,2,1500,100,300,2361,301,233,True,True,1.19e-07,550,True,851,False,False
+colab,The-AI-Act,43,chunk_overlap,What are prohibited ai practices?,2,500,0,300,954,276,212,True,True,5.96e-08,264,False,541,False,False
+colab,The-AI-Act,44,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,0,300,582,45,35,True,True,1.19e-07,184,False,230,False,False
+colab,The-AI-Act,45,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,0,300,956,303,236,True,True,5.96e-08,293,True,596,False,False
+colab,The-AI-Act,46,chunk_overlap,What are prohibited ai practices?,2,500,50,300,946,8,6,True,True,1.79e-07,265,False,274,False,False
+colab,The-AI-Act,47,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,50,300,658,223,164,True,True,5.96e-08,197,False,421,False,False
+colab,The-AI-Act,48,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,50,300,956,305,213,True,True,5.96e-08,293,True,598,False,False
+colab,The-AI-Act,49,chunk_overlap,What are prohibited ai practices?,2,500,100,300,818,104,80,True,True,5.96e-08,238,False,343,False,False
+colab,The-AI-Act,50,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,100,300,844,302,204,True,True,5.96e-08,229,True,531,False,False
+colab,The-AI-Act,51,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,100,300,923,300,214,True,True,5.96e-08,289,True,589,False,False
+colab,The-AI-Act,52,chunk_overlap,What are prohibited ai practices?,2,500,150,300,910,300,186,True,True,1.79e-07,262,True,562,False,False
+colab,The-AI-Act,53,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,150,300,847,288,226,True,True,5.96e-08,231,False,520,False,False
+colab,The-AI-Act,54,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,150,300,960,300,261,True,True,0.00e+00,298,True,598,False,False
+colab,The-AI-Act,55,chunk_overlap,What are prohibited ai practices?,2,500,200,300,827,301,258,True,True,5.96e-08,245,True,546,False,False
+colab,The-AI-Act,56,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,200,300,895,300,225,True,True,5.96e-08,248,True,548,False,False
+colab,The-AI-Act,57,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,200,300,923,299,226,True,True,5.96e-08,289,True,588,False,False
+colab,The-AI-Act,58,max_new_tokens,What are prohibited ai practices?,2,500,100,50,818,50,43,True,True,5.96e-08,238,True,288,False,False
+colab,The-AI-Act,59,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,50,844,50,36,True,True,5.96e-08,229,True,279,False,False
+colab,The-AI-Act,60,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,50,923,50,43,True,True,5.96e-08,289,True,339,False,False
+colab,The-AI-Act,61,max_new_tokens,What are prohibited ai practices?,2,500,100,100,818,100,55,True,True,5.96e-08,238,True,338,False,False
+colab,The-AI-Act,62,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,100,844,101,67,True,True,5.96e-08,229,True,330,False,False
+colab,The-AI-Act,63,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,100,923,100,81,True,True,5.96e-08,289,True,389,False,False
+colab,The-AI-Act,64,max_new_tokens,What are prohibited ai practices?,2,500,100,200,818,201,139,True,True,5.96e-08,238,True,439,False,False
+colab,The-AI-Act,65,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,200,844,201,155,True,True,5.96e-08,229,True,430,False,False
+colab,The-AI-Act,66,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,200,923,201,153,True,True,5.96e-08,289,True,490,False,False
+colab,The-AI-Act,67,max_new_tokens,What are prohibited ai practices?,2,500,100,300,818,135,101,True,True,5.96e-08,238,False,374,False,False
+colab,The-AI-Act,68,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,300,844,124,103,True,True,5.96e-08,229,False,354,False,False
+colab,The-AI-Act,69,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,300,923,269,215,True,True,5.96e-08,289,False,559,False,False
+colab,The-AI-Act,70,max_new_tokens,What are prohibited ai practices?,2,500,100,500,818,500,356,True,True,5.96e-08,238,True,738,False,False
+colab,The-AI-Act,71,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,500,844,418,297,True,True,5.96e-08,229,False,648,False,False
+colab,The-AI-Act,72,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,500,923,334,277,True,True,5.96e-08,289,False,624,False,False
+colab,AIA-Trilogue-Coreper,1,top_k,What are prohibited ai practices?,1,500,100,300,424,302,190,True,True,5.96e-08,191,True,493,False,False
+colab,AIA-Trilogue-Coreper,2,top_k,What are the requirements for high-risk AI systems?,1,500,100,300,433,300,207,True,True,0.00e+00,165,True,465,False,False
+colab,AIA-Trilogue-Coreper,3,top_k,How does the Act define transparency obligations for AI?,1,500,100,300,476,301,242,True,True,1.19e-07,182,True,483,False,False
+colab,AIA-Trilogue-Coreper,4,top_k,What are prohibited ai practices?,2,500,100,300,611,300,231,True,True,5.96e-08,226,True,526,False,False
+colab,AIA-Trilogue-Coreper,5,top_k,What are the requirements for high-risk AI systems?,2,500,100,300,891,302,206,True,True,0.00e+00,265,True,567,False,False
+colab,AIA-Trilogue-Coreper,6,top_k,How does the Act define transparency obligations for AI?,2,500,100,300,971,301,238,True,True,1.19e-07,327,True,628,False,False
+colab,AIA-Trilogue-Coreper,7,top_k,What are prohibited ai practices?,3,500,100,300,1039,170,128,True,True,5.96e-08,320,False,491,False,False
+colab,AIA-Trilogue-Coreper,8,top_k,What are the requirements for high-risk AI systems?,3,500,100,300,1068,300,218,True,True,1.19e-07,299,True,599,False,False
+colab,AIA-Trilogue-Coreper,9,top_k,How does the Act define transparency obligations for AI?,3,500,100,300,1439,283,213,True,True,1.79e-07,455,False,739,False,False
+colab,AIA-Trilogue-Coreper,10,top_k,What are prohibited ai practices?,5,500,100,300,1950,300,260,True,True,1.19e-07,551,True,851,False,False
+colab,AIA-Trilogue-Coreper,11,top_k,What are the requirements for high-risk AI systems?,5,500,100,300,1646,301,224,True,True,3.58e-08,428,True,729,False,False
+colab,AIA-Trilogue-Coreper,12,top_k,How does the Act define transparency obligations for AI?,5,500,100,300,2366,301,218,True,True,1.19e-07,644,True,945,False,False
+colab,AIA-Trilogue-Coreper,13,top_k,What are prohibited ai practices?,7,500,100,300,2855,300,242,True,True,5.96e-08,745,True,1045,False,False
+colab,AIA-Trilogue-Coreper,14,top_k,What are the requirements for high-risk AI systems?,7,500,100,300,2492,284,202,True,True,1.19e-07,650,False,935,False,False
+colab,AIA-Trilogue-Coreper,15,top_k,How does the Act define transparency obligations for AI?,7,500,100,300,3226,300,255,True,True,1.19e-07,819,True,1119,False,False
+colab,AIA-Trilogue-Coreper,16,top_k,What are prohibited ai practices?,10,500,100,300,4285,129,113,True,True,1.79e-07,1049,False,1179,False,False
+colab,AIA-Trilogue-Coreper,17,top_k,What are the requirements for high-risk AI systems?,10,500,100,300,3832,301,224,True,True,0.00e+00,939,True,1240,False,False
+colab,AIA-Trilogue-Coreper,18,top_k,How does the Act define transparency obligations for AI?,10,500,100,300,4545,300,228,True,True,1.19e-07,1108,True,1408,False,False
+colab,AIA-Trilogue-Coreper,19,top_k,What are prohibited ai practices?,15,500,100,300,6628,300,233,True,True,1.19e-07,1600,True,1900,False,False
+colab,AIA-Trilogue-Coreper,20,top_k,What are the requirements for high-risk AI systems?,15,500,100,300,6193,300,207,True,True,5.96e-08,1474,True,1774,False,False
+colab,AIA-Trilogue-Coreper,21,top_k,How does the Act define transparency obligations for AI?,15,500,100,300,6557,300,203,True,True,1.19e-07,1582,True,1882,False,False
+colab,AIA-Trilogue-Coreper,22,top_k,What are prohibited ai practices?,20,500,100,300,8723,128,102,True,True,5.96e-08,2098,False,2227,True,True
+colab,AIA-Trilogue-Coreper,23,top_k,What are the requirements for high-risk AI systems?,20,500,100,300,8245,299,240,True,True,5.96e-08,1970,True,2269,False,True
+colab,AIA-Trilogue-Coreper,24,top_k,How does the Act define transparency obligations for AI?,20,500,100,300,8865,100,62,True,True,1.19e-07,2140,False,2241,True,True
+colab,AIA-Trilogue-Coreper,25,chunk_size,What are prohibited ai practices?,2,200,100,300,355,139,111,True,True,5.96e-08,145,False,285,False,False
+colab,AIA-Trilogue-Coreper,26,chunk_size,What are the requirements for high-risk AI systems?,2,200,100,300,358,301,241,True,True,1.79e-07,142,True,443,False,False
+colab,AIA-Trilogue-Coreper,27,chunk_size,How does the Act define transparency obligations for AI?,2,200,100,300,384,303,194,True,True,1.79e-07,164,True,467,False,False
+colab,AIA-Trilogue-Coreper,28,chunk_size,What are prohibited ai practices?,2,300,100,300,535,301,207,True,True,5.96e-08,220,True,521,False,False
+colab,AIA-Trilogue-Coreper,29,chunk_size,What are the requirements for high-risk AI systems?,2,300,100,300,536,300,217,True,True,1.19e-07,167,True,467,False,False
+colab,AIA-Trilogue-Coreper,30,chunk_size,How does the Act define transparency obligations for AI?,2,300,100,300,566,300,240,True,True,1.19e-07,191,True,491,False,False
+colab,AIA-Trilogue-Coreper,31,chunk_size,What are prohibited ai practices?,2,500,100,300,611,50,47,True,True,5.96e-08,226,False,277,False,False
+colab,AIA-Trilogue-Coreper,32,chunk_size,What are the requirements for high-risk AI systems?,2,500,100,300,891,301,217,True,True,0.00e+00,265,True,566,False,False
+colab,AIA-Trilogue-Coreper,33,chunk_size,How does the Act define transparency obligations for AI?,2,500,100,300,971,300,189,True,True,1.19e-07,327,True,627,False,False
+colab,AIA-Trilogue-Coreper,34,chunk_size,What are prohibited ai practices?,2,750,100,300,958,299,197,True,True,5.96e-08,306,True,605,False,False
+colab,AIA-Trilogue-Coreper,35,chunk_size,What are the requirements for high-risk AI systems?,2,750,100,300,883,15,10,True,True,1.79e-07,259,False,275,False,False
+colab,AIA-Trilogue-Coreper,36,chunk_size,How does the Act define transparency obligations for AI?,2,750,100,300,1441,302,237,True,True,1.19e-07,405,True,707,False,False
+colab,AIA-Trilogue-Coreper,37,chunk_size,What are prohibited ai practices?,2,1000,100,300,1123,223,162,True,True,0.00e+00,347,False,571,False,False
+colab,AIA-Trilogue-Coreper,38,chunk_size,What are the requirements for high-risk AI systems?,2,1000,100,300,1329,301,215,True,True,5.96e-08,345,True,646,False,False
+colab,AIA-Trilogue-Coreper,39,chunk_size,How does the Act define transparency obligations for AI?,2,1000,100,300,1942,300,259,True,True,1.79e-07,547,True,847,False,False
+colab,AIA-Trilogue-Coreper,40,chunk_size,What are prohibited ai practices?,2,1500,100,300,1602,300,259,True,True,1.19e-07,457,True,757,False,False
+colab,AIA-Trilogue-Coreper,41,chunk_size,What are the requirements for high-risk AI systems?,2,1500,100,300,1581,301,227,True,True,1.79e-07,467,True,768,False,False
+colab,AIA-Trilogue-Coreper,42,chunk_size,How does the Act define transparency obligations for AI?,2,1500,100,300,2925,300,224,True,True,1.19e-07,747,True,1047,False,False
+colab,AIA-Trilogue-Coreper,43,chunk_overlap,What are prohibited ai practices?,2,500,0,300,886,158,108,True,True,5.96e-08,291,False,450,False,False
+colab,AIA-Trilogue-Coreper,44,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,0,300,542,302,230,True,True,5.96e-08,175,True,477,False,False
+colab,AIA-Trilogue-Coreper,45,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,0,300,962,302,242,True,True,1.79e-07,333,True,635,False,False
+colab,AIA-Trilogue-Coreper,46,chunk_overlap,What are prohibited ai practices?,2,500,50,300,886,302,236,True,True,5.96e-08,291,True,593,False,False
+colab,AIA-Trilogue-Coreper,47,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,50,300,907,302,224,True,True,0.00e+00,256,True,558,False,False
+colab,AIA-Trilogue-Coreper,48,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,50,300,956,120,90,True,True,1.19e-07,289,False,410,False,False
+colab,AIA-Trilogue-Coreper,49,chunk_overlap,What are prohibited ai practices?,2,500,100,300,611,299,232,True,True,5.96e-08,226,True,525,False,False
+colab,AIA-Trilogue-Coreper,50,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,100,300,891,302,210,True,True,0.00e+00,265,True,567,False,False
+colab,AIA-Trilogue-Coreper,51,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,100,300,971,302,239,True,True,1.19e-07,327,True,629,False,False
+colab,AIA-Trilogue-Coreper,52,chunk_overlap,What are prohibited ai practices?,2,500,150,300,860,241,181,True,True,5.96e-08,294,False,536,False,False
+colab,AIA-Trilogue-Coreper,53,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,150,300,936,301,222,True,True,0.00e+00,267,True,568,False,False
+colab,AIA-Trilogue-Coreper,54,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,150,300,950,295,236,True,True,1.19e-07,310,False,606,False,False
+colab,AIA-Trilogue-Coreper,55,chunk_overlap,What are prohibited ai practices?,2,500,200,300,918,279,207,True,True,5.96e-08,301,False,581,False,False
+colab,AIA-Trilogue-Coreper,56,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,200,300,891,301,218,True,True,1.19e-07,265,True,566,False,False
+colab,AIA-Trilogue-Coreper,57,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,200,300,972,302,231,True,True,5.96e-08,300,True,602,False,False
+colab,AIA-Trilogue-Coreper,58,max_new_tokens,What are prohibited ai practices?,2,500,100,50,611,50,32,True,True,5.96e-08,226,True,276,False,False
+colab,AIA-Trilogue-Coreper,59,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,50,891,50,43,True,True,0.00e+00,265,True,315,False,False
+colab,AIA-Trilogue-Coreper,60,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,50,971,50,47,True,True,1.19e-07,327,True,377,False,False
+colab,AIA-Trilogue-Coreper,61,max_new_tokens,What are prohibited ai practices?,2,500,100,100,611,71,46,True,True,5.96e-08,226,False,298,False,False
+colab,AIA-Trilogue-Coreper,62,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,100,891,101,70,True,True,0.00e+00,265,True,366,False,False
+colab,AIA-Trilogue-Coreper,63,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,100,971,100,87,True,True,1.19e-07,327,True,427,False,False
+colab,AIA-Trilogue-Coreper,64,max_new_tokens,What are prohibited ai practices?,2,500,100,200,611,201,132,True,True,5.96e-08,226,True,427,False,False
+colab,AIA-Trilogue-Coreper,65,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,200,891,201,141,True,True,0.00e+00,265,True,466,False,False
+colab,AIA-Trilogue-Coreper,66,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,200,971,200,67,True,True,1.19e-07,327,True,527,False,False
+colab,AIA-Trilogue-Coreper,67,max_new_tokens,What are prohibited ai practices?,2,500,100,300,611,301,223,True,True,5.96e-08,226,True,527,False,False
+colab,AIA-Trilogue-Coreper,68,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,300,891,301,212,True,True,0.00e+00,265,True,566,False,False
+colab,AIA-Trilogue-Coreper,69,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,300,971,282,233,True,True,1.19e-07,327,False,610,False,False
+colab,AIA-Trilogue-Coreper,70,max_new_tokens,What are prohibited ai practices?,2,500,100,500,611,78,58,True,True,5.96e-08,226,False,305,False,False
+colab,AIA-Trilogue-Coreper,71,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,500,891,371,284,True,True,0.00e+00,265,False,637,False,False
+colab,AIA-Trilogue-Coreper,72,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,500,971,500,353,True,True,1.19e-07,327,True,827,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,1,top_k,What are prohibited ai practices?,1,500,100,300,494,303,214,True,True,5.96e-08,150,True,453,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,2,top_k,What are the requirements for high-risk AI systems?,1,500,100,300,408,300,219,True,True,5.96e-08,141,True,441,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,3,top_k,How does the Act define transparency obligations for AI?,1,500,100,300,434,146,107,True,True,0.00e+00,151,False,298,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,4,top_k,What are prohibited ai practices?,2,500,100,300,992,302,245,True,True,1.19e-07,240,True,542,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,5,top_k,What are the requirements for high-risk AI systems?,2,500,100,300,851,300,210,True,True,1.19e-07,219,True,519,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,6,top_k,How does the Act define transparency obligations for AI?,2,500,100,300,929,302,228,True,True,5.96e-08,245,True,547,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,7,top_k,What are prohibited ai practices?,3,500,100,300,1467,300,251,True,True,5.96e-08,358,True,658,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,8,top_k,What are the requirements for high-risk AI systems?,3,500,100,300,1323,302,231,True,True,5.96e-08,320,True,622,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,9,top_k,How does the Act define transparency obligations for AI?,3,500,100,300,1404,302,223,True,True,1.99e-08,363,True,665,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,10,top_k,What are prohibited ai practices?,5,500,100,300,2310,301,230,True,True,5.96e-08,528,True,829,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,11,top_k,What are the requirements for high-risk AI systems?,5,500,100,300,2233,301,207,True,True,5.96e-08,508,True,809,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,12,top_k,How does the Act define transparency obligations for AI?,5,500,100,300,2115,299,237,True,True,5.96e-08,524,True,823,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,13,top_k,What are prohibited ai practices?,7,500,100,300,3261,214,167,True,True,5.96e-08,750,False,965,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,14,top_k,What are the requirements for high-risk AI systems?,7,500,100,300,3180,300,198,True,True,5.96e-08,706,True,1006,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,15,top_k,How does the Act define transparency obligations for AI?,7,500,100,300,3051,298,224,True,True,1.19e-07,719,True,1017,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,16,top_k,What are prohibited ai practices?,10,500,100,300,4622,8,6,True,True,5.96e-08,1013,False,1022,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,17,top_k,What are the requirements for high-risk AI systems?,10,500,100,300,4576,300,205,True,True,1.19e-07,976,True,1276,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,18,top_k,How does the Act define transparency obligations for AI?,10,500,100,300,4439,177,155,True,True,5.96e-08,1066,False,1244,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,19,top_k,What are prohibited ai practices?,15,500,100,300,6837,300,247,True,True,5.96e-08,1465,True,1765,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,20,top_k,What are the requirements for high-risk AI systems?,15,500,100,300,6852,302,235,True,True,5.96e-08,1416,True,1718,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,21,top_k,How does the Act define transparency obligations for AI?,15,500,100,300,6682,167,140,True,True,1.19e-07,1533,False,1701,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,22,top_k,What are prohibited ai practices?,20,500,100,300,9121,301,226,True,True,1.19e-07,1906,True,2207,False,True
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,23,top_k,What are the requirements for high-risk AI systems?,20,500,100,300,9105,300,226,True,True,5.96e-08,1845,True,2145,False,True
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,24,top_k,How does the Act define transparency obligations for AI?,20,500,100,300,9041,284,229,True,True,2.68e-08,1975,False,2260,False,True
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,25,chunk_size,What are prohibited ai practices?,2,200,100,300,288,90,80,True,True,5.96e-08,106,False,197,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,26,chunk_size,What are the requirements for high-risk AI systems?,2,200,100,300,370,300,197,True,True,0.00e+00,139,True,439,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,27,chunk_size,How does the Act define transparency obligations for AI?,2,200,100,300,370,301,229,True,True,5.96e-08,124,True,425,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,28,chunk_size,What are prohibited ai practices?,2,300,100,300,540,301,242,True,True,1.19e-07,170,True,471,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,29,chunk_size,What are the requirements for high-risk AI systems?,2,300,100,300,574,300,207,True,True,1.19e-07,170,True,470,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,30,chunk_size,How does the Act define transparency obligations for AI?,2,300,100,300,573,295,230,True,True,1.79e-07,201,False,497,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,31,chunk_size,What are prohibited ai practices?,2,500,100,300,992,301,218,True,True,1.19e-07,240,True,541,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,32,chunk_size,What are the requirements for high-risk AI systems?,2,500,100,300,851,302,231,True,True,1.19e-07,219,True,521,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,33,chunk_size,How does the Act define transparency obligations for AI?,2,500,100,300,929,301,237,True,True,5.96e-08,245,True,546,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,34,chunk_size,What are prohibited ai practices?,2,750,100,300,1377,100,61,True,True,5.96e-08,325,False,426,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,35,chunk_size,What are the requirements for high-risk AI systems?,2,750,100,300,1420,204,151,True,True,1.19e-07,341,False,546,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,36,chunk_size,How does the Act define transparency obligations for AI?,2,750,100,300,1267,300,241,True,True,1.79e-07,485,True,785,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,37,chunk_size,What are prohibited ai practices?,2,1000,100,300,1837,302,240,True,True,5.96e-08,431,True,733,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,38,chunk_size,What are the requirements for high-risk AI systems?,2,1000,100,300,1918,255,200,True,True,1.19e-07,475,False,731,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,39,chunk_size,How does the Act define transparency obligations for AI?,2,1000,100,300,1502,304,225,True,True,5.96e-08,409,True,713,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,40,chunk_size,What are prohibited ai practices?,2,1500,100,300,2904,301,231,True,True,5.96e-08,680,True,981,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,41,chunk_size,What are the requirements for high-risk AI systems?,2,1500,100,300,2890,151,115,True,True,1.19e-07,605,False,757,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,42,chunk_size,How does the Act define transparency obligations for AI?,2,1500,100,300,1827,117,97,True,True,5.96e-08,616,False,734,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,43,chunk_overlap,What are prohibited ai practices?,2,500,0,300,890,301,245,True,True,5.96e-08,252,True,553,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,44,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,0,300,898,302,207,True,True,5.96e-08,232,True,534,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,45,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,0,300,973,300,240,True,True,5.96e-08,324,True,624,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,46,chunk_overlap,What are prohibited ai practices?,2,500,50,300,846,301,207,True,True,5.96e-08,214,True,515,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,47,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,50,300,898,125,102,True,True,1.19e-07,232,False,358,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,48,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,50,300,917,302,223,True,True,1.19e-07,316,True,618,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,49,chunk_overlap,What are prohibited ai practices?,2,500,100,300,992,302,205,True,True,1.19e-07,240,True,542,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,50,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,100,300,851,301,214,True,True,1.19e-07,219,True,520,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,51,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,100,300,929,292,227,True,True,5.96e-08,245,False,538,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,52,chunk_overlap,What are prohibited ai practices?,2,500,150,300,992,300,224,True,True,1.19e-07,240,True,540,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,53,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,150,300,869,303,216,True,True,1.19e-07,223,True,526,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,54,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,150,300,880,299,250,True,True,1.19e-07,307,True,606,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,55,chunk_overlap,What are prohibited ai practices?,2,500,200,300,833,272,226,True,True,1.19e-07,209,False,482,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,56,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,200,300,896,303,215,True,True,5.96e-08,223,True,526,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,57,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,200,300,928,301,232,True,True,5.96e-08,280,True,581,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,58,max_new_tokens,What are prohibited ai practices?,2,500,100,50,992,43,40,True,True,1.19e-07,240,False,284,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,59,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,50,851,51,35,True,True,1.19e-07,219,True,270,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,60,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,50,929,50,42,True,True,5.96e-08,245,True,295,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,61,max_new_tokens,What are prohibited ai practices?,2,500,100,100,992,8,6,True,True,1.19e-07,240,False,249,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,62,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,100,851,100,73,True,True,1.19e-07,219,True,319,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,63,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,100,929,101,77,True,True,5.96e-08,245,True,346,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,64,max_new_tokens,What are prohibited ai practices?,2,500,100,200,992,202,147,True,True,1.19e-07,240,True,442,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,65,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,200,851,201,141,True,True,1.19e-07,219,True,420,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,66,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,200,929,202,141,True,True,5.96e-08,245,True,447,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,67,max_new_tokens,What are prohibited ai practices?,2,500,100,300,992,234,171,True,True,1.19e-07,240,False,475,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,68,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,300,851,141,115,True,True,1.19e-07,219,False,361,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,69,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,300,929,300,90,True,True,5.96e-08,245,True,545,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,70,max_new_tokens,What are prohibited ai practices?,2,500,100,500,992,498,362,True,True,1.19e-07,240,True,738,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,71,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,500,851,197,137,True,True,1.19e-07,219,False,417,False,False
+colab,Foundation_Models_EU_AI_Act_arxiv_2310.13625,72,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,500,929,193,164,True,True,5.96e-08,245,False,439,False,False
+local,The-AI-Act,1,top_k,What are prohibited ai practices?,1,500,100,300,445,131,102,True,True,0.00e+00,166,False,298,False,False
+local,The-AI-Act,2,top_k,What are the requirements for high-risk AI systems?,1,500,100,300,425,300,236,True,True,0.00e+00,144,True,444,False,False
+local,The-AI-Act,3,top_k,How does the Act define transparency obligations for AI?,1,500,100,300,448,300,220,True,True,1.19e-07,170,True,470,False,False
+local,The-AI-Act,4,top_k,What are prohibited ai practices?,2,500,100,300,818,22,6,True,True,5.96e-08,238,False,261,False,False
+local,The-AI-Act,5,top_k,What are the requirements for high-risk AI systems?,2,500,100,300,844,300,236,True,True,0.00e+00,229,True,529,False,False
+local,The-AI-Act,6,top_k,How does the Act define transparency obligations for AI?,2,500,100,300,923,307,238,True,True,1.19e-07,289,True,596,False,False
+local,The-AI-Act,7,top_k,What are prohibited ai practices?,3,500,100,300,1317,301,211,True,True,5.96e-08,366,True,667,False,False
+local,The-AI-Act,8,top_k,What are the requirements for high-risk AI systems?,3,500,100,300,1284,301,225,True,True,0.00e+00,321,True,622,False,False
+local,The-AI-Act,9,top_k,How does the Act define transparency obligations for AI?,3,500,100,300,1384,300,224,True,True,1.19e-07,397,True,697,False,False
+local,The-AI-Act,10,top_k,What are prohibited ai practices?,5,500,100,300,2275,302,237,True,True,1.19e-07,570,True,872,False,False
+local,The-AI-Act,11,top_k,What are the requirements for high-risk AI systems?,5,500,100,300,2122,301,225,True,True,2.38e-08,491,True,792,False,False
+local,The-AI-Act,12,top_k,How does the Act define transparency obligations for AI?,5,500,100,300,2307,300,244,True,True,1.19e-07,574,True,874,False,False
+local,The-AI-Act,13,top_k,What are prohibited ai practices?,7,500,100,300,3132,300,190,True,True,1.19e-07,748,True,1048,False,False
+local,The-AI-Act,14,top_k,What are the requirements for high-risk AI systems?,7,500,100,300,3026,302,228,True,True,5.96e-08,683,True,985,False,False
+local,The-AI-Act,15,top_k,How does the Act define transparency obligations for AI?,7,500,100,300,3197,301,253,True,True,1.19e-07,741,True,1042,False,False
+local,The-AI-Act,16,top_k,What are prohibited ai practices?,10,500,100,300,4527,302,221,True,True,2.38e-07,1045,True,1347,False,False
+local,The-AI-Act,17,top_k,What are the requirements for high-risk AI systems?,10,500,100,300,4455,302,233,True,True,1.79e-07,982,True,1284,False,False
+local,The-AI-Act,18,top_k,How does the Act define transparency obligations for AI?,10,500,100,300,4615,99,81,True,True,1.19e-07,1022,False,1122,False,False
+local,The-AI-Act,19,top_k,What are prohibited ai practices?,15,500,100,300,6839,301,251,True,True,1.79e-07,1570,True,1871,False,False
+local,The-AI-Act,20,top_k,What are the requirements for high-risk AI systems?,15,500,100,300,6486,298,257,True,True,3.18e-08,1410,True,1708,False,False
+local,The-AI-Act,21,top_k,How does the Act define transparency obligations for AI?,15,500,100,300,6696,300,230,True,True,1.19e-07,1467,True,1767,False,False
+local,The-AI-Act,22,top_k,What are prohibited ai practices?,20,500,100,300,9089,301,222,True,True,1.19e-07,2022,True,2323,False,True
+local,The-AI-Act,23,top_k,What are the requirements for high-risk AI systems?,20,500,100,300,8783,121,104,True,True,2.98e-08,1912,False,2034,False,False
+local,The-AI-Act,24,top_k,How does the Act define transparency obligations for AI?,20,500,100,300,8953,300,240,True,True,1.19e-07,1943,True,2243,False,True
+local,The-AI-Act,25,chunk_size,What are prohibited ai practices?,2,200,100,300,289,11,7,True,True,0.00e+00,144,False,156,False,False
+local,The-AI-Act,26,chunk_size,What are the requirements for high-risk AI systems?,2,200,100,300,299,300,215,True,True,5.96e-08,134,True,434,False,False
+local,The-AI-Act,27,chunk_size,How does the Act define transparency obligations for AI?,2,200,100,300,278,300,237,True,True,5.96e-08,139,True,439,False,False
+local,The-AI-Act,28,chunk_size,What are prohibited ai practices?,2,300,100,300,548,64,31,True,True,0.00e+00,183,False,248,False,False
+local,The-AI-Act,29,chunk_size,What are the requirements for high-risk AI systems?,2,300,100,300,549,240,162,True,True,0.00e+00,179,False,420,False,False
+local,The-AI-Act,30,chunk_size,How does the Act define transparency obligations for AI?,2,300,100,300,511,300,214,True,True,5.96e-08,200,True,500,False,False
+local,The-AI-Act,31,chunk_size,What are prohibited ai practices?,2,500,100,300,818,62,45,True,True,5.96e-08,238,False,301,False,False
+local,The-AI-Act,32,chunk_size,What are the requirements for high-risk AI systems?,2,500,100,300,844,194,142,True,True,0.00e+00,229,False,424,False,False
+local,The-AI-Act,33,chunk_size,How does the Act define transparency obligations for AI?,2,500,100,300,923,302,230,True,True,1.19e-07,289,True,591,False,False
+local,The-AI-Act,34,chunk_size,What are prohibited ai practices?,2,750,100,300,1317,302,230,True,True,5.96e-08,366,True,668,False,False
+local,The-AI-Act,35,chunk_size,What are the requirements for high-risk AI systems?,2,750,100,300,899,300,250,True,True,1.79e-07,258,True,558,False,False
+local,The-AI-Act,36,chunk_size,How does the Act define transparency obligations for AI?,2,750,100,300,1372,300,248,True,True,5.96e-08,379,True,679,False,False
+local,The-AI-Act,37,chunk_size,What are prohibited ai practices?,2,1000,100,300,1903,300,133,True,True,1.19e-07,475,True,775,False,False
+local,The-AI-Act,38,chunk_size,What are the requirements for high-risk AI systems?,2,1000,100,300,1130,303,237,True,True,1.19e-07,307,True,610,False,False
+local,The-AI-Act,39,chunk_size,How does the Act define transparency obligations for AI?,2,1000,100,300,1942,302,230,True,True,1.19e-07,502,True,804,False,False
+local,The-AI-Act,40,chunk_size,What are prohibited ai practices?,2,1500,100,300,2547,301,225,True,True,2.38e-07,616,True,917,False,False
+local,The-AI-Act,41,chunk_size,What are the requirements for high-risk AI systems?,2,1500,100,300,2915,277,222,True,True,5.96e-08,670,False,948,False,False
+local,The-AI-Act,42,chunk_size,How does the Act define transparency obligations for AI?,2,1500,100,300,2361,286,223,True,True,5.96e-08,550,False,837,False,False
+local,The-AI-Act,43,chunk_overlap,What are prohibited ai practices?,2,500,0,300,954,253,185,True,True,1.79e-07,264,False,518,False,False
+local,The-AI-Act,44,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,0,300,582,301,256,True,True,5.96e-08,184,True,485,False,False
+local,The-AI-Act,45,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,0,300,956,300,258,True,True,1.19e-07,293,True,593,False,False
+local,The-AI-Act,46,chunk_overlap,What are prohibited ai practices?,2,500,50,300,946,8,6,True,True,1.19e-07,265,False,274,False,False
+local,The-AI-Act,47,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,50,300,658,303,222,True,True,1.79e-07,197,True,500,False,False
+local,The-AI-Act,48,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,50,300,956,302,211,True,True,1.19e-07,293,True,595,False,False
+local,The-AI-Act,49,chunk_overlap,What are prohibited ai practices?,2,500,100,300,818,301,243,True,True,5.96e-08,238,True,539,False,False
+local,The-AI-Act,50,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,100,300,844,300,223,True,True,0.00e+00,229,True,529,False,False
+local,The-AI-Act,51,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,100,300,923,300,239,True,True,1.19e-07,289,True,589,False,False
+local,The-AI-Act,52,chunk_overlap,What are prohibited ai practices?,2,500,150,300,910,299,196,True,True,1.19e-07,262,True,561,False,False
+local,The-AI-Act,53,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,150,300,847,300,204,True,True,5.96e-08,231,True,531,False,False
+local,The-AI-Act,54,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,150,300,960,300,233,True,True,1.19e-07,298,True,598,False,False
+local,The-AI-Act,55,chunk_overlap,What are prohibited ai practices?,2,500,200,300,827,300,220,True,True,5.96e-08,245,True,545,False,False
+local,The-AI-Act,56,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,200,300,895,308,225,True,True,1.19e-07,248,True,556,False,False
+local,The-AI-Act,57,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,200,300,923,300,268,True,True,1.19e-07,289,True,589,False,False
+local,The-AI-Act,58,max_new_tokens,What are prohibited ai practices?,2,500,100,50,818,50,44,True,True,5.96e-08,238,True,288,False,False
+local,The-AI-Act,59,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,50,844,50,36,True,True,0.00e+00,229,True,279,False,False
+local,The-AI-Act,60,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,50,923,50,38,True,True,1.19e-07,289,True,339,False,False
+local,The-AI-Act,61,max_new_tokens,What are prohibited ai practices?,2,500,100,100,818,100,63,True,True,5.96e-08,238,True,338,False,False
+local,The-AI-Act,62,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,100,844,100,78,True,True,0.00e+00,229,True,329,False,False
+local,The-AI-Act,63,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,100,923,100,77,True,True,1.19e-07,289,True,389,False,False
+local,The-AI-Act,64,max_new_tokens,What are prohibited ai practices?,2,500,100,200,818,200,153,True,True,5.96e-08,238,True,438,False,False
+local,The-AI-Act,65,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,200,844,200,109,True,True,0.00e+00,229,True,429,False,False
+local,The-AI-Act,66,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,200,923,193,146,True,True,1.19e-07,289,False,483,False,False
+local,The-AI-Act,67,max_new_tokens,What are prohibited ai practices?,2,500,100,300,818,197,147,True,True,5.96e-08,238,False,436,False,False
+local,The-AI-Act,68,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,300,844,73,57,True,True,0.00e+00,229,False,303,False,False
+local,The-AI-Act,69,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,300,923,301,243,True,True,1.19e-07,289,True,590,False,False
+local,The-AI-Act,70,max_new_tokens,What are prohibited ai practices?,2,500,100,500,818,78,58,True,True,5.96e-08,238,False,317,False,False
+local,The-AI-Act,71,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,500,844,440,328,True,True,0.00e+00,229,False,670,False,False
+local,The-AI-Act,72,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,500,923,308,257,True,True,1.19e-07,289,False,598,False,False
+local,AIA-Trilogue-Coreper,1,top_k,What are prohibited ai practices?,1,500,100,300,424,139,85,True,True,0.00e+00,191,False,331,False,False
+local,AIA-Trilogue-Coreper,2,top_k,What are the requirements for high-risk AI systems?,1,500,100,300,433,166,125,True,True,2.38e-07,165,False,332,False,False
+local,AIA-Trilogue-Coreper,3,top_k,How does the Act define transparency obligations for AI?,1,500,100,300,476,300,233,True,True,0.00e+00,182,True,482,False,False
+local,AIA-Trilogue-Coreper,4,top_k,What are prohibited ai practices?,2,500,100,300,611,299,119,True,True,5.96e-08,226,True,525,False,False
+local,AIA-Trilogue-Coreper,5,top_k,What are the requirements for high-risk AI systems?,2,500,100,300,891,300,241,True,True,2.38e-07,265,True,565,False,False
+local,AIA-Trilogue-Coreper,6,top_k,How does the Act define transparency obligations for AI?,2,500,100,300,971,300,225,True,True,0.00e+00,327,True,627,False,False
+local,AIA-Trilogue-Coreper,7,top_k,What are prohibited ai practices?,3,500,100,300,1039,298,234,True,True,1.19e-07,320,True,618,False,False
+local,AIA-Trilogue-Coreper,8,top_k,What are the requirements for high-risk AI systems?,3,500,100,300,1068,301,236,True,True,2.38e-07,299,True,600,False,False
+local,AIA-Trilogue-Coreper,9,top_k,How does the Act define transparency obligations for AI?,3,500,100,300,1439,301,170,True,True,1.19e-07,455,True,756,False,False
+local,AIA-Trilogue-Coreper,10,top_k,What are prohibited ai practices?,5,500,100,300,1950,285,197,True,True,9.54e-08,551,False,837,False,False
+local,AIA-Trilogue-Coreper,11,top_k,What are the requirements for high-risk AI systems?,5,500,100,300,1646,301,232,True,True,2.38e-07,428,True,729,False,False
+local,AIA-Trilogue-Coreper,12,top_k,How does the Act define transparency obligations for AI?,5,500,100,300,2366,301,238,True,True,5.96e-08,644,True,945,False,False
+local,AIA-Trilogue-Coreper,13,top_k,What are prohibited ai practices?,7,500,100,300,2855,302,208,True,True,9.37e-08,745,True,1047,False,False
+local,AIA-Trilogue-Coreper,14,top_k,What are the requirements for high-risk AI systems?,7,500,100,300,2492,300,216,True,True,2.38e-07,650,True,950,False,False
+local,AIA-Trilogue-Coreper,15,top_k,How does the Act define transparency obligations for AI?,7,500,100,300,3226,104,92,True,True,5.96e-08,819,False,924,False,False
+local,AIA-Trilogue-Coreper,16,top_k,What are prohibited ai practices?,10,500,100,300,4285,291,219,True,True,1.19e-07,1049,False,1341,False,False
+local,AIA-Trilogue-Coreper,17,top_k,What are the requirements for high-risk AI systems?,10,500,100,300,3832,301,217,True,True,2.38e-07,939,True,1240,False,False
+local,AIA-Trilogue-Coreper,18,top_k,How does the Act define transparency obligations for AI?,10,500,100,300,4545,216,175,True,True,3.58e-08,1108,False,1325,False,False
+local,AIA-Trilogue-Coreper,19,top_k,What are prohibited ai practices?,15,500,100,300,6628,300,229,True,True,7.95e-08,1600,True,1900,False,False
+local,AIA-Trilogue-Coreper,20,top_k,What are the requirements for high-risk AI systems?,15,500,100,300,6193,302,221,True,True,2.38e-07,1474,True,1776,False,False
+local,AIA-Trilogue-Coreper,21,top_k,How does the Act define transparency obligations for AI?,15,500,100,300,6557,300,259,True,True,3.97e-08,1582,True,1882,False,False
+local,AIA-Trilogue-Coreper,22,top_k,What are prohibited ai practices?,20,500,100,300,8723,301,168,True,True,7.15e-08,2098,True,2399,True,True
+local,AIA-Trilogue-Coreper,23,top_k,What are the requirements for high-risk AI systems?,20,500,100,300,8245,287,204,True,True,2.38e-07,1970,False,2258,False,True
+local,AIA-Trilogue-Coreper,24,top_k,How does the Act define transparency obligations for AI?,20,500,100,300,8865,76,72,True,True,2.38e-07,2140,False,2217,True,True
+local,AIA-Trilogue-Coreper,25,chunk_size,What are prohibited ai practices?,2,200,100,300,355,250,158,True,True,1.19e-07,145,False,396,False,False
+local,AIA-Trilogue-Coreper,26,chunk_size,What are the requirements for high-risk AI systems?,2,200,100,300,358,300,221,True,True,1.19e-07,142,True,442,False,False
+local,AIA-Trilogue-Coreper,27,chunk_size,How does the Act define transparency obligations for AI?,2,200,100,300,384,300,214,True,True,5.96e-08,164,True,464,False,False
+local,AIA-Trilogue-Coreper,28,chunk_size,What are prohibited ai practices?,2,300,100,300,535,305,183,True,True,1.19e-07,220,True,525,False,False
+local,AIA-Trilogue-Coreper,29,chunk_size,What are the requirements for high-risk AI systems?,2,300,100,300,536,302,185,True,True,1.19e-07,167,True,469,False,False
+local,AIA-Trilogue-Coreper,30,chunk_size,How does the Act define transparency obligations for AI?,2,300,100,300,566,302,243,True,True,1.19e-07,191,True,493,False,False
+local,AIA-Trilogue-Coreper,31,chunk_size,What are prohibited ai practices?,2,500,100,300,611,309,199,True,True,5.96e-08,226,True,535,False,False
+local,AIA-Trilogue-Coreper,32,chunk_size,What are the requirements for high-risk AI systems?,2,500,100,300,891,302,223,True,True,2.38e-07,265,True,567,False,False
+local,AIA-Trilogue-Coreper,33,chunk_size,How does the Act define transparency obligations for AI?,2,500,100,300,971,300,256,True,True,0.00e+00,327,True,627,False,False
+local,AIA-Trilogue-Coreper,34,chunk_size,What are prohibited ai practices?,2,750,100,300,958,295,195,True,True,5.96e-08,306,False,602,False,False
+local,AIA-Trilogue-Coreper,35,chunk_size,What are the requirements for high-risk AI systems?,2,750,100,300,883,302,226,True,True,5.96e-08,259,True,561,False,False
+local,AIA-Trilogue-Coreper,36,chunk_size,How does the Act define transparency obligations for AI?,2,750,100,300,1441,300,230,True,True,1.79e-07,405,True,705,False,False
+local,AIA-Trilogue-Coreper,37,chunk_size,What are prohibited ai practices?,2,1000,100,300,1123,302,208,True,True,1.19e-07,347,True,649,False,False
+local,AIA-Trilogue-Coreper,38,chunk_size,What are the requirements for high-risk AI systems?,2,1000,100,300,1329,302,209,True,True,1.19e-07,345,True,647,False,False
+local,AIA-Trilogue-Coreper,39,chunk_size,How does the Act define transparency obligations for AI?,2,1000,100,300,1942,300,229,True,True,1.19e-07,547,True,847,False,False
+local,AIA-Trilogue-Coreper,40,chunk_size,What are prohibited ai practices?,2,1500,100,300,1602,299,204,True,True,1.19e-07,457,True,756,False,False
+local,AIA-Trilogue-Coreper,41,chunk_size,What are the requirements for high-risk AI systems?,2,1500,100,300,1581,259,214,True,True,1.19e-07,467,False,727,False,False
+local,AIA-Trilogue-Coreper,42,chunk_size,How does the Act define transparency obligations for AI?,2,1500,100,300,2925,300,242,True,True,1.19e-07,747,True,1047,False,False
+local,AIA-Trilogue-Coreper,43,chunk_overlap,What are prohibited ai practices?,2,500,0,300,886,112,87,True,True,0.00e+00,291,False,404,False,False
+local,AIA-Trilogue-Coreper,44,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,0,300,542,300,222,True,True,1.19e-07,175,True,475,False,False
+local,AIA-Trilogue-Coreper,45,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,0,300,962,238,177,True,True,1.19e-07,333,False,572,False,False
+local,AIA-Trilogue-Coreper,46,chunk_overlap,What are prohibited ai practices?,2,500,50,300,886,302,215,True,True,0.00e+00,291,True,593,False,False
+local,AIA-Trilogue-Coreper,47,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,50,300,907,302,234,True,True,1.19e-07,256,True,558,False,False
+local,AIA-Trilogue-Coreper,48,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,50,300,956,216,183,True,True,0.00e+00,289,False,506,False,False
+local,AIA-Trilogue-Coreper,49,chunk_overlap,What are prohibited ai practices?,2,500,100,300,611,147,104,True,True,5.96e-08,226,False,374,False,False
+local,AIA-Trilogue-Coreper,50,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,100,300,891,301,218,True,True,2.38e-07,265,True,566,False,False
+local,AIA-Trilogue-Coreper,51,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,100,300,971,300,247,True,True,0.00e+00,327,True,627,False,False
+local,AIA-Trilogue-Coreper,52,chunk_overlap,What are prohibited ai practices?,2,500,150,300,860,302,212,True,True,5.96e-08,294,True,596,False,False
+local,AIA-Trilogue-Coreper,53,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,150,300,936,302,221,True,True,1.19e-07,267,True,569,False,False
+local,AIA-Trilogue-Coreper,54,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,150,300,950,303,231,True,True,0.00e+00,310,True,613,False,False
+local,AIA-Trilogue-Coreper,55,chunk_overlap,What are prohibited ai practices?,2,500,200,300,918,301,226,True,True,1.19e-07,301,True,602,False,False
+local,AIA-Trilogue-Coreper,56,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,200,300,891,301,230,True,True,2.38e-07,265,True,566,False,False
+local,AIA-Trilogue-Coreper,57,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,200,300,972,196,166,True,True,1.19e-07,300,False,497,False,False
+local,AIA-Trilogue-Coreper,58,max_new_tokens,What are prohibited ai practices?,2,500,100,50,611,51,38,True,True,5.96e-08,226,True,277,False,False
+local,AIA-Trilogue-Coreper,59,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,50,891,51,36,True,True,2.38e-07,265,True,316,False,False
+local,AIA-Trilogue-Coreper,60,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,50,971,50,42,True,True,0.00e+00,327,True,377,False,False
+local,AIA-Trilogue-Coreper,61,max_new_tokens,What are prohibited ai practices?,2,500,100,100,611,100,72,True,True,5.96e-08,226,True,326,False,False
+local,AIA-Trilogue-Coreper,62,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,100,891,101,78,True,True,2.38e-07,265,True,366,False,False
+local,AIA-Trilogue-Coreper,63,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,100,971,100,83,True,True,0.00e+00,327,True,427,False,False
+local,AIA-Trilogue-Coreper,64,max_new_tokens,What are prohibited ai practices?,2,500,100,200,611,78,57,True,True,5.96e-08,226,False,305,False,False
+local,AIA-Trilogue-Coreper,65,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,200,891,201,155,True,True,2.38e-07,265,True,466,False,False
+local,AIA-Trilogue-Coreper,66,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,200,971,201,144,True,True,0.00e+00,327,True,528,False,False
+local,AIA-Trilogue-Coreper,67,max_new_tokens,What are prohibited ai practices?,2,500,100,300,611,297,235,True,True,5.96e-08,226,False,524,False,False
+local,AIA-Trilogue-Coreper,68,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,300,891,302,219,True,True,2.38e-07,265,True,567,False,False
+local,AIA-Trilogue-Coreper,69,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,300,971,300,234,True,True,0.00e+00,327,True,627,False,False
+local,AIA-Trilogue-Coreper,70,max_new_tokens,What are prohibited ai practices?,2,500,100,500,611,412,365,True,True,5.96e-08,226,False,639,False,False
+local,AIA-Trilogue-Coreper,71,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,500,891,502,367,True,True,2.38e-07,265,True,767,False,False
+local,AIA-Trilogue-Coreper,72,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,500,971,500,367,True,True,0.00e+00,327,True,827,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,1,top_k,What are prohibited ai practices?,1,500,100,300,494,302,226,True,True,0.00e+00,150,True,452,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,2,top_k,What are the requirements for high-risk AI systems?,1,500,100,300,408,200,149,True,True,0.00e+00,141,False,342,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,3,top_k,How does the Act define transparency obligations for AI?,1,500,100,300,434,300,224,True,True,5.96e-08,151,True,451,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,4,top_k,What are prohibited ai practices?,2,500,100,300,992,301,232,True,True,5.96e-08,240,True,541,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,5,top_k,What are the requirements for high-risk AI systems?,2,500,100,300,851,302,219,True,True,1.79e-07,219,True,521,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,6,top_k,How does the Act define transparency obligations for AI?,2,500,100,300,929,299,233,True,True,5.96e-08,245,True,544,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,7,top_k,What are prohibited ai practices?,3,500,100,300,1467,56,44,True,True,1.19e-07,358,False,415,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,8,top_k,What are the requirements for high-risk AI systems?,3,500,100,300,1323,301,222,True,True,7.95e-08,320,True,621,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,9,top_k,How does the Act define transparency obligations for AI?,3,500,100,300,1404,251,186,True,True,1.19e-07,363,False,615,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,10,top_k,What are prohibited ai practices?,5,500,100,300,2310,300,207,True,True,2.38e-07,528,True,828,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,11,top_k,What are the requirements for high-risk AI systems?,5,500,100,300,2233,300,199,True,True,5.96e-08,508,True,808,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,12,top_k,How does the Act define transparency obligations for AI?,5,500,100,300,2115,301,230,True,True,5.96e-08,524,True,825,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,13,top_k,What are prohibited ai practices?,7,500,100,300,3261,301,211,True,True,6.81e-08,750,True,1051,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,14,top_k,What are the requirements for high-risk AI systems?,7,500,100,300,3180,300,240,True,True,5.96e-08,706,True,1006,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,15,top_k,How does the Act define transparency obligations for AI?,7,500,100,300,3051,301,205,True,True,1.19e-07,719,True,1020,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,16,top_k,What are prohibited ai practices?,10,500,100,300,4622,102,71,True,True,5.96e-08,1013,False,1116,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,17,top_k,What are the requirements for high-risk AI systems?,10,500,100,300,4576,301,231,True,True,1.19e-07,976,True,1277,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,18,top_k,How does the Act define transparency obligations for AI?,10,500,100,300,4439,300,232,True,True,1.19e-07,1066,True,1366,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,19,top_k,What are prohibited ai practices?,15,500,100,300,6837,285,219,True,True,1.19e-07,1465,False,1751,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,20,top_k,What are the requirements for high-risk AI systems?,15,500,100,300,6852,301,223,True,True,4.77e-08,1416,True,1717,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,21,top_k,How does the Act define transparency obligations for AI?,15,500,100,300,6682,196,156,True,True,5.96e-08,1533,False,1730,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,22,top_k,What are prohibited ai practices?,20,500,100,300,9121,302,211,True,True,7.15e-08,1906,True,2208,False,True
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,23,top_k,What are the requirements for high-risk AI systems?,20,500,100,300,9105,303,204,True,True,5.96e-08,1845,True,2148,False,True
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,24,top_k,How does the Act define transparency obligations for AI?,20,500,100,300,9041,301,251,True,True,1.19e-07,1975,True,2276,False,True
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,25,chunk_size,What are prohibited ai practices?,2,200,100,300,288,302,247,True,True,5.96e-08,106,True,408,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,26,chunk_size,What are the requirements for high-risk AI systems?,2,200,100,300,370,302,226,True,True,5.96e-08,139,True,441,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,27,chunk_size,How does the Act define transparency obligations for AI?,2,200,100,300,370,301,226,True,True,1.19e-07,124,True,425,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,28,chunk_size,What are prohibited ai practices?,2,300,100,300,540,235,171,True,True,1.19e-07,170,False,406,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,29,chunk_size,What are the requirements for high-risk AI systems?,2,300,100,300,574,245,172,True,True,1.19e-07,170,False,416,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,30,chunk_size,How does the Act define transparency obligations for AI?,2,300,100,300,573,301,224,True,True,1.79e-07,201,True,502,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,31,chunk_size,What are prohibited ai practices?,2,500,100,300,992,301,200,True,True,5.96e-08,240,True,541,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,32,chunk_size,What are the requirements for high-risk AI systems?,2,500,100,300,851,137,113,True,True,1.79e-07,219,False,357,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,33,chunk_size,How does the Act define transparency obligations for AI?,2,500,100,300,929,300,241,True,True,5.96e-08,245,True,545,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,34,chunk_size,What are prohibited ai practices?,2,750,100,300,1377,301,209,True,True,5.96e-08,325,True,626,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,35,chunk_size,What are the requirements for high-risk AI systems?,2,750,100,300,1420,302,214,True,True,1.19e-07,341,True,643,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,36,chunk_size,How does the Act define transparency obligations for AI?,2,750,100,300,1267,301,223,True,True,1.79e-07,485,True,786,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,37,chunk_size,What are prohibited ai practices?,2,1000,100,300,1837,302,215,True,True,5.96e-08,431,True,733,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,38,chunk_size,What are the requirements for high-risk AI systems?,2,1000,100,300,1918,300,210,True,True,5.96e-08,475,True,775,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,39,chunk_size,How does the Act define transparency obligations for AI?,2,1000,100,300,1502,300,220,True,True,1.19e-07,409,True,709,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,40,chunk_size,What are prohibited ai practices?,2,1500,100,300,2904,302,230,True,True,1.19e-07,680,True,982,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,41,chunk_size,What are the requirements for high-risk AI systems?,2,1500,100,300,2890,300,208,True,True,1.19e-07,605,True,905,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,42,chunk_size,How does the Act define transparency obligations for AI?,2,1500,100,300,1827,300,210,True,True,5.96e-08,616,True,916,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,43,chunk_overlap,What are prohibited ai practices?,2,500,0,300,890,287,218,True,True,1.79e-07,252,False,540,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,44,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,0,300,898,301,236,True,True,1.19e-07,232,True,533,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,45,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,0,300,973,301,236,True,True,0.00e+00,324,True,625,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,46,chunk_overlap,What are prohibited ai practices?,2,500,50,300,846,299,222,True,True,2.38e-07,214,True,513,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,47,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,50,300,898,300,230,True,True,1.79e-07,232,True,532,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,48,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,50,300,917,303,221,True,True,5.96e-08,316,True,619,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,49,chunk_overlap,What are prohibited ai practices?,2,500,100,300,992,301,240,True,True,5.96e-08,240,True,541,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,50,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,100,300,851,302,207,True,True,1.79e-07,219,True,521,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,51,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,100,300,929,251,197,True,True,5.96e-08,245,False,497,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,52,chunk_overlap,What are prohibited ai practices?,2,500,150,300,992,301,235,True,True,1.19e-07,240,True,541,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,53,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,150,300,869,291,216,True,True,0.00e+00,223,False,515,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,54,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,150,300,880,96,79,True,True,1.19e-07,307,False,404,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,55,chunk_overlap,What are prohibited ai practices?,2,500,200,300,833,301,229,True,True,2.38e-07,209,True,510,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,56,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,200,300,896,300,205,True,True,5.96e-08,223,True,523,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,57,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,200,300,928,300,198,True,True,1.19e-07,280,True,580,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,58,max_new_tokens,What are prohibited ai practices?,2,500,100,50,992,50,34,True,True,5.96e-08,240,True,290,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,59,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,50,851,51,32,True,True,1.79e-07,219,True,270,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,60,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,50,929,12,10,True,True,5.96e-08,245,False,258,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,61,max_new_tokens,What are prohibited ai practices?,2,500,100,100,992,101,76,True,True,5.96e-08,240,True,341,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,62,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,100,851,100,64,True,True,1.79e-07,219,True,319,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,63,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,100,929,100,69,True,True,5.96e-08,245,True,345,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,64,max_new_tokens,What are prohibited ai practices?,2,500,100,200,992,201,153,True,True,5.96e-08,240,True,441,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,65,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,200,851,201,143,True,True,1.79e-07,219,True,420,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,66,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,200,929,200,152,True,True,5.96e-08,245,True,445,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,67,max_new_tokens,What are prohibited ai practices?,2,500,100,300,992,265,203,True,True,5.96e-08,240,False,506,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,68,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,300,851,251,190,True,True,1.79e-07,219,False,471,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,69,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,300,929,303,205,True,True,5.96e-08,245,True,548,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,70,max_new_tokens,What are prohibited ai practices?,2,500,100,500,992,483,384,True,True,5.96e-08,240,False,724,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,71,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,500,851,355,261,True,True,1.79e-07,219,False,575,False,False
+local,Foundation_Models_EU_AI_Act_arxiv_2310.13625,72,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,500,929,406,335,True,True,5.96e-08,245,False,652,False,False

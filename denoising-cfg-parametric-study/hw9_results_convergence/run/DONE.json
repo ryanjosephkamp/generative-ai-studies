@@ -1,0 +1,88 @@
+{
+  "units": {
+    "noise": 3,
+    "pndm-leading": 1344,
+    "pndm-trailing": 672,
+    "ddim-leading": 336,
+    "ddim-trailing": 336
+  },
+  "units_total": 2691,
+  "wall_seconds": 1979.0,
+  "unit_seconds": 1967.3,
+  "unet_passes": 26496,
+  "seconds_per_unet_pass": 0.0562,
+  "sessions": [
+    {
+      "started": "2026-11-11T20:09:27",
+      "argv": [
+        "hw9_scripts/convergence_study.py",
+        "--out",
+        "/home/ubuntu/results/denoising-upgrade",
+        "--device",
+        "cuda"
+      ],
+      "smoke": false,
+      "device": "cuda",
+      "python": "3.10.12",
+      "platform": "Linux-6.8.0-1064-nvidia-x86_64-with-glibc2.35",
+      "gpu": {
+        "name": "NVIDIA A10",
+        "driver": "580.105.08",
+        "memory": "23028 MiB"
+      },
+      "torch_cuda": "12.8",
+      "cudnn": 91002,
+      "cudnn_benchmark": false,
+      "deterministic_algorithms": false,
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "diffusers": "0.36.0",
+        "transformers": "5.0.0",
+        "accelerate": "1.12.0",
+        "huggingface_hub": "1.4.1",
+        "tokenizers": "0.22.2",
+        "safetensors": "0.7.0",
+        "numpy": "2.2.6",
+        "pillow": "11.3.0",
+        "pandas": "2.2.3",
+        "matplotlib": "3.10.0",
+        "tqdm": "4.67.3"
+      },
+      "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "model_variant": "fp16",
+      "model_files": {
+        "model_index.json": 541,
+        "scheduler/scheduler_config.json": 308,
+        "text_encoder/config.json": 617,
+        "text_encoder/model.fp16.safetensors": 246144864,
+        "tokenizer/merges.txt": 524619,
+        "tokenizer/special_tokens_map.json": 472,
+        "tokenizer/tokenizer_config.json": 806,
+        "tokenizer/vocab.json": 1059962,
+        "unet/config.json": 743,
+        "unet/diffusion_pytorch_model.fp16.safetensors": 1719125304,
+        "vae/config.json": 547,
+        "vae/diffusion_pytorch_model.fp16.safetensors": 167335342
+      },
+      "dtype": "float16",
+      "seeds": [
+        42,
+        7,
+        1234
+      ],
+      "prompts": [
+        "Acrylic palette knife painting of a flower",
+        "A photograph of a red fox sitting in fresh snow",
+        "An isometric illustration of a lighthouse on a rocky island at sunset",
+        "A close-up photo of a ceramic teapot on a wooden table"
+      ],
+      "size": 512,
+      "session": "20261111_200927",
+      "units_this_session": 2691,
+      "seconds_this_session": 1979.0,
+      "finished": "2026-11-11T20:42:26"
+    }
+  ],
+  "finished": "2026-11-11T20:42:26"
+}

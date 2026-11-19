@@ -1,0 +1,46 @@
+{
+  "rows": {
+    "all steps (0 to 30)": 961,
+    "steps 3 to 30": 868
+  },
+  "headline_guidance_0": {
+    "all steps (0 to 30)": {
+      "saturation_pct_mean": 2.915322580645162,
+      "std_pixel_mean": 0.1704271612903226
+    },
+    "steps 3 to 30": {
+      "saturation_pct_mean": 0.019350000000000003,
+      "std_pixel_mean": 0.15056185714285714
+    }
+  },
+  "correlation_sign_flips": [
+    [
+      "entropy",
+      "generation_time_sec"
+    ],
+    [
+      "mean_pixel",
+      "saturation_pct"
+    ],
+    [
+      "num_inference_steps",
+      "entropy"
+    ],
+    [
+      "num_inference_steps",
+      "saturation_pct"
+    ],
+    [
+      "saturation_pct",
+      "clip_score"
+    ],
+    [
+      "saturation_pct",
+      "generation_time_sec"
+    ],
+    [
+      "saturation_pct",
+      "laion_score"
+    ]
+  ]
+}

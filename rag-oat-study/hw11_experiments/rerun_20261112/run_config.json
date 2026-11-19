@@ -1,0 +1,166 @@
+{
+ "smoke": false,
+ "answer_cap": 768,
+ "seeds": 3,
+ "dtype": "bfloat16",
+ "decoding": {
+  "do_sample": true,
+  "temperature": 0.7,
+  "top_k": 50,
+  "top_p": 1.0
+ },
+ "queries": [
+  "What are prohibited ai practices?",
+  "What are the requirements for high-risk AI systems?",
+  "How does the Act define transparency obligations for AI?"
+ ],
+ "original_sweep": {
+  "top_k": [
+   1,
+   2,
+   3,
+   5,
+   7,
+   10,
+   15,
+   20
+  ],
+  "chunk_size": [
+   200,
+   300,
+   500,
+   750,
+   1000,
+   1500
+  ],
+  "chunk_overlap": [
+   0,
+   50,
+   100,
+   150,
+   200
+  ],
+  "max_new_tokens": [
+   50,
+   100,
+   200,
+   300,
+   500
+  ]
+ },
+ "original_baseline": {
+  "top_k": 2,
+  "chunk_size": 500,
+  "chunk_overlap": 100,
+  "max_new_tokens": 300
+ },
+ "system_prompt": "You are a friendly assistant that answers questions about the AI Act. If the user is not making a question, you can ask for clarification",
+ "settings": [
+  [
+   "top_k",
+   1
+  ],
+  [
+   "top_k",
+   2
+  ],
+  [
+   "top_k",
+   3
+  ],
+  [
+   "top_k",
+   5
+  ],
+  [
+   "top_k",
+   7
+  ],
+  [
+   "top_k",
+   10
+  ],
+  [
+   "top_k",
+   15
+  ],
+  [
+   "top_k",
+   20
+  ],
+  [
+   "chunk_size",
+   200
+  ],
+  [
+   "chunk_size",
+   300
+  ],
+  [
+   "chunk_size",
+   500
+  ],
+  [
+   "chunk_size",
+   750
+  ],
+  [
+   "chunk_size",
+   1000
+  ],
+  [
+   "chunk_size",
+   1500
+  ],
+  [
+   "chunk_overlap",
+   0
+  ],
+  [
+   "chunk_overlap",
+   50
+  ],
+  [
+   "chunk_overlap",
+   100
+  ],
+  [
+   "chunk_overlap",
+   150
+  ],
+  [
+   "chunk_overlap",
+   200
+  ],
+  [
+   "max_new_tokens",
+   50
+  ],
+  [
+   "max_new_tokens",
+   100
+  ],
+  [
+   "max_new_tokens",
+   200
+  ],
+  [
+   "max_new_tokens",
+   300
+  ],
+  [
+   "max_new_tokens",
+   500
+  ],
+  [
+   "max_new_tokens",
+   768
+  ]
+ ],
+ "documents": [
+  "AIA-Trilogue-Coreper",
+  "Foundation_Models_EU_AI_Act_arxiv_2310.13625",
+  "The-AI-Act"
+ ],
+ "max_pages": null
+}

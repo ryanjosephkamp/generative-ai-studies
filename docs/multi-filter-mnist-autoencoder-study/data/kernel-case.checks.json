@@ -1,0 +1,38 @@
+{
+ "date": "2026-11-19",
+ "passed": 869,
+ "failed": 0,
+ "line": "Checked November 19, 2026: 869 checks hold this plate's scores, kernels, tiles, ladder, lens, and sentences to the study's results, figures, scripts, chapter, and paper, and 0 failed.",
+ "groups": [
+  {
+   "name": "every score is its row of full_test_summary.csv and per_image_mse.csv, as the paper prints it",
+   "passed": 107,
+   "failed": 0
+  },
+  {
+   "name": "each kernel is the one the study describes, at the Pillow version it used, set as it sits on the image",
+   "passed": 80,
+   "failed": 0
+  },
+  {
+   "name": "the figures are shown as committed, and each tile's box is the figure script's layout, snapped to the tile's edges in its pixels",
+   "passed": 354,
+   "failed": 0
+  },
+  {
+   "name": "the tiles hold the right images: the two figures' targets agree, the kernel turns the input into the target, and the output scores what the study measured",
+   "passed": 126,
+   "failed": 0
+  },
+  {
+   "name": "every sentence, label, and rung says the scores of its row, as the paper prints them, with the chapter's fair baseline, for all seven filters and three digits",
+   "passed": 157,
+   "failed": 0
+  },
+  {
+   "name": "the plate stands at its marker, is labeled measured (its scores are the study's results), credits MNIST, mounts its labels, and its inks read in both printings",
+   "passed": 45,
+   "failed": 0
+  }
+ ]
+}

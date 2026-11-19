@@ -1,0 +1,16 @@
+# Versions of the CPU environment that produced the outputs of results_summary.py,
+# sample_statistics.py, and eval_noise.py (November 2026). The Colab run that produced
+# all_results.json used PyTorch 2.9.0+cu126; its other package versions were not logged.
+torch==2.9.1
+torchvision==0.24.1
+diffusers==0.36.0
+datasets==4.7.0
+numpy==1.26.4
+scipy==1.16.3
+pandas==2.3.3
+matplotlib==3.10.7
+pillow==10.0.1
+tqdm==4.67.3
+# figures/site/make_site_figures.py only (fontTools reads the site's WOFF2 font):
+fonttools==4.25.0
+brotlipy==0.7.0

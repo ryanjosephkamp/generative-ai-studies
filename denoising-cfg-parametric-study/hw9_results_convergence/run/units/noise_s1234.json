@@ -1,0 +1,32 @@
+{
+  "id": "noise_s1234",
+  "arm": "noise",
+  "scheduler": null,
+  "spacing": null,
+  "prompt_index": null,
+  "prompt": null,
+  "seed": 1234,
+  "guidance": null,
+  "steps": 0,
+  "timesteps": [],
+  "unet_passes": 0,
+  "unet_seconds": 0.0017,
+  "seconds": 0.1475,
+  "metrics": {
+    "num_inference_steps": 0,
+    "guidance_scale": null,
+    "mean_pixel": 0.455275,
+    "std_pixel": 0.346039,
+    "saturation_pct": 27.1707,
+    "dynamic_range": 1.0,
+    "colorfulness": 0.025494,
+    "entropy": 7.0503,
+    "generation_time_sec": 0.073
+  },
+  "files": {
+    "images/noise_s1234.png": 575988,
+    "latents/noise_s1234.npy": 32896
+  },
+  "session": "20261111_200927",
+  "finished": "2026-11-11T20:09:38"
+}

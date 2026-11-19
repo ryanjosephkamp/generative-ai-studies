@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Hidden project folders
+.0_submission/
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Analysis caches (image embeddings; recomputed from the images)
+*_image_embeddings.npz
+*.partial.npz
+
+# Run environment records (on case-insensitive file systems ENV/ above would hide them)
+!hw9_results_colab_t4/env/
+!hw9_results_convergence/run/env/

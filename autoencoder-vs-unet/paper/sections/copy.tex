@@ -1,0 +1,11 @@
+\section{The skip-free UNet copies its input}
+Table~\ref{tab:copy} shows what each model does with inputs unlike the training digits. The saved skip-free UNet reproduces rotated and flipped digits almost as well as ordinary ones (MSE \N{un_copy_rot} and \N{un_copy_flip} against \N{un_copy_digits}). It reproduces shifted digits and random rectangles, which do not occur in training, with errors of \N{un_copy_shift} and \N{un_copy_rect}, under half of the autoencoder's error on ordinary digits (\N{ae_copy_digits}). The autoencoder's errors on those four inputs are \N{ae_copy_flip} to \N{ae_copy_rect}, well above its \N{ae_copy_digits} on ordinary digits. Every model fails on inverted digits (\N{un_copy_inv} for the saved UNet and \N{ae_copy_inv} for the autoencoder), whose white background is unlike any training digit, so the copying covers dark-background inputs only; for every UNet variant but the 2-value one, those errors also vary widely from seed to seed. A linear map recovers at least \N{probe_unet}\% of the input's pixel variance from the UNet's 4,096 middle values, and \N{probe_code}\% from the autoencoder's two code values (a fitted lower bound, from a re-evaluation not stored in the repository; the autoencoder's own nonlinear decoder recovers far more from the same two values).
+
+\begin{table*}[t]
+\caption{Copy tests: MSE between each model's output and its own input, with no noise, for the first 2,000 test digits (as they are and transformed) and 2,000 images of random rectangles. The UNet variants are means over three seeds.}
+\label{tab:copy}
+\centering\small
+\input{table_copy.tex}
+\end{table*}
+
+So removing the skips left a path wider than the image. The skip-free UNet is an overcomplete denoising network that copies dark-background inputs, not an autoencoder in the compression sense. Whether the width is the cause is what the next section tests.

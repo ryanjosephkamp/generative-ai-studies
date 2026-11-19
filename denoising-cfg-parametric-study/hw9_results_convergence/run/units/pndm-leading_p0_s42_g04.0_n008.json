@@ -1,0 +1,42 @@
+{
+  "id": "pndm-leading_p0_s42_g04.0_n008",
+  "arm": "pndm-leading",
+  "scheduler": "pndm",
+  "spacing": "leading",
+  "prompt_index": 0,
+  "prompt": "Acrylic palette knife painting of a flower",
+  "seed": 42,
+  "guidance": 4.0,
+  "steps": 8,
+  "timesteps": [
+    876,
+    751,
+    751,
+    626,
+    501,
+    376,
+    251,
+    126,
+    1
+  ],
+  "unet_passes": 9,
+  "unet_seconds": 0.4876,
+  "seconds": 0.6367,
+  "metrics": {
+    "num_inference_steps": 8,
+    "guidance_scale": 4.0,
+    "mean_pixel": 0.484568,
+    "std_pixel": 0.303702,
+    "saturation_pct": 6.4533,
+    "dynamic_range": 1.0,
+    "colorfulness": 0.019334,
+    "entropy": 7.747,
+    "generation_time_sec": 0.564
+  },
+  "files": {
+    "images/pndm-leading_p0_s42_g04.0_n008.png": 579035,
+    "latents/pndm-leading_p0_s42_g04.0_n008.npy": 32896
+  },
+  "session": "20261111_200927",
+  "finished": "2026-11-11T20:10:21"
+}

@@ -1,0 +1,27 @@
+#,Figure Name,Experiment,Source,Description
+1,exp1_baseline_spectrograms.png,Exp 1,exp1_baselines.csv and WAVs,Spectrograms (linear frequency) of each pipeline's baseline clip at its script defaults
+2,exp2_step_count_spectral_centroid.png,Exp 2,exp2_step_count.csv,"Spectral centroid against denoising steps (10 to 200) per pipeline; means over seeds 42, 123, and 456; bands show plus or minus one population SD across seeds"
+3,exp2_step_count_rms.png,Exp 2,exp2_step_count.csv,"Waveform RMS against denoising steps per pipeline; means over seeds 42, 123, and 456; bands show plus or minus one population SD across seeds"
+4,exp2_step_count_runtime.png,Exp 2,exp2_step_count.csv,"Generation time against denoising steps per pipeline; means over seeds 42, 123, and 456; bands show plus or minus one population SD across seeds"
+5,exp2_step_count_spectrogram_panel.png,Exp 2,WAVs,"Spectrograms at 10, 50, and 200 steps per pipeline, seed 42"
+6,exp2_step_count_seed_variance.png,Exp 2,exp2_step_count.csv,"Population SD of spectral centroid across the three seeds at each step count, per pipeline"
+7,exp3_guidance_spectral_centroid.png,Exp 3,exp3_guidance_scale.csv,"Spectral centroid against guidance scale (1.0 = guidance off) per pipeline; means over seeds 42, 123, and 456; bands show plus or minus one population SD across seeds"
+8,exp3_guidance_rms.png,Exp 3,exp3_guidance_scale.csv,"Waveform RMS against guidance scale per pipeline; means over seeds 42, 123, and 456; bands show plus or minus one population SD across seeds"
+9,exp3_guidance_spectrogram_panel.png,Exp 3,WAVs,"Spectrograms at guidance 1.0, 3.5, and 7.5 per pipeline, seed 42"
+10,exp3_guidance_runtime.png,Exp 3,exp3_guidance_scale.csv,"Generation time against guidance scale per pipeline; means over seeds 42, 123, and 456; bands show plus or minus one population SD across seeds"
+11,exp4_prompt_spectral_centroid.png,Exp 4,exp4_prompt_variation.csv,"Mean spectral centroid over the three seeds for each of the five prompts, grouped by pipeline"
+12,exp4_prompt_spectrogram_panel.png,Exp 4,WAVs,"Spectrograms for the prompts 'Music' and the ambient synth prompt per pipeline, seed 42"
+13,exp4_prompt_sensitivity_heatmap.png,Exp 4,exp4_prompt_variation.csv,Absolute difference between each prompt's mean spectral centroid and the mean over the pipeline's five prompts
+14,exp4_prompt_rms_comparison.png,Exp 4,exp4_prompt_variation.csv,"Mean waveform RMS over the three seeds for each prompt, grouped by pipeline"
+15,exp5_duration_spectral_centroid.png,Exp 5,exp5_duration.csv,"Spectral centroid against requested length (2.5 to 20 s) per pipeline; means over seeds 42, 123, and 456; bands show plus or minus one population SD across seeds"
+16,exp5_duration_runtime.png,Exp 5,exp5_duration.csv,"Generation time against requested length per pipeline; means over seeds 42, 123, and 456; bands show plus or minus one population SD across seeds"
+17,exp5_duration_spectrogram_panel.png,Exp 5,WAVs,"Spectrograms at 2.5, 5, 10, and 20 s per pipeline, seed 42"
+18,exp5_duration_actual_vs_requested.png,Exp 5,exp5_duration.csv,Output length divided by requested length per pipeline (the pipelines trim the waveform to the requested length)
+19,exp6_seed_reproducibility_l2.png,Exp 6,exp6_seed_reproducibility.csv and WAVs,"RMS of the sample-wise difference between the two runs of each seed, averaged over seeds, per pipeline"
+20,exp6_cross_seed_variation.png,Exp 6,exp6_seed_reproducibility.csv,Population SD of spectral centroid across the three seeds (run 1) per pipeline
+21,exp6_seed_spectrogram_panel.png,Exp 6,WAVs,Spectrograms of both runs with seed 42 per pipeline
+22,exp7_cross_pipeline_spectral.png,Exp 7,exp7_cross_pipeline.csv,"Spectral centroid per prompt and pipeline at the Exp 7 settings (steps and guidance with the highest mean RMS in Exp 2 and Exp 3), seed 42"
+23,exp7_cross_pipeline_spectrogram_grid.png,Exp 7,WAVs,Spectrograms of the nine Exp 7 clips (three prompts by three pipelines)
+24,exp7_cross_pipeline_runtime.png,Exp 7,exp7_cross_pipeline.csv,Generation time per prompt and pipeline at the Exp 7 settings
+25,exp7_cross_pipeline_tradeoff_table.png,Exp 7,exp7_cross_pipeline.csv,"Table of mean spectral centroid, RMS, and generation time per pipeline at the Exp 7 settings, with the steps and guidance used"
+26,exp7_cross_pipeline_tradeoff_table_v2.png,Exp 7,exp7_cross_pipeline.csv,The same table transposed (gen_tradeoff_table_v2.py)

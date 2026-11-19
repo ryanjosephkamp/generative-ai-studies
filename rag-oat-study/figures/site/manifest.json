@@ -1,0 +1,253 @@
+{
+  "project": "rag-oat-study",
+  "chapter": "XII",
+  "renderer": "rag-oat-study/figures/site/make_site_figures.py",
+  "style": "site_style.py",
+  "style_sha256": "1cdf15e4deffe8437b177e5099ea5cd2b7411ea19bf6794ca2c55a17968950d9",
+  "fonts": {
+    "docs/assets/themes/specimen/fonts/bricolage-grotesque.woff2": "a79fdb52d4a5c76552452f69202add96e287401fff03d3e8c0e38b4dcb5a99cd"
+  },
+  "versions": {
+    "python": "3.11.5",
+    "numpy": "1.26.4",
+    "matplotlib": "3.10.7",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "PIL": "10.0.1",
+    "fontTools": "4.25.0",
+    "librosa": "0.11.0",
+    "soundfile": "0.13.1",
+    "libwebp": "1.3.2"
+  },
+  "background": {
+    "light": "#fcfcfa",
+    "dark": "#121211",
+    "note": "Charts have transparent backgrounds and are drawn for these papers; pictures carry their own mat."
+  },
+  "themes": {
+    "light": {
+      "paper": "#fcfcfa",
+      "ink": "#121211",
+      "ink2": "#50504b",
+      "ink3": "#66665f",
+      "axis": "#96968f",
+      "grid": "#dcdcd6",
+      "accent": "#7a41af",
+      "s1": "#121211",
+      "s2": "#96968f",
+      "s3": "#50504b",
+      "s4": "#bdbdb6"
+    },
+    "dark": {
+      "paper": "#121211",
+      "ink": "#f6f6f2",
+      "ink2": "#bdbdb6",
+      "ink3": "#96968f",
+      "axis": "#66665f",
+      "grid": "#363632",
+      "accent": "#d1a9ff",
+      "s1": "#f6f6f2",
+      "s2": "#96968f",
+      "s3": "#dcdcd6",
+      "s4": "#50504b"
+    }
+  },
+  "figures": [
+    {
+      "name": "topk_vs_similarity",
+      "shown_as": "topk_vs_similarity.png",
+      "kind": "chart",
+      "source": "hw11_scripts/experiment_runner.py (_fig_topk_vs_similarity)",
+      "data": [
+        {
+          "path": "hw11_experiments/full_exp_colab/exp_20260314_184951/The-AI-Act/sweep_results_The-AI-Act.csv",
+          "sha256": "6038ee594fe53ea42bd97d07ef40f1dff817204b98a0fc274882cc6bfc3e677a"
+        }
+      ],
+      "committed": {
+        "path": "hw11_experiments/full_exp_colab/exp_20260314_184951/The-AI-Act/topk_vs_similarity.png",
+        "sha256": "6c1e96aa5877d068552ce056c7f86218d4dca03f731ab17c438c6dbf79fafe23"
+      },
+      "outputs": {
+        "light": {
+          "path": "topk_vs_similarity.light.svg",
+          "format": "svg",
+          "bytes": 70341,
+          "sha256": "a3dc72aabfe0aefd89ff5c84414032d967576af6608d6d4fa4223ad860563708",
+          "css_px": [
+            832,
+            535
+          ]
+        },
+        "dark": {
+          "path": "topk_vs_similarity.dark.svg",
+          "format": "svg",
+          "bytes": 70341,
+          "sha256": "8393e6de8d3bb9b8721db0c72eae05f65d571c667342f70067b9aab72d21f732",
+          "css_px": [
+            832,
+            535
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 6,
+        "arrays_sha256": "28f3b166653aaf1d3d0067a564bed763dfc082fa9b3111dbbadee1066e7dd665",
+        "series_sha256": [
+          "a8c9cce466920aa1",
+          "e1eddfff1d6909c8",
+          "6890ce14290b696b",
+          "0353292d05415157",
+          "de3f775270fd6173",
+          "6ec544743cbb64d4"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": false,
+          "committed": [
+            1297,
+            838
+          ],
+          "rerun": [
+            1297,
+            837
+          ],
+          "within_one_pixel": {
+            "compared_px": [
+              1297,
+              837
+            ],
+            "shift_allowed_px": 1,
+            "pixels_differing_pct": 0.988,
+            "same_position_pixels_differing_pct": 6.659,
+            "same_position_pixels_differing_over_8_levels_pct": 5.2
+          }
+        }
+      },
+      "roles": {
+        "#4878d0": "accent",
+        "#ee854a": "s1",
+        "#6acc64": "s2",
+        "#262626": "ink",
+        "#eaeaf2": "paper"
+      },
+      "note": "Drawn by the March plotting function itself, unchanged, on the committed CSV; the model code that experiment_runner.py imports is not loaded. Q1 (prohibited practices, the course script's own query) takes the chapter's ink, Q2 takes the book's ink, and Q3 takes the gray; the bands keep the code's 15% opacity. The darkgrid panel gives way to a transparent plot area with the book's hairline grid. In the plain replay, the figure is 1297 by 837 pixels against the committed 1297 by 838. Over the 1297 by 837 pixels both share, 6.659% differ at the same position and 5.2% by more than 8 levels; matching each replay pixel to its nearest within one pixel of the committed PNG, 0.988% differ by more than 8 levels. The committed PNG was written by matplotlib 3.10.0 (its metadata) and the replay by matplotlib 3.10.7 with another sans-serif font, which likely accounts for the difference; the pixel comparison can't by itself tell a rendering difference from a moved mark. The replay plots the committed CSV.",
+      "shown": {
+        "path": "../docs/rag-oat-study/figures/topk_vs_similarity.png",
+        "sha256": "6c1e96aa5877d068552ce056c7f86218d4dca03f731ab17c438c6dbf79fafe23",
+        "same_as_committed": true
+      }
+    },
+    {
+      "name": "paper-fig3",
+      "shown_as": "paper-fig3.png",
+      "kind": "pgfplots chart",
+      "source": "paper/sections/timing.tex (figure fig:time, pgfplots), redrawn in make_site_figures.py",
+      "data": [
+        {
+          "path": "paper/plot_time.tex",
+          "sha256": "3b784bdee13f04cccd59b18693a59dba9452a4083074bc22eb0277da64c8e190"
+        },
+        {
+          "path": "paper/main.tex",
+          "sha256": "344bebb5bda96086707666dd04bad7e1eb76b1c3b433592e18a9505d0d3811e5"
+        }
+      ],
+      "committed": {
+        "path": "../docs/rag-oat-study/figures/paper-fig3.png",
+        "sha256": "87a1daeaec1727f65069d57ff7f80ff87bf7b2d5cfaabfbd96a8b78743fc7b4a"
+      },
+      "outputs": {
+        "light": {
+          "path": "paper-fig3.light.svg",
+          "format": "svg",
+          "bytes": 29072,
+          "sha256": "04bbbc8f9ad41ea89eec42f62e6d991d6f753a9f6c2b3039d4be87490a5a77c2",
+          "css_px": [
+            614,
+            268
+          ]
+        },
+        "dark": {
+          "path": "paper-fig3.dark.svg",
+          "format": "svg",
+          "bytes": 29072,
+          "sha256": "71c7eda31c0ccf70243d1564db63759292828214cbc90b9e51a12b38f15346d4",
+          "css_px": [
+            614,
+            268
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 2,
+        "arrays_sha256": "c61548274d4bc0feb359d94e2660f5a4f74b62ae0eab0f4ac1ea8550b645d908",
+        "series_sha256": [
+          "e5418929abd41d6e",
+          "75748ea8b84e69a2"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "applies": false,
+          "why": "the shown figure is the paper's pgfplots drawing; this is a matplotlib redraw",
+          "sizes": {
+            "committed": [
+              1034,
+              471
+            ],
+            "redraw": [
+              1279,
+              559
+            ]
+          }
+        },
+        "against_paper": {
+          "paper_source": "paper/sections/timing.tex (figure fig:time) and paper/plot_time.tex",
+          "series": [
+            {
+              "label": "CPU",
+              "points": 8,
+              "hash": "c3c54903719ff3b0db62d6ec5d27b210210bd7cd35b43845b036f06a5eb6a6af",
+              "same_as_paper": true
+            },
+            {
+              "label": "H100",
+              "points": 8,
+              "hash": "9f81f411dcebb1620a40bb0c171ad9a7e230f87544834b92cb774bdaece3873d",
+              "same_as_paper": true
+            }
+          ],
+          "series_count_same": true,
+          "axis_same": true,
+          "legend_same": true,
+          "figure_env_sha256": "9470147a6f0bb35ca53cd96164f3015cb0f9b1859b82c0243e6a906e1f7eb4c6",
+          "addplots_read": true,
+          "unmodeled_axis_options": [],
+          "marks_and_line_styles_same": true,
+          "arrays_same_as_paper": true
+        }
+      },
+      "roles": {
+        "#000000": "ink",
+        "#808080": "accent"
+      },
+      "note": "The paper's Fig. 3, redrawn from the coordinates its pgfplots figure plots: the same means, axis ranges, equally spaced top_k positions with the paper's tick labels, marks (filled squares for the CPU, filled dots for the H100), lines, and legend. Each point is a mean over nine runs (three documents, three queries) from that machine's March sweep files, written into paper/plot_time.tex by paper/make_numbers.py; the check is against that file. The CPU takes the chapter's ink, since the chapter's text is about the CPU slowing as the context grows while the H100 doesn't; the H100, black in the paper, takes the book's ink. The x label top_k is set in the chart's face rather than the paper's typewriter face, and the box's top and right sides are left off, as in the book's other charts. The shown figure is a pgfplots render, so a pixel comparison with this redraw does not apply."
+    }
+  ]
+}

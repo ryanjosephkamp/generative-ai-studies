@@ -1,0 +1,15 @@
+\begin{tabular}{@{}p{2.6cm} p{4.6cm} p{6.3cm} l@{}}
+\toprule
+System & Hub model & Call as run & Device \\
+\midrule
+wav2vec 2.0 & \texttt{facebook/\allowbreak wav2vec2-base-960h} & 13: ASR \texttt{pipeline()}; 14: processor and greedy CTC & 13 GPU; 14 CPU \\
+Whisper tiny, small, medium & \texttt{openai/\allowbreak whisper-\{tiny,small,medium\}} & \texttt{generate()}, English forced, float16 & GPU (13) \\
+Whisper-small \texttt{generate()} & \texttt{openai/\allowbreak whisper-small} & \texttt{generate()}, language detected, float32 & CPU (14) \\
+Whisper-small \texttt{pipeline()} & \texttt{openai/\allowbreak whisper-small} & ASR \texttt{pipeline()}, bare 16 kHz array & GPU (14) \\
+Whisper-small long-form & \texttt{openai/\allowbreak whisper-small} & \texttt{pipeline()} with chunks, batches, and timestamps & GPU (14) \\
+SpeechT5 ASR & \texttt{microsoft/\allowbreak speecht5\_asr} & \texttt{generate(max\_new\_tokens=70)} & CPU (14) \\
+SpeechT5 TTS & \texttt{microsoft/\allowbreak speecht5\_tts, speecht5\_hifigan} & x-vector or zero vector; 16 kHz & CPU (14) \\
+MMS-TTS (VITS) & \texttt{facebook/\allowbreak mms-tts-eng} & seed, \texttt{speaking\_rate}; 16 kHz & CPU (14) \\
+Bark & \texttt{suno/\allowbreak bark-small} & sampling on; prompt cues or presets; 24 kHz & CPU (14) \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,4 @@
+setting,seeds,rms_sd,mean_pixel_sd,mean_pairwise_diff,mean_pairwise_ssim,min_pairwise_ssim,max_pairwise_ssim
+"exp7 GA18B (scale 0.8, empty prompt, ItemsVariation)",8,59.8674,57.453,65.2918,0.0911,0.0462,0.1645
+"exp7 GA18C (block-level, cat prompt, Mamoeiro)",8,60.4799,58.4394,68.1514,0.1659,0.116,0.2427
+"2a scale 0.00 (adapter off, empty prompt)",3,28.0898,25.1286,31.96,0.2607,0.2048,0.3573

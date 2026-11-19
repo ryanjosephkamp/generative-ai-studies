@@ -1,0 +1,20 @@
+family,a,b,a_lower,a_higher,tied,mean_difference,p_exact,n_nonzero,p_holm
+"models, 20 shared clips","whisper-medium, generate()","whisper-small, generate()",2,1,17,-0.008180325421704732,0.75,3,1.0
+"models, 20 shared clips","whisper-small, generate()","whisper-tiny, generate()",10,2,8,-0.07886119121598203,0.05224609375,12,0.15673828125
+"models, 20 shared clips","whisper-tiny, generate()","wav2vec2-base-960h, CTC",13,1,6,-0.14889146392361485,0.001708984375,14,0.008544921875
+"models, 20 shared clips","whisper-small, generate()","wav2vec2-base-960h, CTC",15,1,4,-0.22775265513959692,0.000579833984375,16,0.00347900390625
+"models, 20 shared clips","whisper-small, pipeline()","whisper-small, generate()",1,1,18,0.021551724137931036,1.0,2,1.0
+"models, 20 shared clips","wav2vec2-base-960h, CTC","SpeechT5 ASR, capped at 70 tokens",12,3,5,-0.20210886410398848,0.00201416015625,15,0.008544921875
+SpeechT5 uncapped subset (not in the Holm family),"wav2vec2-base-960h, CTC","SpeechT5 ASR, capped at 70 tokens",2,2,3,-0.062409812409812394,0.625,4,
+"speeds, 9 shared clips",wav2vec2-base-960h (assignment 13) at 2x,wav2vec2-base-960h (assignment 13) at 1x,0,9,0,0.6405005435177848,0.00390625,9,0.046875
+"speeds, 9 shared clips",wav2vec2-base-960h (assignment 13) at 0.726x,wav2vec2-base-960h (assignment 13) at 1x,0,9,0,0.34522334306817065,0.00390625,9,0.046875
+"speeds, 9 shared clips",wav2vec2-base-960h (assignment 13) at 0.333x,wav2vec2-base-960h (assignment 13) at 1x,0,9,0,0.6401656293897673,0.00390625,9,0.046875
+"speeds, 9 shared clips",wav2vec2-base-960h (assignment 14) at 2x,wav2vec2-base-960h (assignment 14) at 1x,0,9,0,0.6405005435177848,0.00390625,9,0.046875
+"speeds, 9 shared clips",wav2vec2-base-960h (assignment 14) at 0.667x,wav2vec2-base-960h (assignment 14) at 1x,0,9,0,0.4638473754853065,0.00390625,9,0.046875
+"speeds, 9 shared clips",whisper-small generate() (assignment 13) at 2x,whisper-small generate() (assignment 13) at 1x,0,5,4,0.2087981462981463,0.0625,5,0.25
+"speeds, 9 shared clips",whisper-small generate() (assignment 13) at 0.726x,whisper-small generate() (assignment 13) at 1x,0,5,4,0.04320599579220269,0.0625,5,0.25
+"speeds, 9 shared clips",whisper-small generate() (assignment 13) at 0.333x,whisper-small generate() (assignment 13) at 1x,0,9,0,0.8406968988865541,0.00390625,9,0.046875
+"speeds, 9 shared clips",whisper-small pipeline() (assignment 14) at 2x,whisper-small pipeline() (assignment 14) at 1x,0,5,4,0.2008673797466901,0.0625,5,0.25
+"speeds, 9 shared clips",whisper-small pipeline() (assignment 14) at 0.667x,whisper-small pipeline() (assignment 14) at 1x,0,5,4,0.1345933759726863,0.0625,5,0.25
+"speeds, 9 shared clips","SpeechT5 ASR, capped (assignment 14) at 2x","SpeechT5 ASR, capped (assignment 14) at 1x",0,8,1,0.4887311762311762,0.0078125,8,0.046875
+"speeds, 9 shared clips","SpeechT5 ASR, capped (assignment 14) at 0.667x","SpeechT5 ASR, capped (assignment 14) at 1x",0,9,0,0.44184710564020907,0.00390625,9,0.046875

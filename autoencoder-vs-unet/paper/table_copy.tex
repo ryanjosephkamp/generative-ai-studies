@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+Input & Autoencoder & VAE & Saved UNet & With skips & Skip-free & 16-value & 2-value \\
+\midrule
+Test digits & 0.02876 & 0.02863 & 0.00181 & 0.00087 & 0.00177 & 0.00593 & 0.03215 \\
+Rotated 90$^\circ$ & 0.06630 & 0.06620 & 0.00262 & 0.00104 & 0.00253 & 0.02375 & 0.06883 \\
+Flipped left--right & 0.05459 & 0.05169 & 0.00226 & 0.00097 & 0.00222 & 0.01638 & 0.05018 \\
+Shifted 6 pixels & 0.08427 & 0.10338 & 0.00884 & 0.00371 & 0.00892 & 0.05487 & 0.08689 \\
+Random rectangles & 0.09937 & 0.10603 & 0.01342 & 0.00699 & 0.01394 & 0.05372 & 0.09480 \\
+Inverted ($1-x$) & 0.7474 & 0.6969 & 0.3674 & 0.2640 & 0.4810 & 0.8033 & 0.7462 \\
+\bottomrule
+\end{tabular}

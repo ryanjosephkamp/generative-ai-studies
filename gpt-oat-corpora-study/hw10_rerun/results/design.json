@@ -1,0 +1,1080 @@
+{
+ "smoke": false,
+ "fixed_context": 32,
+ "texts": {
+  "shakespeare": {
+   "file": "tinyshakespeare.txt",
+   "tokens": 338025
+  },
+  "bible": {
+   "file": "bible.txt",
+   "tokens": 1024247
+  },
+  "war_of_the_worlds": {
+   "file": "gutenberg_36.txt",
+   "tokens": 84996
+  }
+ },
+ "heldout_fraction": 0.1,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "configurations": [
+  {
+   "row": 1,
+   "param": "max_iters",
+   "value": 500,
+   "label": "max_iters=500",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 500,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 2,
+   "param": "max_iters",
+   "value": 1000,
+   "label": "max_iters=1000",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 3,
+   "param": "max_iters",
+   "value": 2000,
+   "label": "max_iters=2000",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 2000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 4,
+   "param": "max_iters",
+   "value": 5000,
+   "label": "max_iters=5000",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 5000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 5,
+   "param": "max_iters",
+   "value": 10000,
+   "label": "max_iters=10000",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 10000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 6,
+   "param": "n_layer",
+   "value": 1,
+   "label": "n_layer=1",
+   "config": {
+    "n_layer": 1,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 7,
+   "param": "n_layer",
+   "value": 2,
+   "label": "n_layer=2",
+   "config": {
+    "n_layer": 2,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 8,
+   "param": "n_layer",
+   "value": 6,
+   "label": "n_layer=6",
+   "config": {
+    "n_layer": 6,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 9,
+   "param": "n_layer",
+   "value": 8,
+   "label": "n_layer=8",
+   "config": {
+    "n_layer": 8,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 10,
+   "param": "n_head",
+   "value": 1,
+   "label": "n_head=1",
+   "config": {
+    "n_layer": 4,
+    "n_head": 1,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 11,
+   "param": "n_head",
+   "value": 2,
+   "label": "n_head=2",
+   "config": {
+    "n_layer": 4,
+    "n_head": 2,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 12,
+   "param": "n_head",
+   "value": 8,
+   "label": "n_head=8",
+   "config": {
+    "n_layer": 4,
+    "n_head": 8,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 13,
+   "param": "n_embd",
+   "value": 64,
+   "label": "n_embd=64",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 64,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 14,
+   "param": "n_embd",
+   "value": 256,
+   "label": "n_embd=256",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 256,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 15,
+   "param": "n_embd",
+   "value": 512,
+   "label": "n_embd=512",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 512,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 16,
+   "param": "batch_size",
+   "value": 8,
+   "label": "batch_size=8",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 8,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 17,
+   "param": "batch_size",
+   "value": 16,
+   "label": "batch_size=16",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 16,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 18,
+   "param": "batch_size",
+   "value": 64,
+   "label": "batch_size=64",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 64,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 19,
+   "param": "block_size",
+   "value": 32,
+   "label": "block_size=32",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 32,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 20,
+   "param": "block_size",
+   "value": 128,
+   "label": "block_size=128",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 128,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 21,
+   "param": "block_size",
+   "value": 256,
+   "label": "block_size=256",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 256,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   }
+  },
+  {
+   "row": 22,
+   "param": "learning_rate",
+   "value": 0.0001,
+   "label": "learning_rate=0.0001",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.0001
+   }
+  },
+  {
+   "row": 23,
+   "param": "learning_rate",
+   "value": 0.0003,
+   "label": "learning_rate=0.0003",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.0003
+   }
+  },
+  {
+   "row": 24,
+   "param": "learning_rate",
+   "value": 0.003,
+   "label": "learning_rate=0.003",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.003
+   }
+  },
+  {
+   "row": 25,
+   "param": "learning_rate",
+   "value": 0.01,
+   "label": "learning_rate=0.01",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.01
+   }
+  }
+ ],
+ "runs_per_text_and_seed": [
+  {
+   "name": "max_iters_curve",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 10000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 1,
+     "param": "max_iters",
+     "value": 500,
+     "label": "max_iters=500",
+     "step": 500
+    },
+    {
+     "row": 2,
+     "param": "max_iters",
+     "value": 1000,
+     "label": "max_iters=1000",
+     "step": 1000
+    },
+    {
+     "row": 3,
+     "param": "max_iters",
+     "value": 2000,
+     "label": "max_iters=2000",
+     "step": 2000
+    },
+    {
+     "row": 4,
+     "param": "max_iters",
+     "value": 5000,
+     "label": "max_iters=5000",
+     "step": 5000
+    },
+    {
+     "row": 5,
+     "param": "max_iters",
+     "value": 10000,
+     "label": "max_iters=10000",
+     "step": 10000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000,
+    1500,
+    2000,
+    3000,
+    4000,
+    5000,
+    6000,
+    8000,
+    10000
+   ],
+   "fixed_context_steps": [
+    250,
+    500,
+    750,
+    1000,
+    1500,
+    2000,
+    3000,
+    4000,
+    5000,
+    6000,
+    8000,
+    10000
+   ]
+  },
+  {
+   "name": "n_layer=1",
+   "config": {
+    "n_layer": 1,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 6,
+     "param": "n_layer",
+     "value": 1,
+     "label": "n_layer=1",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "n_layer=2",
+   "config": {
+    "n_layer": 2,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 7,
+     "param": "n_layer",
+     "value": 2,
+     "label": "n_layer=2",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "n_layer=6",
+   "config": {
+    "n_layer": 6,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 8,
+     "param": "n_layer",
+     "value": 6,
+     "label": "n_layer=6",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "n_layer=8",
+   "config": {
+    "n_layer": 8,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 9,
+     "param": "n_layer",
+     "value": 8,
+     "label": "n_layer=8",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "n_head=1",
+   "config": {
+    "n_layer": 4,
+    "n_head": 1,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 10,
+     "param": "n_head",
+     "value": 1,
+     "label": "n_head=1",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "n_head=2",
+   "config": {
+    "n_layer": 4,
+    "n_head": 2,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 11,
+     "param": "n_head",
+     "value": 2,
+     "label": "n_head=2",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "n_head=8",
+   "config": {
+    "n_layer": 4,
+    "n_head": 8,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 12,
+     "param": "n_head",
+     "value": 8,
+     "label": "n_head=8",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "n_embd=64",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 64,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 13,
+     "param": "n_embd",
+     "value": 64,
+     "label": "n_embd=64",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "n_embd=256",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 256,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 14,
+     "param": "n_embd",
+     "value": 256,
+     "label": "n_embd=256",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "n_embd=512",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 512,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 15,
+     "param": "n_embd",
+     "value": 512,
+     "label": "n_embd=512",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "batch_size=8",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 8,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 16,
+     "param": "batch_size",
+     "value": 8,
+     "label": "batch_size=8",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "batch_size=16",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 16,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 17,
+     "param": "batch_size",
+     "value": 16,
+     "label": "batch_size=16",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "batch_size=64",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 64,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 18,
+     "param": "batch_size",
+     "value": 64,
+     "label": "batch_size=64",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "block_size=32",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 32,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 19,
+     "param": "block_size",
+     "value": 32,
+     "label": "block_size=32",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "block_size=128",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 128,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 20,
+     "param": "block_size",
+     "value": 128,
+     "label": "block_size=128",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "block_size=256",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 256,
+    "max_iters": 1000,
+    "learning_rate": 0.001
+   },
+   "rows": [
+    {
+     "row": 21,
+     "param": "block_size",
+     "value": 256,
+     "label": "block_size=256",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "learning_rate=0.0001",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.0001
+   },
+   "rows": [
+    {
+     "row": 22,
+     "param": "learning_rate",
+     "value": 0.0001,
+     "label": "learning_rate=0.0001",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "learning_rate=0.0003",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.0003
+   },
+   "rows": [
+    {
+     "row": 23,
+     "param": "learning_rate",
+     "value": 0.0003,
+     "label": "learning_rate=0.0003",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "learning_rate=0.003",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.003
+   },
+   "rows": [
+    {
+     "row": 24,
+     "param": "learning_rate",
+     "value": 0.003,
+     "label": "learning_rate=0.003",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  },
+  {
+   "name": "learning_rate=0.01",
+   "config": {
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 1000,
+    "learning_rate": 0.01
+   },
+   "rows": [
+    {
+     "row": 25,
+     "param": "learning_rate",
+     "value": 0.01,
+     "label": "learning_rate=0.01",
+     "step": 1000
+    }
+   ],
+   "checkpoints": [
+    250,
+    500,
+    750,
+    1000
+   ],
+   "fixed_context_steps": [
+    1000
+   ]
+  }
+ ]
+}

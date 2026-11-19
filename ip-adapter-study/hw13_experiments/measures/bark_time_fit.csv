@@ -1,0 +1,6 @@
+calls,n,predictor,intercept_sec,slope,r_squared
+calls after the first,28,duration_sec,0.14,2.3115,0.9996
+calls after the first,28,words,2.966,1.0449,0.7345
+all calls,29,duration_sec,0.178,2.3139,0.9976
+all calls,29,words,2.974,1.0464,0.7351
+Experiment 7 seeds,8,duration_sec,-0.12,2.3445,0.9984

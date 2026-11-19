@@ -1,0 +1,11 @@
+\begin{tabular}{@{}l l l r l p{4.7cm} l@{}}
+\toprule
+ & Method & Checkpoint & Size & Steps; guidance & Default settings & Input \\
+\midrule
+A & Img2img & SDXL Refiner 1.0 & 1024 & 50-step schedule; guidance 5.0 & strength 0.5 & toy-astronaut photo \\
+B & Inpainting & SDXL Base 1.0 & 512 & 50 steps; guidance 7.5 & strength 0.8 & dog-on-bench photo, mask \\
+C & Compel & SDXL Base 1.0 & 1024 & 30 steps; guidance 5.0 & ``a humanoid robot eating pasta'' & none \\
+D & SEGA & SD 1.4 & 512 & 50 steps; guidance 7.5 & prompt ``a photo of the face of a man''; edit ``smiling, smile'', edit guidance 4, warmup 10, threshold 0.99, momentum 0.3 (beta 0.6) & none \\
+E & LEDITS++ & SD 1.5 & 512 & invert 50, edit 50 & remove ``glasses'', skip 0.2, edit guidance 1.5, threshold 0.95 & man-in-glasses photo \\
+\bottomrule
+\end{tabular}

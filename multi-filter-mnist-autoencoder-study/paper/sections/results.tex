@@ -1,0 +1,63 @@
+\section{Results: seven filters}
+\begin{table*}[t]
+\caption{Test MSE and MAE of the seven models on all \N{n_test} test images, with the MSE of the three baselines. Bold: the baseline beats the trained model. $^{\mathrm{a}}$Not a fair comparison for EMBOSS and CONTOUR, where the filter adds an offset.}
+\label{tab:results}
+\centering\small
+\input{table_results.tex}
+\end{table*}
+
+\subsection{The order by raw error}
+By test MSE, the order is BLUR (\N{blur_mse}), SMOOTH (\N{smooth_mse}), EMBOSS (\N{emboss_mse}), SHARPEN (\N{sharpen_mse}), EDGE\_ENHANCE (\N{edge_enhance_mse}), FIND\_EDGES (\N{find_edges_mse}), and CONTOUR (\N{contour_mse}), as in Table~\ref{tab:results} and Fig.~\ref{fig:baselines}. Each filter's MSE is \N{nb_lo}\% to \N{nb_hi}\% above the one before it. The test-image sample cannot explain gaps that size, since the standard error of the mean over \N{n_test} images is \N{sampling_min_pct}\% to \N{sampling_max_pct}\% of each value. Seed noise is not measured for this model: each filter was trained once, and the only run-to-run spread in the study is for a different model and setup, where four runs span \N{rep_range_pct}\% of their mean (Section~\ref{sec:single}). Every gap here is several times that, so the raw-MSE order would probably hold under another seed, but this is not measured for this model.
+
+\subsection{Three filters where the model loses to a copy}
+Returning the input scores \N{find_edges_id} for FIND\_EDGES, \N{sharpen_id} for SHARPEN, and \N{edge_enhance_id} for EDGE\_ENHANCE, and the trained models score \N{find_edges_mse}, \N{sharpen_mse}, and \N{edge_enhance_mse}: \N{find_edges_r_id}, \N{sharpen_r_id}, and \N{edge_enhance_r_id} times the identity's error. A fitted $a\cdot\mathrm{input}+b$ does better still, so on these three targets, the model also loses to the affine baseline. A likely reason is that the model has to rebuild the image from 16 numbers and so loses more detail than the filter changes; its outputs for these filters look like slightly blurred copies of the digit (Fig.~\ref{fig:examples}). That reason was not tested. The control that would separate it from the model not having learned the filter (the same model trained to reproduce its own input and scored the same way) was not run. What the numbers show is that this model, through a 16-number code and after five epochs, did not beat a copy of the input on these targets; whether it learned the filter within that limit is not shown.
+
+\subsection{Three filters where the model beats every baseline}
+For BLUR, EMBOSS, and CONTOUR, the model beats every baseline by a wide margin: BLUR scores \N{blur_mse} against \N{blur_mean} for the mean image and \N{blur_aff} for the affine input, EMBOSS \N{emboss_mse} against \N{emboss_mean} and \N{emboss_aff}, and CONTOUR \N{contour_mse} against \N{contour_mean} and \N{contour_aff}. For EMBOSS and CONTOUR, the mean image is the fair comparison: the identity ignores the offset, and the affine input cannot reproduce the copied frame.
+
+\subsection{SMOOTH is borderline}
+The SMOOTH model beats the identity (\N{smooth_mse} against \N{smooth_id}) and the mean image (\N{smooth_mean}). But a dimmed copy of the input, \N{smooth_aff_a}$\times$input$+$\N{smooth_aff_b} (with the constants fitted on the training images), scores \N{smooth_aff}, and the model's error is \N{smooth_over_aff_pct}\% above that. The gap is larger than the standard error of the test mean, so on this test set, the model is measurably worse than the rescaled copy. Whether another training run would also be worse is not known: this model's run-to-run spread was not measured, and the course model's runs vary by about as much (\N{rep_sd_pct}\% of the mean, Section~\ref{sec:single}). The model is therefore neither clearly learning the filter nor clearly worse than a rescaled copy of the input.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/figures/error_and_baselines.png}
+\caption{Test MSE per filter with the identity, affine-input, and mean-image baselines (log scale). The identity is not a fair comparison for EMBOSS and CONTOUR, where the filter adds an offset.}
+\label{fig:baselines}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/figures/examples_saved_models.png}
+\caption{The same three test digits for every filter: target and model output on a fixed gray scale.}
+\label{fig:examples}
+\end{figure}
+
+\subsection{No single hardest filter}
+\begin{table}[t]
+\caption{Ratio and rank of each filter (rank 1 is the lowest) by raw test MSE, by model MSE over mean-image MSE, and by model MSE over the global variance.}
+\label{tab:norm}
+\centering\small
+\resizebox{\columnwidth}{!}{\input{table_norm.tex}}
+\end{table}
+Which filter has the most error left over depends on the measure (Table~\ref{tab:norm} and Fig.~\ref{fig:norm}). BLUR and SMOOTH come first under all three measures, and SHARPEN and EDGE\_ENHANCE come next under both normalized measures. FIND\_EDGES, CONTOUR, and EMBOSS are the last three under both normalized measures, each with \N{last3_lo} to \N{last3_hi} of the mean-image error left over, against \N{other4_hi} or less for the other four. Which of the three is hardest cannot be said. Raw MSE puts CONTOUR last and EMBOSS third; the mean-image measure puts EMBOSS last and FIND\_EDGES fifth; the global-variance measure puts FIND\_EDGES last. Even under the mean-image measure, EMBOSS's ratio is only \N{emb_vs_con_mean}\% above CONTOUR's, which is within the spread that seed noise could plausibly produce (Section~\ref{sec:single}).
+
+The global-variance measure misleads because it counts the structure that every target shares. That shared part is \N{contour_shared}\% of CONTOUR's variance and \N{emboss_shared}\% of EMBOSS's but only \N{find_edges_shared}\% of FIND\_EDGES's, so dividing by the global variance flatters CONTOUR and EMBOSS. This paper therefore shows model over mean image next to raw MSE.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/figures/normalized_error.png}
+\caption{Model MSE over mean-image MSE and over the global variance (the error of predicting the mean gray level), per filter. The last three filters trade places.}
+\label{fig:norm}
+\end{figure}
+
+\subsection{Spread across digits and training}
+Error varies a lot from digit to digit within a filter. For FIND\_EDGES, the per-image MSE runs from \N{find_edges_imin} to \N{find_edges_imax} (median \N{find_edges_imed}), and its standard deviation is \N{fe_sd_over_mean} of the mean. By digit class, FIND\_EDGES's mean error runs from \N{dig_find_edges_lo} for digit \N{dig_find_edges_lo_digit} to \N{dig_find_edges_hi} for digit \N{dig_find_edges_hi_digit}, and digit \N{dig_find_edges_lo_digit} is also the lowest for BLUR and CONTOUR.
+
+No model had converged after five epochs. Every epoch-mean training loss fell by \N{trfall_lo}\% to \N{trfall_hi}\% from the fourth epoch to the fifth, and the smoothing filters were still improving fastest in relative terms (Fig.~\ref{fig:curves}). The comparison describes five epochs of training.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/figures/training_loss_curves.png}
+\caption{Epoch-mean training loss for the seven filters (log scale).}
+\label{fig:curves}
+\end{figure}

@@ -1,0 +1,59 @@
+# Hidden files and folders
+.*
+!.gitignore
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env/
+# (the held-out rerun's record of each session's hardware and software is kept)
+!hw10_rerun/results/env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights (too large for Git)
+hw10_experiments/*/models/*.pt
+*.pt
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+# (the held-out rerun's figures are kept)
+!hw10_rerun/analysis/figures/*.png
+
+# PDFs (keep only key reports)
+*.pdf
+!hw10_reports/pdfs/README.pdf
+!hw10_reports/pdfs/kamp_hw10_FULL_REPORT.pdf
+!hw10_reports/pdfs/kamp_hw10_report.pdf
+
+# Submission archives
+.0_submission/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# The chapter page's figures in the course book's style, light and dark (figures/site/make_site_figures.py)
+!figures/site/*.svg
+!figures/site/*.webp

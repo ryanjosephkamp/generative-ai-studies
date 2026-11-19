@@ -1,0 +1,9 @@
+\section{Limitations}
+
+\begin{itemize}
+\item One main input image or prompt per method, one to three runs per setting within each sweep (seeded, except for LEDITS++; 5F and 6E used one), and sweeps that mostly change one setting at a time, so no interaction was measured.
+\item Most visual statements are judgments by eye. The pixel measures say how much an image changed, not whether it matches the prompt; CLIP similarity measures how close an image is to a prompt's text, but CLIP ViT-L/14 shares its text model with SDXL's first text encoder. The by-eye judgments for img2img, inpainting, emphasis, SEGA, and LEDITS++ were made on the March images, which are not in the repository or shown here. Perceptual scores such as LPIPS~\cite{zhang2018} would make more of the visual claims measurable.
+\item The LEDITS++ runs were not seeded and cannot be reproduced. Sweep 3E lost \N{n_lost} of its 10 images. Inpainting used SDXL Base, not an inpainting checkpoint, at 512 pixels.
+\item Each method has its own combination of model and image size, so comparisons across methods compare setups.
+\item The Compel version on Colab was not logged; the parsing described here is that of Compel \N{rr_v_compel}, whose deprecation warning matches the one the March printout shows. The Compel rerun ran on an A10, not March's H100, and its check images differ from March's by \N{chk_lo} to \N{chk_hi} on average. Its blending results rest on two seeds, one content prompt, and three styles.
+\end{itemize}

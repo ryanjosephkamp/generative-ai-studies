@@ -1,0 +1,18 @@
+# convergence_analysis.py (CLIP scores, SSIM, figures) and test_convergence.py: the versions that
+# produced hw9_results_convergence/analysis/ on CPU. The two CLIP models load from the local
+# Hugging Face cache at pinned revisions (see the script).
+torch==2.9.1
+transformers==5.3.0
+huggingface_hub==1.7.1
+tokenizers==0.22.2
+safetensors==0.7.0
+diffusers==0.36.0
+numpy==1.26.4
+pandas==2.3.3
+pillow==10.0.1
+scikit-image==0.20.0
+scipy==1.16.3
+matplotlib==3.10.7
+# figures/site/make_site_figures.py only (fontTools reads the site's WOFF2 font):
+fonttools==4.25.0
+brotlipy==0.7.0

@@ -1,0 +1,16 @@
+{
+ "techno_prompt": {
+  "norm_without_fix": 8.461235046386719,
+  "norm_with_fix": 1.0000574588775635,
+  "cosine_fixed_vs_unfixed": 0.9999999403953552,
+  "max_abs_diff_fixed_vs_get_text_features": 0.0,
+  "get_text_features_returns": "BaseModelOutputWithPooling"
+ },
+ "empty_string": {
+  "norm_without_fix": 9.438189506530762,
+  "norm_with_fix": 1.0000882148742676,
+  "cosine_fixed_vs_unfixed": 0.9999999403953552,
+  "max_abs_diff_fixed_vs_get_text_features": 0.0,
+  "get_text_features_returns": "BaseModelOutputWithPooling"
+ }
+}

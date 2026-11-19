@@ -1,0 +1,14 @@
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular}{@{}l l l@{}}
+\toprule
+Parameter & Values (baseline bold) & Params (M) \\
+\midrule
+Iterations & 500, \textbf{1,000}, 2,000, 5,000, 10,000 & 7.23 for all \\
+Layers & 1, 2, \textbf{4}, 6, 8 & 6.64, 6.84, 7.23, 7.63, 8.02 \\
+Heads & 1, 2, \textbf{4}, 8 & 7.23 for all \\
+Embedding & 64, \textbf{128}, 256, 512 & 3.42, 7.23, 16.04, 38.37 \\
+Batch & 8, 16, \textbf{32}, 64 & 7.23 for all \\
+Context & 32, \textbf{64}, 128, 256 & 7.23, 7.23, 7.24, 7.26 \\
+Learning rate & 0.0001, 0.0003, \textbf{0.001}, 0.003, 0.01 & 7.23 for all \\
+\bottomrule
+\end{tabular}

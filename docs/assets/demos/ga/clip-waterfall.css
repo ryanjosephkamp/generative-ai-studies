@@ -1,0 +1,135 @@
+/* Chapter IX's live plate: a weight waterfall of one photo's four true captions, a line gauge of their
+   margins, and a swarm of every photo's change. Every rule is scoped to this plate. */
+[data-demo="clip-waterfall"] .cw { display: flex; flex-direction: column; gap: 14px; }
+
+/* ---- controls: joined square keys, the chosen one printed solid -------------------------------- */
+[data-demo="clip-waterfall"] .cw-controls { display: flex; flex-wrap: wrap; gap: 12px 26px; align-items: flex-end; }
+[data-demo="clip-waterfall"] .cw-group { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+[data-demo="clip-waterfall"] .cw-legend { font: 500 0.72rem/1 var(--type); color: var(--ink-2); }
+[data-demo="clip-waterfall"] .cw-radios { display: flex; }
+[data-demo="clip-waterfall"] .cw-radios button, [data-demo="clip-waterfall"] .cw-named {
+  all: unset; box-sizing: border-box; cursor: pointer; min-height: 42px; padding: 6px 12px; display: inline-flex; flex-direction: column;
+  justify-content: center; align-items: flex-start; gap: 2px; border: 1px solid var(--ink); background: transparent; color: var(--ink);
+  font: 500 0.8rem/1.15 var(--type); font-variant-numeric: tabular-nums; white-space: nowrap; transition: background-color 0.15s, color 0.15s;
+}
+[data-demo="clip-waterfall"] .cw-radios button + button { margin-left: -1px; }
+[data-demo="clip-waterfall"] .cw-radios button small { font: 400 0.68rem/1 var(--type); color: var(--ink-2); }
+[data-demo="clip-waterfall"] .cw-radios button i { font-style: normal; margin: 0 0.2em; color: var(--ink-2); }
+[data-demo="clip-waterfall"] .cw-radios button:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
+[data-demo="clip-waterfall"] .cw-radios button[aria-checked="true"] { background: var(--ink); color: var(--paper); }
+[data-demo="clip-waterfall"] .cw-radios button[aria-checked="true"] small,
+[data-demo="clip-waterfall"] .cw-radios button[aria-checked="true"] i { color: color-mix(in srgb, var(--paper) 75%, var(--ink)); }
+[data-demo="clip-waterfall"] .cw-steps button { align-items: center; min-width: 74px; }
+[data-demo="clip-waterfall"] button:focus-visible, [data-demo="clip-waterfall"] .cw-swarmwrap:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+
+/* ---- the specimen: the photo, and its captions set at CLIP's weight ----------------------------- */
+[data-demo="clip-waterfall"] .cw-specimen { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr); gap: 22px; align-items: start; }
+[data-demo="clip-waterfall"] .cw-photo { margin: 0; min-width: 0; }
+[data-demo="clip-waterfall"] .cw-box { height: 236px; display: flex; align-items: center; justify-content: center; }
+[data-demo="clip-waterfall"] .cw-frame { position: relative; overflow: hidden; background: var(--rule); outline: 1px solid var(--rule-2); outline-offset: 3px; }
+[data-demo="clip-waterfall"] .cw-frame img { display: block; width: 100%; height: 100%; }
+/* What CLIP sees: the center square, with the rest of the photo veiled */
+[data-demo="clip-waterfall"] .cw-crop { position: absolute; box-sizing: border-box; border: 1px solid var(--paper); outline: 1px solid var(--ink); outline-offset: 0;
+  box-shadow: 0 0 0 999px color-mix(in srgb, var(--paper-2) 58%, transparent); pointer-events: none; }
+[data-demo="clip-waterfall"] .cw-credit { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 10px; margin: 9px 0 0; font: 400 0.8rem/1.35 var(--serif); color: var(--ink-2); }
+[data-demo="clip-waterfall"] .cw-credit .cw-pid { font: 400 0.74rem/1.35 var(--type); color: var(--ink); }
+/* while the selected photo loads, its frame shows its name, never the photo before it */
+[data-demo="clip-waterfall"] .cw-wait { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; padding: 8px; text-align: center; font: italic 400 0.84rem/1.3 var(--serif); color: var(--ink-2); }
+[data-demo="clip-waterfall"] .cw-frame.is-waiting img, [data-demo="clip-waterfall"] .cw-frame.is-waiting .cw-crop { visibility: hidden; }
+[data-demo="clip-waterfall"] .cw-frame.is-waiting .cw-wait { display: flex; }
+[data-demo="clip-waterfall"] .cw-credit a { color: inherit; }
+
+[data-demo="clip-waterfall"] .cw-fallwrap { min-width: 0; }
+[data-demo="clip-waterfall"] .cw-fall { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--ink); }
+[data-demo="clip-waterfall"] .cw-line { position: relative; display: grid; grid-template-columns: 1fr auto; gap: 1px 12px; padding: 7px 0 9px; border-top: 1px solid var(--rule-2); }
+[data-demo="clip-waterfall"] .cw-line:first-child { border-top: 1px solid var(--ink); }
+/* the step's two lines: their level and margin in the chapter's ink, with a marker before the level */
+[data-demo="clip-waterfall"] .cw-line.is-step .cw-lv b { color: var(--accent-ink); }
+[data-demo="clip-waterfall"] .cw-line.is-step .cw-lv b::before { content: "▸ "; }
+[data-demo="clip-waterfall"] .cw-lv { font: italic 400 0.8rem/1.2 var(--serif); color: var(--ink-2); }
+[data-demo="clip-waterfall"] .cw-lv b { font: normal 600 0.72rem/1.2 var(--type); color: var(--ink); margin-right: 0.45em; }
+[data-demo="clip-waterfall"] .cw-m { grid-row: span 2; align-self: center; font: 500 0.95rem/1 var(--type); font-variant-numeric: lining-nums tabular-nums; color: var(--ink); }
+[data-demo="clip-waterfall"] .cw-line.is-step .cw-m { color: var(--accent-ink); }
+[data-demo="clip-waterfall"] .cw-cap {
+  --w: 400; font-family: var(--fat); font-size: clamp(1.14rem, 2.6vw, 1.56rem); line-height: 1.14; letter-spacing: -0.012em; color: var(--ink);
+  font-variation-settings: "opsz" 28, "wght" var(--w); text-wrap: balance;
+}
+/* a caption's weight is its margin: it changes at once with the photo, model, or step, and eases only
+   on the first print, from the lightest weight up to CLIP's */
+[data-demo="clip-waterfall"] .is-dry .cw-cap { font-variation-settings: "opsz" 28, "wght" 200; }
+[data-demo="clip-waterfall"] .is-inking .cw-cap { transition: font-variation-settings 0.75s cubic-bezier(0.2, 0.7, 0.2, 1); }
+[data-demo="clip-waterfall"] .cw-line.is-none .cw-cap { font: italic 400 0.92rem/1.3 var(--serif); color: var(--ink-3); font-variation-settings: normal; }
+[data-demo="clip-waterfall"] .cw-line.is-none .cw-m { font-size: 0.72rem; color: var(--ink-3); }
+
+/* the weight key: one face at five weights, each with its margin */
+[data-demo="clip-waterfall"] .cw-key { display: flex; gap: 14px; margin: 10px 0 0; }
+[data-demo="clip-waterfall"] .cw-key span { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+[data-demo="clip-waterfall"] .cw-key b { font: 400 1.25rem/1 var(--fat); color: var(--ink); }
+[data-demo="clip-waterfall"] .cw-key i { font: 400 0.66rem/1 var(--type); font-style: normal; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+[data-demo="clip-waterfall"] .cw-keysay { margin: 6px 0 0; font: 400 0.8rem/1.4 var(--serif); color: var(--ink-2); }
+
+/* ---- the line gauge -------------------------------------------------------------------------- */
+[data-demo="clip-waterfall"] .cw-gaugewrap { margin-top: 2px; }
+[data-demo="clip-waterfall"] .cw-gauge, [data-demo="clip-waterfall"] .cw-swarm { display: block; width: 100%; overflow: visible; }
+[data-demo="clip-waterfall"] .cw-g-rule { stroke: var(--ink); stroke-width: 1.2; }
+[data-demo="clip-waterfall"] .cw-g-tick { stroke: var(--ink-2); stroke-width: 0.8; }
+[data-demo="clip-waterfall"] .cw-g-tick.is-big { stroke: var(--ink); stroke-width: 1; }
+[data-demo="clip-waterfall"] .cw-g-fig, [data-demo="clip-waterfall"] .cw-s-fig { font: 400 10px var(--type); fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+[data-demo="clip-waterfall"] .cw-g-zero { stroke: var(--rule-2); stroke-width: 1; stroke-dasharray: 2 3; }
+[data-demo="clip-waterfall"] .cw-g-lead { stroke: var(--rule-2); stroke-width: 1; }
+[data-demo="clip-waterfall"] .cw-g-lead.is-on { stroke: var(--accent-ink); }
+[data-demo="clip-waterfall"] .cw-g-num { font-family: var(--fat); font-size: 17px; fill: var(--ink); }
+[data-demo="clip-waterfall"] .cw-g-num.is-on { fill: var(--accent-ink); }
+[data-demo="clip-waterfall"] .cw-g-step { stroke: var(--accent-ink); stroke-width: 4; }
+[data-demo="clip-waterfall"] .cw-g-stepfig { font: 500 11px var(--type); fill: var(--accent-ink); font-variant-numeric: tabular-nums; }
+[data-demo="clip-waterfall"] .cw-axisname, [data-demo="clip-waterfall"] .cw-swarmaxis { margin: 2px 0 0; font: italic 400 0.82rem/1.4 var(--serif); color: var(--ink-2); }
+
+/* ---- the swarm ---------------------------------------------------------------------------- */
+[data-demo="clip-waterfall"] .cw-swarmhead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 16px; margin-top: 8px; padding-top: 12px; border-top: 1px solid var(--ink); }
+[data-demo="clip-waterfall"] .cw-swarmtitle { margin: 0; font: 400 0.84rem/1.35 var(--serif); color: var(--ink-2); }
+[data-demo="clip-waterfall"] .cw-swarmtitle b { display: block; font: 750 1.06rem/1.2 var(--fat); font-variation-settings: "opsz" 20; color: var(--ink); letter-spacing: -0.01em; }
+[data-demo="clip-waterfall"] .cw-named { flex-direction: row; align-items: center; }
+[data-demo="clip-waterfall"] .cw-named[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+[data-demo="clip-waterfall"] .cw-named:disabled { cursor: default; color: var(--ink-3); border: 1px dashed var(--rule-2); }
+/* the subset key, with the reason it is off printed under it (a phone shows no tooltip) */
+[data-demo="clip-waterfall"] .cw-namedbox { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; max-width: 100%; }
+[data-demo="clip-waterfall"] .cw-namedwhy { margin: 0; max-width: 34ch; font: italic 400 0.8rem/1.35 var(--serif); color: var(--ink-2); }
+[data-demo="clip-waterfall"] .cw-namedwhy[hidden] { display: none; }
+[data-demo="clip-waterfall"] .cw-swarmwrap { touch-action: pan-y; cursor: crosshair; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+[data-demo="clip-waterfall"] .cw-s-ci { fill: color-mix(in srgb, var(--ink) 9%, transparent); }
+[data-demo="clip-waterfall"] .cw-s-mean { stroke: var(--ink); stroke-width: 1.5; }
+[data-demo="clip-waterfall"] .cw-s-zero { stroke: var(--ink-2); stroke-width: 1; stroke-dasharray: 3 3; }
+[data-demo="clip-waterfall"] .cw-s-axis { stroke: var(--ink); stroke-width: 1; }
+[data-demo="clip-waterfall"] .cw-s-tick { stroke: var(--ink-2); stroke-width: 0.8; }
+[data-demo="clip-waterfall"] .cw-s-zerol { font: italic 400 11px var(--serif); fill: var(--ink-2); }
+[data-demo="clip-waterfall"] .cw-s-meanl { font: 400 10px var(--type); fill: var(--ink-2); }
+[data-demo="clip-waterfall"] .cw-s-meanl { fill: var(--ink); font-weight: 500; }
+[data-demo="clip-waterfall"] .cw-s-sq { fill: var(--ink-2); stroke: var(--ink-2); stroke-width: 0; }
+[data-demo="clip-waterfall"] .cw-s-sq.is-open { fill: var(--paper-2); stroke-width: 1.2; }
+[data-demo="clip-waterfall"] .cw-s-sq.is-on { fill: var(--accent-ink); stroke: var(--accent-ink); stroke-width: 2.4; }
+[data-demo="clip-waterfall"] .cw-s-sq.is-on.is-open { fill: var(--paper-2); }
+
+[data-demo="clip-waterfall"] .cw-say { margin: 0; font: 400 0.95rem/1.5 var(--serif); color: var(--ink); }
+[data-demo="clip-waterfall"] .cw-sayphoto { color: var(--ink-2); min-height: 3em; }
+[data-demo="clip-waterfall"] .cw-status { margin: 0; min-height: 1.2em; font: italic 400 0.82rem/1.35 var(--serif); color: var(--ink-3); }
+[data-demo="clip-waterfall"] .cw-notes { border-top: 1px solid var(--rule-2); padding-top: 10px; }
+[data-demo="clip-waterfall"] .cw-notes p { margin: 0 0 0.6em; font: 400 0.84rem/1.5 var(--serif); color: var(--ink-2); }
+[data-demo="clip-waterfall"] .cw-checked { font-size: 0.78rem !important; color: var(--ink-3) !important; }
+[data-demo="clip-waterfall"] .cw-error { font: 400 0.9rem/1.4 var(--serif); color: var(--ink-2); }
+
+@media (max-width: 640px) {
+  [data-demo="clip-waterfall"] .cw-specimen { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  [data-demo="clip-waterfall"] .cw-box { height: 196px; }
+  [data-demo="clip-waterfall"] .cw-controls { gap: 10px; }
+  [data-demo="clip-waterfall"] .cw-group { width: 100%; }
+  [data-demo="clip-waterfall"] .cw-radios button { flex: 1 1 0; min-width: 0; padding: 6px 8px; }
+  [data-demo="clip-waterfall"] .cw-key { gap: 10px; }
+  [data-demo="clip-waterfall"] .cw-namedbox { width: 100%; }
+  [data-demo="clip-waterfall"] .cw-named { max-width: 100%; white-space: normal; text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-demo="clip-waterfall"] .is-inking .cw-cap { transition: none; }
+}
+[data-demo="clip-waterfall"] .cw-s-meanlead { stroke: var(--ink); stroke-width: 1; }
+[data-demo="clip-waterfall"] .cw-s-curline { stroke: var(--accent-ink); stroke-width: 1.5; }
+[data-demo="clip-waterfall"] .cw-s-caret { fill: var(--accent-ink); }

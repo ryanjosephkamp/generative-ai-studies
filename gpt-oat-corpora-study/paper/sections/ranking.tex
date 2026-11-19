@@ -1,0 +1,30 @@
+\section{Is the ranking the same on every text?}
+\label{sec:ranking}
+
+\begin{table}[t]
+\caption{Sensitivity on native held-out loss: each parameter's range (largest minus smallest seed mean over its values, baseline counted), its rank on that text in parentheses, and the value with the lowest seed mean. The last row is the pooled seed SD. $^{\dagger}$Near flat: range under twice the flat-sweep range. $^{*}$Best value within twice the pooled seed SD of the runner-up.}
+\label{tab:sens}
+\centering\footnotesize
+\input{table_sens.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig3_sensitivity_native.png}
+\caption{Range of native held-out loss per parameter and text (filled), with bars over the seed range of the same statistic. Hollow circles are the March runs' training-batch ranges with the baseline counted: a different measure, and for the Bible, a different file.}
+\label{fig:sens}
+\end{figure}
+
+Table~\ref{tab:sens} and Fig.~\ref{fig:sens} give each parameter's range. With neighbors closer than twice the pooled seed SD joined by $\approx$, the native rankings are
+\begin{itemize}
+\item Shakespeare: \N{rank_h_s};
+\item Bible: \N{rank_h_b};
+\item The War of the Worlds: \N{rank_h_w}.
+\end{itemize}
+Iterations, embedding size, and learning rate are the top three on every text, and attention heads and context length are in the bottom three on every text. Training length ranks first only on The War of the Worlds, the smallest text, and there, its range of \N{rg_h_w_it} is the rise from 1,000 steps (the best value) to 10,000 (Section~\ref{sec:curves}): the parameter matters most there by doing harm. On Shakespeare and the Bible, it ranks third, behind embedding size and learning rate, which are within noise of each other. The fixed-context score puts the same three parameters on top and heads and context in the bottom three on every text, with the same $W$ (\N{W_f7}).
+
+These ranges depend on the grids. Learning rate's range is set by 0.0001 (which trains slowly in 1,000 steps) on Shakespeare and the Bible, and by 0.01 on The War of the Worlds; iterations' by a twenty-fold span of steps; and a sweep of five values has more chances at a wide range than one of four. A range near the noise is biased upward, which is what the near-flat mark is for.
+
+\textbf{Agreement.} Kendall's $W$ over the seven ranges on the three texts is \N{W_h7} (seed range \N{W_h7_lo} to \N{W_h7_hi}), and \N{W_h6} without iterations. Between pairs of texts, $\tau_b$ is \N{tau_h7_sb} for Shakespeare and the Bible, \N{tau_h7_sw} for Shakespeare and The War of the Worlds, and \N{tau_h7_bw} for the Bible and The War of the Worlds. Of the \N{n_param_pairs} pairs of parameters, \N{po_same_h} keep their order on all three texts, and \N{po_seed_h} do so in every seed's own losses. These statistics describe the agreement; no test was run on them.
+
+\textbf{Transfer.} Across all \N{n_configs} configurations, the seed-mean losses of Shakespeare and the Bible rank alike (Spearman's $\rho$ \N{tf_h_sb}; the per-seed values run from \N{tf_h_sb_lo} to \N{tf_h_sb_hi}, all below it), while each agrees less with The War of the Worlds (\N{tf_h_sw} and \N{tf_h_bw}). Most of that difference is training length, which lowers held-out loss on the first two texts and raises it on the third: over the \N{n_noit} configurations left without the four non-baseline iteration settings, the two correlations with The War of the Worlds are \N{tfx_h_sw} and \N{tfx_h_bw}, and Shakespeare against the Bible is \N{tfx_h_sb}. The best value on the seed means is the same on all three texts for \N{n_zero_regret} parameters (heads \N{bv_h_s_hd}, batch \N{bv_h_s_bt}, context \N{bv_h_s_cx}, and learning rate \N{bv_h_s_lr}), so carrying it from one text to another costs nothing; but most of these bests are within noise of the runner-up, and seed by seed, context 64 is lowest in only \N{cx64_seedwins} of 9 text-seed pairs. Iterations and embedding size do not carry over: the Bible's best, 10,000 steps, costs The War of the Worlds \N{reg_it_bw}, and The War of the Worlds' best embedding, 64, costs Shakespeare \N{reg_em_ws}. Among layer counts, only the Bible's 2 on Shakespeare costs more than twice the target text's pooled seed SD (\N{reg_ly_bs} on Shakespeare, against \N{thr_h_s}). The best values and regrets are picked on the same held-out set they report, so the minima are optimistic and the regrets are biased, by amounts not measured.

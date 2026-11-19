@@ -1,0 +1,9 @@
+\section{Introduction}
+
+A text-to-audio latent diffusion model denoises a compressed representation of a spectrogram under text conditioning, then decodes it to a waveform~\cite{rombach2022,liu2023audioldm}. Its pipeline exposes a few settings: the number of denoising steps, the classifier-free guidance scale~\cite{ho2022}, the prompt, the requested length, and the seed. This study asks how those settings change simple signal measures of the output of three pipelines from the course (AudioLDM~2~\cite{liu2024audioldm2}, AudioLDM~\cite{liu2023audioldm}, and MusicLDM~\cite{chen2024musicldm}) and what three seeds per setting can and cannot show.
+
+The assignment asked for AudioLDM, MusicLDM, and MusicGen~\cite{copet2023} to be run with the course scripts and the generated music discussed; the course textbook has a chapter on generating audio~\cite{sanseviero2024}. MusicGen was not run; AudioLDM~2 was added. The result files label the three pipelines by their course scripts, GA22B (AudioLDM~2), GA22C (AudioLDM), and GA22D (MusicLDM), which are not part of this repository.
+
+One finding is about the study itself. To run MusicLDM under the Transformers 5 library, the April notebooks replaced its prompt encoder, and the replacement left out one L2 normalization. Nothing failed, but every MusicLDM clip changed (Section~\ref{sec:fix}). Section~\ref{sec:fix} measures the change with a rerun.
+
+Nothing here measures audio quality, musical structure as a listener hears it, or how well a clip fits its prompt. The spectral centroid measures brightness, RMS and loudness measure level, and the pulse indicator is a statistic of the signal's onsets. Beyond these measures, the paper describes only what the spectrograms and waveforms in Fig.~\ref{fig:fix} show by eye.

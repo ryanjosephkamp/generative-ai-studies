@@ -1,0 +1,496 @@
+{
+  "project": "denoising-cfg-parametric-study",
+  "chapter": "V",
+  "made_by": "figures/site/make_site_figures.py",
+  "style": {
+    "fonts": "Bricolage Grotesque (opsz 14, weights 400 and 650), from docs/assets/themes/specimen/fonts",
+    "ink": {
+      "light": "#02782e",
+      "dark": "#80d58d"
+    },
+    "ink_note": "Chapter V's ink marks no series here: each colored series keeps the hue it has in the original (and that an alt text or caption names), in the site's ink of that hue.",
+    "colors": {
+      "blue (Chapter I)": {
+        "light": "#285cc2",
+        "dark": "#9bbeff"
+      },
+      "teal green (Chapter IV)": {
+        "light": "#007463",
+        "dark": "#43d9be"
+      },
+      "amber (Chapter VII's hue)": {
+        "light": "#b08505",
+        "dark": "#e4b750"
+      },
+      "orange (Chapter VIII's hue)": {
+        "light": "#ce710d",
+        "dark": "#fca864"
+      }
+    },
+    "colors_note": "By day, orange and amber are Chapter VIII's and Chapter VII's hues raised to chart strength (#ce710d, 3.41:1 on n0, in place of the chapter's #944f04; #b08505, 3.3:1, in place of #7e5e01), since the chapters' own day inks read as brown and olive at chart size. By night, they are the chapters' own inks. Contrast is WCAG, computed by this script.",
+    "background": "transparent",
+    "light_mount": "#fcfcfa",
+    "dark_mount": "#20201e",
+    "image_grids": {
+      "lossless_limit_bytes": 1200000,
+      "lossy_quality": 90,
+      "webp_encoder": "Pillow 10.0.1, libwebp 1.3.2"
+    }
+  },
+  "figures": [
+    {
+      "name": "heatmap_saturation_pct",
+      "kind": "chart",
+      "marker": "Plate 1: heatmap_saturation_pct.png, the clipped share for every setting",
+      "chapter_figure": "hw9_results_exp_20260226_180954/figures/heatmap_saturation_pct.png",
+      "source_script": "hw9_scripts/sd_analysis.py (generate_heatmaps, saturation_pct)",
+      "data": [
+        "hw9_results_exp_20260226_180954/data/metrics.csv"
+      ],
+      "outputs": {
+        "light": "heatmap_saturation_pct.light.svg",
+        "dark": "heatmap_saturation_pct.dark.svg"
+      },
+      "bytes": {
+        "light": 63837,
+        "dark": 63837
+      },
+      "check": {
+        "light": {
+          "series": 2,
+          "points": 967,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "417b6f15e5a0da523eedb2ed6dc9178e261f8a3b137f2c1da8bf0ab75ea5c953",
+          "match": true
+        },
+        "dark": {
+          "series": 2,
+          "points": 967,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "417b6f15e5a0da523eedb2ed6dc9178e261f8a3b137f2c1da8bf0ab75ea5c953",
+          "match": true
+        },
+        "original_redraws_committed_png": true,
+        "method": "Ran generate_heatmaps on the committed tables without writing its files; its figure, saved as the script saves it, equals the committed PNG pixel for pixel. Compared it with the site version (site_style.compare): every shown series, the axis limits and scales, explicitly set ticks, the colormap, color limits, and extent, each series' style against its legend entry, and every word."
+      },
+      "note": "The colormap (hot) is kept; a hairline frame marks the map's edge, whose black and white cells would otherwise meet the night and day mounts."
+    },
+    {
+      "name": "assignment_comparison",
+      "kind": "image grid",
+      "marker": "Plate 2: assignment_comparison.png, the assignment's three cases",
+      "chapter_figure": "hw9_results_colab_t4/figures/assignment_comparison.png",
+      "source_script": "hw9_scripts/sd_analysis.py (generate_comparison_grid): its committed figure's panels",
+      "data": [
+        "hw9_results_colab_t4/figures/assignment_comparison.png"
+      ],
+      "cut_check": {
+        "panels": 12,
+        "panel_px": "486 x 485",
+        "rows_y": [
+          [
+            183,
+            668
+          ],
+          [
+            748,
+            1233
+          ],
+          [
+            1313,
+            1798
+          ]
+        ],
+        "columns_x": [
+          [
+            362,
+            848
+          ],
+          [
+            870,
+            1356
+          ],
+          [
+            1377,
+            1863
+          ],
+          [
+            1885,
+            2371
+          ]
+        ],
+        "whole_panels": true
+      },
+      "note": "The twelve decoded images are not in the repository, so the tiles are the figure's own panels (512-pixel images drawn at 486 x 485 pixels), cut exactly, with no frame to cut inside. The layout (3 rows by 4 columns), the title, the column heads, and the row labels are the figure's, word for word.",
+      "outputs": {
+        "light": "assignment_comparison.light.webp",
+        "dark": "assignment_comparison.dark.webp"
+      },
+      "bytes": {
+        "light": 1071738,
+        "dark": 1073366
+      },
+      "check": {
+        "script_redraws_figure_outside_panels": true,
+        "labels_are_the_scripts": true,
+        "light": {
+          "tiles": 12,
+          "expected": 12,
+          "tiles_exact_before_encoding": true,
+          "lossless_bytes": 4307998,
+          "encoding": "lossy WebP, quality 90",
+          "file_is_encoding_of_checked_canvas": true,
+          "lowest_tile_psnr_db": 28.79,
+          "lowest_tile": "row 1, column 2",
+          "match": true
+        },
+        "dark": {
+          "tiles": 12,
+          "expected": 12,
+          "tiles_exact_before_encoding": true,
+          "lossless_bytes": 4312718,
+          "encoding": "lossy WebP, quality 90",
+          "file_is_encoding_of_checked_canvas": true,
+          "lowest_tile_psnr_db": 28.85,
+          "lowest_tile": "row 2, column 2",
+          "match": true
+        },
+        "method": "Lossy WebP at quality 90; the tiles are exact before encoding. The expected tiles are built apart from the drawing, each cell's position from cell_box() and its content from sd_analysis.generate_comparison_grid itself: run on placeholder images of one color each, it shows the panel where it draws each case (row) and step (column), and outside those panels it redraws the committed figure pixel for pixel, with the same row labels, column heads, and title as the site version. Each expected tile is the committed figure's pixels in its panel. site_style.check_tiles compared all 12 tiles pixel for pixel on the canvas before encoding, against the original grid's 12 cells. The written file is byte for byte the quality 90 encoding of that canvas (site_style.webp_matches, with Pillow 10.0.1, libwebp 1.3.2). The lowest tile PSNR of the decoded file is recorded for information only. The tiles are at their own size, not resampled."
+      }
+    },
+    {
+      "name": "spacing_low_steps_laion",
+      "kind": "chart",
+      "marker": "Plate 3: spacing_low_steps_laion.png, LAION score at 1 to 10 steps by scheduler and spacing",
+      "chapter_figure": "hw9_results_convergence/analysis/figures/spacing_low_steps_laion.png",
+      "source_script": "hw9_scripts/convergence_analysis.py (convergence_analysis.figures, spacing_low_steps)",
+      "data": [
+        "hw9_results_convergence/analysis/scores.csv"
+      ],
+      "colors": {
+        "PNDM": {
+          "ink": {
+            "light": "#285cc2",
+            "dark": "#9bbeff"
+          },
+          "why": "the original's blue; the alt text says \"PNDM blue\""
+        },
+        "DDIM": {
+          "ink": {
+            "light": "#ce710d",
+            "dark": "#fca864"
+          },
+          "why": "the original's orange; the alt text says \"DDIM orange\""
+        },
+        "second_cue": "markers: PNDM circles, DDIM squares; leading solid and trailing dashed, as the alt text says"
+      },
+      "outputs": {
+        "light": "spacing_low_steps_laion.light.svg",
+        "dark": "spacing_low_steps_laion.dark.svg"
+      },
+      "bytes": {
+        "light": 47536,
+        "dark": 47536
+      },
+      "check": {
+        "light": {
+          "series": 5,
+          "points": 62,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "12df645dc0479721b3565d3909588694b16d811a02657d22795c044e89d03a2b",
+          "match": true
+        },
+        "dark": {
+          "series": 5,
+          "points": 62,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "12df645dc0479721b3565d3909588694b16d811a02657d22795c044e89d03a2b",
+          "match": true
+        },
+        "original_redraws_committed_png": true,
+        "method": "Ran convergence_analysis.figures on the committed tables without writing its files; its figure, saved as the script saves it, equals the committed PNG pixel for pixel. Compared it with the site version (site_style.compare): every shown series, the axis limits and scales, explicitly set ticks, each series' style against its legend entry, and every word."
+      },
+      "note": "As the alt text says: PNDM blue, DDIM orange, leading solid, trailing dashed, and the decoded noise dotted (the caption's \"dotted line\")."
+    },
+    {
+      "name": "fox_low_steps",
+      "kind": "image grid",
+      "marker": "Plate 4: a 4 x 3 grid of kept images, the fox at 1 to 3 steps in each arm, with the decoded noise and the 50-step image",
+      "chapter_figure": null,
+      "paper_figure": {
+        "tex": "paper/sections/results.tex",
+        "label": "fig:fox"
+      },
+      "source_script": null,
+      "outputs": {
+        "light": "fox_low_steps.light.webp",
+        "dark": "fox_low_steps.dark.webp"
+      },
+      "bytes": {
+        "light": 1050324,
+        "dark": 1060992
+      },
+      "check": {
+        "light": {
+          "tiles": 14,
+          "expected": 14,
+          "tiles_exact_before_encoding": true,
+          "lossless_bytes": 5483706,
+          "encoding": "lossy WebP, quality 90",
+          "file_is_encoding_of_checked_canvas": true,
+          "lowest_tile_psnr_db": 28.94,
+          "lowest_tile": "pndm-leading_p1_s42_g07.5_n001.png",
+          "match": true
+        },
+        "dark": {
+          "tiles": 14,
+          "expected": 14,
+          "tiles_exact_before_encoding": true,
+          "lossless_bytes": 5483284,
+          "encoding": "lossy WebP, quality 90",
+          "file_is_encoding_of_checked_canvas": true,
+          "lowest_tile_psnr_db": 28.93,
+          "lowest_tile": "pndm-leading_p1_s42_g07.5_n001.png",
+          "match": true
+        },
+        "method": "Lossy WebP at quality 90; the tiles are exact before encoding. The expected tiles are built apart from the drawing, each cell's position from cell_box() and its content from the paper's figure (fig:fox in paper/sections/results.tex), read from its tabular row by row. site_style.check_tiles compared all 14 tiles pixel for pixel on the canvas before encoding, against the original grid's 14 cells. The written file is byte for byte the quality 90 encoding of that canvas (site_style.webp_matches, with Pillow 10.0.1, libwebp 1.3.2). The lowest tile PSNR of the decoded file is recorded for information only. The tiles are at their own size, not resampled."
+      },
+      "data": [
+        "hw9_results_convergence/run/images/pndm-leading_p1_s42_g07.5_n001.png",
+        "hw9_results_convergence/run/images/pndm-leading_p1_s42_g07.5_n002.png",
+        "hw9_results_convergence/run/images/pndm-leading_p1_s42_g07.5_n003.png",
+        "hw9_results_convergence/run/images/pndm-trailing_p1_s42_g07.5_n001.png",
+        "hw9_results_convergence/run/images/pndm-trailing_p1_s42_g07.5_n002.png",
+        "hw9_results_convergence/run/images/pndm-trailing_p1_s42_g07.5_n003.png",
+        "hw9_results_convergence/run/images/ddim-leading_p1_s42_g07.5_n001.png",
+        "hw9_results_convergence/run/images/ddim-leading_p1_s42_g07.5_n002.png",
+        "hw9_results_convergence/run/images/ddim-leading_p1_s42_g07.5_n003.png",
+        "hw9_results_convergence/run/images/ddim-trailing_p1_s42_g07.5_n001.png",
+        "hw9_results_convergence/run/images/ddim-trailing_p1_s42_g07.5_n002.png",
+        "hw9_results_convergence/run/images/ddim-trailing_p1_s42_g07.5_n003.png",
+        "hw9_results_convergence/run/images/noise_s42.png",
+        "hw9_results_convergence/run/images/pndm-leading_p1_s42_g07.5_n050.png"
+      ]
+    },
+    {
+      "name": "calibrated_curves_to_50_steps",
+      "kind": "chart",
+      "marker": "Plate 5: calibrated_curves_to_50_steps.png, similarity to the 50-step image (pop-out, wide)",
+      "chapter_figure": "hw9_results_convergence/analysis/figures/calibrated_curves_to_50_steps.png",
+      "source_script": "hw9_scripts/convergence_analysis.py (convergence_analysis.figures, calibrated_curves_to_50_steps)",
+      "data": [
+        "hw9_results_convergence/analysis/to_50_steps.csv",
+        "hw9_results_convergence/analysis/calibration_50_steps.csv"
+      ],
+      "colors": {
+        "pairs": {
+          "ink": "gray (the neutral ramp)",
+          "why": "the caption says \"Gray lines\""
+        },
+        "median": {
+          "ink": {
+            "light": "#285cc2",
+            "dark": "#9bbeff"
+          },
+          "why": "the caption says \"blue is their median\""
+        },
+        "same prompt, other seed": {
+          "ink": {
+            "light": "#ce710d",
+            "dark": "#fca864"
+          },
+          "why": "the caption says \"(orange)\""
+        },
+        "other prompt, same seed": {
+          "ink": {
+            "light": "#007463",
+            "dark": "#43d9be"
+          },
+          "why": "the caption says \"(green)\"; the site's teal green"
+        },
+        "second_cue": "the other-prompt band (green) is hatched and the same-prompt band (orange) is plain, in the chart and its legend; the median is the heaviest line"
+      },
+      "outputs": {
+        "light": "calibrated_curves_to_50_steps.light.svg",
+        "dark": "calibrated_curves_to_50_steps.dark.svg"
+      },
+      "bytes": {
+        "light": 316933,
+        "dark": 316596
+      },
+      "check": {
+        "light": {
+          "series": 432,
+          "points": 8592,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "370fa407989c52f0580d149b7a23e37d4917aefa8cdc337a7edac00c8df0b864",
+          "match": true
+        },
+        "dark": {
+          "series": 432,
+          "points": 8592,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "370fa407989c52f0580d149b7a23e37d4917aefa8cdc337a7edac00c8df0b864",
+          "match": true
+        },
+        "original_redraws_committed_png": true,
+        "method": "Ran convergence_analysis.figures on the committed tables without writing its files; its figure, saved as the script saves it, equals the committed PNG pixel for pixel. Compared it with the site version (site_style.compare): every shown series, the axis limits and scales, explicitly set ticks, each series' style against its legend entry, and every word."
+      },
+      "note": "The original's three rows (measures) by eight columns (guidance), drawn 10 inches wide for the site's wide figure track, with 10.5-point tick labels and legend. The 12 gray pair lines are #363632 at 0.65 opacity by day and #dcdcd6 at 0.7 by night; the bands are tints at 0.14 and 0.2 opacity, and the other-prompt band also has a hatch in its color, drawn over the same band."
+    },
+    {
+      "name": "flower_guidance_steps",
+      "kind": "image grid",
+      "marker": "Plate 6: a 4 x 4 grid of kept images, the flower at guidance 0, 2, 7.5, and 30 and 3, 10, 30, and 50 steps",
+      "chapter_figure": null,
+      "paper_figure": {
+        "tex": "paper/sections/results.tex",
+        "label": "fig:flower"
+      },
+      "source_script": null,
+      "outputs": {
+        "light": "flower_guidance_steps.light.webp",
+        "dark": "flower_guidance_steps.dark.webp"
+      },
+      "bytes": {
+        "light": 1546002,
+        "dark": 1546434
+      },
+      "check": {
+        "light": {
+          "tiles": 16,
+          "expected": 16,
+          "tiles_exact_before_encoding": true,
+          "lossless_bytes": 7115698,
+          "encoding": "lossy WebP, quality 90",
+          "file_is_encoding_of_checked_canvas": true,
+          "lowest_tile_psnr_db": 30.52,
+          "lowest_tile": "pndm-leading_p0_s42_g07.5_n003.png",
+          "match": true
+        },
+        "dark": {
+          "tiles": 16,
+          "expected": 16,
+          "tiles_exact_before_encoding": true,
+          "lossless_bytes": 7115146,
+          "encoding": "lossy WebP, quality 90",
+          "file_is_encoding_of_checked_canvas": true,
+          "lowest_tile_psnr_db": 30.52,
+          "lowest_tile": "pndm-leading_p0_s42_g07.5_n003.png",
+          "match": true
+        },
+        "method": "Lossy WebP at quality 90; the tiles are exact before encoding. The expected tiles are built apart from the drawing, each cell's position from cell_box() and its content from the paper's figure (fig:flower in paper/sections/results.tex), read from its tabular row by row. site_style.check_tiles compared all 16 tiles pixel for pixel on the canvas before encoding, against the original grid's 16 cells. The written file is byte for byte the quality 90 encoding of that canvas (site_style.webp_matches, with Pillow 10.0.1, libwebp 1.3.2). The lowest tile PSNR of the decoded file is recorded for information only. The tiles are at their own size, not resampled."
+      },
+      "data": [
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g00.0_n003.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g00.0_n010.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g00.0_n030.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g00.0_n050.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g02.0_n003.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g02.0_n010.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g02.0_n030.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g02.0_n050.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g07.5_n003.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g07.5_n010.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g07.5_n030.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g07.5_n050.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g30.0_n003.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g30.0_n010.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g30.0_n030.png",
+        "hw9_results_convergence/run/images/pndm-leading_p0_s42_g30.0_n050.png"
+      ]
+    },
+    {
+      "name": "score_vs_guidance_laion",
+      "kind": "chart",
+      "marker": "Plate 7: score_vs_guidance_laion.png, LAION score at 50 steps by guidance, one line per prompt",
+      "chapter_figure": "hw9_results_convergence/analysis/figures/score_vs_guidance_laion.png",
+      "source_script": "hw9_scripts/convergence_analysis.py (convergence_analysis.figures, score_vs_guidance)",
+      "data": [
+        "hw9_results_convergence/analysis/scores.csv"
+      ],
+      "colors": {
+        "Prompt 0": {
+          "ink": {
+            "light": "#285cc2",
+            "dark": "#9bbeff"
+          },
+          "why": "the original's blue"
+        },
+        "Prompt 1": {
+          "ink": {
+            "light": "#ce710d",
+            "dark": "#fca864"
+          },
+          "why": "the original's orange (the same as DDIM's in the spacing chart)"
+        },
+        "Prompt 2": {
+          "ink": {
+            "light": "#007463",
+            "dark": "#43d9be"
+          },
+          "why": "the original's green, in the site's teal green"
+        },
+        "Prompt 3": {
+          "ink": {
+            "light": "#b08505",
+            "dark": "#e4b750"
+          },
+          "why": "the original's amber; the alt text says \"prompt 3 (amber)\""
+        },
+        "second_cue": "markers: circles, squares, triangles, and diamonds; orange and green also differ by marker shape, and prompt 3 is drawn heavier"
+      },
+      "outputs": {
+        "light": "score_vs_guidance_laion.light.svg",
+        "dark": "score_vs_guidance_laion.dark.svg"
+      },
+      "bytes": {
+        "light": 40039,
+        "dark": 40039
+      },
+      "check": {
+        "light": {
+          "series": 4,
+          "points": 64,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "3ea9856d6e9f27cb13cf8412fcaac661663d37f3fe5358e8c6a316fb5f4dd599",
+          "match": true
+        },
+        "dark": {
+          "series": 4,
+          "points": 64,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "3ea9856d6e9f27cb13cf8412fcaac661663d37f3fe5358e8c6a316fb5f4dd599",
+          "match": true
+        },
+        "original_redraws_committed_png": true,
+        "method": "Ran convergence_analysis.figures on the committed tables without writing its files; its figure, saved as the script saves it, equals the committed PNG pixel for pixel. Compared it with the site version (site_style.compare): every shown series, the axis limits and scales, explicitly set ticks, each series' style against its legend entry, and every word."
+      },
+      "note": "Prompt 3 (the teapot) is amber, as the alt text says, and drawn heavier; prompts 0 to 2 keep the original's blue, orange, and green."
+    }
+  ]
+}

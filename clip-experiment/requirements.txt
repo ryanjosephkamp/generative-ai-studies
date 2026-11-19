@@ -1,0 +1,9 @@
+# Versions the study and the replication were run and checked with (Python 3.11).
+torch==2.9.1
+transformers==5.3.0
+Pillow==10.0.1
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.16.3
+matplotlib==3.10.7
+requests==2.32.5

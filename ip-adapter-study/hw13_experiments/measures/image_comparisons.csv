@@ -1,0 +1,272 @@
+comparison,seed,condition_a,condition_b,file_a,file_b,diff,ssim,hist_overlap
+2a to top scale,42,scale=0.00,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,45.64,0.3745,0.2849
+2a to first scale,42,scale=0.00,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,0.0,1.0,1.0
+2a to top scale,42,scale=0.10,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,38.98,0.3653,0.3337
+2a to first scale,42,scale=0.10,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,19.76,0.7596,0.4181
+2a to previous scale,42,scale=0.10,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,19.76,0.7596,0.4181
+2a to top scale,42,scale=0.20,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,40.42,0.3519,0.328
+2a to first scale,42,scale=0.20,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,34.75,0.6499,0.2593
+2a to previous scale,42,scale=0.20,scale=0.10,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed42.png,18.09,0.8072,0.315
+2a to top scale,42,scale=0.30,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,23.54,0.4898,0.6502
+2a to first scale,42,scale=0.30,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,43.42,0.4766,0.2098
+2a to previous scale,42,scale=0.30,scale=0.20,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed42.png,35.08,0.4442,0.3484
+2a to top scale,42,scale=0.40,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,19.46,0.574,0.8295
+2a to first scale,42,scale=0.40,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,41.91,0.4525,0.324
+2a to previous scale,42,scale=0.40,scale=0.30,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed42.png,18.11,0.6928,0.6947
+2a to top scale,42,scale=0.50,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,19.73,0.5618,0.8978
+2a to first scale,42,scale=0.50,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,44.49,0.4883,0.2648
+2a to previous scale,42,scale=0.50,scale=0.40,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed42.png,14.52,0.7331,0.8482
+2a to top scale,42,scale=0.60,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,18.5,0.5994,0.8761
+2a to first scale,42,scale=0.60,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,44.57,0.489,0.2583
+2a to previous scale,42,scale=0.60,scale=0.50,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed42.png,6.23,0.8899,0.9464
+2a to top scale,42,scale=0.70,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,13.54,0.7633,0.8136
+2a to first scale,42,scale=0.70,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,47.37,0.4766,0.1943
+2a to previous scale,42,scale=0.70,scale=0.60,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed42.png,13.64,0.7529,0.866
+2a to top scale,42,scale=0.80,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,7.77,0.9099,0.8667
+2a to first scale,42,scale=0.80,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,45.8,0.4238,0.2412
+2a to previous scale,42,scale=0.80,scale=0.70,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed42.png,9.26,0.8572,0.9267
+2a to top scale,42,scale=0.90,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,4.82,0.9614,0.9079
+2a to first scale,42,scale=0.90,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,45.34,0.4069,0.2645
+2a to previous scale,42,scale=0.90,scale=0.80,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed42.png,4.69,0.9587,0.9557
+2a to top scale,42,scale=1.00,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,0.0,1.0,1.0
+2a to first scale,42,scale=1.00,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,45.64,0.3745,0.2849
+2a to previous scale,42,scale=1.00,scale=0.90,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed42.png,4.82,0.9614,0.9079
+2a to top scale,123,scale=0.00,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,50.01,0.3361,0.2275
+2a to first scale,123,scale=0.00,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,0.0,1.0,1.0
+2a to top scale,123,scale=0.10,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,41.61,0.3808,0.4181
+2a to first scale,123,scale=0.10,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,16.73,0.7694,0.5227
+2a to previous scale,123,scale=0.10,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,16.73,0.7694,0.5227
+2a to top scale,123,scale=0.20,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,34.36,0.403,0.5786
+2a to first scale,123,scale=0.20,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,32.06,0.6104,0.3202
+2a to previous scale,123,scale=0.20,scale=0.10,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed123.png,19.77,0.741,0.6628
+2a to top scale,123,scale=0.30,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,31.08,0.4471,0.6741
+2a to first scale,123,scale=0.30,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,38.19,0.5587,0.2824
+2a to previous scale,123,scale=0.30,scale=0.20,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed123.png,11.67,0.8447,0.8252
+2a to top scale,123,scale=0.40,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,22.39,0.6672,0.7716
+2a to first scale,123,scale=0.40,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,42.18,0.46,0.2789
+2a to previous scale,123,scale=0.40,scale=0.30,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed123.png,23.56,0.583,0.839
+2a to top scale,123,scale=0.50,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,20.16,0.7311,0.8529
+2a to first scale,123,scale=0.50,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,44.9,0.402,0.2668
+2a to previous scale,123,scale=0.50,scale=0.40,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed123.png,10.75,0.871,0.9048
+2a to top scale,123,scale=0.60,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,18.26,0.7739,0.8538
+2a to first scale,123,scale=0.60,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,44.91,0.3729,0.2689
+2a to previous scale,123,scale=0.60,scale=0.50,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed123.png,12.21,0.8628,0.9361
+2a to top scale,123,scale=0.70,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,14.02,0.8376,0.8862
+2a to first scale,123,scale=0.70,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,46.29,0.3758,0.259
+2a to previous scale,123,scale=0.70,scale=0.60,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed123.png,9.42,0.8989,0.9447
+2a to top scale,123,scale=0.80,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,9.95,0.896,0.9238
+2a to first scale,123,scale=0.80,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,48.16,0.3547,0.245
+2a to previous scale,123,scale=0.80,scale=0.70,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed123.png,8.46,0.9105,0.9295
+2a to top scale,123,scale=0.90,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,5.87,0.9492,0.9568
+2a to first scale,123,scale=0.90,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,49.27,0.3455,0.2334
+2a to previous scale,123,scale=0.90,scale=0.80,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed123.png,5.76,0.9589,0.9566
+2a to top scale,123,scale=1.00,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,0.0,1.0,1.0
+2a to first scale,123,scale=1.00,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,50.01,0.3361,0.2275
+2a to previous scale,123,scale=1.00,scale=0.90,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed123.png,5.87,0.9492,0.9568
+2a to top scale,456,scale=0.00,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,44.51,0.3917,0.4435
+2a to first scale,456,scale=0.00,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,0.0,1.0,1.0
+2a to top scale,456,scale=0.10,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,41.03,0.3789,0.4394
+2a to first scale,456,scale=0.10,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,17.81,0.718,0.7009
+2a to previous scale,456,scale=0.10,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,17.81,0.718,0.7009
+2a to top scale,456,scale=0.20,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,37.53,0.4392,0.5415
+2a to first scale,456,scale=0.20,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,25.16,0.5624,0.6041
+2a to previous scale,456,scale=0.20,scale=0.10,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed456.png,18.37,0.6331,0.8219
+2a to top scale,456,scale=0.30,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,37.42,0.4627,0.7169
+2a to first scale,456,scale=0.30,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,31.23,0.5337,0.5437
+2a to previous scale,456,scale=0.30,scale=0.20,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed456.png,25.57,0.5464,0.7612
+2a to top scale,456,scale=0.40,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,34.17,0.487,0.7666
+2a to first scale,456,scale=0.40,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,35.43,0.475,0.5245
+2a to previous scale,456,scale=0.40,scale=0.30,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed456.png,25.19,0.5779,0.7917
+2a to top scale,456,scale=0.50,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,28.73,0.5857,0.7838
+2a to first scale,456,scale=0.50,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,36.51,0.4762,0.4732
+2a to previous scale,456,scale=0.50,scale=0.40,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed456.png,20.89,0.6467,0.8613
+2a to top scale,456,scale=0.60,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,19.95,0.7629,0.8221
+2a to first scale,456,scale=0.60,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,36.18,0.4573,0.5204
+2a to previous scale,456,scale=0.60,scale=0.50,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed456.png,18.6,0.7046,0.8597
+2a to top scale,456,scale=0.70,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,15.08,0.8272,0.8742
+2a to first scale,456,scale=0.70,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,39.5,0.4279,0.4794
+2a to previous scale,456,scale=0.70,scale=0.60,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed456.png,10.43,0.8762,0.9071
+2a to top scale,456,scale=0.80,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,12.87,0.8437,0.9147
+2a to first scale,456,scale=0.80,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,41.43,0.4244,0.4608
+2a to previous scale,456,scale=0.80,scale=0.70,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed456.png,6.52,0.9458,0.9429
+2a to top scale,456,scale=0.90,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,8.83,0.9004,0.9416
+2a to first scale,456,scale=0.90,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,43.33,0.4023,0.4474
+2a to previous scale,456,scale=0.90,scale=0.80,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed456.png,8.78,0.9031,0.9412
+2a to top scale,456,scale=1.00,scale=1.00,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,0.0,1.0,1.0
+2a to first scale,456,scale=1.00,scale=0.00,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,44.51,0.3917,0.4435
+2a to previous scale,456,scale=1.00,scale=0.90,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed456.png,8.83,0.9004,0.9416
+2b to top scale,42,scale=0.00,scale=1.00,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed42.png,54.03,0.3572,0.0733
+2b to first scale,42,scale=0.00,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed42.png,0.0,1.0,1.0
+2b to top scale,42,scale=0.20,scale=1.00,exp2_ga18b_scale/ga18b_2b_scale_0.20_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed42.png,42.34,0.475,0.195
+2b to first scale,42,scale=0.20,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_0.20_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed42.png,31.34,0.5729,0.3764
+2b to previous scale,42,scale=0.20,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_0.20_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed42.png,31.34,0.5729,0.3764
+2b to top scale,42,scale=0.40,scale=1.00,exp2_ga18b_scale/ga18b_2b_scale_0.40_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed42.png,32.21,0.5554,0.467
+2b to first scale,42,scale=0.40,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_0.40_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed42.png,41.76,0.4326,0.2075
+2b to previous scale,42,scale=0.40,scale=0.20,exp2_ga18b_scale/ga18b_2b_scale_0.40_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_0.20_seed42.png,25.29,0.6298,0.5195
+2b to top scale,42,scale=0.60,scale=1.00,exp2_ga18b_scale/ga18b_2b_scale_0.60_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed42.png,26.59,0.6178,0.645
+2b to first scale,42,scale=0.60,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_0.60_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed42.png,49.86,0.3718,0.0882
+2b to previous scale,42,scale=0.60,scale=0.40,exp2_ga18b_scale/ga18b_2b_scale_0.60_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_0.40_seed42.png,20.86,0.6904,0.6031
+2b to top scale,42,scale=0.80,scale=1.00,exp2_ga18b_scale/ga18b_2b_scale_0.80_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed42.png,23.79,0.659,0.7304
+2b to first scale,42,scale=0.80,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_0.80_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed42.png,55.61,0.3517,0.0635
+2b to previous scale,42,scale=0.80,scale=0.60,exp2_ga18b_scale/ga18b_2b_scale_0.80_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_0.60_seed42.png,16.04,0.7717,0.7268
+2b to top scale,42,scale=1.00,scale=1.00,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed42.png,0.0,1.0,1.0
+2b to first scale,42,scale=1.00,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed42.png,54.03,0.3572,0.0733
+2b to previous scale,42,scale=1.00,scale=0.80,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed42.png,exp2_ga18b_scale/ga18b_2b_scale_0.80_seed42.png,23.79,0.659,0.7304
+2b to top scale,123,scale=0.00,scale=1.00,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed123.png,43.97,0.4217,0.0777
+2b to first scale,123,scale=0.00,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed123.png,0.0,1.0,1.0
+2b to top scale,123,scale=0.20,scale=1.00,exp2_ga18b_scale/ga18b_2b_scale_0.20_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed123.png,35.8,0.4913,0.2747
+2b to first scale,123,scale=0.20,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_0.20_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed123.png,18.96,0.7469,0.4715
+2b to previous scale,123,scale=0.20,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_0.20_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed123.png,18.96,0.7469,0.4715
+2b to top scale,123,scale=0.40,scale=1.00,exp2_ga18b_scale/ga18b_2b_scale_0.40_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed123.png,29.99,0.5402,0.4929
+2b to first scale,123,scale=0.40,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_0.40_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed123.png,35.18,0.4566,0.1727
+2b to previous scale,123,scale=0.40,scale=0.20,exp2_ga18b_scale/ga18b_2b_scale_0.40_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_0.20_seed123.png,24.0,0.5891,0.5415
+2b to top scale,123,scale=0.60,scale=1.00,exp2_ga18b_scale/ga18b_2b_scale_0.60_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed123.png,26.72,0.5899,0.6067
+2b to first scale,123,scale=0.60,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_0.60_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed123.png,41.83,0.425,0.0988
+2b to previous scale,123,scale=0.60,scale=0.40,exp2_ga18b_scale/ga18b_2b_scale_0.60_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_0.40_seed123.png,18.09,0.7587,0.6816
+2b to top scale,123,scale=0.80,scale=1.00,exp2_ga18b_scale/ga18b_2b_scale_0.80_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed123.png,13.92,0.7938,0.7993
+2b to first scale,123,scale=0.80,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_0.80_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed123.png,42.11,0.4451,0.0867
+2b to previous scale,123,scale=0.80,scale=0.60,exp2_ga18b_scale/ga18b_2b_scale_0.80_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_0.60_seed123.png,22.75,0.6395,0.7042
+2b to top scale,123,scale=1.00,scale=1.00,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed123.png,0.0,1.0,1.0
+2b to first scale,123,scale=1.00,scale=0.00,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed123.png,43.97,0.4217,0.0777
+2b to previous scale,123,scale=1.00,scale=0.80,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed123.png,exp2_ga18b_scale/ga18b_2b_scale_0.80_seed123.png,13.92,0.7938,0.7993
+4a to top scale,42,scale=0.00,scale=1.00,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed42.png,69.24,0.2611,0.0971
+4a to first scale,42,scale=0.00,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed42.png,0.0,1.0,1.0
+4a to top scale,42,scale=0.20,scale=1.00,exp4_text_image_interaction/ga18b_4a_scale_0.20_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed42.png,50.4,0.321,0.3889
+4a to first scale,42,scale=0.20,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_0.20_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed42.png,29.29,0.6381,0.3021
+4a to previous scale,42,scale=0.20,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_0.20_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed42.png,29.29,0.6381,0.3021
+4a to top scale,42,scale=0.40,scale=1.00,exp4_text_image_interaction/ga18b_4a_scale_0.40_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed42.png,34.11,0.4035,0.574
+4a to first scale,42,scale=0.40,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_0.40_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed42.png,61.95,0.4907,0.0982
+4a to previous scale,42,scale=0.40,scale=0.20,exp4_text_image_interaction/ga18b_4a_scale_0.40_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_0.20_seed42.png,39.46,0.6052,0.3938
+4a to top scale,42,scale=0.60,scale=1.00,exp4_text_image_interaction/ga18b_4a_scale_0.60_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed42.png,14.12,0.7872,0.8978
+4a to first scale,42,scale=0.60,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_0.60_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed42.png,66.86,0.2965,0.1168
+4a to previous scale,42,scale=0.60,scale=0.40,exp4_text_image_interaction/ga18b_4a_scale_0.60_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_0.40_seed42.png,32.08,0.4568,0.6089
+4a to top scale,42,scale=0.80,scale=1.00,exp4_text_image_interaction/ga18b_4a_scale_0.80_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed42.png,7.33,0.927,0.9275
+4a to first scale,42,scale=0.80,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_0.80_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed42.png,68.66,0.2746,0.1142
+4a to previous scale,42,scale=0.80,scale=0.60,exp4_text_image_interaction/ga18b_4a_scale_0.80_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_0.60_seed42.png,12.51,0.8206,0.8986
+4a to top scale,42,scale=1.00,scale=1.00,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed42.png,0.0,1.0,1.0
+4a to first scale,42,scale=1.00,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed42.png,69.24,0.2611,0.0971
+4a to previous scale,42,scale=1.00,scale=0.80,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed42.png,exp4_text_image_interaction/ga18b_4a_scale_0.80_seed42.png,7.33,0.927,0.9275
+4a to top scale,123,scale=0.00,scale=1.00,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed123.png,60.23,0.2133,0.2493
+4a to first scale,123,scale=0.00,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed123.png,0.0,1.0,1.0
+4a to top scale,123,scale=0.20,scale=1.00,exp4_text_image_interaction/ga18b_4a_scale_0.20_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed123.png,46.08,0.2832,0.5396
+4a to first scale,123,scale=0.20,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_0.20_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed123.png,32.58,0.7085,0.4045
+4a to previous scale,123,scale=0.20,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_0.20_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed123.png,32.58,0.7085,0.4045
+4a to top scale,123,scale=0.40,scale=1.00,exp4_text_image_interaction/ga18b_4a_scale_0.40_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed123.png,44.2,0.2519,0.6113
+4a to first scale,123,scale=0.40,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_0.40_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed123.png,54.82,0.611,0.2261
+4a to previous scale,123,scale=0.40,scale=0.20,exp4_text_image_interaction/ga18b_4a_scale_0.40_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_0.20_seed123.png,28.68,0.7263,0.5642
+4a to top scale,123,scale=0.60,scale=1.00,exp4_text_image_interaction/ga18b_4a_scale_0.60_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed123.png,23.2,0.5833,0.7376
+4a to first scale,123,scale=0.60,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_0.60_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed123.png,58.78,0.3526,0.2384
+4a to previous scale,123,scale=0.60,scale=0.40,exp4_text_image_interaction/ga18b_4a_scale_0.60_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_0.40_seed123.png,35.79,0.4372,0.6948
+4a to top scale,123,scale=0.80,scale=1.00,exp4_text_image_interaction/ga18b_4a_scale_0.80_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed123.png,16.33,0.7411,0.906
+4a to first scale,123,scale=0.80,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_0.80_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed123.png,62.1,0.2642,0.2271
+4a to previous scale,123,scale=0.80,scale=0.60,exp4_text_image_interaction/ga18b_4a_scale_0.80_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_0.60_seed123.png,18.94,0.6789,0.7964
+4a to top scale,123,scale=1.00,scale=1.00,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed123.png,0.0,1.0,1.0
+4a to first scale,123,scale=1.00,scale=0.00,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed123.png,60.23,0.2133,0.2493
+4a to previous scale,123,scale=1.00,scale=0.80,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed123.png,exp4_text_image_interaction/ga18b_4a_scale_0.80_seed123.png,16.33,0.7411,0.906
+2c to 25 steps,42,steps=10,steps=25,exp2_ga18b_scale/ga18b_2c_steps_10_seed42.png,exp2_ga18b_scale/ga18b_2c_steps_25_seed42.png,16.28,0.6747,0.8347
+2c to 25 steps,42,steps=50,steps=25,exp2_ga18b_scale/ga18b_2c_steps_50_seed42.png,exp2_ga18b_scale/ga18b_2c_steps_25_seed42.png,17.12,0.7321,0.8611
+2c to 25 steps,123,steps=10,steps=25,exp2_ga18b_scale/ga18b_2c_steps_10_seed123.png,exp2_ga18b_scale/ga18b_2c_steps_25_seed123.png,19.25,0.7707,0.8539
+2c to 25 steps,123,steps=50,steps=25,exp2_ga18b_scale/ga18b_2c_steps_50_seed123.png,exp2_ga18b_scale/ga18b_2c_steps_25_seed123.png,16.47,0.7999,0.8766
+3 to adapter off (3B block_2),42,3a layers=100,3b block=block_2,exp3_ga18c_blocks/ga18c_3a_layer_100_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,13.11,0.7784,0.856
+3 to adapter off (3B block_2),42,3a layers=010,3b block=block_2,exp3_ga18c_blocks/ga18c_3a_layer_010_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,40.43,0.4573,0.2823
+3 to adapter off (3B block_2),42,3a layers=001,3b block=block_2,exp3_ga18c_blocks/ga18c_3a_layer_001_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,5.5,0.877,0.9327
+3 to adapter off (3B block_2),42,3a layers=110,3b block=block_2,exp3_ga18c_blocks/ga18c_3a_layer_110_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,37.99,0.4683,0.3318
+3 to adapter off (3B block_2),42,3a layers=011,3b block=block_2,exp3_ga18c_blocks/ga18c_3a_layer_011_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,43.14,0.4396,0.2758
+3 to adapter off (3B block_2),42,3a layers=111,3b block=block_2,exp3_ga18c_blocks/ga18c_3a_layer_111_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,40.86,0.4187,0.2795
+3 to adapter off (3B block_2),42,3b block=block_0,3b block=block_2,exp3_ga18c_blocks/ga18c_3b_block0_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,40.43,0.4573,0.2823
+3 to adapter off (3B block_2),42,3b block=block_1,3b block=block_2,exp3_ga18c_blocks/ga18c_3b_block1_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,5.03,0.9244,0.9406
+3 to adapter off (3B block_2),42,3c active_scale=0.25,3b block=block_2,exp3_ga18c_blocks/ga18c_3c_scale_0.25_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,9.35,0.8791,0.8711
+3 to adapter off (3B block_2),42,3c active_scale=0.50,3b block=block_2,exp3_ga18c_blocks/ga18c_3c_scale_0.50_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,29.48,0.5662,0.4364
+3 to adapter off (3B block_2),42,3c active_scale=0.75,3b block=block_2,exp3_ga18c_blocks/ga18c_3c_scale_0.75_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,33.2,0.5398,0.3388
+3 to adapter off (3B block_2),42,3c active_scale=1.00,3b block=block_2,exp3_ga18c_blocks/ga18c_3c_scale_1.00_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,40.43,0.4573,0.2823
+3 to adapter off (3B block_2),42,3c active_scale=1.50,3b block=block_2,exp3_ga18c_blocks/ga18c_3c_scale_1.50_seed42.png,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,45.25,0.4198,0.2605
+3 to adapter off (3B block_2),123,3a layers=100,3b block=block_2,exp3_ga18c_blocks/ga18c_3a_layer_100_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,17.28,0.7494,0.7632
+3 to adapter off (3B block_2),123,3a layers=010,3b block=block_2,exp3_ga18c_blocks/ga18c_3a_layer_010_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,34.76,0.488,0.1973
+3 to adapter off (3B block_2),123,3a layers=001,3b block=block_2,exp3_ga18c_blocks/ga18c_3a_layer_001_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,5.55,0.9256,0.8736
+3 to adapter off (3B block_2),123,3a layers=110,3b block=block_2,exp3_ga18c_blocks/ga18c_3a_layer_110_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,37.38,0.4532,0.1615
+3 to adapter off (3B block_2),123,3a layers=011,3b block=block_2,exp3_ga18c_blocks/ga18c_3a_layer_011_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,37.52,0.443,0.1719
+3 to adapter off (3B block_2),123,3a layers=111,3b block=block_2,exp3_ga18c_blocks/ga18c_3a_layer_111_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,39.77,0.4127,0.1593
+3 to adapter off (3B block_2),123,3b block=block_0,3b block=block_2,exp3_ga18c_blocks/ga18c_3b_block0_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,34.76,0.488,0.1973
+3 to adapter off (3B block_2),123,3b block=block_1,3b block=block_2,exp3_ga18c_blocks/ga18c_3b_block1_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,14.03,0.8288,0.7262
+3 to adapter off (3B block_2),123,3c active_scale=0.25,3b block=block_2,exp3_ga18c_blocks/ga18c_3c_scale_0.25_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,14.38,0.8462,0.6882
+3 to adapter off (3B block_2),123,3c active_scale=0.50,3b block=block_2,exp3_ga18c_blocks/ga18c_3c_scale_0.50_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,24.16,0.7223,0.5009
+3 to adapter off (3B block_2),123,3c active_scale=0.75,3b block=block_2,exp3_ga18c_blocks/ga18c_3c_scale_0.75_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,30.06,0.574,0.2612
+3 to adapter off (3B block_2),123,3c active_scale=1.00,3b block=block_2,exp3_ga18c_blocks/ga18c_3c_scale_1.00_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,34.76,0.488,0.1973
+3 to adapter off (3B block_2),123,3c active_scale=1.50,3b block=block_2,exp3_ga18c_blocks/ga18c_3c_scale_1.50_seed123.png,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,37.41,0.4634,0.1548
+3a layer pairs,42,layers=011,layers=010,exp3_ga18c_blocks/ga18c_3a_layer_011_seed42.png,exp3_ga18c_blocks/ga18c_3a_layer_010_seed42.png,10.33,0.8764,0.7755
+3a layer pairs,42,layers=111,layers=110,exp3_ga18c_blocks/ga18c_3a_layer_111_seed42.png,exp3_ga18c_blocks/ga18c_3a_layer_110_seed42.png,12.28,0.8033,0.834
+3a layer pairs,42,layers=110,layers=010,exp3_ga18c_blocks/ga18c_3a_layer_110_seed42.png,exp3_ga18c_blocks/ga18c_3a_layer_010_seed42.png,19.44,0.6936,0.7725
+3a layer pairs,42,layers=100,layers=001,exp3_ga18c_blocks/ga18c_3a_layer_100_seed42.png,exp3_ga18c_blocks/ga18c_3a_layer_001_seed42.png,15.39,0.6887,0.8485
+3a layer pairs,42,layers=010,layers=100,exp3_ga18c_blocks/ga18c_3a_layer_010_seed42.png,exp3_ga18c_blocks/ga18c_3a_layer_100_seed42.png,40.42,0.4526,0.3395
+4e uniform to block-level,42,mode=uniform,mode=block,exp4_text_image_interaction/ga18b_4e_mode_uniform_seed42.png,exp4_text_image_interaction/ga18c_4e_mode_block_seed42.png,48.36,0.3865,0.4775
+3a layer pairs,123,layers=011,layers=010,exp3_ga18c_blocks/ga18c_3a_layer_011_seed123.png,exp3_ga18c_blocks/ga18c_3a_layer_010_seed123.png,11.38,0.8326,0.8013
+3a layer pairs,123,layers=111,layers=110,exp3_ga18c_blocks/ga18c_3a_layer_111_seed123.png,exp3_ga18c_blocks/ga18c_3a_layer_110_seed123.png,10.24,0.8573,0.7834
+3a layer pairs,123,layers=110,layers=010,exp3_ga18c_blocks/ga18c_3a_layer_110_seed123.png,exp3_ga18c_blocks/ga18c_3a_layer_010_seed123.png,17.9,0.7204,0.7646
+3a layer pairs,123,layers=100,layers=001,exp3_ga18c_blocks/ga18c_3a_layer_100_seed123.png,exp3_ga18c_blocks/ga18c_3a_layer_001_seed123.png,17.75,0.7364,0.7496
+3a layer pairs,123,layers=010,layers=100,exp3_ga18c_blocks/ga18c_3a_layer_010_seed123.png,exp3_ga18c_blocks/ga18c_3a_layer_100_seed123.png,33.31,0.4624,0.1799
+4e uniform to block-level,123,mode=uniform,mode=block,exp4_text_image_interaction/ga18b_4e_mode_uniform_seed123.png,exp4_text_image_interaction/ga18c_4e_mode_block_seed123.png,37.41,0.3724,0.5558
+3a layer pairs,456,layers=011,layers=010,exp3_ga18c_blocks/ga18c_3a_layer_011_seed456.png,exp3_ga18c_blocks/ga18c_3a_layer_010_seed456.png,13.51,0.7961,0.8063
+3a layer pairs,456,layers=111,layers=110,exp3_ga18c_blocks/ga18c_3a_layer_111_seed456.png,exp3_ga18c_blocks/ga18c_3a_layer_110_seed456.png,11.33,0.835,0.8365
+3a layer pairs,456,layers=110,layers=010,exp3_ga18c_blocks/ga18c_3a_layer_110_seed456.png,exp3_ga18c_blocks/ga18c_3a_layer_010_seed456.png,25.27,0.6186,0.6585
+3a layer pairs,456,layers=100,layers=001,exp3_ga18c_blocks/ga18c_3a_layer_100_seed456.png,exp3_ga18c_blocks/ga18c_3a_layer_001_seed456.png,15.05,0.6813,0.8326
+3a layer pairs,456,layers=010,layers=100,exp3_ga18c_blocks/ga18c_3a_layer_010_seed456.png,exp3_ga18c_blocks/ga18c_3a_layer_100_seed456.png,40.63,0.4199,0.2113
+4e uniform to block-level,456,mode=uniform,mode=block,exp4_text_image_interaction/ga18b_4e_mode_uniform_seed456.png,exp4_text_image_interaction/ga18c_4e_mode_block_seed456.png,39.91,0.429,0.5121
+exp7 GA18B seed pairs,42-123,seed=42,seed=123,exp7_seed_sensitivity/ga18b_seed_seed42.png,exp7_seed_sensitivity/ga18b_seed_seed123.png,73.36,0.0693,0.5977
+exp7 GA18B seed pairs,42-456,seed=42,seed=456,exp7_seed_sensitivity/ga18b_seed_seed42.png,exp7_seed_sensitivity/ga18b_seed_seed456.png,56.02,0.1645,0.6115
+exp7 GA18B seed pairs,42-789,seed=42,seed=789,exp7_seed_sensitivity/ga18b_seed_seed42.png,exp7_seed_sensitivity/ga18b_seed_seed789.png,53.53,0.1119,0.6624
+exp7 GA18B seed pairs,42-1024,seed=42,seed=1024,exp7_seed_sensitivity/ga18b_seed_seed42.png,exp7_seed_sensitivity/ga18b_seed_seed1024.png,57.7,0.1458,0.6729
+exp7 GA18B seed pairs,42-2048,seed=42,seed=2048,exp7_seed_sensitivity/ga18b_seed_seed42.png,exp7_seed_sensitivity/ga18b_seed_seed2048.png,59.84,0.1352,0.4894
+exp7 GA18B seed pairs,42-3000,seed=42,seed=3000,exp7_seed_sensitivity/ga18b_seed_seed42.png,exp7_seed_sensitivity/ga18b_seed_seed3000.png,59.8,0.0822,0.5175
+exp7 GA18B seed pairs,42-4096,seed=42,seed=4096,exp7_seed_sensitivity/ga18b_seed_seed42.png,exp7_seed_sensitivity/ga18b_seed_seed4096.png,71.91,0.0987,0.6813
+exp7 GA18B seed pairs,123-456,seed=123,seed=456,exp7_seed_sensitivity/ga18b_seed_seed123.png,exp7_seed_sensitivity/ga18b_seed_seed456.png,70.23,0.0683,0.7844
+exp7 GA18B seed pairs,123-789,seed=123,seed=789,exp7_seed_sensitivity/ga18b_seed_seed123.png,exp7_seed_sensitivity/ga18b_seed_seed789.png,66.74,0.0607,0.7853
+exp7 GA18B seed pairs,123-1024,seed=123,seed=1024,exp7_seed_sensitivity/ga18b_seed_seed123.png,exp7_seed_sensitivity/ga18b_seed_seed1024.png,67.46,0.0724,0.6893
+exp7 GA18B seed pairs,123-2048,seed=123,seed=2048,exp7_seed_sensitivity/ga18b_seed_seed123.png,exp7_seed_sensitivity/ga18b_seed_seed2048.png,74.46,0.0544,0.5857
+exp7 GA18B seed pairs,123-3000,seed=123,seed=3000,exp7_seed_sensitivity/ga18b_seed_seed123.png,exp7_seed_sensitivity/ga18b_seed_seed3000.png,67.45,0.0477,0.7748
+exp7 GA18B seed pairs,123-4096,seed=123,seed=4096,exp7_seed_sensitivity/ga18b_seed_seed123.png,exp7_seed_sensitivity/ga18b_seed_seed4096.png,63.42,0.0724,0.7945
+exp7 GA18B seed pairs,456-789,seed=456,seed=789,exp7_seed_sensitivity/ga18b_seed_seed456.png,exp7_seed_sensitivity/ga18b_seed_seed789.png,63.48,0.0895,0.8033
+exp7 GA18B seed pairs,456-1024,seed=456,seed=1024,exp7_seed_sensitivity/ga18b_seed_seed456.png,exp7_seed_sensitivity/ga18b_seed_seed1024.png,69.31,0.1204,0.8221
+exp7 GA18B seed pairs,456-2048,seed=456,seed=2048,exp7_seed_sensitivity/ga18b_seed_seed456.png,exp7_seed_sensitivity/ga18b_seed_seed2048.png,59.91,0.1511,0.7283
+exp7 GA18B seed pairs,456-3000,seed=456,seed=3000,exp7_seed_sensitivity/ga18b_seed_seed456.png,exp7_seed_sensitivity/ga18b_seed_seed3000.png,63.46,0.073,0.7588
+exp7 GA18B seed pairs,456-4096,seed=456,seed=4096,exp7_seed_sensitivity/ga18b_seed_seed456.png,exp7_seed_sensitivity/ga18b_seed_seed4096.png,68.42,0.0886,0.6742
+exp7 GA18B seed pairs,789-1024,seed=789,seed=1024,exp7_seed_sensitivity/ga18b_seed_seed789.png,exp7_seed_sensitivity/ga18b_seed_seed1024.png,54.54,0.1187,0.752
+exp7 GA18B seed pairs,789-2048,seed=789,seed=2048,exp7_seed_sensitivity/ga18b_seed_seed789.png,exp7_seed_sensitivity/ga18b_seed_seed2048.png,65.04,0.0855,0.6564
+exp7 GA18B seed pairs,789-3000,seed=789,seed=3000,exp7_seed_sensitivity/ga18b_seed_seed789.png,exp7_seed_sensitivity/ga18b_seed_seed3000.png,62.51,0.0462,0.6995
+exp7 GA18B seed pairs,789-4096,seed=789,seed=4096,exp7_seed_sensitivity/ga18b_seed_seed789.png,exp7_seed_sensitivity/ga18b_seed_seed4096.png,68.08,0.089,0.7951
+exp7 GA18B seed pairs,1024-2048,seed=1024,seed=2048,exp7_seed_sensitivity/ga18b_seed_seed1024.png,exp7_seed_sensitivity/ga18b_seed_seed2048.png,69.86,0.1301,0.7161
+exp7 GA18B seed pairs,1024-3000,seed=1024,seed=3000,exp7_seed_sensitivity/ga18b_seed_seed1024.png,exp7_seed_sensitivity/ga18b_seed_seed3000.png,63.87,0.0723,0.6691
+exp7 GA18B seed pairs,1024-4096,seed=1024,seed=4096,exp7_seed_sensitivity/ga18b_seed_seed1024.png,exp7_seed_sensitivity/ga18b_seed_seed4096.png,69.54,0.1009,0.6322
+exp7 GA18B seed pairs,2048-3000,seed=2048,seed=3000,exp7_seed_sensitivity/ga18b_seed_seed2048.png,exp7_seed_sensitivity/ga18b_seed_seed3000.png,68.7,0.058,0.5932
+exp7 GA18B seed pairs,2048-4096,seed=2048,seed=4096,exp7_seed_sensitivity/ga18b_seed_seed2048.png,exp7_seed_sensitivity/ga18b_seed_seed4096.png,73.08,0.0867,0.5332
+exp7 GA18B seed pairs,3000-4096,seed=3000,seed=4096,exp7_seed_sensitivity/ga18b_seed_seed3000.png,exp7_seed_sensitivity/ga18b_seed_seed4096.png,66.45,0.0574,0.6516
+exp7 GA18C seed pairs,42-123,seed=42,seed=123,exp7_seed_sensitivity/ga18c_seed_seed42.png,exp7_seed_sensitivity/ga18c_seed_seed123.png,71.91,0.1908,0.443
+exp7 GA18C seed pairs,42-456,seed=42,seed=456,exp7_seed_sensitivity/ga18c_seed_seed42.png,exp7_seed_sensitivity/ga18c_seed_seed456.png,75.0,0.1758,0.4671
+exp7 GA18C seed pairs,42-789,seed=42,seed=789,exp7_seed_sensitivity/ga18c_seed_seed42.png,exp7_seed_sensitivity/ga18c_seed_seed789.png,69.3,0.1648,0.4638
+exp7 GA18C seed pairs,42-1024,seed=42,seed=1024,exp7_seed_sensitivity/ga18c_seed_seed42.png,exp7_seed_sensitivity/ga18c_seed_seed1024.png,64.93,0.2427,0.4067
+exp7 GA18C seed pairs,42-2048,seed=42,seed=2048,exp7_seed_sensitivity/ga18c_seed_seed42.png,exp7_seed_sensitivity/ga18c_seed_seed2048.png,71.11,0.222,0.4539
+exp7 GA18C seed pairs,42-3000,seed=42,seed=3000,exp7_seed_sensitivity/ga18c_seed_seed42.png,exp7_seed_sensitivity/ga18c_seed_seed3000.png,68.47,0.1637,0.403
+exp7 GA18C seed pairs,42-4096,seed=42,seed=4096,exp7_seed_sensitivity/ga18c_seed_seed42.png,exp7_seed_sensitivity/ga18c_seed_seed4096.png,76.02,0.1512,0.4649
+exp7 GA18C seed pairs,123-456,seed=123,seed=456,exp7_seed_sensitivity/ga18c_seed_seed123.png,exp7_seed_sensitivity/ga18c_seed_seed456.png,65.07,0.1448,0.449
+exp7 GA18C seed pairs,123-789,seed=123,seed=789,exp7_seed_sensitivity/ga18c_seed_seed123.png,exp7_seed_sensitivity/ga18c_seed_seed789.png,67.07,0.1439,0.4859
+exp7 GA18C seed pairs,123-1024,seed=123,seed=1024,exp7_seed_sensitivity/ga18c_seed_seed123.png,exp7_seed_sensitivity/ga18c_seed_seed1024.png,61.67,0.1989,0.5431
+exp7 GA18C seed pairs,123-2048,seed=123,seed=2048,exp7_seed_sensitivity/ga18c_seed_seed123.png,exp7_seed_sensitivity/ga18c_seed_seed2048.png,72.31,0.1884,0.5127
+exp7 GA18C seed pairs,123-3000,seed=123,seed=3000,exp7_seed_sensitivity/ga18c_seed_seed123.png,exp7_seed_sensitivity/ga18c_seed_seed3000.png,65.58,0.1533,0.4809
+exp7 GA18C seed pairs,123-4096,seed=123,seed=4096,exp7_seed_sensitivity/ga18c_seed_seed123.png,exp7_seed_sensitivity/ga18c_seed_seed4096.png,58.18,0.1494,0.4414
+exp7 GA18C seed pairs,456-789,seed=456,seed=789,exp7_seed_sensitivity/ga18c_seed_seed456.png,exp7_seed_sensitivity/ga18c_seed_seed789.png,75.3,0.116,0.5401
+exp7 GA18C seed pairs,456-1024,seed=456,seed=1024,exp7_seed_sensitivity/ga18c_seed_seed456.png,exp7_seed_sensitivity/ga18c_seed_seed1024.png,68.2,0.1673,0.5236
+exp7 GA18C seed pairs,456-2048,seed=456,seed=2048,exp7_seed_sensitivity/ga18c_seed_seed456.png,exp7_seed_sensitivity/ga18c_seed_seed2048.png,66.01,0.1675,0.5551
+exp7 GA18C seed pairs,456-3000,seed=456,seed=3000,exp7_seed_sensitivity/ga18c_seed_seed456.png,exp7_seed_sensitivity/ga18c_seed_seed3000.png,73.21,0.1295,0.508
+exp7 GA18C seed pairs,456-4096,seed=456,seed=4096,exp7_seed_sensitivity/ga18c_seed_seed456.png,exp7_seed_sensitivity/ga18c_seed_seed4096.png,62.95,0.1393,0.5556
+exp7 GA18C seed pairs,789-1024,seed=789,seed=1024,exp7_seed_sensitivity/ga18c_seed_seed789.png,exp7_seed_sensitivity/ga18c_seed_seed1024.png,66.99,0.1623,0.5101
+exp7 GA18C seed pairs,789-2048,seed=789,seed=2048,exp7_seed_sensitivity/ga18c_seed_seed789.png,exp7_seed_sensitivity/ga18c_seed_seed2048.png,71.24,0.1707,0.5096
+exp7 GA18C seed pairs,789-3000,seed=789,seed=3000,exp7_seed_sensitivity/ga18c_seed_seed789.png,exp7_seed_sensitivity/ga18c_seed_seed3000.png,68.62,0.1261,0.5462
+exp7 GA18C seed pairs,789-4096,seed=789,seed=4096,exp7_seed_sensitivity/ga18c_seed_seed789.png,exp7_seed_sensitivity/ga18c_seed_seed4096.png,64.19,0.1332,0.5123
+exp7 GA18C seed pairs,1024-2048,seed=1024,seed=2048,exp7_seed_sensitivity/ga18c_seed_seed1024.png,exp7_seed_sensitivity/ga18c_seed_seed2048.png,66.79,0.2143,0.5748
+exp7 GA18C seed pairs,1024-3000,seed=1024,seed=3000,exp7_seed_sensitivity/ga18c_seed_seed1024.png,exp7_seed_sensitivity/ga18c_seed_seed3000.png,64.73,0.1751,0.47
+exp7 GA18C seed pairs,1024-4096,seed=1024,seed=4096,exp7_seed_sensitivity/ga18c_seed_seed1024.png,exp7_seed_sensitivity/ga18c_seed_seed4096.png,63.01,0.179,0.486
+exp7 GA18C seed pairs,2048-3000,seed=2048,seed=3000,exp7_seed_sensitivity/ga18c_seed_seed2048.png,exp7_seed_sensitivity/ga18c_seed_seed3000.png,75.1,0.1711,0.5182
+exp7 GA18C seed pairs,2048-4096,seed=2048,seed=4096,exp7_seed_sensitivity/ga18c_seed_seed2048.png,exp7_seed_sensitivity/ga18c_seed_seed4096.png,68.98,0.1565,0.5072
+exp7 GA18C seed pairs,3000-4096,seed=3000,seed=4096,exp7_seed_sensitivity/ga18c_seed_seed3000.png,exp7_seed_sensitivity/ga18c_seed_seed4096.png,66.3,0.1465,0.4623
+2a scale 0.00 seed pairs,42-123,seed=42,seed=123,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,29.04,0.3573,0.4841
+2a scale 0.00 seed pairs,42-456,seed=42,seed=456,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,30.33,0.2048,0.5221
+2a scale 0.00 seed pairs,123-456,seed=123,seed=456,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,36.51,0.2201,0.5514

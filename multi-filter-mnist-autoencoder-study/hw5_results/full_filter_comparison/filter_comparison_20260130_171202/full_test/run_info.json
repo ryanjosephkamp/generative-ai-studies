@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-12 13:53",
+  "python": "3.11.5",
+  "torch": "2.9.1",
+  "torchvision": "0.24.1",
+  "numpy": "1.26.4",
+  "pillow": "10.0.1",
+  "device": "cpu",
+  "threads": 2,
+  "seconds": 28.2,
+  "models_sha256": {
+    "model_blur_20260130_171202.pt": "c9bb79e190ee3e1db5ac6f30838c78fe56afc60d901c4245d329f4dd94ec7c5c",
+    "model_smooth_20260130_171202.pt": "7810beb0d9fedc15a00c4c3df5a36ec42e8cba3a1e64c6316f609c43b7074ccd",
+    "model_emboss_20260130_171202.pt": "a9acba93c49a5580addb3b2333b142ac4f9d18bb1b8ed58b85e55909b14ab78b",
+    "model_sharpen_20260130_171202.pt": "d586371d0ddb4a16375a6cd344dae942a1b00a70a32f6741fab3573b15726ed7",
+    "model_edge_enhance_20260130_171202.pt": "a845dd0b1bcf51370bfb57aa2f2da87b8f75847f2343ac9cd88eaa5e90c9e466",
+    "model_find_edges_20260130_171202.pt": "82cd6341a5963000906df132270fb0c0503d2112b8827e89e42a8c4821a5c9d2",
+    "model_contour_20260130_171202.pt": "3d8256d78d92b3ad6316ebd6467f61ce698dca6abbb4c397412028f5f097ea31"
+  },
+  "mnist_sha256": {
+    "t10k-images-idx3-ubyte": "0fa7898d509279e482958e8ce81c8e77db3f2f8254e26661ceb7762c4d494ce7",
+    "t10k-labels-idx1-ubyte": "ff7bcfd416de33731a308c3f266cc351222c34898ecbeaf847f06e48f7ec33f2",
+    "train-images-idx3-ubyte": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db",
+    "train-labels-idx1-ubyte": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+  }
+}

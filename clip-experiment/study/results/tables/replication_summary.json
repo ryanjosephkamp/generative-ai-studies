@@ -1,0 +1,12 @@
+{
+  "model": "openai/clip-vit-large-patch14",
+  "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+  "photos": 100,
+  "max_abs_prob_diff": 3.904104232788086e-06,
+  "worst_file": "food_img_3.png",
+  "mean_abs_prob_diff": 4.0432018025856234e-07,
+  "winners_matching": 100,
+  "logit_scale": 100.00000762939453,
+  "image_processor": "CLIPImageProcessor",
+  "seconds": 35.08
+}

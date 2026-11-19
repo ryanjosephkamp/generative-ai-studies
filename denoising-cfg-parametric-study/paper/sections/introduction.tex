@@ -1,0 +1,7 @@
+\section{Introduction}
+
+Stable Diffusion turns noise into an image over a chosen number of denoising steps, and classifier-free guidance sets how strongly each step is pushed toward the text prompt~\cite{rombach2022,ho2022cfg}. The assignment read: ``Run GA11C.py but change num\_inference\_steps from 30 to 10. Record one or two latents as images and the final image. Comment on the difference from the outcome when num\_inference\_steps is 30. Then run the program with guidance\_scale = 0.0. Comment on the differences this makes.'' GA11C.py is the course's example script, which writes the denoising loop out by hand; it is not included in this repository.
+
+This paper answers both questions and goes further in two runs. A grid of \N{grid_n} settings (every combination of 0 to 30 steps and guidance 0 to 30 for one prompt and one seed) measures time and pixel statistics. It shows that steps set the time and guidance sets the contrast and clipping, and that with the default scheduler settings, fewer than 3 steps return noise. The grid cannot say why 1 and 2 steps fail, or when the image stops changing. A follow-up run with four prompts, three seeds, two schedulers, two timestep spacings, and two CLIP judges tests seven predictions fixed before it ran.
+
+The scope is narrow. Everything here is Stable Diffusion~1.5 at $512 \times 512$, with one prompt in the grid and four in the follow-up. The measures are pixel statistics, CLIP similarity to the prompt, and similarity between images. None of them measures image quality, and no human rated the images.

@@ -1,0 +1,10 @@
+\section{Limitations}
+\begin{itemize}
+\item Each changed setting was run once with no seed. The replicates in Experiment~3 may share one data order, so their spread may understate run-to-run noise, and the one repeated setting in Experiments~1 and~2 is a single pair.
+\item Every Experiment~3 run is one epoch, and no run is longer than three epochs, so effects at convergence may differ, most of all for schedules and batch size.
+\item Experiments~1 and~2 use a different model and hardware from Experiment~3, so a number from one is not comparable with a number from the other.
+\item Batch size is confounded with the number of updates, and the learning rate was not scaled with batch size.
+\item Experiment~3's times include test passes, which are estimated at about half of each run's time at the usual interval of 100 batches.
+\item The test set was used to select the best setting, because there is no validation split.
+\item The Experiment~3 results came from a notebook version of the script that is not saved. No seed was set anywhere, so a rerun would give different numbers.
+\end{itemize}

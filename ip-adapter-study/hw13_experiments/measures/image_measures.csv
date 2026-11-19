@@ -1,0 +1,150 @@
+experiment,sub_experiment,script,seed,condition,reference_image,file,md5,laplacian,diff_reference,ssim_reference,hist_overlap_reference
+exp1,baseline,GA18B,42,default,items_variation,exp1_baselines/ga18b_baseline_default_seed42.png,5da14d64dad23939241a56de94e4c103,5.401,59.99,0.156,0.5012
+exp1,baseline,GA18C,42,default,mamoeiro,exp1_baselines/ga18c_baseline_default_seed42.png,fd26a79120ddbb139ce38c2ce50f99f1,18.802,77.68,0.0887,0.3395
+exp2,2a,GA18B,42,scale=0.00,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed42.png,b18ef5e7f70bcfc533b37505398f2506,26.119,54.34,0.2338,0.2149
+exp2,2a,GA18B,123,scale=0.00,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed123.png,7e6e5785b2f4e2f7e9c5b74a631de6b7,14.174,63.81,0.2591,0.2085
+exp2,2a,GA18B,456,scale=0.00,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.00_seed456.png,c1a4554e4ef594fe585b33f682ff8c2d,18.81,62.3,0.1409,0.3945
+exp2,2a,GA18B,42,scale=0.10,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed42.png,bcbaf4f1cf28eb18b38ce0bda50eff24,23.301,51.2,0.1884,0.3054
+exp2,2a,GA18B,123,scale=0.10,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed123.png,68dbe9e8354bc72dc43b0383a952a48d,9.872,62.62,0.2294,0.3736
+exp2,2a,GA18B,456,scale=0.10,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.10_seed456.png,cd0ffac2d22e43ba91ff9ad94c88aab2,13.728,59.22,0.178,0.3979
+exp2,2a,GA18B,42,scale=0.20,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed42.png,a0f9a921faa484b4a0dfaff5b692dc3f,16.06,52.22,0.1831,0.4619
+exp2,2a,GA18B,123,scale=0.20,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed123.png,b9066b18b523e41309d5e72f5ab29739,4.88,62.46,0.22,0.3684
+exp2,2a,GA18B,456,scale=0.20,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.20_seed456.png,027775a0515aa355fe59edb952c391bb,7.27,62.58,0.1848,0.4724
+exp2,2a,GA18B,42,scale=0.30,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed42.png,977cbd8b30b67ab3025d0afb22da18fb,6.439,59.91,0.2221,0.3867
+exp2,2a,GA18B,123,scale=0.30,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed123.png,65f161a1ba9673fca31b5137df4b6e5e,4.316,64.07,0.1899,0.4454
+exp2,2a,GA18B,456,scale=0.30,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.30_seed456.png,7b1b1e8d1e9fb549dc8e33a4ecfdd0c7,6.186,65.65,0.1452,0.5821
+exp2,2a,GA18B,42,scale=0.40,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed42.png,b59fc3b84005fbd9f9a9155e65fb71da,6.658,61.77,0.1947,0.4837
+exp2,2a,GA18B,123,scale=0.40,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed123.png,f307179c029082973d5994010f525d07,4.554,66.52,0.1359,0.507
+exp2,2a,GA18B,456,scale=0.40,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.40_seed456.png,cb93d6367aa8da3b7501e0973230065f,8.531,65.62,0.1699,0.6459
+exp2,2a,GA18B,42,scale=0.50,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed42.png,a3a8f50692b92dd4baf82ebbde7e3c99,7.373,61.56,0.2236,0.4783
+exp2,2a,GA18B,123,scale=0.50,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed123.png,14c00bb0255776a1bde7eae6cd7f9b68,4.963,68.3,0.1036,0.5334
+exp2,2a,GA18B,456,scale=0.50,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.50_seed456.png,27b5cfb198f63c4172400c4723c9c5d9,8.208,62.83,0.1756,0.6759
+exp2,2a,GA18B,42,scale=0.60,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed42.png,fd6a8daf761b5f7f1ec913c77ac670a9,6.683,61.29,0.2112,0.4904
+exp2,2a,GA18B,123,scale=0.60,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed123.png,4065e6ee4068400daee3389ca969424d,5.654,68.53,0.089,0.533
+exp2,2a,GA18B,456,scale=0.60,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.60_seed456.png,af82608d795b874ab1144848c04564bb,7.035,62.41,0.1564,0.7132
+exp2,2a,GA18B,42,scale=0.70,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed42.png,443b2d0dd2fca541340d2e929cb8e2f5,5.541,60.09,0.1801,0.4915
+exp2,2a,GA18B,123,scale=0.70,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed123.png,21f7bb6d1a22ba2bf93ca7719fe2a09f,5.79,67.76,0.0969,0.5668
+exp2,2a,GA18B,456,scale=0.70,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.70_seed456.png,12700e7e97b7c63f982191d19f1f65ca,7.106,62.99,0.1524,0.7627
+exp2,2a,GA18B,42,scale=0.80,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed42.png,5da14d64dad23939241a56de94e4c103,5.401,59.99,0.156,0.5012
+exp2,2a,GA18B,123,scale=0.80,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed123.png,3ecc8e602b6113200de17369c4d343ea,5.643,67.95,0.0956,0.5926
+exp2,2a,GA18B,456,scale=0.80,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.80_seed456.png,2358a3e5c0e0f5801f332049cba40c39,6.923,63.81,0.1467,0.7696
+exp2,2a,GA18B,42,scale=0.90,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed42.png,d534c2b4a905586b33fbd382444a4c2f,5.334,60.53,0.1407,0.5203
+exp2,2a,GA18B,123,scale=0.90,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed123.png,94af8ad60ce282715c12be3030636ba5,4.97,68.15,0.0938,0.6039
+exp2,2a,GA18B,456,scale=0.90,items_variation,exp2_ga18b_scale/ga18b_2a_scale_0.90_seed456.png,d9abd52d1d3f96e144a50acf398d693c,6.604,64.38,0.1495,0.7981
+exp2,2a,GA18B,42,scale=1.00,items_variation,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed42.png,46ef8e4182f64deb5745ff1a792e38e2,5.176,61.06,0.1262,0.5476
+exp2,2a,GA18B,123,scale=1.00,items_variation,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed123.png,d99985f05054d315e654a6fb5966b08c,4.343,68.05,0.0952,0.6042
+exp2,2a,GA18B,456,scale=1.00,items_variation,exp2_ga18b_scale/ga18b_2a_scale_1.00_seed456.png,06fd89f71be956f208673f1615a87618,6.336,65.68,0.1472,0.7886
+exp2,2b,GA18B,42,scale=0.00,mamoeiro,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed42.png,b18ef5e7f70bcfc533b37505398f2506,26.119,59.06,0.1237,0.0856
+exp2,2b,GA18B,123,scale=0.00,mamoeiro,exp2_ga18b_scale/ga18b_2b_scale_0.00_seed123.png,7e6e5785b2f4e2f7e9c5b74a631de6b7,14.174,60.98,0.1628,0.0858
+exp2,2b,GA18B,42,scale=0.20,mamoeiro,exp2_ga18b_scale/ga18b_2b_scale_0.20_seed42.png,d7a6bbb794193be75e3047eb00e5eeee,23.16,65.76,0.1155,0.1649
+exp2,2b,GA18B,123,scale=0.20,mamoeiro,exp2_ga18b_scale/ga18b_2b_scale_0.20_seed123.png,08c83bf87990e23760bc4b49338da614,9.42,63.78,0.1255,0.2074
+exp2,2b,GA18B,42,scale=0.40,mamoeiro,exp2_ga18b_scale/ga18b_2b_scale_0.40_seed42.png,336d378132e64b672e6448b7f911a2e9,4.234,71.62,0.0885,0.3282
+exp2,2b,GA18B,123,scale=0.40,mamoeiro,exp2_ga18b_scale/ga18b_2b_scale_0.40_seed123.png,7b60965162f9e24d0484d51f47866827,3.927,68.54,0.085,0.4091
+exp2,2b,GA18B,42,scale=0.60,mamoeiro,exp2_ga18b_scale/ga18b_2b_scale_0.60_seed42.png,91244b6daead7d78f6fbbdd93914bbcd,4.224,74.59,0.0886,0.4579
+exp2,2b,GA18B,123,scale=0.60,mamoeiro,exp2_ga18b_scale/ga18b_2b_scale_0.60_seed123.png,b4fa77667da0d27f0f8996544316575b,5.028,72.5,0.0829,0.5004
+exp2,2b,GA18B,42,scale=0.80,mamoeiro,exp2_ga18b_scale/ga18b_2b_scale_0.80_seed42.png,ef8bff602a5727dce92fbbf0bb25670d,3.665,76.92,0.0841,0.5116
+exp2,2b,GA18B,123,scale=0.80,mamoeiro,exp2_ga18b_scale/ga18b_2b_scale_0.80_seed123.png,24626977500f74f3f2a30ed2ceae459d,4.687,74.15,0.0846,0.5086
+exp2,2b,GA18B,42,scale=1.00,mamoeiro,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed42.png,dcae8fe8e847aed48f5e2a12a7db5c6f,3.857,78.18,0.0796,0.509
+exp2,2b,GA18B,123,scale=1.00,mamoeiro,exp2_ga18b_scale/ga18b_2b_scale_1.00_seed123.png,989d2302a4c6c4689762b5a1601f341b,4.371,74.93,0.0848,0.5357
+exp2,2c,GA18B,42,steps=10,items_variation,exp2_ga18b_scale/ga18b_2c_steps_10_seed42.png,10f6bd822f5504de96c01aa563e6c300,7.241,59.96,0.1803,0.4665
+exp2,2c,GA18B,123,steps=10,items_variation,exp2_ga18b_scale/ga18b_2c_steps_10_seed123.png,28150298454291a63cd989874d8cba54,7.457,66.47,0.096,0.5763
+exp2,2c,GA18B,42,steps=25,items_variation,exp2_ga18b_scale/ga18b_2c_steps_25_seed42.png,5da14d64dad23939241a56de94e4c103,5.401,59.99,0.156,0.5012
+exp2,2c,GA18B,123,steps=25,items_variation,exp2_ga18b_scale/ga18b_2c_steps_25_seed123.png,3ecc8e602b6113200de17369c4d343ea,5.643,67.95,0.0956,0.5926
+exp2,2c,GA18B,42,steps=50,items_variation,exp2_ga18b_scale/ga18b_2c_steps_50_seed42.png,9e621cfc91e3583d62d9673dc4e7dd91,5.191,61.14,0.1591,0.5158
+exp2,2c,GA18B,123,steps=50,items_variation,exp2_ga18b_scale/ga18b_2c_steps_50_seed123.png,b81f9f9ead7f75fcfaa25617780d092f,5.878,68.25,0.0986,0.6073
+exp3,3a,GA18C,42,layers=100,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_100_seed42.png,168e3f68e3a95df7450b84244bca8a44,6.988,69.31,0.1561,0.1704
+exp3,3a,GA18C,123,layers=100,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_100_seed123.png,54c4239587c9767b23b92b76af12056f,6.633,69.3,0.151,0.161
+exp3,3a,GA18C,456,layers=100,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_100_seed456.png,7694c6d8d4d1bb3119cc1eea86a5df14,7.687,66.23,0.1462,0.1661
+exp3,3a,GA18C,42,layers=010,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_010_seed42.png,fd26a79120ddbb139ce38c2ce50f99f1,18.802,77.68,0.0887,0.3395
+exp3,3a,GA18C,123,layers=010,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_010_seed123.png,9a894aa312f6c70fb8b640015fbc15e3,9.834,74.29,0.1099,0.3563
+exp3,3a,GA18C,456,layers=010,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_010_seed456.png,9452b21b016ac768baa4c4eb7f763831,5.924,73.98,0.1008,0.3859
+exp3,3a,GA18C,42,layers=001,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_001_seed42.png,632a05b55dd4908547ed9d186aeda61a,6.137,70.27,0.1278,0.1669
+exp3,3a,GA18C,123,layers=001,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_001_seed123.png,ea1062dd825cb6b05dba7d18cb497021,6.549,70.35,0.1529,0.1859
+exp3,3a,GA18C,456,layers=001,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_001_seed456.png,30cfcaf1df610ba236686352bed0baf7,4.392,68.0,0.1288,0.1767
+exp3,3a,GA18C,42,layers=110,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_110_seed42.png,a37a407c2809e8055042286bfe63cf1b,20.387,76.39,0.0859,0.362
+exp3,3a,GA18C,123,layers=110,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_110_seed123.png,f69b8e137b411c97bb6fbad02b19b6dd,11.394,74.95,0.1061,0.3897
+exp3,3a,GA18C,456,layers=110,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_110_seed456.png,62da479c90b4d7181b1c10c01e767c1a,6.941,72.31,0.1053,0.4473
+exp3,3a,GA18C,42,layers=011,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_011_seed42.png,11d585ae35822721d8de0673b8824e9e,5.916,79.05,0.0838,0.3357
+exp3,3a,GA18C,123,layers=011,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_011_seed123.png,93559603bbd897a8e22733299560bf24,4.629,75.38,0.0986,0.3859
+exp3,3a,GA18C,456,layers=011,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_011_seed456.png,917b0c9409edb2ba9bfdb13546709092,3.871,76.68,0.0815,0.4156
+exp3,3a,GA18C,42,layers=111,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_111_seed42.png,9a5d6f1dc155c99812cfa2201a90e46a,10.926,77.56,0.075,0.3682
+exp3,3a,GA18C,123,layers=111,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_111_seed123.png,6696bd029a79d3d01a204c195903302f,4.722,76.21,0.095,0.4495
+exp3,3a,GA18C,456,layers=111,mamoeiro,exp3_ga18c_blocks/ga18c_3a_layer_111_seed456.png,960e627eedc2906ad2f379557188368d,4.046,73.94,0.0834,0.4416
+exp3,3b,GA18C,42,block=block_0,mamoeiro,exp3_ga18c_blocks/ga18c_3b_block0_seed42.png,fd26a79120ddbb139ce38c2ce50f99f1,18.802,77.68,0.0887,0.3395
+exp3,3b,GA18C,123,block=block_0,mamoeiro,exp3_ga18c_blocks/ga18c_3b_block0_seed123.png,9a894aa312f6c70fb8b640015fbc15e3,9.834,74.29,0.1099,0.3563
+exp3,3b,GA18C,42,block=block_1,mamoeiro,exp3_ga18c_blocks/ga18c_3b_block1_seed42.png,b7bf93efcb73272f115aefd336e690d9,7.309,70.27,0.1439,0.1579
+exp3,3b,GA18C,123,block=block_1,mamoeiro,exp3_ga18c_blocks/ga18c_3b_block1_seed123.png,e55b23bdb94ec42d5930601ce3883df3,4.872,70.09,0.1531,0.1636
+exp3,3b,GA18C,42,block=block_2,mamoeiro,exp3_ga18c_blocks/ga18c_3b_block2_seed42.png,3620816e2968cf26105fa59efdb54149,6.85,68.87,0.1507,0.1556
+exp3,3b,GA18C,123,block=block_2,mamoeiro,exp3_ga18c_blocks/ga18c_3b_block2_seed123.png,59892511921fe206a403106fb14d8ee0,6.372,69.35,0.1577,0.1623
+exp3,3c,GA18C,42,active_scale=0.25,mamoeiro,exp3_ga18c_blocks/ga18c_3c_scale_0.25_seed42.png,fce11dfd5aae35c20dd406515264a772,8.766,69.95,0.1555,0.1579
+exp3,3c,GA18C,123,active_scale=0.25,mamoeiro,exp3_ga18c_blocks/ga18c_3c_scale_0.25_seed123.png,97981f0d852677e5329de0fd3e166aab,6.046,69.49,0.1563,0.1656
+exp3,3c,GA18C,42,active_scale=0.50,mamoeiro,exp3_ga18c_blocks/ga18c_3c_scale_0.50_seed42.png,7ad89eee0a7eaa01757252bc62f0f777,13.452,74.3,0.0942,0.1693
+exp3,3c,GA18C,123,active_scale=0.50,mamoeiro,exp3_ga18c_blocks/ga18c_3c_scale_0.50_seed123.png,d43a8194f05639163d6d3d2a35724f19,12.913,69.9,0.1489,0.2078
+exp3,3c,GA18C,42,active_scale=0.75,mamoeiro,exp3_ga18c_blocks/ga18c_3c_scale_0.75_seed42.png,a2ba421b6533e32653e90da552b71592,18.418,75.33,0.0916,0.2578
+exp3,3c,GA18C,123,active_scale=0.75,mamoeiro,exp3_ga18c_blocks/ga18c_3c_scale_0.75_seed123.png,21fa03cffe5e41d45db88750f8675df2,14.106,72.99,0.1211,0.3324
+exp3,3c,GA18C,42,active_scale=1.00,mamoeiro,exp3_ga18c_blocks/ga18c_3c_scale_1.00_seed42.png,fd26a79120ddbb139ce38c2ce50f99f1,18.802,77.68,0.0887,0.3395
+exp3,3c,GA18C,123,active_scale=1.00,mamoeiro,exp3_ga18c_blocks/ga18c_3c_scale_1.00_seed123.png,9a894aa312f6c70fb8b640015fbc15e3,9.834,74.29,0.1099,0.3563
+exp3,3c,GA18C,42,active_scale=1.50,mamoeiro,exp3_ga18c_blocks/ga18c_3c_scale_1.50_seed42.png,700582732288be511cf52be5d336e8ca,13.63,79.9,0.0836,0.3364
+exp3,3c,GA18C,123,active_scale=1.50,mamoeiro,exp3_ga18c_blocks/ga18c_3c_scale_1.50_seed123.png,d55122b47e35de733826e095cf11bea2,8.866,74.67,0.1025,0.3573
+exp3,3d,GA18C,42,prompt=a cat inside of a box,mamoeiro,exp3_ga18c_blocks/ga18c_3d_prompt_cat_seed42.png,fd26a79120ddbb139ce38c2ce50f99f1,18.802,77.68,0.0887,0.3395
+exp3,3d,GA18C,123,prompt=a cat inside of a box,mamoeiro,exp3_ga18c_blocks/ga18c_3d_prompt_cat_seed123.png,9a894aa312f6c70fb8b640015fbc15e3,9.834,74.29,0.1099,0.3563
+exp3,3d,GA18C,42,prompt=a mountain landscape at sunset,mamoeiro,exp3_ga18c_blocks/ga18c_3d_prompt_mountain_seed42.png,4844ffb09f85abb553e0384e65595468,15.891,73.87,0.1013,0.4718
+exp3,3d,GA18C,123,prompt=a mountain landscape at sunset,mamoeiro,exp3_ga18c_blocks/ga18c_3d_prompt_mountain_seed123.png,4a6476367a16bd85f5d0d992c7dd8e63,15.497,70.62,0.1249,0.4789
+exp3,3d,GA18C,42,prompt=a portrait of an old man,mamoeiro,exp3_ga18c_blocks/ga18c_3d_prompt_portrait_seed42.png,254b7abd19c41c6cb4687ec9228d1e8a,55.319,75.08,0.0839,0.3571
+exp3,3d,GA18C,123,prompt=a portrait of an old man,mamoeiro,exp3_ga18c_blocks/ga18c_3d_prompt_portrait_seed123.png,7fafbbc6cbb98142ae15fd2adebf3604,18.8,75.67,0.0874,0.3901
+exp3,3d,GA18C,42,prompt=a futuristic cityscape,mamoeiro,exp3_ga18c_blocks/ga18c_3d_prompt_cityscape_seed42.png,982263d2806100f945d9187104119f6f,14.178,75.34,0.082,0.4555
+exp3,3d,GA18C,123,prompt=a futuristic cityscape,mamoeiro,exp3_ga18c_blocks/ga18c_3d_prompt_cityscape_seed123.png,2c55f1c5395b7a5360a628c437c13e4a,14.233,74.9,0.0838,0.4392
+exp3,3e,GA18C,42,reference=mamoeiro,mamoeiro,exp3_ga18c_blocks/ga18c_3e_ref_mamoeiro_seed42.png,fd26a79120ddbb139ce38c2ce50f99f1,18.802,77.68,0.0887,0.3395
+exp3,3e,GA18C,123,reference=mamoeiro,mamoeiro,exp3_ga18c_blocks/ga18c_3e_ref_mamoeiro_seed123.png,9a894aa312f6c70fb8b640015fbc15e3,9.834,74.29,0.1099,0.3563
+exp3,3e,GA18C,42,reference=items_variation,items_variation,exp3_ga18c_blocks/ga18c_3e_ref_items_variation_seed42.png,7846e633fcde03fa7f057f4e8fcd861e,7.588,62.11,0.2538,0.5427
+exp3,3e,GA18C,123,reference=items_variation,items_variation,exp3_ga18c_blocks/ga18c_3e_ref_items_variation_seed123.png,a7ee43d8f7852c13ec1cba1245fe8f19,7.992,70.31,0.1714,0.5243
+exp4,4a,GA18B,42,scale=0.00,items_variation,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed42.png,b90d13710fc83d8c1b58ee328b8bb6d0,8.627,74.44,0.228,0.0935
+exp4,4a,GA18B,123,scale=0.00,items_variation,exp4_text_image_interaction/ga18b_4a_scale_0.00_seed123.png,5bed0ed12b1de995995095d4af3dc1a5,9.941,76.55,0.227,0.1723
+exp4,4a,GA18B,42,scale=0.20,items_variation,exp4_text_image_interaction/ga18b_4a_scale_0.20_seed42.png,4f229a7922b9ce932b8dbb324a5ff7c9,9.777,66.46,0.2175,0.3318
+exp4,4a,GA18B,123,scale=0.20,items_variation,exp4_text_image_interaction/ga18b_4a_scale_0.20_seed123.png,717d6c07ed0afb119d2ed7b41a595c56,10.026,66.23,0.2222,0.3458
+exp4,4a,GA18B,42,scale=0.40,items_variation,exp4_text_image_interaction/ga18b_4a_scale_0.40_seed42.png,49ee8aeddb1e8b0b6e3c8994e479c5e2,5.779,62.07,0.217,0.5243
+exp4,4a,GA18B,123,scale=0.40,items_variation,exp4_text_image_interaction/ga18b_4a_scale_0.40_seed123.png,c85f19b9ab064f0a7102f2728c0cdb31,7.797,61.51,0.2731,0.34
+exp4,4a,GA18B,42,scale=0.60,items_variation,exp4_text_image_interaction/ga18b_4a_scale_0.60_seed42.png,26954a28ee4e8135e20a962553088a15,6.336,62.06,0.1626,0.4677
+exp4,4a,GA18B,123,scale=0.60,items_variation,exp4_text_image_interaction/ga18b_4a_scale_0.60_seed123.png,996a51265c1b5003b4075581570eddfd,7.49,66.15,0.1602,0.3656
+exp4,4a,GA18B,42,scale=0.80,items_variation,exp4_text_image_interaction/ga18b_4a_scale_0.80_seed42.png,0eb990946804b4ac94b62db8bce730b3,5.441,61.61,0.1553,0.5183
+exp4,4a,GA18B,123,scale=0.80,items_variation,exp4_text_image_interaction/ga18b_4a_scale_0.80_seed123.png,db00f691c5274f1e8c0e87eec1453272,7.439,65.83,0.1166,0.4599
+exp4,4a,GA18B,42,scale=1.00,items_variation,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed42.png,83c0aeb057f133d3ad7bc473a31aa24d,4.804,62.77,0.1492,0.4977
+exp4,4a,GA18B,123,scale=1.00,items_variation,exp4_text_image_interaction/ga18b_4a_scale_1.00_seed123.png,b61b436d8de8020448c9f06ea1a66bd7,4.706,68.2,0.0705,0.4828
+exp4,4b,GA18B,42,scale=0.50; prompt=scene,items_variation,exp4_text_image_interaction/ga18b_4b_prompt_minimal_seed42.png,53a3c29aeea3ad62febd65e0ee3ce0cc,8.407,63.74,0.1526,0.6149
+exp4,4b,GA18B,123,scale=0.50; prompt=scene,items_variation,exp4_text_image_interaction/ga18b_4b_prompt_minimal_seed123.png,6fb95aae45d4718ce8aa95e023350dec,6.769,68.75,0.0984,0.6456
+exp4,4b,GA18B,42,scale=0.50; prompt=a beautiful sunset over the ocean,items_variation,exp4_text_image_interaction/ga18b_4b_prompt_moderate_seed42.png,dde7191dd8745b483085d0e713d3707e,7.04,62.1,0.1728,0.426
+exp4,4b,GA18B,123,scale=0.50; prompt=a beautiful sunset over the ocean,items_variation,exp4_text_image_interaction/ga18b_4b_prompt_moderate_seed123.png,49245498f4acde290b90974ba37a3413,4.989,64.63,0.1878,0.3415
+exp4,4b,GA18B,42,"scale=0.50; prompt=a photorealistic panoramic view of a dramatic sunset over a calm tropical ocean, vivid orange and purple sky, detailed 8k",items_variation,exp4_text_image_interaction/ga18b_4b_prompt_detailed_seed42.png,0519be82e738380dafaea04a5b5cfb40,10.317,65.56,0.1284,0.4635
+exp4,4b,GA18B,123,"scale=0.50; prompt=a photorealistic panoramic view of a dramatic sunset over a calm tropical ocean, vivid orange and purple sky, detailed 8k",items_variation,exp4_text_image_interaction/ga18b_4b_prompt_detailed_seed123.png,939ae771b5651875bfe18268345a6383,7.814,64.49,0.18,0.6106
+exp4,4c,GA18B,42,scale=0.50; prompt=household items on a table,items_variation,exp4_text_image_interaction/ga18b_4c_prompt_compatible_seed42.png,de6ce4838068f98490d7287598cfc4cc,7.665,62.24,0.2192,0.3531
+exp4,4c,GA18B,123,scale=0.50; prompt=household items on a table,items_variation,exp4_text_image_interaction/ga18b_4c_prompt_compatible_seed123.png,c37a2b36f497bae2be269de3d5992f9b,5.217,65.44,0.1845,0.3576
+exp4,4c,GA18B,42,scale=0.50; prompt=a mountain landscape at sunset,items_variation,exp4_text_image_interaction/ga18b_4c_prompt_incompatible_seed42.png,f5653cd8b446c9aef64afe36f07eef76,7.419,66.41,0.1969,0.5472
+exp4,4c,GA18B,123,scale=0.50; prompt=a mountain landscape at sunset,items_variation,exp4_text_image_interaction/ga18b_4c_prompt_incompatible_seed123.png,0ea433ffa6fb1d1e705e85d255bd2472,6.547,65.76,0.2,0.54
+exp4,4c,GA18B,42,scale=0.50; prompt=an abstract painting,items_variation,exp4_text_image_interaction/ga18b_4c_prompt_neutral_seed42.png,72122086cc4ec2fbecce59e464235828,10.394,58.16,0.2259,0.3951
+exp4,4c,GA18B,123,scale=0.50; prompt=an abstract painting,items_variation,exp4_text_image_interaction/ga18b_4c_prompt_neutral_seed123.png,c3f578aee51c73036db53ada76e5269e,8.514,64.81,0.1838,0.4845
+exp4,4d,GA18C,42,prompt=a cat inside of a box,mamoeiro,exp4_text_image_interaction/ga18c_4d_prompt_cat_seed42.png,fd26a79120ddbb139ce38c2ce50f99f1,18.802,77.68,0.0887,0.3395
+exp4,4d,GA18C,123,prompt=a cat inside of a box,mamoeiro,exp4_text_image_interaction/ga18c_4d_prompt_cat_seed123.png,9a894aa312f6c70fb8b640015fbc15e3,9.834,74.29,0.1099,0.3563
+exp4,4d,GA18C,42,prompt=a beautiful sunset over the ocean,mamoeiro,exp4_text_image_interaction/ga18c_4d_prompt_sunset_seed42.png,9545ad9382b500ef0c9ebd1e70da2e1b,18.879,71.61,0.1112,0.4177
+exp4,4d,GA18C,123,prompt=a beautiful sunset over the ocean,mamoeiro,exp4_text_image_interaction/ga18c_4d_prompt_sunset_seed123.png,e772f03d9626774146f08919d79481e1,9.657,71.1,0.1142,0.3965
+exp4,4e,GA18B,42,mode=uniform,mamoeiro,exp4_text_image_interaction/ga18b_4e_mode_uniform_seed42.png,f22411d38dd6ddd8c2a69d8e171ef052,5.667,73.94,0.1,0.4182
+exp4,4e,GA18C,42,mode=block,mamoeiro,exp4_text_image_interaction/ga18c_4e_mode_block_seed42.png,fd26a79120ddbb139ce38c2ce50f99f1,18.802,77.68,0.0887,0.3395
+exp4,4e,GA18B,123,mode=uniform,mamoeiro,exp4_text_image_interaction/ga18b_4e_mode_uniform_seed123.png,acb93946a67b413d5973e6425f642952,5.706,69.74,0.0846,0.3163
+exp4,4e,GA18C,123,mode=block,mamoeiro,exp4_text_image_interaction/ga18c_4e_mode_block_seed123.png,9a894aa312f6c70fb8b640015fbc15e3,9.834,74.29,0.1099,0.3563
+exp4,4e,GA18B,456,mode=uniform,mamoeiro,exp4_text_image_interaction/ga18b_4e_mode_uniform_seed456.png,a33195d9f8f1ebeafd459a752dcb9185,3.957,70.72,0.1009,0.428
+exp4,4e,GA18C,456,mode=block,mamoeiro,exp4_text_image_interaction/ga18c_4e_mode_block_seed456.png,9452b21b016ac768baa4c4eb7f763831,5.924,73.98,0.1008,0.3859
+exp7,seed,GA18B,42,default,items_variation,exp7_seed_sensitivity/ga18b_seed_seed42.png,5da14d64dad23939241a56de94e4c103,5.401,59.99,0.156,0.5012
+exp7,seed,GA18C,42,default,mamoeiro,exp7_seed_sensitivity/ga18c_seed_seed42.png,fd26a79120ddbb139ce38c2ce50f99f1,18.802,77.68,0.0887,0.3395
+exp7,seed,GA18B,123,default,items_variation,exp7_seed_sensitivity/ga18b_seed_seed123.png,3ecc8e602b6113200de17369c4d343ea,5.643,67.95,0.0956,0.5926
+exp7,seed,GA18C,123,default,mamoeiro,exp7_seed_sensitivity/ga18c_seed_seed123.png,9a894aa312f6c70fb8b640015fbc15e3,9.834,74.29,0.1099,0.3563
+exp7,seed,GA18B,456,default,items_variation,exp7_seed_sensitivity/ga18b_seed_seed456.png,2358a3e5c0e0f5801f332049cba40c39,6.923,63.81,0.1467,0.7696
+exp7,seed,GA18C,456,default,mamoeiro,exp7_seed_sensitivity/ga18c_seed_seed456.png,9452b21b016ac768baa4c4eb7f763831,5.924,73.98,0.1008,0.3859
+exp7,seed,GA18B,789,default,items_variation,exp7_seed_sensitivity/ga18b_seed_seed789.png,958c602cc4ea916f4de6876383841135,5.537,54.21,0.1218,0.6524
+exp7,seed,GA18C,789,default,mamoeiro,exp7_seed_sensitivity/ga18c_seed_seed789.png,53c344bbbdf29d2156ea417895b18643,8.971,76.06,0.0905,0.511
+exp7,seed,GA18B,1024,default,items_variation,exp7_seed_sensitivity/ga18b_seed_seed1024.png,228c45ee8ba594700d288402f65a1f73,4.781,61.35,0.1714,0.726
+exp7,seed,GA18C,1024,default,mamoeiro,exp7_seed_sensitivity/ga18c_seed_seed1024.png,4d68d686a5c14bfa5b8aecc0663d6c5a,9.121,75.6,0.0927,0.3759
+exp7,seed,GA18B,2048,default,items_variation,exp7_seed_sensitivity/ga18b_seed_seed2048.png,822e0ca20dc773bd39bdeeba4aba4779,6.963,64.43,0.1647,0.7301
+exp7,seed,GA18C,2048,default,mamoeiro,exp7_seed_sensitivity/ga18c_seed_seed2048.png,b547f462cfa60d40cdf33d22c578ed61,15.542,75.58,0.125,0.4077
+exp7,seed,GA18B,3000,default,items_variation,exp7_seed_sensitivity/ga18b_seed_seed3000.png,5f31e4d212cb9e300dfc65b941af88d2,6.075,65.73,0.0535,0.6317
+exp7,seed,GA18C,3000,default,mamoeiro,exp7_seed_sensitivity/ga18c_seed_seed3000.png,71c24810fd5f8da98f10969fa8eec9d8,13.748,76.34,0.0966,0.4837
+exp7,seed,GA18B,4096,default,items_variation,exp7_seed_sensitivity/ga18b_seed_seed4096.png,2c5cf87bdfaf6a8c73d6a7651446b1d5,7.391,72.02,0.0955,0.5039
+exp7,seed,GA18C,4096,default,mamoeiro,exp7_seed_sensitivity/ga18c_seed_seed4096.png,384116598ab31d758b116c08dd18a526,14.926,70.55,0.0861,0.4295

@@ -1,0 +1,30 @@
+\section{Skip connections and bottleneck size}
+\begin{table*}[t]
+\caption{The study: clean and 30\%-noise test MSE, clean PSNR, and clean standard SSIM, as means over seeds 42, 43, and 44 with the ranges in parentheses. The autoencoder is one run, and its 30\%-noise MSE is not a matched task. $^{\mathrm{a}}$PSNR of the mean MSE.}
+\label{tab:study}
+\centering\small
+\resizebox{\textwidth}{!}{\input{table_study.tex}}
+\end{table*}
+\subsection{Skip connections}
+With skips, the clean MSE is \N{skip_clean_6} against \N{noskip_clean_6} without (Table~\ref{tab:study}). At every matched seed, the skip-free model is worse by a factor of \N{skip_ratio_lo} to \N{skip_ratio_hi}, with initial weights, batches, and noise matched within each seed, and the seed ranges do not overlap. On 30\%-noise input, the skips lower the error by \N{skip_noise_pct}\% (\N{skip_noisy_6} against \N{noskip_noisy_6}), again with non-overlapping ranges. PSNR and the single-window SSIM order the pair the same way, but by the standard SSIM, the skip-free UNet scores higher at \N{ssim_noskip_higher_n} of the three seeds and on average (\N{noskip_ssim} against \N{skip_ssim}). The claim is therefore that the skips halve the MSE, not that they are better by every measure. Why they help was not measured; they give the decoder the encoder's 32$\times$32 and 16$\times$16 maps, and preserved fine detail is a plausible reading. The saved skip-free UNet (clean MSE \N{un_clean_6}) falls inside the retrained skip-free range, so the original clean MSE replicates.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../hw8_experiments/unet_skip_study_20261111/figures/reconstructions_unet_variants.png}
+\caption{The first eight test digits (top row) through the four UNet variants (seed 42) and the autoencoder. By eye, the 2-value UNet turns both 4s into 9s, as the autoencoder does.}
+\label{fig:variants}
+\end{figure}
+
+\subsection{Bottleneck size}
+Within the skip-free UNet, narrowing the middle layer from 4,096 values to 16 raises the clean MSE from \N{noskip_clean_6} to \N{l16_clean_6}, a factor of \N{bn16_ratio}, and narrowing it to 2 values raises the MSE by a further factor of \N{bn2_ratio}, to \N{l2_clean_6}, \N{bn_total_ratio} times the skip-free value in all. The convolutions, training recipe, and seeds are unchanged; the bottleneck adds two linear layers, and no 4,096-value model with them was trained, so only the step from 16 values to 2 changes the width alone. On the dark-background inputs, the copy errors rise toward the autoencoder's (Table~\ref{tab:copy}): the 16-value model copies only partly, and the 2-value model's seed-mean copy errors are within \N{copy_l2_ae_max_pct1}\% of the autoencoder's on every transformed input (\N{copy_l2_ae_seed_max_pct}\% at most for a single seed). By eye, it turns both 4s among the first eight test digits into 9s, as the autoencoder does (Fig.~\ref{fig:variants}).
+
+The 2-value UNet lands near the autoencoder: its clean MSE is \N{l2_vs_ae_pct}\% higher (\N{l2_vs_ae_lo}\% to \N{l2_vs_ae_hi}\% across seeds). It is near, not equal. It decodes through \N{dec_l2} parameters after the 2-value layer, against the autoencoder's \N{dec_ae} in the decoder, and it trains to denoise with Adam and no batch normalization, whereas the autoencoder trains on clean images with AdamW and batch normalization. The controlled evidence is the comparison within the UNet family; the comparison with the autoencoder is not controlled.
+
+Generator samples (the course's five-step generator from the same starting noise, eight samples per model, one seed; Fig.~\ref{fig:generator}) differ by eye: the 2-value model gives blurred average digits that look alike, the 16-value model the most readable digits, and the models with and without skips tangles of strokes with some digit-like shapes. No metric was computed for the samples, so these are impressions, not measurements.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../hw8_experiments/unet_skip_study_20261111/figures/generator_unet_variants.png}
+\caption{Samples from the course's five-step generator, started from the same uniform noise, for the saved skip-free UNet and the four variants (seed 42). Described by eye only; no metric was computed.}
+\label{fig:generator}
+\end{figure}

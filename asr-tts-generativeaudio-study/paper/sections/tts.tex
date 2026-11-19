@@ -1,0 +1,67 @@
+\section{Text to speech}\label{sec:tts}
+
+\subsection{SpeechT5: the speaker embedding}
+
+Table~\ref{tab:speecht5} gives the six SpeechT5 clips (seed \N{seed_t5}). With the x-vector, each clip was longer than with a zero vector, by \N{t5_longer_hd}\% (hello\_dog), \N{t5_longer_ll}\% (llamas), and \N{t5_longer_bk}\% (banking), and had \N{t5_rms_lo} to \N{t5_rms_hi} times the RMS. By eye in Fig.~\ref{fig:speecht5}, which shows hello\_dog, the x-vector clip has the evenly spaced harmonic lines of voiced speech under its formant bands, and the zero-vector clip has formant bands without them. The measures agree. Median spectral flatness is \N{flat_z_lo} to \N{flat_z_hi} with the zero vector against \N{flat_x_lo} to \N{flat_x_hi} with the x-vector, and pYIN~\cite{mauch2014} (40 to 1000~Hz) finds a pitch in \N{t5_voiced_z_hd}\%, \N{t5_voiced_z_bk}\%, and \N{t5_voiced_z_ll}\% of the zero-vector frames (hello\_dog, banking, llamas) against \N{voiced_x_lo}\% to \N{voiced_x_hi}\% of the x-vector frames, whose median pitch is \N{f0_x_lo} to \N{f0_x_hi}~Hz. pYIN may be a weak check on these voices, though: it finds a pitch in only \N{mms_voiced}\% of the frames of an MMS-TTS clip (flatness \N{mms_flat}) that Whisper transcribed with one error (Section~\ref{sec:cross}), and no pitch labels exist to test it. Whether the zero-vector speech can be understood was not measured; none of it was transcribed, and no one listened.
+
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{4pt}
+\caption{SpeechT5 TTS with the CMU ARCTIC x-vector and with a zero vector, seed \N{seed_t5}, one clip each: duration, RMS, share of frames pYIN calls voiced, median pitch (Hz; left out for the zero vector, where pYIN's fewer voiced frames give medians at or near the bottom of its range), and median spectral flatness.}
+\label{tab:speecht5}
+\footnotesize
+\input{table_speecht5.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{speecht5_speaker_spectrograms.png}
+\caption{Spectrograms of SpeechT5's hello\_dog clip with the x-vector (top) and with a zero vector (bottom), up to 4~kHz, on the same time axis.}
+\label{fig:speecht5}
+\end{figure}
+
+\subsection{MMS-TTS: seed and speaking rate}
+
+At seed 555 (Fig.~\ref{fig:mms}), rate 0.8 made both clips longer than rate 1.0, by \N{mms_longer_lo}\% to \N{mms_longer_hi}\%, and rate 1.2 made them \N{mms_shorter_lo}\% to \N{mms_shorter_hi}\% shorter; scaling durations exactly by the inverse of the rate would give \N{inv_08_pct}\% and \N{inv_12_pct}\%. The seed alone also changes the length: across seeds \N{mms_seeds} at rate 1.0, duration spans \N{mms_dur_range_hd}\% (hello\_dog) and \N{mms_dur_range_bk}\% (banking) from shortest to longest, with coefficients of variation of \N{mms_dur_cv_hd}\% and \N{mms_dur_cv_bk}\%; RMS spans \N{mms_rms_range_hd}\% and \N{mms_rms_range_bk}\% (coefficients of variation \N{mms_rms_cv_hd}\% and \N{mms_rms_cv_bk}\%). The rate test used one seed and one clip per setting, so its effect was measured at one seed (the code resets the seed before each rate); how it varies across seeds is unknown.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.78\columnwidth]{mms_speaking_rate.png}
+\caption{MMS-TTS clip duration against speaking rate (seed 555, one clip per point). Dotted: the duration at rate 1.0 divided by the rate.}
+\label{fig:mms}
+\end{figure}
+
+\subsection{Bark: prompt cues and voice presets}
+
+Table~\ref{tab:bark} gives the \N{fit_n} Bark clips. Scored against the words to be spoken, the plain prompt had a mean round-trip WER of \N{bark_plain} over its two seeds, the ``expr'' prompt \N{bark_expr}, and ``strong\_expr'' \N{bark_strong}. Scored against the prompt as written, as the assignment logged them, the last two were \N{bark_expr_logged} and \N{bark_strong_logged}: counting ``[laughs]'' and ``[gasps]'' as words inflated the expressive prompts' error. Part of what remains may be the evaluator's rather than Bark's: the ``expr'' clip at seed 42 came back without the ``uh'' and one of the two ``and''s of ``And, uh --- and'' (\N{bark_expr42_spoken} over \N{bark_expr42_words} spoken words), and a transcript alone cannot tell whether Bark or Whisper left them out; without ``uh'' in the reference, the style's mean is \N{bark_expr_nouh}. The two seeds of each expressive style differ widely, so two seeds cannot rank the styles. The expressive clips ran \N{bark_longer_lo}\% to \N{bark_longer_hi}\% longer than the plain clip with the same seed. Whether Bark laughed or gasped where the prompt asked was not checked.
+
+On hello\_dog, \N{n_7b_exact} of the \N{n_7b} preset and no-preset clips came back exact; preset 6 with seed 123 came back as ``Hello, my God, this queue.'' (WER \N{bark_p6_123}). The no-preset clips were exact on both seeds, so these runs do not show that presets make Bark more consistent.
+
+\begin{table*}[t]
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\caption{Bark-small on the CPU, one clip per row: prompt styles (7A; no preset) and voice presets on hello\_dog (7B). Round-trip WER as logged (bracketed cues counted as words) and against the words to be spoken. Time is the model call.}
+\label{tab:bark}
+\footnotesize
+\input{table_bark.tex}
+\end{table*}
+
+\subsection{Bark's export header}
+
+The course scripts save Bark's 24~kHz audio with a 16~kHz header. The header test wrote the same samples under both headers (identical in the plain pair kept in the repository and, by the original files, in all \N{c7_identical} pairs), so the 16~kHz file plays at \N{c7_slow} times the speed, \N{c7_st} semitones lower; that much holds by construction. What it does to recognition is unclear (Table~\ref{tab:header}): Whisper did worse on \N{c7_worse} of the \N{c7_n} clips, better on \N{c7_better}, and the same on \N{c7_same}, one clip each. No one listened, so nothing here says the slowed file sounds worse.
+
+\begin{table}[t]
+\centering
+\caption{Bark's seed-42 clips saved with their own 24~kHz header and with a 16~kHz header (same samples): duration as played, WER against the words to be spoken, and the 16~kHz transcript where the WER rose.}
+\label{tab:header}
+\footnotesize
+\input{table_header.tex}
+\end{table}
+
+\subsection{Repeats with a fixed seed}
+
+All three TTS models repeated byte for byte with a fixed seed: MMS-TTS in \N{rep_mms} pairs of files, Bark in \N{rep_bark}, and SpeechT5 in \N{rep_t5}, including repeats across separate sessions (a test run and the full run). Every unseeded pair that was compared differed. These comparisons used output files that the repository does not keep. What it does keep agrees: the two seed-555 MMS-TTS runs at rate 1.0 log the same sample count and RMS, and the kept cross-system MMS-TTS clips, made in the other session, have that sample count and, to 16-bit precision, that RMS.
+
+\subsection{Time}
+
+All TTS models ran on the CPU. Per second of audio, MMS-TTS took \N{tpas_mms_lo} to \N{tpas_mms_hi}~s (\N{n_tpas_mms} clips), SpeechT5 \N{tpas_t5_lo} to \N{tpas_t5_hi}~s (\N{n_tpas_t5}), and Bark \N{tpas_bark_lo} to \N{tpas_bark_hi}~s (\N{n_tpas_bark}). Comparing the extremes, Bark took \N{bark_x_t5_lo} to \N{bark_x_t5_hi} times as long as SpeechT5 per second of audio and \N{bark_x_mms_lo} to \N{bark_x_mms_hi} times as long as MMS-TTS. Bark's time follows its output length: over its \N{fit_n} clips, time is \N{fit_slope}~s per second of audio plus \N{fit_preset}~s with a preset ($R^2$ \N{fit_r2}, no intercept). Every preset clip is the short hello\_dog sentence, so the preset's extra time is known for that sentence only. Bark was not run on a GPU here, so these ratios show nothing about it there.

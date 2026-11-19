@@ -1,0 +1,105 @@
+/* Chapter V's second live plate "When each pair settles": a type case. The columns are the guidance
+   values, the rows the step counts the run measured (the latest at the top, under the row for pairs that
+   never settle), and each pair is a sort filed in the compartment where it settles. The chosen pair's
+   sorts are printed in the chapter's ink and linked by a rule; the medians are rules in the book's ink.
+   Under the case, the chosen pair's line is set as sorts in a composing stick. Every rule is scoped to
+   the plate. */
+[data-demo="cfg-settle-case"] .csc { container-type: inline-size; display: grid; gap: 18px; color: var(--ink); font-family: var(--serif); }
+[data-demo="cfg-settle-case"] .csc p { margin: 0; }
+[data-demo="cfg-settle-case"] .csc-error { font-style: italic; color: var(--ink-2); padding: 30px 0; }
+
+/* the measures: three sorts, the chosen one reversed */
+[data-demo="cfg-settle-case"] fieldset { border: 0; margin: 0; padding: 0; min-width: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+[data-demo="cfg-settle-case"] legend { float: left; width: 100%; padding: 0; margin: 0 0 6px; font: 600 0.76rem/1.2 var(--serif); letter-spacing: 0.02em; color: var(--ink-2); }
+[data-demo="cfg-settle-case"] .csc-m { position: relative; display: inline-flex; flex: 1 1 0; max-width: 13rem; }
+[data-demo="cfg-settle-case"] .csc-m input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
+[data-demo="cfg-settle-case"] .csc-m > span { flex: 1; display: grid; align-content: center; gap: 2px; min-height: 46px; padding: 5px 10px; border: 1px solid var(--ink); background: var(--paper); cursor: pointer; user-select: none; transition: background-color 0.12s, color 0.12s; }
+[data-demo="cfg-settle-case"] .csc-m b { font: 600 0.9rem/1.15 var(--serif); }
+[data-demo="cfg-settle-case"] .csc-m i { font: 400 0.74rem/1.2 var(--serif); font-style: normal; font-variant-numeric: tabular-nums; color: var(--ink-2); }
+[data-demo="cfg-settle-case"] .csc-m:hover > span { background: color-mix(in oklab, var(--ink) 7%, var(--paper)); }
+[data-demo="cfg-settle-case"] .csc-m input:checked + span { background: var(--ink); color: var(--paper); }
+[data-demo="cfg-settle-case"] .csc-m input:checked + span i { color: color-mix(in oklab, var(--paper) 75%, var(--ink)); }
+[data-demo="cfg-settle-case"] .csc-m input:focus-visible + span { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+
+[data-demo="cfg-settle-case"] .csc-body { display: grid; gap: 18px; }
+@container (min-width: 640px) { [data-demo="cfg-settle-case"] .csc-body { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 26px; align-items: start; } }
+
+/* ---- the case ------------------------------------------------------------------------------------ */
+[data-demo="cfg-settle-case"] .csc-casewrap { position: relative; }
+[data-demo="cfg-settle-case"] .csc-case { --rlw: 2.9rem; --s: 11px; position: relative; z-index: 1; display: grid; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); outline: none; }
+@container (min-width: 460px) { [data-demo="cfg-settle-case"] .csc-case { --rlw: 3.3rem; --s: 13px; } }
+[data-demo="cfg-settle-case"] .csc-case:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 4px; }
+[data-demo="cfg-settle-case"] .csc-under { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
+[data-demo="cfg-settle-case"] .csc-under { z-index: 0; }
+[data-demo="cfg-settle-case"] .csc-under .med { stroke: var(--ink); stroke-width: 2; transition: opacity 0.15s; }
+[data-demo="cfg-settle-case"] .csc-under .path { fill: none; stroke: var(--accent-ink); stroke-width: 1.5; stroke-linejoin: round; transition: opacity 0.15s; }
+[data-demo="cfg-settle-case"] .csc-row { display: grid; grid-template-columns: var(--rlw) repeat(8, minmax(0, 1fr)); }
+[data-demo="cfg-settle-case"] .csc-row + .csc-row { border-top: 1px solid var(--rule); }
+[data-demo="cfg-settle-case"] .csc-row.is-never { border-bottom: 1px solid var(--ink); }
+[data-demo="cfg-settle-case"] .csc-rl { display: grid; align-content: center; padding: 0 6px 0 0; font: 400 0.7rem/1.1 var(--type); font-variant-numeric: tabular-nums; color: var(--ink-2); text-align: right; }
+[data-demo="cfg-settle-case"] .csc-rl small { display: block; font: 400 0.6rem/1.1 var(--serif); color: var(--ink-3); }
+[data-demo="cfg-settle-case"] .csc-row.is-never .csc-rl { font: 600 0.72rem/1.1 var(--serif); color: var(--ink); }
+[data-demo="cfg-settle-case"] .csc-row.is-empty .csc-rl { font-size: 0.56rem; color: var(--ink-3); }
+[data-demo="cfg-settle-case"] .csc-head .csc-rl { align-content: end; padding-bottom: 4px; }
+[data-demo="cfg-settle-case"] .csc-head .csc-rl i { display: block; font: 400 0.6rem/1.2 var(--serif); font-style: normal; color: var(--ink-3); white-space: nowrap; }
+[data-demo="cfg-settle-case"] .csc-gh { min-width: 0; min-height: 40px; margin: 0; padding: 0; border: 0; border-left: 1px solid var(--rule); background: none; color: var(--ink-2); font: 750 0.92rem/1 var(--fat); font-variation-settings: "opsz" 16; font-variant-numeric: tabular-nums; cursor: pointer; }
+[data-demo="cfg-settle-case"] .csc-gh:hover { color: var(--ink); }
+[data-demo="cfg-settle-case"] .csc-gh.is-on { background: var(--ink); color: var(--paper); }
+[data-demo="cfg-settle-case"] .csc-gh:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: -2px; }
+[data-demo="cfg-settle-case"] .csc-cell { display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 2px; min-width: 0; min-height: calc(var(--s) + 6px); padding: 3px 2px; border-left: 1px solid var(--rule); }
+[data-demo="cfg-settle-case"] .csc-row.is-empty .csc-cell { min-height: 9px; padding: 0; }
+[data-demo="cfg-settle-case"] .csc-cell.is-col { background: color-mix(in srgb, var(--accent-ink) 9%, transparent); }
+[data-demo="cfg-settle-case"] .csc-foot .csc-rl { font: 600 0.66rem/1.1 var(--serif); color: var(--ink-2); }
+[data-demo="cfg-settle-case"] .csc-med { display: grid; place-items: center; min-height: 26px; border-left: 1px solid var(--rule); font: 600 0.74rem/1 var(--type); font-variant-numeric: tabular-nums; }
+[data-demo="cfg-settle-case"] .csc-med.is-never { font: italic 600 0.7rem/1 var(--serif); }
+
+/* a sort: a small body of type with its prompt's figure on its face */
+[data-demo="cfg-settle-case"] .csc-sort { display: grid; place-items: center; width: var(--s); height: calc(var(--s) + 1px); margin: 0; padding: 0; border: 1px solid var(--ink-3); border-radius: 0; background: var(--paper); color: var(--ink-2); font: 600 calc(var(--s) - 4px)/1 var(--type); }
+[data-demo="cfg-settle-case"] .csc-sort.is-pair { position: relative; z-index: 1; background: var(--accent-ink); border-color: var(--accent-ink); color: var(--paper); }
+[data-demo="cfg-settle-case"] .csc-sort.is-sel { outline: 2px solid var(--ink); outline-offset: 1px; }
+
+/* ---- the side: the key and the pairs -------------------------------------------------------------- */
+[data-demo="cfg-settle-case"] .csc-side { display: grid; gap: 14px; align-content: start; }
+[data-demo="cfg-settle-case"] .csc-key { display: grid; gap: 4px; font: 400 0.82rem/1.35 var(--serif); color: var(--ink-2); }
+[data-demo="cfg-settle-case"] .csc-keyhead { color: var(--ink); }
+[data-demo="cfg-settle-case"] .csc-key > span:not(.csc-keyhead) { display: flex; align-items: center; gap: 8px; }
+[data-demo="cfg-settle-case"] .csc-sortk { display: inline-grid; place-items: center; flex: none; width: 13px; height: 14px; border: 1px solid var(--ink-3); background: var(--paper); font: 600 9px/1 var(--type); font-style: normal; color: var(--ink-2); }
+[data-demo="cfg-settle-case"] .csc-medk { display: inline-block; flex: none; width: 13px; height: 0; border-top: 2px solid var(--ink); }
+[data-demo="cfg-settle-case"] .csc-pathk { display: inline-block; flex: none; width: 13px; height: 0; border-top: 1.5px solid var(--accent-ink); }
+[data-demo="cfg-settle-case"] .csc-pairs { display: grid; gap: 4px; }
+[data-demo="cfg-settle-case"] .csc-prow { display: grid; grid-template-columns: minmax(0, 1fr) repeat(3, 3.4rem); gap: 0; align-items: stretch; }
+[data-demo="cfg-settle-case"] .csc-pname { display: flex; align-items: center; gap: 7px; font: 400 0.84rem/1.2 var(--serif); padding-right: 8px; }
+[data-demo="cfg-settle-case"] .csc-pname i { font: 600 0.7rem/1 var(--type); font-style: normal; color: var(--ink-3); }
+[data-demo="cfg-settle-case"] .csc-pb { min-height: 40px; margin: 0; padding: 0; border: 1px solid var(--ink); border-radius: 0; background: var(--paper); color: var(--ink); font: 500 0.78rem/1 var(--type); font-variant-numeric: tabular-nums; cursor: pointer; }
+[data-demo="cfg-settle-case"] .csc-pb + .csc-pb { border-left: 0; }
+[data-demo="cfg-settle-case"] .csc-pb:hover { background: color-mix(in oklab, var(--ink) 7%, var(--paper)); }
+[data-demo="cfg-settle-case"] .csc-pb.is-on { background: var(--accent-ink); border-color: var(--accent-ink); color: var(--paper); }
+[data-demo="cfg-settle-case"] .csc-pb.is-on + .csc-pb { border-left: 1px solid var(--ink); }
+[data-demo="cfg-settle-case"] .csc-pb:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; position: relative; z-index: 1; }
+
+/* ---- the stick: the chosen pair's line ------------------------------------------------------------- */
+[data-demo="cfg-settle-case"] .csc-stickwrap { display: grid; gap: 8px; }
+[data-demo="cfg-settle-case"] .csc-stickhead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
+[data-demo="cfg-settle-case"] .csc-stickhead b { font: 780 1.08rem/1.15 var(--fat); font-variation-settings: "opsz" 24; }
+[data-demo="cfg-settle-case"] .csc-stickhead span { font: 400 0.82rem/1.35 var(--serif); color: var(--ink-2); }
+[data-demo="cfg-settle-case"] .csc-stick { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 3px; padding: 8px; border: 1px solid var(--ink); background:
+  linear-gradient(var(--rule-2), var(--rule-2)) left 4px top 50% / 1px 60% no-repeat, linear-gradient(var(--rule-2), var(--rule-2)) right 4px top 50% / 1px 60% no-repeat; }
+[data-demo="cfg-settle-case"] .csc-s { position: relative; display: grid; gap: 3px; justify-items: center; padding: 5px 2px 6px; border: 1px solid var(--rule-2); background: var(--paper); }
+[data-demo="cfg-settle-case"] .csc-s i { font: 400 0.6rem/1 var(--type); font-style: normal; color: var(--ink-3); }
+[data-demo="cfg-settle-case"] .csc-s b { font: 600 0.74rem/1 var(--type); font-variant-numeric: tabular-nums; }
+[data-demo="cfg-settle-case"] .csc-s.is-over { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+[data-demo="cfg-settle-case"] .csc-s.is-over i { color: color-mix(in oklab, var(--paper) 70%, var(--ink)); }
+[data-demo="cfg-settle-case"] .csc-s.is-run::after { content: ""; position: absolute; left: -2px; right: -2px; top: -6px; height: 3px; background: var(--accent-ink); }
+[data-demo="cfg-settle-case"] .csc-s.is-start::before { content: ""; position: absolute; left: -2px; top: -6px; width: 3px; height: 12px; background: var(--accent-ink); }
+[data-demo="cfg-settle-case"] .csc-s.is-ref { border-style: dashed; background: transparent; }
+[data-demo="cfg-settle-case"] .csc-s.is-ref b { font-weight: 400; color: var(--ink-2); }
+[data-demo="cfg-settle-case"] .csc-verdict { grid-column: 1 / -1; font: 600 0.86rem/1.3 var(--serif); color: var(--ink); padding-top: 2px; }
+
+[data-demo="cfg-settle-case"] .csc-say { font: 400 0.98rem/1.5 var(--serif); max-width: 46rem; }
+[data-demo="cfg-settle-case"] .csc-status { font: italic 400 0.8rem/1.3 var(--serif); color: var(--ink-3); min-height: 1em; }
+[data-demo="cfg-settle-case"] .csc-notes { display: grid; gap: 8px; padding-top: 10px; border-top: 1px solid var(--rule-2); font-size: 0.84rem; line-height: 1.5; color: var(--ink-2); }
+[data-demo="cfg-settle-case"] .csc-notes b { font-weight: 600; color: var(--ink); }
+[data-demo="cfg-settle-case"] .csc-checked { font: 400 0.76rem/1.4 var(--serif); color: var(--ink-3); }
+[data-demo="cfg-settle-case"] .csc-checked:empty { display: none; }
+
+[data-demo="cfg-settle-case"] figcaption .cap { overflow-wrap: anywhere; }

@@ -1,0 +1,17 @@
+experiment,final_train_loss,final_eval_loss,time_seconds,config
+latent_2,0.045428,0.044368,122.70,"{'latent_dim': 2, 'n_params': 22177795}"
+latent_8,0.022957,0.021371,121.29,"{'latent_dim': 8, 'n_params': 22208521}"
+latent_16,0.015541,0.014064,120.45,"{'latent_dim': 16, 'n_params': 22249489}"
+activation_none,0.015689,0.014188,120.92,{'final_activation': 'none'}
+activation_sigmoid,0.010919,0.009293,122.47,{'final_activation': 'sigmoid'}
+lr_none,0.015808,0.014268,122.39,{'scheduler': 'none'}
+lr_step,0.016830,0.015308,120.84,{'scheduler': 'step'}
+lr_exponential,0.023617,0.022369,120.97,{'scheduler': 'exponential'}
+lr_cosine,0.016678,0.015333,121.69,{'scheduler': 'cosine'}
+lr_linear,0.015790,0.014195,122.80,{'scheduler': 'linear'}
+depth_shallow,0.017973,0.016865,120.28,"{'depth': 'shallow', 'n_params': 5529105}"
+depth_standard,0.015763,0.014701,121.17,"{'depth': 'standard', 'n_params': 22249489}"
+depth_deep,0.014799,0.016302,126.13,"{'depth': 'deep', 'n_params': 38900113}"
+eval_interval_50,0.015528,0.014140,178.12,"{'eval_interval': 50, 'n_eval_points': 18}"
+eval_interval_100,0.015644,0.014039,121.95,"{'eval_interval': 100, 'n_eval_points': 9}"
+eval_interval_200,0.015366,0.013889,91.73,"{'eval_interval': 200, 'n_eval_points': 4}"

@@ -1,0 +1,34 @@
+{
+  "id": "pndm-leading_p2_s7_g00.0_n001",
+  "arm": "pndm-leading",
+  "scheduler": "pndm",
+  "spacing": "leading",
+  "prompt_index": 2,
+  "prompt": "An isometric illustration of a lighthouse on a rocky island at sunset",
+  "seed": 7,
+  "guidance": 0.0,
+  "steps": 1,
+  "timesteps": [
+    1
+  ],
+  "unet_passes": 1,
+  "unet_seconds": 0.0504,
+  "seconds": 0.208,
+  "metrics": {
+    "num_inference_steps": 1,
+    "guidance_scale": 0.0,
+    "mean_pixel": 0.466832,
+    "std_pixel": 0.35168,
+    "saturation_pct": 28.4335,
+    "dynamic_range": 1.0,
+    "colorfulness": 0.024239,
+    "entropy": 6.9898,
+    "generation_time_sec": 0.129
+  },
+  "files": {
+    "images/pndm-leading_p2_s7_g00.0_n001.png": 575909,
+    "latents/pndm-leading_p2_s7_g00.0_n001.npy": 32896
+  },
+  "session": "20261111_200927",
+  "finished": "2026-11-11T20:22:33"
+}

@@ -1,0 +1,90 @@
+{
+  "project": "diffusion-model-epoch-study",
+  "made_by": "figures/site/make_site_figures.py",
+  "style": {
+    "fonts": "Bricolage Grotesque (opsz 14, weights 400 and 650), from docs/assets/themes/specimen/fonts",
+    "colors": {
+      "first epochs (blue)": {
+        "light": "#285cc2",
+        "dark": "#9bbeff"
+      }
+    },
+    "background": "transparent",
+    "light_mount": "#fcfcfa",
+    "dark_mount": "#20201e"
+  },
+  "figures": [
+    {
+      "name": "loss_by_run",
+      "kind": "chart",
+      "chapter_figure": "hw7_output/colab_results/hw7_results_20260208_185411/loss_by_run.png",
+      "source_script": "hw7_scripts/results_summary.py (plot_losses)",
+      "data": [
+        "hw7_output/colab_results/hw7_results_20260208_185411/all_results.json"
+      ],
+      "outputs": {
+        "light": "loss_by_run.light.svg",
+        "dark": "loss_by_run.dark.svg"
+      },
+      "bytes": {
+        "light": 65059,
+        "dark": 65059
+      },
+      "check": {
+        "light": {
+          "series": 21,
+          "points": 224,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "0f2b6f783bb2e35fb4051ab5576c86d8695c41d044b7f4d5feffe4a7b59c9ce2",
+          "match": true
+        },
+        "dark": {
+          "series": 21,
+          "points": 224,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "0f2b6f783bb2e35fb4051ab5576c86d8695c41d044b7f4d5feffe4a7b59c9ce2",
+          "match": true
+        },
+        "method": "Ran plot_losses without writing its file and compared it with the site version (site_style.compare): every shown series (lines, points, the band), the axis limits, scales, and explicitly set ticks, each series' style against its legend entry, and every word."
+      }
+    },
+    {
+      "name": "samples_grid",
+      "kind": "image grid",
+      "chapter_figure": "hw7_output/colab_results/hw7_results_20260208_185411/samples_grid.png",
+      "source_script": "hw7_scripts/sample_statistics.py (recover_samples and make_grid)",
+      "data": [
+        "hw7_output/colab_results/hw7_results_20260208_185411/GA7Fepoch51 to GA7Fepoch60 (GA7E_<epoch>.png, GA7G_final.png, GA7H_final.png)"
+      ],
+      "outputs": {
+        "light": "samples_grid.light.webp",
+        "dark": "samples_grid.dark.webp"
+      },
+      "bytes": {
+        "light": 1067408,
+        "dark": 1067696
+      },
+      "check": {
+        "light": {
+          "tiles": 120,
+          "expected": 120,
+          "match": true,
+          "mismatched": []
+        },
+        "dark": {
+          "tiles": 120,
+          "expected": 120,
+          "match": true,
+          "mismatched": []
+        },
+        "method": "Read the written file back and compared all 120 tiles, at the positions of a ten-by-twelve grid computed separately from the drawing, pixel for pixel, with the sample recover_samples reads from the run's figures, enlarged 2x with nearest-neighbor resampling; the read-back blocks are uniform (largest difference 0)."
+      }
+    }
+  ]
+}

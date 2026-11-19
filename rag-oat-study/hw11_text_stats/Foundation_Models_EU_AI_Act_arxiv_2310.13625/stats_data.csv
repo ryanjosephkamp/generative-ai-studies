@@ -1,0 +1,2 @@
+avg_chars_per_page,avg_chunk_length_chars,avg_sentence_length,avg_words_per_chunk,avg_words_per_page,doc_label,max_chunk_length_chars,median_chunk_length_chars,min_chunk_length_chars,std_chunk_length_chars,total_characters,total_chunks,total_pages,total_sentences,total_words,type_token_ratio,unique_words
+3462.8,433.8,11.2,62.8,499.8,Foundation_Models_EU_AI_Act_arxiv_2310.13625,499,455.5,24,84.1,86571,232,25,1119,12495,0.1774,2216

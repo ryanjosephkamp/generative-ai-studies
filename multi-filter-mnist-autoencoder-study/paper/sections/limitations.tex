@@ -1,0 +1,9 @@
+\section{Limitations}
+\begin{itemize}
+\item Each filter's model was trained once with no seed. Run-to-run spread is known only for the course model on one filter, from four runs whose other settings were not all logged, so the comparison between close filters is uncertain.
+\item Every comparison model was trained for five epochs and had not converged, so the comparison describes five epochs.
+\item Raw MSE depends on each target's scale. The baselines correct for it only in part, and the two normalized measures disagree on the last three filters.
+\item There is no control run of the same model trained to reproduce its input, so the share of the error that comes from the 16-number code is inferred, not measured.
+\item The comparison and the single-filter run use different models, hardware, and training lengths.
+\item The targets are Pillow's, including the unfiltered border (two pixels wide for BLUR), which puts a dark frame on the CONTOUR and EMBOSS targets.
+\end{itemize}

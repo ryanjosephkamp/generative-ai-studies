@@ -1,0 +1,27 @@
+\section{A wrongly declared sampling rate}\label{sec:speed}
+
+Table~\ref{tab:speed} and Fig.~\ref{fig:speed} give mean WER on the \N{n_clips9} clips both assignments used, by the speed and pitch at which each model heard them. The two wav2vec~2.0 runs are listed apart, as are Whisper-small's \texttt{generate()} (assignment~13) and pipeline (assignment~14) runs. Where they overlap, wav2vec~2.0's two runs gave the same words on \N{same9_w2v_16k} of \N{n_clips9} clips at the true speed and \N{same9_w2v_8k} of \N{n_clips9} at double speed; Whisper's two paths gave the same words on \N{same9_small_16k} and \N{same9_small_8k}.
+
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\caption{Mean WER on \N{n_clips9} clips by the speed each model heard (16~kHz over the array's rate) and the pitch shift in semitones. In parentheses: clips worse than at 1$\times$; no clip was better. w2v: wav2vec~2.0; Wh.: Whisper-small \texttt{generate()} or pipeline. SpeechT5 is capped at about \N{t5_cap_max} characters. One run per cell; assignment~13's devices inferred.}
+\label{tab:speed}
+\footnotesize
+\input{table_speed.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{asr_speed_mismatch.png}
+\caption{Mean WER against the playback speed heard by the model (log scale), on the same \N{n_clips9} clips. Solid lines: assignment~13; dotted and dashed: assignment~14.}
+\label{fig:speed}
+\end{figure}
+
+\textbf{wav2vec~2.0} was worse than at its true speed on all \N{n_clips9} clips at every other speed, in both runs. Its mean WER went from \N{sp_w13_1x} to \N{sp_w13_2x} at double speed, \N{sp_w13_s726} at 0.726$\times$, \N{sp_w14_s667} at 0.667$\times$, and \N{sp_w13_s333} at one-third speed. Each of these \N{n_clips9}-of-\N{n_clips9} results has an exact p of \N{p_9of9}, the smallest \N{n_clips9} clips allow, and a Holm-adjusted p of \N{holm_9of9} in the family of \N{n_speed_tests}: just under 0.05, as small as this design can give.
+
+\textbf{Whisper-small} lost less in absolute WER at the moderate speeds. Through \texttt{generate()}, its mean went from \N{sp_g13_1x} to \N{sp_g13_2x} at double speed (+\N{inc_g13_2x}) and \N{sp_g13_s726} at 0.726$\times$ (+\N{inc_g13_s726}); through the pipeline, from \N{sp_p14_1x} to \N{sp_p14_2x} (+\N{inc_p14_2x}) and \N{sp_p14_s667} at 0.667$\times$ (+\N{inc_p14_s667}). At each of these speeds, it was worse on \N{worse_g13_2x} clips and the same on \N{same_g13_2x} (exact p \N{p_5of9}, Holm \N{holm_5of9}), so its changes there are not significant on \N{n_clips9} clips. At one-third speed, it was worse on all \N{n_clips9} (Holm p \N{holm_9of9}), with a mean of \N{sp_g13_s333}: it returned ``Thank you.'', one word, or nothing on every clip, including the short ones that fit its 30~s window, while \N{over30} longer clips also ran past that window. wav2vec~2.0, which has no such window, scored \N{sp_w13_s333} there.
+
+\textbf{SpeechT5}, capped, went from \N{sp_t14_1x} to \N{sp_t14_2x} at double speed (worse on \N{worse_t14_2x} of \N{n_clips9}; Holm p \N{holm_8of9}) and \N{sp_t14_s667} at 0.667$\times$ (worse on \N{worse_t14_s667}).
+
+Which model ``suffers least'' depends on the measure. In absolute WER, Whisper rose least at double speed (+\N{inc_g13_2x} and +\N{inc_p14_2x}, against +\N{inc_w13_2x} for wav2vec~2.0 and +\N{inc_t14_2x} for SpeechT5) and at the slower speeds down to 0.667$\times$, but more than wav2vec~2.0 at one-third speed (+\N{inc_g13_s333}, against +\N{inc_w13_s333}). As a ratio to the true speed, SpeechT5 changed least at double speed (\N{ratio_t14_2x}, against \N{ratio_g13_2x} and \N{ratio_p14_2x} for Whisper and \N{ratio_w13_2x} for wav2vec~2.0), likely in part because of its high starting point and its capped output. On the slow side, wav2vec~2.0's and Whisper's mean WER rose from 0.726$\times$ to 0.667$\times$ to one-third speed, up to wav2vec~2.0's \N{sp_w13_s333} at one-third speed, although the 0.726$\times$ and 0.667$\times$ points come from different runs and, for Whisper, different interfaces; only one speed-up, double speed, was run. The speed-ups and slow-downs tested are not matched in size, so no comparison of too fast with too slow is made.

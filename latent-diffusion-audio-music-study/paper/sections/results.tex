@@ -1,0 +1,64 @@
+\section{Results by setting}\label{sec:results}
+
+\begin{table*}[t]
+\caption{Spectral centroid by sweep, pipeline, and setting: the mean over seeds 42, 123, and 456 (Hz), the range of the five means, $\omega^2$, the seeds' share of the sum of squares, and the one-way ANOVA, seed-blocked ANOVA, and exact Friedman $p$-values, with Holm-adjusted values over the \N{n_tests} tests of each kind in parentheses. Where a sweep includes a pipeline's default setting, its mean recurs across rows (AudioLDM's default guidance, 2.5, was not swept). AudioLDM~2 and AudioLDM ran in April on an unlogged Colab GPU; MusicLDM is the November rerun. Each sweep holds the other settings at the pipeline's defaults (Table~\ref{tab:pipelines}), so within each sweep, the pipelines' rows differ in the settings held fixed.}
+\label{tab:sweeps}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{table_sweeps.tex}}
+\end{table*}
+
+Table~\ref{tab:sweeps} gives the mean centroid at every setting of the four sweeps, with the tests. After Holm adjustment, \N{n_holm_anova} of the \N{n_tests} one-way centroid ANOVAs and \N{n_holm_fried} of the \N{n_tests} centroid Friedman tests stay below 0.05, all in the prompt sweep; \N{n_holm_block} of the \N{n_tests} seed-blocked centroid ANOVAs do, adding guidance for AudioLDM~2 and MusicLDM.
+
+\subsection{Prompts (Exp~4)}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{exp4_prompt_spectral_centroid.png}
+\caption{Mean spectral centroid over the three seeds for each prompt, by pipeline (Exp~4, each pipeline at its defaults). Each pipeline's label gives its run date.}
+\label{fig:prompt}
+\end{figure}
+
+For AudioLDM~2, the prompt means run from \N{pr_a2_m0}~Hz (ambient) to \N{pr_a2_m4}~Hz (techno), a range of \N{pr_a2_c_range}~Hz, with $\omega^2 = \N{pr_a2_c_omega}$ (Fig.~\ref{fig:prompt}). All three seeds order the prompts the same way (ambient, jazz, ``Music'', rock, techno), which gives the smallest exact Friedman $p$ possible. AudioLDM's prompt means span \N{pr_a_c_range}~Hz ($\omega^2 = \N{pr_a_c_omega}$; one-way ANOVA $p = \N{pr_a_c_pa}$, \N{pr_a_c_pah} after Holm; Friedman \N{pr_a_c_pfh} after Holm). Its order differs from AudioLDM~2's: seeds 42 and 456 share one order and seed 123 reorders the three darkest prompts, while techno is the brightest and jazz the second brightest in all three seeds. The centroid measures brightness, not fit to the prompt. AudioLDM~2's order may match expectations about these genres, but that is not evidence that it follows prompts more closely than AudioLDM.
+
+For the fixed MusicLDM (10 steps, 5~s, guidance 2.0), the prompt means span only \N{pr_m_c_range}~Hz. The standard deviation of the prompt means is \N{pr_m_c_sdb}~Hz against a pooled within-prompt standard deviation of \N{pr_m_c_sdw}~Hz; the three seeds account for \N{pr_m_c_seedpct}\% of the sum of squares and the prompts for \N{pr_m_c_etapct}\%. Most of the seeds' share is one seed: averaged over the five prompts, seeds 42, 123, and 456 sit at \N{m_pr_seedmean_42}, \N{m_pr_seedmean_123}, and \N{m_pr_seedmean_456}~Hz. One prompt effect is consistent: ``Music'' gives the darkest clip and the one with the lowest RMS in every seed. The other four prompts lie within \N{m_pr_others_42}, \N{m_pr_others_123}, and \N{m_pr_others_456}~Hz of each other in seeds 42, 123, and 456, and all five span \N{m_pr_lo_42} to \N{m_pr_hi_42}, \N{m_pr_lo_123} to \N{m_pr_hi_123}, and \N{m_pr_lo_456} to \N{m_pr_hi_456}~Hz. These comparisons use one setting and three seeds. The submitted report said the seed mattered more than the prompt for MusicLDM; on its own April clips, the prompt's share was \N{ap_pr_eta}. In the corrected clips, the seed comes first for the centroid; these are different clips from the ones that claim was about.
+
+\subsection{Guidance (Exp~3)}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{exp3_guidance_spectral_centroid.png}
+\caption{Spectral centroid against guidance scale (1.0 is guidance off): the mean over three seeds, with a band of $\pm 1$ population standard deviation across seeds. Each pipeline at its default steps and length.}
+\label{fig:guidance}
+\end{figure}
+
+AudioLDM~2's mean centroid rises from \N{gd_a2_m0}~Hz at guidance 1.0 to \N{gd_a2_m3}~Hz at 5.0 and is \N{gd_a2_m4}~Hz at 7.5 (Fig.~\ref{fig:guidance}). Each seed rises at every step from 1.0 to 5.0, and from 1.0 to 7.5, the seeds change by \N{gd_a2_c_ch42}, \N{gd_a2_c_ch123}, and \N{gd_a2_c_ch456}~Hz; seed 456 is lower at 7.5 (\N{a2_gd_456_75}~Hz) than at 3.5 (\N{a2_gd_456_35}~Hz). With $\omega^2 = \N{gd_a2_c_omega}$, the one-way ANOVA gives $p = \N{gd_a2_c_pa}$ (\N{gd_a2_c_pah} after Holm), the Friedman test \N{gd_a2_c_pf} (\N{gd_a2_c_pfh}), and the seed-blocked ANOVA \N{gd_a2_c_pb} (\N{gd_a2_c_pbh}). The largest step, from 1.0 to 2.0 (\N{a2_gd_step12}~Hz in the mean), compares guidance off with guidance on. AudioLDM~2's RMS also rises with guidance in every seed, from \N{gd_a2_r0} to \N{gd_a2_r4} in the mean.
+
+AudioLDM's mean rises from \N{gd_a_m0} to \N{gd_a_m4}~Hz, but its seeds disagree: from 1.0 to 7.5, they change by \N{gd_a_c_ch42}, \N{gd_a_c_ch123}, and \N{gd_a_c_ch456}~Hz (one-way $p = \N{gd_a_c_pa}$; $\omega^2 = \N{gd_a_c_omega}$), and at guidance 1.0, they spread with a population standard deviation of \N{a_gd_sd10}~Hz. Its guidance effect is not distinguishable from seed variation with three seeds.
+
+For MusicLDM, RMS rises with guidance in every seed, from \N{gd_m_r0} to \N{gd_m_r4} in the mean (exact Friedman $p = \N{gd_m_r_pf}$, \N{gd_m_r_pfh} after Holm). The centroid is lower at 7.5 than at 1.0 in every seed, by \N{m_gd_drop_lo} to \N{m_gd_drop_hi}~Hz (Friedman $p = \N{gd_m_c_pf}$, \N{gd_m_c_pfh} after Holm), but not steadily: seed 42 falls from \N{m_gd42_10}~Hz at 1.0 to \N{m_gd42_35}~Hz at 3.5 and rises to \N{m_gd42_75}~Hz at 7.5, and seed 123 also rises from 5.0 to 7.5. The seeds account for \N{gd_m_c_seedpct}\% of the centroid's sum of squares, so this change is small next to the differences between seeds, though the seed-blocked ANOVA's $p$ is \N{gd_m_c_pbh} after Holm. Guidance changed the time per clip little: the means range from \N{gd_t_lo_a2} to \N{gd_t_hi_a2}~s for AudioLDM~2, \N{gd_t_lo_a} to \N{gd_t_hi_a}~s for AudioLDM, and \N{gd_t_lo_m} to \N{gd_t_hi_m}~s for MusicLDM on the A10.
+
+\subsection{Steps (Exp~2)}
+
+No pipeline's centroid changed with the step count by an amount distinguishable from seed variation after Holm adjustment: one-way ANOVA $p \geq \N{st_pa_min}$, and $\omega^2$ is \N{st_a2_c_omega}, \N{st_a_c_omega}, and \N{st_m_c_omega} for AudioLDM~2, AudioLDM, and MusicLDM. AudioLDM~2's five means span \N{st_a2_c_range}~Hz (\N{st_a2_change}~Hz from 10 to 200 steps), against a pooled within-setting standard deviation of \N{st_a2_c_sdw}~Hz. Its seeds change by \N{st_a2_c_ch42}, \N{st_a2_c_ch123}, and \N{st_a2_c_ch456}~Hz from 10 to 200 steps and rank the step counts similarly (Friedman $p = \N{st_a2_c_pf}$, \N{st_a2_c_pfh} after Holm), over that small range. AudioLDM's mean falls \N{st_a_c_range}~Hz from 10 to 200 steps, with seeds changing by \N{st_a_c_ch42}, \N{st_a_c_ch123}, and \N{st_a_c_ch456}~Hz; MusicLDM's rises \N{st_m_c_range}~Hz, with seeds at \N{st_m_c_ch42}, \N{st_m_c_ch123}, and \N{st_m_c_ch456}~Hz. MusicLDM's RMS rises with the step count in every seed, from \N{st_m_r0} to \N{st_m_r4} in the mean.
+
+Generation time grew linearly with steps ($R^2 \geq \N{tst_r2_min}$ for each pipeline). In the first April session, AudioLDM~2 took \N{tst_slope_a2}~s per step, \N{tst_ratio} times AudioLDM's \N{tst_slope_a}~s, for 10-second against 5-second clips at their own guidance and on the same GPU; in the second session, length changed time little (below). MusicLDM's \N{tst_slope_m}~s per step was measured on the A10 and is not comparable.
+
+\subsection{Length (Exp~5)}
+
+All \N{ln_rows} clips have exactly the requested number of samples. The pipelines trim the decoded waveform to the requested length times the sample rate, so this holds by construction and says nothing about how the models handle length. A new length also changes the latent's shape, so the same seed draws different starting noise at each length. No pipeline's centroid changed with length by an amount distinguishable from seed variation (one-way ANOVA $p$ = \N{ln_a2_c_pa}, \N{ln_a_c_pa}, and \N{ln_m_c_pa}). AudioLDM's \N{ln_a_c_range}~Hz range of means reflects two seeds that change by \N{ln_a_c_ch42} and \N{ln_a_c_ch456}~Hz from 2.5 to 20~s and one that changes by \N{ln_a_c_ch123}~Hz; MusicLDM's seeds change by \N{ln_m_c_ch42}, \N{ln_m_c_ch123}, and \N{ln_m_c_ch456}~Hz.
+
+In the second April session, time per clip hardly changed with length: least-squares slopes of \N{tln_slope_a2}~s per second of audio for AudioLDM~2 (\N{tln_slope_a2_nofirst} without its first call) and \N{tln_slope_a}~s for AudioLDM. On the A10, MusicLDM's slope is \N{tln_slope_m}~s per second of audio, small in seconds; its mean times from 2.5 to 20~s are \N{ln_m_t0}, \N{ln_m_t1}, \N{ln_m_t2}, \N{ln_m_t3}, and \N{ln_m_t4}~s. AudioLDM~2's first Exp~5 call took \N{ln_a2_first}~s against \N{ln_a2_rest_lo} to \N{ln_a2_rest_hi}~s for the other \N{ln_a2_rest_n}, as its first call in Exp~1 took \N{e1_a2_time}~s; a likely reading, not tested, is a first-call warm-up. A flat time suggests that the GPU was not saturated at these sizes (also untested); it does not show that longer audio is free on other hardware.
+
+\subsection{Seeds (Exp~6)}
+
+Both runs gave identical clips for \N{e6_pairs} of the nine pipeline and seed pairs: the sample-wise difference between runs is zero, computed from the clips (\texttt{exp6\_seed\_reproducibility\_l2.png}; the rerun's analysis also compares MusicLDM's rerun pairs by file hash). In April, the \N{ab_tot} Exp~6 rows of AudioLDM~2 and AudioLDM from the second notebook session have the same RMS and centroid as the matching default-setting rows of Exp~2 from the first. At the one setting checked across GPUs, the same seed gave a close but not identical clip (\N{c_ua_pct}\%, Section~\ref{sec:fix}); in this study, then, a recorded seed reproduced a clip exactly only on one GPU and software stack. At the defaults, the centroid's population standard deviation across seeds is \N{e6_sd_a2}~Hz for AudioLDM~2, \N{e6_sd_a}~Hz for AudioLDM, and \N{e6_sd_m}~Hz for MusicLDM; with different steps, lengths, and guidance behind them, these compare setups, not models.
+
+\subsection{Exp~7: settings picked by RMS}
+
+Exp~7's rule picks each pipeline's step count and guidance with the highest mean RMS in Exps~2 and~3: its settings pair the step count and the guidance that each gave the highest mean RMS in its own sweep, so they are neither the best by any measure of the output nor shown to be the highest-RMS combination. For AudioLDM, it picked guidance 1.0, which turns guidance off, with a mean RMS of \N{e7_a_rms10} against \N{e7_a_rms35} at 3.5. Applied to the corrected rows, the rule picks the same MusicLDM settings as in April: \N{e7_steps_m} steps (mean RMS \N{e7_m_rms200} against \N{e7_m_rms100} at 100) and guidance \N{e7_gd_m} (\N{e7_m_rms75} against \N{e7_m_rms50} at 5.0). The mean centroids are \N{e7_cent_a2}~Hz for AudioLDM~2, \N{e7_cent_a}~Hz for AudioLDM, and \N{e7_cent_m}~Hz for MusicLDM. AudioLDM~2's mean is low because two of its three clips are dark: its techno, jazz, and ambient clips have centroids of \N{e7_a2_techno}, \N{e7_a2_jazz}, and \N{e7_a2_ambient}~Hz, and the jazz and ambient prompts were also its two darkest in Exp~4. Guidance, length, and GPU differ across the three, so Exp~7 ranks nothing.
+
+\subsection{Level}
+
+AudioLDM's clips are much quieter than the others (Table~\ref{tab:level}): a median of \N{lv_lufs_a}~LUFS, about \N{lv_gap_hi}~LU below AudioLDM~2 and \N{lv_gap_lo}~LU below the fixed MusicLDM. On average, \N{lv_quiet_a}\% of its 64~ms frames are below $-60$~dBFS (up to \N{lv_quiet_max_a}\% in one clip), against none in the other two pipelines. Its level also varies widely at one setting: at its defaults with the techno prompt, the RMS is \N{a_def_rms_42}, \N{a_def_rms_123}, and \N{a_def_rms_456} for the three seeds and \N{a_def_rms_e1} for the unseeded Exp~1 clip, a ratio of \N{a_def_ratio} from highest to lowest. Comparing these clips by ear would need their levels matched first. The pulse medians (\N{lv_pulse_a2} for AudioLDM~2, \N{lv_pulse_a} for AudioLDM, and \N{lv_pulse_m} for the fixed MusicLDM) describe onset periodicity in the signal, not rhythm as heard.

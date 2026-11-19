@@ -1,0 +1,4 @@
+pipeline,pipeline_id,run_dates,spectral_centroid_100steps_hz,runtime_100steps_sec,guidance_range_of_mean_centroid_hz,prompt_range_of_mean_centroid_hz,exp6_centroid_sd_across_seeds_pop_hz,exp6_centroid_sd_across_seeds_sample_hz,exp6_seeds_with_identical_metrics_in_both_runs,exp7_steps,exp7_guidance_scale,exp7_audio_length_in_s,exp7_mean_centroid_hz,exp7_mean_rms,exp7_mean_runtime_sec
+AudioLDM 2,audioldm2,2026-04-10,2375.3,10.18,615.0,1988.0,99.9,122.3,3 of 3,200,7.5,10.0,1178.3,0.2206,20.49
+AudioLDM,audioldm,2026-04-10,3968.0,4.35,690.3,1995.4,166.7,204.1,3 of 3,200,1.0,5.0,2563.0,0.0412,9.16
+MusicLDM,musicldm,2026-11-11,1465.2,2.79,131.8,182.1,330.6,404.9,3 of 3,200,7.5,5.0,1534.3,0.2004,5.54

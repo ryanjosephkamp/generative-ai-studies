@@ -1,0 +1,50 @@
+# Hidden files and folders
+.DS_Store
+.hw4_final_results.zip
+.hw4_submission/
+.hw4_workspace_backups/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Images (figures produced from the results are kept)
+*.png
+!results/**/*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.webp
+!figures/site/*.webp
+
+# Large model files
+*.pt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

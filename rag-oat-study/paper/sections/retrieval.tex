@@ -1,0 +1,63 @@
+\section{Retrieval scores}
+\label{sec:retrieval}
+
+Retrieval is deterministic: the H100 and CPU runs agree on every score to within $\N{gpu_cpu_score_diff}$, and the four baseline runs in each document and query return the same scores. The values below are from the H100 run, averaged over the three queries unless a query is named. A score compares a query with the chunks of one chunking; across chunk sizes and overlaps, it compares different sets of candidates.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=\columnwidth, height=5.2cm, xmin=0, xmax=21, ymin=0.69, ymax=0.88,
+  xlabel={\tk}, ylabel={Cosine similarity}, xtick={1,2,3,5,7,10,15,20},
+  xlabel style={font=\scriptsize}, ylabel style={font=\scriptsize}, tick label style={font=\scriptsize},
+  yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2, /pgf/number format/fixed zerofill},
+  legend style={font=\scriptsize, at={(0.5,-0.3)}, anchor=north, draw=none, fill=none}, legend cell align=left, legend columns=3]
+\addplot[mark=*, mark size=1.2pt, black] coordinates {\rankActMean};
+\addplot[mark=square*, mark size=1.2pt, gray] coordinates {\rankCouMean};
+\addplot[mark=triangle*, mark size=1.6pt, black!60] coordinates {\rankKycMean};
+\addplot[mark=*, mark size=1.2pt, black, dashed] coordinates {\rankActKth};
+\addplot[mark=square*, mark size=1.2pt, gray, dashed] coordinates {\rankCouKth};
+\addplot[mark=triangle*, mark size=1.6pt, black!60, dashed] coordinates {\rankKycKth};
+\legend{2021 mean, Council mean, KYC mean, 2021 $k$-th, Council $k$-th, KYC $k$-th}
+\end{axis}
+\end{tikzpicture}
+\caption{Retrieval scores by \tk\ (chunks of 500 characters, overlap 100), averaged over the three queries. Solid: the mean score of the top $k$ chunks. Dashed: the score of the $k$-th chunk (the lowest retrieved). Both start at the top-ranked chunk's score, which is the same at every $k$. H100 run; the CPU run's scores agree to within $\N{gpu_cpu_score_diff}$.}
+\label{fig:rank}
+\end{figure}
+
+\subsection{Rank and \tk}
+
+Each added chunk ranks below those already retrieved, so the mean of the top $k$ can only fall as $k$ grows, and it does (Fig.~\ref{fig:rank}); the top-ranked chunk's score is the same at every \tk\ in all \N{top1_flat} of the \N{n_doc_q} document--query lines. What the sweep shows is how fast scores fall with rank. On the 2021 proposal, the chunks ranked 1, 2, 3, 5, 10, and 20 score \N{kth3_act_1}, \N{kth3_act_2}, \N{kth3_act_3}, \N{kth3_act_5}, \N{kth3_act_10}, and \N{kth3_act_20}, and the mean of the top $k$ falls from \N{mk3_act_1} at \tk\ 1 to \N{mk3_act_20} at \tk\ 20, by \N{drop_act} (\N{droppct_act}\%). It falls from \N{mk3_cou_1} to \N{mk3_cou_20} on the Council text and from \N{mk3_kyc_1} to \N{mk3_kyc_20} on the KYC paper. The curves flatten: \N{drop5share_kyc}\% to \N{drop5share_act}\% of each document's fall from \tk\ 1 to 20 comes by \tk\ 5, and no later step of the sweep lowers a document's mean by more than \N{late_step_max}. Q2, on high-risk requirements, has the highest mean at every \tk\ in all three documents.
+
+\subsection{Chunk size}
+
+\begin{table}[t]
+\centering
+\caption{Chunk count and the mean score of the top 2 chunks by chunk size (overlap 100 characters), averaged over the three queries. H100 run.}
+\label{tab:size}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{table_size.tex}
+\end{table}
+
+The shortest chunks score highest (Table~\ref{tab:size}). The 200-character chunks give the highest mean of the top 2 for every document and query (\N{sz_hi200} of \N{n_doc_q}); 1,500 gives the lowest in \N{sz_lo1500} and 750 does in the other \N{sz_lo750}. From 1,500 to 200 characters, the mean rises by \N{szrange_act}, \N{szrange_cou}, and \N{szrange_kyc} on the 2021 proposal, the Council text, and the KYC paper, and the top-ranked chunk's score on the 2021 proposal rises from \N{szt1_act_1500} to \N{szt1_act_200}. The rise is not monotonic: 300 scores below 500 on the two Act texts, and 1,000 scores above 750 on the Council text and the KYC paper.
+
+The scores cannot say whether shorter chunks are more relevant. A chunk size of 200 instead of 1,500 is \N{size_ratio} times smaller, but it cuts the 2021 proposal into \N{nc_act_200} chunks instead of \N{nc_act_1500}, \N{ncratio_act} times as many, because overlap is fixed in characters: a 200-character chunk advances about half its length past the one before it, a 1,500-character chunk nearly all of its length. The best of many short candidates can score higher whether or not it says more about the query; that is a possible reading, not a measured one. The context handed to the generator at \tk\ 2 shrinks with the chunks, from \N{ctx_act_1500} to \N{ctx_act_200} characters on the 2021 proposal.
+
+\subsection{Overlap}
+
+\begin{table}[t]
+\centering
+\caption{Overlap: the change in the mean score of the top 2 from overlap 0 (the score at 0 in parentheses), and the realized overlap, the mean number of characters a chunk shares with the next one on its page. Chunks of 500 characters. H100 run; realized overlap from a check outside this repository.}
+\label{tab:overlap}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\input{table_overlap.tex}
+\end{table}
+
+Overlap moves the scores less than chunk size does (Table~\ref{tab:overlap}). Across 0 to 200 characters, the mean of the top 2 spans \N{ovmove_kyc} on the KYC paper and \N{ovmove_act} and \N{ovmove_cou} on the 2021 proposal and the Council text. Zero overlap scores below the 100-character baseline on all three documents, but the change is not monotonic: 150 scores below 100 on all three and below 0 on the Council text, and \N{ov_below0} of the \N{ov_cells} document--query--overlap cells score below overlap 0.
+
+A possible reason for the uneven pattern, not tested, is that the overlap a setting asks for is not the overlap the splitter produces. The splitter carries whole pieces of text into the next chunk, so the realized overlap comes in steps (Table~\ref{tab:overlap}, right). At a nominal 50 characters, \N{ro_none50_cou}\% to \N{ro_none50_kyc}\% of chunk boundaries share no text at all, and the realized overlap averages \N{ro_kyc_50} to \N{ro_cou_50} characters. Overlaps of 100 and 150 also cut the text at different places (\N{novc_act_100} against \N{novc_act_150} chunks on the 2021 proposal), so a step in the sweep changes where chunks break as well as how much they share.
+
+\subsection{Documents and queries}
+
+The KYC paper, which is off-topic for all three queries, scores lowest: \N{base3_kyc} at the baseline against \N{base3_act} and \N{base3_cou} for the two Act texts (Table~\ref{tab:docs}), and below both of them at every setting of every sweep. Its top-ranked chunk at the baseline scores \N{best_kyc} on the query where it scores highest, against \N{best_act} and \N{best_cou} for the two Act texts. This separates an off-topic document from on-topic ones; with one off-topic document, it cannot separate topic from genre, length, or layout.

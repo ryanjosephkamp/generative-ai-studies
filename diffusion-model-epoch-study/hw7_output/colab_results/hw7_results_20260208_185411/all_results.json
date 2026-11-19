@@ -1,0 +1,540 @@
+{
+  "metadata": {
+    "timestamp": "20260208_185411",
+    "device": "cuda",
+    "gpu_name": "NVIDIA A100-SXM4-80GB",
+    "config": {
+      "epochs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "base_epoch": 50,
+      "batch_size": 16,
+      "image_size": 64,
+      "num_train_timesteps": 1000,
+      "beta_start": 0.001,
+      "beta_end": 0.02,
+      "num_generated_images": 4,
+      "denoising_vis_interval": 100,
+      "learning_rate": 0.0001
+    },
+    "total_execution_time_sec": 1428.0957703590393
+  },
+  "results": {
+    "1": {
+      "total_epochs": 51,
+      "epoch_dir": "output_20260208_185411/GA7Fepoch51",
+      "ga7e_stats": {
+        "avg_mean_brightness": 0.5907310774260875,
+        "std_mean_brightness": 0.060317350941999005,
+        "avg_std_brightness": 0.2705863016301754,
+        "std_std_brightness": 0.033216046305491576,
+        "avg_dynamic_range": 0.8201794117647059,
+        "std_dynamic_range": 0.06369228705891977,
+        "avg_edge_density": 0.05667791710434173,
+        "std_edge_density": 0.003736298695382822
+      },
+      "ga7g_stats": {
+        "avg_mean_brightness": 0.6871055080039828,
+        "std_mean_brightness": 0.2016207694907479,
+        "avg_std_brightness": 0.20317308509779225,
+        "std_std_brightness": 0.08908299275235755,
+        "avg_dynamic_range": 0.7682225490196078,
+        "std_dynamic_range": 0.11822885802971768,
+        "avg_edge_density": 0.04523476671918768,
+        "std_edge_density": 0.01919990419895831
+      },
+      "ga7h_stats": {
+        "avg_mean_brightness": 0.5637867237764246,
+        "std_mean_brightness": 0.13103128396254626,
+        "avg_std_brightness": 0.2504102626973839,
+        "std_std_brightness": 0.04953266496551272,
+        "avg_dynamic_range": 0.8424686274509805,
+        "std_dynamic_range": 0.032718352409475265,
+        "avg_edge_density": 0.05249645264355743,
+        "std_edge_density": 0.003298079087915245
+      },
+      "epoch_losses": [
+        0.017402594147752675
+      ]
+    },
+    "2": {
+      "total_epochs": 52,
+      "epoch_dir": "output_20260208_185411/GA7Fepoch52",
+      "ga7e_stats": {
+        "avg_mean_brightness": 0.31027581739238663,
+        "std_mean_brightness": 0.03079701320524133,
+        "avg_std_brightness": 0.32192970309033764,
+        "std_std_brightness": 0.017192166980199822,
+        "avg_dynamic_range": 0.8871431372549019,
+        "std_dynamic_range": 0.02241143250229836,
+        "avg_edge_density": 0.05856097421607532,
+        "std_edge_density": 0.004566275518721729
+      },
+      "ga7g_stats": {
+        "avg_mean_brightness": 0.3645924617991728,
+        "std_mean_brightness": 0.0977872105433015,
+        "avg_std_brightness": 0.2731692945553065,
+        "std_std_brightness": 0.03901680028190805,
+        "avg_dynamic_range": 0.861686274509804,
+        "std_dynamic_range": 0.048902333835078804,
+        "avg_edge_density": 0.05696927265697946,
+        "std_edge_density": 0.007445417535569695
+      },
+      "ga7h_stats": {
+        "avg_mean_brightness": 0.5384903559666053,
+        "std_mean_brightness": 0.17078398832215783,
+        "avg_std_brightness": 0.2376477183623935,
+        "std_std_brightness": 0.05552636477962353,
+        "avg_dynamic_range": 0.8519401960784314,
+        "std_dynamic_range": 0.06604939085920461,
+        "avg_edge_density": 0.05723356566584967,
+        "std_edge_density": 0.014890548088455352
+      },
+      "epoch_losses": [
+        0.01407757364878697,
+        0.015975142540853648
+      ]
+    },
+    "3": {
+      "total_epochs": 53,
+      "epoch_dir": "output_20260208_185411/GA7Fepoch53",
+      "ga7e_stats": {
+        "avg_mean_brightness": 0.5129097263710172,
+        "std_mean_brightness": 0.17689716984724932,
+        "avg_std_brightness": 0.2711912959889688,
+        "std_std_brightness": 0.09217956139938434,
+        "avg_dynamic_range": 0.849943137254902,
+        "std_dynamic_range": 0.10523642179092356,
+        "avg_edge_density": 0.06254466218779178,
+        "std_edge_density": 0.02000545975067478
+      },
+      "ga7g_stats": {
+        "avg_mean_brightness": 0.46997599906173404,
+        "std_mean_brightness": 0.14742964732449004,
+        "avg_std_brightness": 0.29262000243277625,
+        "std_std_brightness": 0.06289936396626128,
+        "avg_dynamic_range": 0.8655499999999999,
+        "std_dynamic_range": 0.07108538423735392,
+        "avg_edge_density": 0.05931502538515406,
+        "std_edge_density": 0.01248338906510736
+      },
+      "ga7h_stats": {
+        "avg_mean_brightness": 0.4706325803270527,
+        "std_mean_brightness": 0.10213232677055792,
+        "avg_std_brightness": 0.28415373781749154,
+        "std_std_brightness": 0.039899715432512785,
+        "avg_dynamic_range": 0.8665862745098039,
+        "std_dynamic_range": 0.04221335180197788,
+        "avg_edge_density": 0.06925520006613757,
+        "std_edge_density": 0.012028400844914307
+      },
+      "epoch_losses": [
+        0.015498155040577763,
+        0.014201431830842343,
+        0.013989730797234982
+      ]
+    },
+    "4": {
+      "total_epochs": 54,
+      "epoch_dir": "output_20260208_185411/GA7Fepoch54",
+      "ga7e_stats": {
+        "avg_mean_brightness": 0.5976320257448682,
+        "std_mean_brightness": 0.22069918399637162,
+        "avg_std_brightness": 0.247242294662335,
+        "std_std_brightness": 0.08684249783440427,
+        "avg_dynamic_range": 0.8464254901960784,
+        "std_dynamic_range": 0.10320500252010527,
+        "avg_edge_density": 0.051855803328275746,
+        "std_edge_density": 0.015288960023109595
+      },
+      "ga7g_stats": {
+        "avg_mean_brightness": 0.4462404761220895,
+        "std_mean_brightness": 0.056791745519416875,
+        "avg_std_brightness": 0.34774541334193654,
+        "std_std_brightness": 0.02493732657026695,
+        "avg_dynamic_range": 0.953713725490196,
+        "std_dynamic_range": 0.014581031850030743,
+        "avg_edge_density": 0.06217306900190632,
+        "std_edge_density": 0.0043795855638317305
+      },
+      "ga7h_stats": {
+        "avg_mean_brightness": 0.4354475983264399,
+        "std_mean_brightness": 0.08302364620721037,
+        "avg_std_brightness": 0.31369349127742246,
+        "std_std_brightness": 0.06851599780181501,
+        "avg_dynamic_range": 0.8472529411764705,
+        "std_dynamic_range": 0.0977281593480894,
+        "avg_edge_density": 0.05232825277680517,
+        "std_edge_density": 0.002938081901095912
+      },
+      "epoch_losses": [
+        0.015593159271197187,
+        0.014101646264039334,
+        0.013690341160529189,
+        0.015023047015780494
+      ]
+    },
+    "5": {
+      "total_epochs": 55,
+      "epoch_dir": "output_20260208_185411/GA7Fepoch55",
+      "ga7e_stats": {
+        "avg_mean_brightness": 0.42016907599954045,
+        "std_mean_brightness": 0.14006405427026394,
+        "avg_std_brightness": 0.2742611935793836,
+        "std_std_brightness": 0.05451559371953044,
+        "avg_dynamic_range": 0.8728656862745098,
+        "std_dynamic_range": 0.04568466641746155,
+        "avg_edge_density": 0.05555635504201681,
+        "std_edge_density": 0.005910544308612591
+      },
+      "ga7g_stats": {
+        "avg_mean_brightness": 0.44183950243183207,
+        "std_mean_brightness": 0.07249415898936129,
+        "avg_std_brightness": 0.2741412632022036,
+        "std_std_brightness": 0.02908023463794842,
+        "avg_dynamic_range": 0.9225225490196078,
+        "std_dynamic_range": 0.010208137806191847,
+        "avg_edge_density": 0.0629266325280112,
+        "std_edge_density": 0.009628338924041467
+      },
+      "ga7h_stats": {
+        "avg_mean_brightness": 0.40998015352136946,
+        "std_mean_brightness": 0.07974995575178015,
+        "avg_std_brightness": 0.30401521173385626,
+        "std_std_brightness": 0.06301495285098278,
+        "avg_dynamic_range": 0.9061284313725491,
+        "std_dynamic_range": 0.053132872793406116,
+        "avg_edge_density": 0.054023413549447556,
+        "std_edge_density": 0.004377162091979179
+      },
+      "epoch_losses": [
+        0.01593113667331636,
+        0.014281531027148641,
+        0.014167292405747704,
+        0.013912965817051747,
+        0.013899616845366027
+      ]
+    },
+    "6": {
+      "total_epochs": 56,
+      "epoch_dir": "output_20260208_185411/GA7Fepoch56",
+      "ga7e_stats": {
+        "avg_mean_brightness": 0.46633933057598037,
+        "std_mean_brightness": 0.12550414157998105,
+        "avg_std_brightness": 0.2817774814134557,
+        "std_std_brightness": 0.10604910196979583,
+        "avg_dynamic_range": 0.8186872549019608,
+        "std_dynamic_range": 0.1596002381570907,
+        "avg_edge_density": 0.05431279409333178,
+        "std_edge_density": 0.012441010939970878
+      },
+      "ga7g_stats": {
+        "avg_mean_brightness": 0.49865823400160847,
+        "std_mean_brightness": 0.11582139623261288,
+        "avg_std_brightness": 0.2684592573907608,
+        "std_std_brightness": 0.052914748011563484,
+        "avg_dynamic_range": 0.8604039215686274,
+        "std_dynamic_range": 0.06608600974754165,
+        "avg_edge_density": 0.06468162129435107,
+        "std_edge_density": 0.015582292174938315
+      },
+      "ga7h_stats": {
+        "avg_mean_brightness": 0.4362078170477175,
+        "std_mean_brightness": 0.10817419817984616,
+        "avg_std_brightness": 0.27087934643281186,
+        "std_std_brightness": 0.04397857275164921,
+        "avg_dynamic_range": 0.8378176470588236,
+        "std_dynamic_range": 0.06713906387864352,
+        "avg_edge_density": 0.05894784274821039,
+        "std_edge_density": 0.012054066980169545
+      },
+      "epoch_losses": [
+        0.015955153630957716,
+        0.014181111359022676,
+        0.015533064724877477,
+        0.015439702427044275,
+        0.013854693798791794,
+        0.015746774078006783
+      ]
+    },
+    "7": {
+      "total_epochs": 57,
+      "epoch_dir": "output_20260208_185411/GA7Fepoch57",
+      "ga7e_stats": {
+        "avg_mean_brightness": 0.42456780144186584,
+        "std_mean_brightness": 0.12765194773239907,
+        "avg_std_brightness": 0.28275253173921905,
+        "std_std_brightness": 0.04999573287828051,
+        "avg_dynamic_range": 0.8808264705882352,
+        "std_dynamic_range": 0.0836541975192597,
+        "avg_edge_density": 0.05381734348253191,
+        "std_edge_density": 0.011604258521292066
+      },
+      "ga7g_stats": {
+        "avg_mean_brightness": 0.6033802021101409,
+        "std_mean_brightness": 0.1470597839850918,
+        "avg_std_brightness": 0.23923429701126978,
+        "std_std_brightness": 0.07731786076030138,
+        "avg_dynamic_range": 0.8419549019607843,
+        "std_dynamic_range": 0.13863866644871825,
+        "avg_edge_density": 0.05096336963604887,
+        "std_edge_density": 0.018442528732943286
+      },
+      "ga7h_stats": {
+        "avg_mean_brightness": 0.5861630756452971,
+        "std_mean_brightness": 0.08285767811901092,
+        "avg_std_brightness": 0.24306393748508426,
+        "std_std_brightness": 0.009071920050203323,
+        "avg_dynamic_range": 0.8695882352941176,
+        "std_dynamic_range": 0.02386370420358146,
+        "avg_edge_density": 0.050877492681100214,
+        "std_edge_density": 0.004701167794667615
+      },
+      "epoch_losses": [
+        0.01674982922388211,
+        0.013628993142721436,
+        0.013902062720190438,
+        0.014439355848090989,
+        0.014516702605529673,
+        0.014406329567825038,
+        0.013914065745969614
+      ]
+    },
+    "8": {
+      "total_epochs": 58,
+      "epoch_dir": "output_20260208_185411/GA7Fepoch58",
+      "ga7e_stats": {
+        "avg_mean_brightness": 0.6754515459846048,
+        "std_mean_brightness": 0.16578424439559722,
+        "avg_std_brightness": 0.2030217799491421,
+        "std_std_brightness": 0.05550023867174026,
+        "avg_dynamic_range": 0.8416725490196079,
+        "std_dynamic_range": 0.04109791764875001,
+        "avg_edge_density": 0.04277943085220199,
+        "std_edge_density": 0.012587624000944311
+      },
+      "ga7g_stats": {
+        "avg_mean_brightness": 0.6511958017386642,
+        "std_mean_brightness": 0.16959065415386942,
+        "avg_std_brightness": 0.2523574570561637,
+        "std_std_brightness": 0.09554116820098582,
+        "avg_dynamic_range": 0.8308911764705882,
+        "std_dynamic_range": 0.06273952783945606,
+        "avg_edge_density": 0.04501965866207594,
+        "std_edge_density": 0.01663249702611959
+      },
+      "ga7h_stats": {
+        "avg_mean_brightness": 0.7711040608723958,
+        "std_mean_brightness": 0.04269272343541181,
+        "avg_std_brightness": 0.19367209488848683,
+        "std_std_brightness": 0.03835357136305731,
+        "avg_dynamic_range": 0.8166666666666667,
+        "std_dynamic_range": 0.05691928784445327,
+        "avg_edge_density": 0.04061875060788203,
+        "std_edge_density": 0.007991686352560631
+      },
+      "epoch_losses": [
+        0.016512717445573165,
+        0.014357104531622358,
+        0.01371520578802105,
+        0.016296655479227266,
+        0.01591392309360561,
+        0.014761189360999398,
+        0.013253094077790304,
+        0.014129386338893147
+      ]
+    },
+    "9": {
+      "total_epochs": 59,
+      "epoch_dir": "output_20260208_185411/GA7Fepoch59",
+      "ga7e_stats": {
+        "avg_mean_brightness": 0.6370207442938112,
+        "std_mean_brightness": 0.06778039242885511,
+        "avg_std_brightness": 0.26976937847070576,
+        "std_std_brightness": 0.05527291919728518,
+        "avg_dynamic_range": 0.8910617647058823,
+        "std_dynamic_range": 0.07679157836686143,
+        "avg_edge_density": 0.057628777135854334,
+        "std_edge_density": 0.006274586869294009
+      },
+      "ga7g_stats": {
+        "avg_mean_brightness": 0.5777437485638787,
+        "std_mean_brightness": 0.1277110288492023,
+        "avg_std_brightness": 0.25691333805392513,
+        "std_std_brightness": 0.07232712820449734,
+        "avg_dynamic_range": 0.8829019607843138,
+        "std_dynamic_range": 0.035833296048906366,
+        "avg_edge_density": 0.0581992683531746,
+        "std_edge_density": 0.008953925483107056
+      },
+      "ga7h_stats": {
+        "avg_mean_brightness": 0.6544481421377144,
+        "std_mean_brightness": 0.2129888928596825,
+        "avg_std_brightness": 0.22442162538564076,
+        "std_std_brightness": 0.11022101757360066,
+        "avg_dynamic_range": 0.8711549019607843,
+        "std_dynamic_range": 0.050189206828981245,
+        "avg_edge_density": 0.040786937344382185,
+        "std_edge_density": 0.016318616265684524
+      },
+      "epoch_losses": [
+        0.015970467412400813,
+        0.015350878242373703,
+        0.015693642335781265,
+        0.016898344100881663,
+        0.01646977259836618,
+        0.014116812334765517,
+        0.014208861338418154,
+        0.014926497515897074,
+        0.014063637984532213
+      ]
+    },
+    "10": {
+      "total_epochs": 60,
+      "epoch_dir": "output_20260208_185411/GA7Fepoch60",
+      "ga7e_stats": {
+        "avg_mean_brightness": 0.3895277674057904,
+        "std_mean_brightness": 0.12001185328411795,
+        "avg_std_brightness": 0.3456472303365182,
+        "std_std_brightness": 0.027401572865585894,
+        "avg_dynamic_range": 0.9418529411764707,
+        "std_dynamic_range": 0.0030697398221888883,
+        "avg_edge_density": 0.05806810199774354,
+        "std_edge_density": 0.00644214092978699
+      },
+      "ga7g_stats": {
+        "avg_mean_brightness": 0.42964280431410845,
+        "std_mean_brightness": 0.060701750281602775,
+        "avg_std_brightness": 0.32741958290382317,
+        "std_std_brightness": 0.02121214952230888,
+        "avg_dynamic_range": 0.9044607843137255,
+        "std_dynamic_range": 0.016056547637334426,
+        "avg_edge_density": 0.05535937293320106,
+        "std_edge_density": 0.007045662759077353
+      },
+      "ga7h_stats": {
+        "avg_mean_brightness": 0.46442718984566483,
+        "std_mean_brightness": 0.1446858120637549,
+        "avg_std_brightness": 0.30605849524893913,
+        "std_std_brightness": 0.02118863647851734,
+        "avg_dynamic_range": 0.8471950980392157,
+        "std_dynamic_range": 0.04762384477463784,
+        "avg_edge_density": 0.05372821302131964,
+        "std_edge_density": 0.008665780049781113
+      },
+      "epoch_losses": [
+        0.016616874440972294,
+        0.014395665288681076,
+        0.015343817453535776,
+        0.016540313908268534,
+        0.015990238703255142,
+        0.013889756796526768,
+        0.014042920048629481,
+        0.016470035053937446,
+        0.015488679646440441,
+        0.01526392266036026
+      ]
+    }
+  },
+  "timing": [
+    {
+      "additional_epochs": 1,
+      "total_epochs": 51,
+      "train_time_sec": 13.09355115890503,
+      "ga7e_time_sec": 22.99495553970337,
+      "ga7g_time_sec": 24.352981328964233,
+      "ga7h_time_sec": 30.075079917907715,
+      "total_time_sec": 92.06292486190796
+    },
+    {
+      "additional_epochs": 2,
+      "total_epochs": 52,
+      "train_time_sec": 22.484919548034668,
+      "ga7e_time_sec": 22.782357454299927,
+      "ga7g_time_sec": 24.475270986557007,
+      "ga7h_time_sec": 30.16589665412903,
+      "total_time_sec": 101.29415512084961
+    },
+    {
+      "additional_epochs": 3,
+      "total_epochs": 53,
+      "train_time_sec": 33.87430191040039,
+      "ga7e_time_sec": 23.34996271133423,
+      "ga7g_time_sec": 24.638771772384644,
+      "ga7h_time_sec": 30.37242841720581,
+      "total_time_sec": 113.5863995552063
+    },
+    {
+      "additional_epochs": 4,
+      "total_epochs": 54,
+      "train_time_sec": 45.262733459472656,
+      "ga7e_time_sec": 23.23693609237671,
+      "ga7g_time_sec": 24.771080255508423,
+      "ga7h_time_sec": 30.315534114837646,
+      "total_time_sec": 124.89907646179199
+    },
+    {
+      "additional_epochs": 5,
+      "total_epochs": 55,
+      "train_time_sec": 56.69456243515015,
+      "ga7e_time_sec": 23.0656795501709,
+      "ga7g_time_sec": 24.63420295715332,
+      "ga7h_time_sec": 30.547086000442505,
+      "total_time_sec": 136.32428002357483
+    },
+    {
+      "additional_epochs": 6,
+      "total_epochs": 56,
+      "train_time_sec": 68.07396125793457,
+      "ga7e_time_sec": 23.240599393844604,
+      "ga7g_time_sec": 24.718618631362915,
+      "ga7h_time_sec": 30.59471368789673,
+      "total_time_sec": 147.94677066802979
+    },
+    {
+      "additional_epochs": 7,
+      "total_epochs": 57,
+      "train_time_sec": 79.76468133926392,
+      "ga7e_time_sec": 23.63114905357361,
+      "ga7g_time_sec": 24.891400814056396,
+      "ga7h_time_sec": 30.867628574371338,
+      "total_time_sec": 160.51445317268372
+    },
+    {
+      "additional_epochs": 8,
+      "total_epochs": 58,
+      "train_time_sec": 91.372873544693,
+      "ga7e_time_sec": 23.623515129089355,
+      "ga7g_time_sec": 25.047641277313232,
+      "ga7h_time_sec": 30.837857723236084,
+      "total_time_sec": 172.2276418209076
+    },
+    {
+      "additional_epochs": 9,
+      "total_epochs": 59,
+      "train_time_sec": 102.93212747573853,
+      "ga7e_time_sec": 23.682127237319946,
+      "ga7g_time_sec": 25.57638692855835,
+      "ga7h_time_sec": 30.096205711364746,
+      "total_time_sec": 183.62610840797424
+    },
+    {
+      "additional_epochs": 10,
+      "total_epochs": 60,
+      "train_time_sec": 114.93206310272217,
+      "ga7e_time_sec": 23.365045070648193,
+      "ga7g_time_sec": 25.067794799804688,
+      "ga7h_time_sec": 30.69649600982666,
+      "total_time_sec": 195.42158246040344
+    }
+  ]
+}

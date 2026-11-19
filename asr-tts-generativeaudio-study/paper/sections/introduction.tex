@@ -1,0 +1,11 @@
+\section{Introduction}
+
+Chapter~9 of \emph{Hands-On Generative AI with Transformers and Diffusion Models}~\cite{sanseviero2024} covers speech recognition (ASR) and text-to-speech (TTS) with Hugging Face Transformers~\cite{wolf2020}. Two assignments in CS 6078 ran the course's scripts for that chapter and then extended them. Assignment~13 ran the speech recognition script, labeled GA19B, with four models; assignment~14 ran the scripts labeled GA20A to GA20K, which cover recognition, long-form transcription, and three TTS systems. Both drew their MINDS-14 clips with the same sampler and seed, so their recognition runs share clips and are combined here.
+
+The study asks four questions, each answered on the clips and settings that were run:
+\begin{itemize}
+\item How much do the recognizer and its size change the word error rate (WER) on spoken Australian English banking requests, and do two interfaces to the same Whisper model differ?
+\item What happens when audio is handed to a model at a sampling rate other than the one it is told?
+\item How does the chunk length of Whisper's long-form pipeline change a transcript?
+\item How do each TTS system's controls (speaker embedding, seed, speaking rate, prompt cues, voice presets, and the sample rate written to the file) change the audio and what Whisper hears in it?
+\end{itemize}

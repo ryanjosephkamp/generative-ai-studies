@@ -1,0 +1,68 @@
+/* The skip-pairs plate (chapter III): paired lines, one per seed, from the UNet with skips to the same
+   network without them, beside a readout of the chosen pair. Every rule is scoped to the plate. The
+   chapter's ink marks the chosen seed; the book's ink is the other seeds, the scale, and the ranges. Words
+   are set in the reading face; the mono face is kept for numbers. */
+[data-demo="skip-pairs"] .sp { container-type: inline-size; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; color: var(--ink); font-family: var(--serif); }
+[data-demo="skip-pairs"] .sp p { margin: 0; }
+[data-demo="skip-pairs"] .sp-fail, [data-demo="skip-pairs"] + .sp-fail { font-style: italic; color: var(--ink-2); padding: 30px 0; }
+
+/* ---- the controls ------------------------------------------------------------------------------ */
+[data-demo="skip-pairs"] .sp-controls { display: flex; flex-wrap: wrap; gap: 12px 26px; align-items: flex-end; }
+[data-demo="skip-pairs"] .sp-set { display: grid; gap: 6px; }
+[data-demo="skip-pairs"] .sp-lab { font: 400 0.92rem/1.2 var(--serif); color: var(--ink-2); }
+[data-demo="skip-pairs"] .sp-btns { display: flex; flex-wrap: wrap; }
+[data-demo="skip-pairs"] .sp-btns button { min-height: 42px; padding: 0 12px; margin: 0 -1px -1px 0; border: 1px solid var(--ink); border-radius: 0; background: var(--paper-2); color: var(--ink); font: 500 0.8rem/1 var(--type); cursor: pointer; }
+[data-demo="skip-pairs"] .sp-btns button:hover { background: color-mix(in srgb, var(--ink) 8%, var(--paper-2)); }
+[data-demo="skip-pairs"] .sp-btns [data-m][aria-checked="true"] { position: relative; z-index: 1; background: var(--ink); color: var(--paper-2); }
+[data-demo="skip-pairs"] .sp-btns [data-s][aria-checked="true"] { position: relative; z-index: 1; background: var(--accent-ink); border-color: var(--accent-ink); color: var(--paper-2); }
+[data-demo="skip-pairs"] .sp-btns [data-s] { min-width: 3rem; font-variant-numeric: tabular-nums; }
+[data-demo="skip-pairs"] .sp-btns button:focus-visible { position: relative; z-index: 2; outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+
+/* ---- the plot and the readout ------------------------------------------------------------------ */
+[data-demo="skip-pairs"] .sp-main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+@container (min-width: 600px) { [data-demo="skip-pairs"] .sp-main { grid-template-columns: minmax(0, 1fr) 13rem; align-items: start; } }
+[data-demo="skip-pairs"] .sp-plotbox { min-width: 0; }
+[data-demo="skip-pairs"] .sp-plot { display: block; width: 100%; height: auto; overflow: visible; }
+[data-demo="skip-pairs"] .sp-grid { stroke: var(--rule); stroke-width: 1; }
+[data-demo="skip-pairs"] .sp-tick { font: 500 10.5px var(--type); fill: var(--ink-2); text-anchor: end; font-variant-numeric: tabular-nums; }
+[data-demo="skip-pairs"] .sp-axis { font: italic 400 12px var(--serif); fill: var(--ink-2); }
+[data-demo="skip-pairs"] .sp-col { font: 700 13px var(--fat); fill: var(--ink); text-anchor: middle; }
+[data-demo="skip-pairs"] .sp-gap { fill: color-mix(in srgb, var(--accent-ink) 9%, var(--paper-2)); }
+[data-demo="skip-pairs"] .sp-overlap { fill: color-mix(in srgb, var(--ink) 9%, var(--paper-2)); }
+[data-demo="skip-pairs"] .sp-gap-label { font: italic 400 11.5px var(--serif); fill: var(--ink-2); }
+[data-demo="skip-pairs"] .sp-gap-label.sp-num { font: 600 11px var(--type); font-style: normal; fill: var(--ink); }
+[data-demo="skip-pairs"] .sp-bracket { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+[data-demo="skip-pairs"] .sp-twice { stroke: var(--accent-ink); stroke-width: 1; stroke-dasharray: 3 2; }
+[data-demo="skip-pairs"] .sp-twice-label { font: 700 11px var(--type); fill: var(--accent-ink); text-anchor: end; }
+[data-demo="skip-pairs"] .sp-twice-off { font: italic 400 11.5px var(--serif); fill: var(--ink-2); text-anchor: end; }
+[data-demo="skip-pairs"] .sp-leader { stroke: var(--ink-3); stroke-width: 1; fill: none; }
+[data-demo="skip-pairs"] .sp-pair.is-on .sp-leader { stroke: var(--accent-ink); }
+[data-demo="skip-pairs"] .sp-pair { cursor: pointer; }
+[data-demo="skip-pairs"] .sp-line { fill: none; stroke: var(--ink-3); stroke-width: 1.5; }
+[data-demo="skip-pairs"] .sp-dot { fill: var(--ink-2); stroke: var(--paper-2); stroke-width: 1.5; }
+[data-demo="skip-pairs"] .sp-seedlab { font: 500 11px var(--type); fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+[data-demo="skip-pairs"] .sp-pair.is-on .sp-line { stroke: var(--accent-ink); stroke-width: 2.5; }
+[data-demo="skip-pairs"] .sp-pair.is-on .sp-dot { fill: var(--accent-ink); }
+[data-demo="skip-pairs"] .sp-pair.is-on .sp-seedlab { fill: var(--accent-ink); font-weight: 700; }
+[data-demo="skip-pairs"] .sp-read { display: grid; align-content: start; gap: 4px; padding-top: 10px; border-top: 1px solid var(--ink); }
+@container (min-width: 600px) { [data-demo="skip-pairs"] .sp-read { padding: 0 0 0 16px; border-top: 0; border-left: 1px solid var(--ink); } }
+[data-demo="skip-pairs"] .sp-seed { font: 700 1rem/1.2 var(--fat); font-variation-settings: "opsz" 18; color: var(--accent-ink); }
+[data-demo="skip-pairs"] .sp-big { font: 800 clamp(2.4rem, 10cqi, 3.2rem)/0.95 var(--fat); font-variation-settings: "opsz" 96, "wght" 800; letter-spacing: -0.03em; font-variant-numeric: lining-nums tabular-nums; color: var(--accent-ink); }
+[data-demo="skip-pairs"] .sp-note { font: italic 400 0.86rem/1.35 var(--serif); color: var(--ink-2); }
+[data-demo="skip-pairs"] .sp-vals { margin: 8px 0 4px; display: grid; gap: 3px; }
+[data-demo="skip-pairs"] .sp-vals div { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; border-bottom: 1px solid var(--rule); padding-bottom: 3px; }
+[data-demo="skip-pairs"] .sp-vals dt { font: 400 0.9rem/1.3 var(--serif); }
+[data-demo="skip-pairs"] .sp-vals dd { margin: 0; font: 600 0.9rem/1.3 var(--type); font-variant-numeric: tabular-nums; }
+[data-demo="skip-pairs"] .sp-over, [data-demo="skip-pairs"] .sp-ranges { font: 400 0.86rem/1.4 var(--serif); color: var(--ink-2); }
+
+/* ---- the sentences and the foot ---------------------------------------------------------------- */
+[data-demo="skip-pairs"] .sp-say { font: 400 0.98rem/1.55 var(--serif); min-height: 4.7em; max-width: 46rem; }
+@container (max-width: 560px) { [data-demo="skip-pairs"] .sp-say { min-height: 9.4em; } }
+[data-demo="skip-pairs"] .sp-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+[data-demo="skip-pairs"] .sp-play { min-height: 40px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 0; background: var(--paper-2); color: var(--ink); font: 500 0.8rem/1 var(--type); cursor: pointer; }
+[data-demo="skip-pairs"] .sp-play:hover { background: color-mix(in srgb, var(--ink) 8%, var(--paper-2)); }
+[data-demo="skip-pairs"] .sp-play[aria-pressed="true"] { background: var(--ink); color: var(--paper-2); }
+[data-demo="skip-pairs"] .sp-play:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+[data-demo="skip-pairs"] .sp-foot-note { flex: 1 1 16rem; font: italic 400 0.84rem/1.45 var(--serif); color: var(--ink-2); }
+[data-demo="skip-pairs"] .sp-checked { font: 500 0.72rem/1.4 var(--type); color: var(--ink-3); }
+[data-demo="skip-pairs"] .sp-play:disabled { cursor: default; border-color: var(--rule-2); color: var(--ink-2); background: var(--paper-2); }

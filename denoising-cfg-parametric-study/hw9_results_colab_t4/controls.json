@@ -1,0 +1,146 @@
+[
+  {
+    "setting": "steps_005_guidance_004.0",
+    "files_identical": [
+      "final.png",
+      "final_hq.png",
+      "step_first.png",
+      "step_last.png"
+    ],
+    "pixels_identical": [],
+    "differ": {},
+    "annotated_figure_identical": true,
+    "metrics_identical": true,
+    "byte_identical": true,
+    "pixel_identical": true
+  },
+  {
+    "setting": "steps_008_guidance_012.0",
+    "files_identical": [
+      "final_hq.png",
+      "step_first.png",
+      "step_last.png",
+      "step_middle.png"
+    ],
+    "pixels_identical": [],
+    "differ": {},
+    "annotated_figure_identical": null,
+    "metrics_identical": true,
+    "byte_identical": true,
+    "pixel_identical": true
+  },
+  {
+    "setting": "steps_010_guidance_000.0",
+    "files_identical": [
+      "final_hq.png",
+      "step_first.png",
+      "step_last.png"
+    ],
+    "pixels_identical": [],
+    "differ": {},
+    "annotated_figure_identical": null,
+    "metrics_identical": true,
+    "byte_identical": true,
+    "pixel_identical": true
+  },
+  {
+    "setting": "steps_012_guidance_007.0",
+    "files_identical": [
+      "final.png",
+      "final_hq.png",
+      "step_first.png",
+      "step_last.png"
+    ],
+    "pixels_identical": [],
+    "differ": {},
+    "annotated_figure_identical": true,
+    "metrics_identical": true,
+    "byte_identical": true,
+    "pixel_identical": true
+  },
+  {
+    "setting": "steps_015_guidance_020.0",
+    "files_identical": [
+      "final.png",
+      "final_hq.png",
+      "step_first.png",
+      "step_last.png",
+      "step_middle.png"
+    ],
+    "pixels_identical": [],
+    "differ": {},
+    "annotated_figure_identical": true,
+    "metrics_identical": true,
+    "byte_identical": true,
+    "pixel_identical": true
+  },
+  {
+    "setting": "steps_017_guidance_003.0",
+    "files_identical": [
+      "final.png",
+      "final_hq.png",
+      "step_last.png"
+    ],
+    "pixels_identical": [],
+    "differ": {},
+    "annotated_figure_identical": true,
+    "metrics_identical": true,
+    "byte_identical": true,
+    "pixel_identical": true
+  },
+  {
+    "setting": "steps_020_guidance_012.0",
+    "files_identical": [
+      "final_hq.png",
+      "step_last.png"
+    ],
+    "pixels_identical": [],
+    "differ": {},
+    "annotated_figure_identical": null,
+    "metrics_identical": true,
+    "byte_identical": true,
+    "pixel_identical": true
+  },
+  {
+    "setting": "steps_023_guidance_015.0",
+    "files_identical": [
+      "final_hq.png",
+      "step_first.png",
+      "step_last.png"
+    ],
+    "pixels_identical": [],
+    "differ": {},
+    "annotated_figure_identical": null,
+    "metrics_identical": true,
+    "byte_identical": true,
+    "pixel_identical": true
+  },
+  {
+    "setting": "steps_026_guidance_025.0",
+    "files_identical": [
+      "final_hq.png",
+      "step_first.png",
+      "step_last.png"
+    ],
+    "pixels_identical": [],
+    "differ": {},
+    "annotated_figure_identical": null,
+    "metrics_identical": true,
+    "byte_identical": true,
+    "pixel_identical": true
+  },
+  {
+    "setting": "steps_030_guidance_004.0",
+    "files_identical": [
+      "final_hq.png",
+      "step_first.png",
+      "step_last.png"
+    ],
+    "pixels_identical": [],
+    "differ": {},
+    "annotated_figure_identical": null,
+    "metrics_identical": true,
+    "byte_identical": true,
+    "pixel_identical": true
+  }
+]

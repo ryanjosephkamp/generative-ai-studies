@@ -1,0 +1,105 @@
+{
+  "experiment_csvs": 7,
+  "rows": 210,
+  "rows_by_experiment": {
+    "exp1_baselines": 3,
+    "exp2_step_count": 45,
+    "exp3_guidance_scale": 45,
+    "exp4_prompt_variation": 45,
+    "exp5_duration": 45,
+    "exp6_seed_reproducibility": 18,
+    "exp7_cross_pipeline": 9
+  },
+  "rows_by_pipeline": {
+    "audioldm2": 70,
+    "audioldm": 70,
+    "musicldm": 70
+  },
+  "distinct_settings": 168,
+  "distinct_settings_by_pipeline": {
+    "audioldm2": 55,
+    "audioldm": 58,
+    "musicldm": 55
+  },
+  "audio_seconds_all_rows": 1572.5,
+  "audio_seconds_distinct_settings": 1287.5,
+  "generation_time_by_pipeline": {
+    "audioldm2": {
+      "rows": 70,
+      "run_dates": [
+        "2026-04-10"
+      ],
+      "total_sec": 721.89
+    },
+    "audioldm": {
+      "rows": 70,
+      "run_dates": [
+        "2026-04-10"
+      ],
+      "total_sec": 309.25
+    },
+    "musicldm": {
+      "rows": 70,
+      "run_dates": [
+        "2026-11-11"
+      ],
+      "total_sec": 66.77
+    }
+  },
+  "exp7_by_pipeline": {
+    "audioldm2": {
+      "rows": 3,
+      "num_inference_steps": [
+        "200"
+      ],
+      "guidance_scale": [
+        "7.5"
+      ],
+      "audio_length_in_s": [
+        "10.0"
+      ],
+      "mean_spectral_centroid_hz": 1178.3,
+      "mean_rms": 0.220595,
+      "mean_generation_time_sec": 20.49,
+      "run_dates": [
+        "2026-04-10"
+      ]
+    },
+    "audioldm": {
+      "rows": 3,
+      "num_inference_steps": [
+        "200"
+      ],
+      "guidance_scale": [
+        "1.0"
+      ],
+      "audio_length_in_s": [
+        "5.0"
+      ],
+      "mean_spectral_centroid_hz": 2563.0,
+      "mean_rms": 0.041157,
+      "mean_generation_time_sec": 9.16,
+      "run_dates": [
+        "2026-04-10"
+      ]
+    },
+    "musicldm": {
+      "rows": 3,
+      "num_inference_steps": [
+        "200"
+      ],
+      "guidance_scale": [
+        "7.5"
+      ],
+      "audio_length_in_s": [
+        "5.0"
+      ],
+      "mean_spectral_centroid_hz": 1534.3,
+      "mean_rms": 0.200421,
+      "mean_generation_time_sec": 5.54,
+      "run_dates": [
+        "2026-11-11"
+      ]
+    }
+  }
+}

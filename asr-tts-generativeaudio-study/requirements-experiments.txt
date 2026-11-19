@@ -1,0 +1,18 @@
+# Speech study: rerunning the experiments (hw14_scripts/kamp_hw14.py and the Colab notebooks).
+# The April 2026 Colab runs installed the latest releases of these packages at the time;
+# their versions were not logged. Install PyTorch for your CUDA version first if needed:
+# https://pytorch.org/get-started/locally/
+torch
+transformers
+datasets
+huggingface_hub
+accelerate
+sentencepiece
+soundfile
+jiwer
+numpy
+scipy
+pandas
+matplotlib
+# Course utilities (generate_long_audio, get_speaker_embeddings)
+genaibook

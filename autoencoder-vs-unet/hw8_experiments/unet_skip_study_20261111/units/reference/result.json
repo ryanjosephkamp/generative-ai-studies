@@ -1,0 +1,161 @@
+{
+ "unit": "reference",
+ "saved_model_files": {
+  "AutoEncoder": {
+   "path": "hw8_experiments/hw8_results_20260210_202355/models/AutoEncoder.pt",
+   "sha256": "f76abdd9f29f3372112b1e4ff3a960177ff4fefea4f51f25610b2b6e91837d6d"
+  },
+  "VAE": {
+   "path": "hw8_experiments/hw8_results_20260210_202355/models/VAE.pt",
+   "sha256": "70171cf66eeff135b383aff1b726f11b213b26debeb3894176a224274aa193f9"
+  },
+  "UNet_NoSkip": {
+   "path": "hw8_experiments/hw8_results_20260210_202355/models/UNet_NoSkip.pt",
+   "sha256": "4065f7dc519f9e9a16ebb2a2906875de170caee08f5380abd155d5da00852619"
+  }
+ },
+ "models": {
+  "AutoEncoder": {
+   "params": 16978051,
+   "narrowest_layer": "2",
+   "clean": {
+    "mse_mean": 0.028226656685792932,
+    "mse_sd": 0.015591872730031478,
+    "psnr_mean": 16.26415237298187,
+    "psnr_sd": 2.8720645098241193,
+    "ssim_notebook_mean": 0.7868922814485653,
+    "ssim_notebook_sd": 0.11125921998727975,
+    "ssim_standard_mean": 0.5435801846814299,
+    "ssim_standard_sd": 0.14417467103147585,
+    "psnr_of_mean_mse": 15.49340558937681,
+    "n_images": 10000
+   },
+   "noisy30": {
+    "mse_mean": 0.04541808143652314,
+    "mse_sd": 0.019990540795146183,
+    "psnr_mean": 13.832636819793697,
+    "psnr_sd": 1.8976930095286813,
+    "ssim_notebook_mean": 0.6444103568342944,
+    "ssim_notebook_sd": 0.1803908733402044,
+    "ssim_standard_mean": 0.38181300410337415,
+    "ssim_standard_sd": 0.1745128254721906,
+    "psnr_of_mean_mse": 13.427712153194875,
+    "n_images": 10000
+   },
+   "copy_tests": {
+    "digits (in distribution)": 0.028758388085873925,
+    "rotated 90 degrees": 0.06630251020544001,
+    "flipped left-right": 0.05459341622510952,
+    "inverted (1 - x)": 0.7474333177405651,
+    "shifted 6 px down-right": 0.0842708126818787,
+    "random rectangles": 0.09937071709703761
+   }
+  },
+  "VAE": {
+   "params": 16986245,
+   "narrowest_layer": "2",
+   "clean": {
+    "mse_mean": 0.02838862206441188,
+    "mse_sd": 0.015397015738492288,
+    "psnr_mean": 16.238984457582056,
+    "psnr_sd": 2.8844703454013114,
+    "ssim_notebook_mean": 0.7819779080551129,
+    "ssim_notebook_sd": 0.10945114986504924,
+    "ssim_standard_mean": 0.542558324492253,
+    "ssim_standard_sd": 0.1615591455060652,
+    "psnr_of_mean_mse": 15.46855686880465,
+    "n_images": 10000
+   },
+   "noisy30": {
+    "mse_mean": 0.05762677234169419,
+    "mse_sd": 0.018574204737607906,
+    "psnr_mean": 12.626403862046459,
+    "psnr_sd": 1.451094910290055,
+    "ssim_notebook_mean": 0.5523487586521881,
+    "ssim_notebook_sd": 0.1612890575264587,
+    "ssim_standard_mean": 0.2680485577966075,
+    "ssim_standard_sd": 0.16131294485254818,
+    "psnr_of_mean_mse": 12.393757044416677,
+    "n_images": 10000
+   },
+   "copy_tests": {
+    "digits (in distribution)": 0.02862731201536797,
+    "rotated 90 degrees": 0.06619647769130367,
+    "flipped left-right": 0.051687461387310576,
+    "inverted (1 - x)": 0.6969347754899734,
+    "shifted 6 px down-right": 0.10337640150683915,
+    "random rectangles": 0.10602721497729639
+   },
+   "note": "decoded from the mean of q(z|x), not a sample"
+  },
+  "UNet_NoSkip_saved": {
+   "params": 309057,
+   "narrowest_layer": "64 x 8 x 8 = 4,096",
+   "clean": {
+    "mse_mean": 0.0018736035580430115,
+    "mse_sd": 0.0008091449973162946,
+    "psnr_mean": 27.699478849456373,
+    "psnr_sd": 2.016861828885434,
+    "ssim_notebook_mean": 0.9870915953274134,
+    "ssim_notebook_sd": 0.0057854975553619445,
+    "ssim_standard_mean": 0.9445944020547365,
+    "ssim_standard_sd": 0.019373831693384944,
+    "psnr_of_mean_mse": 27.273222975295155,
+    "n_images": 10000
+   },
+   "noisy30": {
+    "mse_mean": 0.002193829225754245,
+    "mse_sd": 0.0008541031324734951,
+    "psnr_mean": 26.93042666195353,
+    "psnr_sd": 1.7909763317897467,
+    "ssim_notebook_mean": 0.9847728198086326,
+    "ssim_notebook_sd": 0.006755226465047397,
+    "ssim_standard_mean": 0.9410969978518289,
+    "ssim_standard_sd": 0.019170977726010015,
+    "psnr_of_mean_mse": 26.587971822303924,
+    "n_images": 10000
+   },
+   "copy_tests": {
+    "digits (in distribution)": 0.0018139643986552192,
+    "rotated 90 degrees": 0.00261763493702096,
+    "flipped left-right": 0.002257787721755579,
+    "inverted (1 - x)": 0.3673885576389116,
+    "shifted 6 px down-right": 0.008836385154787088,
+    "random rectangles": 0.013415208042270697
+   },
+   "generator": {
+    "samples": 64,
+    "steps": 5,
+    "seed": 42,
+    "final_mean": 0.10882842540740967,
+    "final_min": -0.14698395133018494,
+    "final_max": 1.2065993547439575,
+    "files": [
+     "generator.pt",
+     "generator_steps.png",
+     "generator_final.png"
+    ]
+   }
+  }
+ },
+ "run_config": {
+  "smoke": false,
+  "data": {
+   "kind": "Hugging Face dataset",
+   "revision": "77f3279092a1c1579b2250db8eafed0ad422088c",
+   "train_shape": [
+    60000,
+    1,
+    32,
+    32
+   ],
+   "test_shape": [
+    10000,
+    1,
+    32,
+    32
+   ]
+  }
+ },
+ "unit_seconds": 14.221744775772095
+}

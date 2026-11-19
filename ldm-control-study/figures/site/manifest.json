@@ -1,0 +1,236 @@
+{
+  "project": "ldm-control-study",
+  "made_by": "figures/site/make_site_figures.py",
+  "style": {
+    "fonts": "Bricolage Grotesque (opsz 14, weights 400 and 650), from docs/assets/themes/specimen/fonts",
+    "ink": {
+      "light": "#5e6b01",
+      "dark": "#b6c963"
+    },
+    "ink_used": "no: the three figures are image grids",
+    "background": "transparent",
+    "light_mount": "#fcfcfa",
+    "dark_mount": "#20201e",
+    "row_labels": "horizontal, left of the tiles; a \"style, seed\" label on two lines, style above seed",
+    "density": "drawn for 2x: css_px is half the pixel size",
+    "format": "lossless WebP, method 6"
+  },
+  "figures": [
+    {
+      "name": "ga17c_4b_bracket_blend",
+      "kind": "image grid",
+      "chapter_figure": [
+        "hw12_experiments/exp4_ga17c_compel_rerun/analysis/figures/ga17c_4b_bracket.png",
+        "hw12_experiments/exp4_ga17c_compel_rerun/analysis/figures/ga17c_4b_blend.png"
+      ],
+      "shown_as": "the paper's Fig. 1 (paper/sections/compel.tex, fig:blend), which sets ga17c_4b_bracket.png above ga17c_4b_blend.png, as the chapter's marker asks",
+      "source_script": "hw12_scripts/compel_rerun_analysis.py (figures)",
+      "data": [
+        "hw12_experiments/exp4_ga17c_compel_rerun/analysis/figures/ga17c_4b_bracket.png (2 x 9 panels, cut inside their frames)",
+        "hw12_experiments/exp4_ga17c_compel_rerun/analysis/figures/ga17c_4b_blend.png (2 x 9 panels, cut inside their frames)"
+      ],
+      "labels": [
+        {
+          "title": "Exp 4B, bracket: (content, style) weights",
+          "columns": [
+            "(1.0, 0.0)",
+            "(0.9, 0.1)",
+            "(0.8, 0.2)",
+            "(0.7, 0.3)",
+            "(0.6, 0.4)",
+            "(0.5, 0.5)",
+            "(0.4, 0.6)",
+            "(0.3, 0.7)",
+            "(0.2, 0.8)"
+          ],
+          "rows": [
+            "seed 42",
+            "seed 123"
+          ]
+        },
+        {
+          "title": "Exp 4B, blend: (content, style) weights",
+          "columns": [
+            "(1.0, 0.0)",
+            "(0.9, 0.1)",
+            "(0.8, 0.2)",
+            "(0.7, 0.3)",
+            "(0.6, 0.4)",
+            "(0.5, 0.5)",
+            "(0.4, 0.6)",
+            "(0.3, 0.7)",
+            "(0.2, 0.8)"
+          ],
+          "rows": [
+            "seed 42",
+            "seed 123"
+          ]
+        }
+      ],
+      "format": "WebP, lossless, method 6",
+      "outputs": {
+        "light": "ga17c_4b_bracket_blend.light.webp",
+        "dark": "ga17c_4b_bracket_blend.dark.webp"
+      },
+      "bytes": {
+        "light": 1164878,
+        "dark": 1165124
+      },
+      "css_px": {
+        "light": [
+          795,
+          452
+        ],
+        "dark": [
+          795,
+          452
+        ]
+      },
+      "check": {
+        "light": {
+          "tiles": 36,
+          "expected": 36,
+          "match": true,
+          "mismatched": [],
+          "full_panels": 36
+        },
+        "dark": {
+          "tiles": 36,
+          "expected": 36,
+          "match": true,
+          "mismatched": [],
+          "full_panels": 36
+        },
+        "method": "Cut each panel inside its black axes frame and checked it is a full panel: a frame line on all four sides, a white gap beyond each, no frame line inside, and the frame within 1.5 pixels of the axes box compel_rerun_analysis.figures lays out. Took each panel's row and column from where it sits on the committed sheet (2-by-9 and 2-by-9, as the script's settings give). Read the written file back and compared all 36 cells, at positions computed separately from the drawing, pixel for pixel, with their panels."
+      }
+    },
+    {
+      "name": "ga17c_4c_blend",
+      "kind": "image grid",
+      "chapter_figure": "hw12_experiments/exp4_ga17c_compel_rerun/analysis/figures/ga17c_4c_blend.png",
+      "source_script": "hw12_scripts/compel_rerun_analysis.py (figures)",
+      "data": [
+        "hw12_experiments/exp4_ga17c_compel_rerun/analysis/figures/ga17c_4c_blend.png (6 x 3 panels, cut inside their frames)"
+      ],
+      "labels": [
+        {
+          "title": "Exp 4C, blend: (content, style) weights",
+          "columns": [
+            "(0.8, 0.2)",
+            "(0.5, 0.5)",
+            "(0.2, 0.8)"
+          ],
+          "rows": [
+            "vangogh, seed 42",
+            "vangogh, seed 123",
+            "pencil, seed 42",
+            "pencil, seed 123",
+            "watercolor, seed 42",
+            "watercolor, seed 123"
+          ]
+        }
+      ],
+      "format": "WebP, lossless, method 6",
+      "outputs": {
+        "light": "ga17c_4c_blend.light.webp",
+        "dark": "ga17c_4c_blend.dark.webp"
+      },
+      "bytes": {
+        "light": 497228,
+        "dark": 497202
+      },
+      "css_px": {
+        "light": [
+          321,
+          515
+        ],
+        "dark": [
+          321,
+          515
+        ]
+      },
+      "check": {
+        "light": {
+          "tiles": 18,
+          "expected": 18,
+          "match": true,
+          "mismatched": [],
+          "full_panels": 18
+        },
+        "dark": {
+          "tiles": 18,
+          "expected": 18,
+          "match": true,
+          "mismatched": [],
+          "full_panels": 18
+        },
+        "method": "Cut each panel inside its black axes frame and checked it is a full panel: a frame line on all four sides, a white gap beyond each, no frame line inside, and the frame within 1.5 pixels of the axes box compel_rerun_analysis.figures lays out. Took each panel's row and column from where it sits on the committed sheet (6-by-3, as the script's settings give). Read the written file back and compared all 18 cells, at positions computed separately from the drawing, pixel for pixel, with their panels."
+      }
+    },
+    {
+      "name": "ga17c_4b_and",
+      "kind": "image grid",
+      "chapter_figure": "hw12_experiments/exp4_ga17c_compel_rerun/analysis/figures/ga17c_4b_and.png",
+      "source_script": "hw12_scripts/compel_rerun_analysis.py (figures)",
+      "data": [
+        "hw12_experiments/exp4_ga17c_compel_rerun/analysis/figures/ga17c_4b_and.png (2 x 9 panels, cut inside their frames)"
+      ],
+      "labels": [
+        {
+          "title": "Exp 4B, and: (content, style) weights",
+          "columns": [
+            "(1.0, 0.0)",
+            "(0.9, 0.1)",
+            "(0.8, 0.2)",
+            "(0.7, 0.3)",
+            "(0.6, 0.4)",
+            "(0.5, 0.5)",
+            "(0.4, 0.6)",
+            "(0.3, 0.7)",
+            "(0.2, 0.8)"
+          ],
+          "rows": [
+            "seed 42",
+            "seed 123"
+          ]
+        }
+      ],
+      "format": "WebP, lossless, method 6",
+      "outputs": {
+        "light": "ga17c_4b_and.light.webp",
+        "dark": "ga17c_4b_and.dark.webp"
+      },
+      "bytes": {
+        "light": 572914,
+        "dark": 573460
+      },
+      "css_px": {
+        "light": [
+          795,
+          212
+        ],
+        "dark": [
+          795,
+          212
+        ]
+      },
+      "check": {
+        "light": {
+          "tiles": 18,
+          "expected": 18,
+          "match": true,
+          "mismatched": [],
+          "full_panels": 18
+        },
+        "dark": {
+          "tiles": 18,
+          "expected": 18,
+          "match": true,
+          "mismatched": [],
+          "full_panels": 18
+        },
+        "method": "Cut each panel inside its black axes frame and checked it is a full panel: a frame line on all four sides, a white gap beyond each, no frame line inside, and the frame within 1.5 pixels of the axes box compel_rerun_analysis.figures lays out. Took each panel's row and column from where it sits on the committed sheet (2-by-9, as the script's settings give). Read the written file back and compared all 18 cells, at positions computed separately from the drawing, pixel for pixel, with their panels."
+      }
+    }
+  ]
+}

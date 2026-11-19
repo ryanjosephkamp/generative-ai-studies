@@ -1,0 +1,802 @@
+{
+  "animals_img_0.png": [
+    "a majestic lion with a golden mane in the wild",
+    "a large wild cat in its natural habitat",
+    "a carnivorous mammal",
+    "a domesticated house pet",
+    "a small rodent",
+    "a colorful fish swimming underwater"
+  ],
+  "animals_img_1.png": [
+    "a large grey elephant with big ears and tusks",
+    "a huge wild animal in Africa",
+    "a large mammal with thick skin",
+    "a medium-sized farm animal",
+    "a small household pet",
+    "a tiny colorful insect"
+  ],
+  "animals_img_2.png": [
+    "a cute fluffy hamster with round cheeks",
+    "a small furry rodent pet",
+    "a tiny mammal eating seeds",
+    "a medium-sized cat",
+    "a large farm animal",
+    "a massive whale in the ocean"
+  ],
+  "animals_img_3.png": [
+    "a cute domestic cat with beautiful eyes",
+    "a furry feline pet lounging",
+    "a small carnivorous mammal",
+    "a loyal canine companion",
+    "a wild jungle predator",
+    "a robot machine with metal parts"
+  ],
+  "animals_img_4.png": [
+    "a happy dog with a friendly expression",
+    "a loyal canine pet",
+    "a domestic four-legged animal",
+    "a wild forest creature",
+    "a flying bird in the sky",
+    "a mechanical robot toy"
+  ],
+  "animals_img_5.png": [
+    "a colorful tropical fish swimming in clear water",
+    "an aquatic creature in an aquarium",
+    "a marine animal with fins and scales",
+    "a land-dwelling reptile",
+    "a furry mammal on grass",
+    "a car driving on a highway"
+  ],
+  "animals_img_6.png": [
+    "a vibrant parrot with colorful feathers",
+    "a tropical bird with bright plumage",
+    "a feathered animal that can fly",
+    "a small songbird on a branch",
+    "a furry four-legged mammal",
+    "a concrete building in a city"
+  ],
+  "animals_img_7.png": [
+    "a zebra with distinctive black and white stripes",
+    "a striped horse-like animal from Africa",
+    "an equine grazing in the savanna",
+    "a solid-colored horse",
+    "a spotted leopard",
+    "a blue ocean wave"
+  ],
+  "animals_img_8.png": [
+    "a penguin standing on ice in Antarctica",
+    "a flightless bird in cold climate",
+    "a black and white aquatic bird",
+    "a tropical bird in a rainforest",
+    "a flying eagle in the mountains",
+    "a hot desert landscape with sand dunes"
+  ],
+  "animals_img_9.png": [
+    "a green sea turtle swimming gracefully",
+    "a reptile with a shell in the ocean",
+    "a slow-moving shelled creature",
+    "a fast-running land animal",
+    "a flying insect with wings",
+    "a tall skyscraper in Manhattan"
+  ],
+  "vehicles_img_0.png": [
+    "a classic vintage car with shiny chrome details",
+    "an old-fashioned automobile",
+    "a four-wheeled motor vehicle",
+    "a modern electric car",
+    "a two-wheeled bicycle",
+    "a fresh salad on a plate"
+  ],
+  "vehicles_img_1.png": [
+    "a powerful motorcycle on the road",
+    "a two-wheeled motorized vehicle",
+    "a fast transportation machine",
+    "a four-door sedan car",
+    "a large cargo ship",
+    "a bouquet of fresh flowers"
+  ],
+  "vehicles_img_2.png": [
+    "a large public transit bus",
+    "a multi-passenger ground vehicle",
+    "a wheeled transportation",
+    "a small compact car",
+    "a single-person bicycle",
+    "a slice of pepperoni pizza"
+  ],
+  "vehicles_img_3.png": [
+    "a passenger train on railway tracks",
+    "a rail transport vehicle",
+    "a long vehicle on tracks",
+    "a road vehicle with tires",
+    "a flying aircraft",
+    "a fluffy white cat"
+  ],
+  "vehicles_img_4.png": [
+    "a boat sailing on calm waters",
+    "a watercraft floating on the sea",
+    "a marine vessel for transportation",
+    "a land vehicle on roads",
+    "an aircraft in the sky",
+    "a dense forest with tall trees"
+  ],
+  "vehicles_img_5.png": [
+    "a commercial airplane flying in the sky",
+    "a large aircraft with wings",
+    "a flying machine for passengers",
+    "a ground vehicle on roads",
+    "a submarine underwater",
+    "a cozy bedroom with a bed"
+  ],
+  "vehicles_img_6.png": [
+    "a heavy-duty pickup truck",
+    "a large cargo vehicle for hauling",
+    "a four-wheeled motor vehicle",
+    "a small electric scooter",
+    "a sailing boat on water",
+    "a stack of old books"
+  ],
+  "vehicles_img_7.png": [
+    "a bicycle with pedals and handlebars",
+    "a two-wheeled human-powered vehicle",
+    "a simple transportation device",
+    "a motorized motorcycle",
+    "a large commercial jet",
+    "a cup of hot coffee"
+  ],
+  "vehicles_img_8.png": [
+    "a helicopter with spinning rotors",
+    "a rotary-wing aircraft hovering",
+    "a flying machine that can hover",
+    "a fixed-wing airplane",
+    "a ground vehicle with wheels",
+    "a sandy beach with palm trees"
+  ],
+  "vehicles_img_9.png": [
+    "a cyclist riding a racing bicycle",
+    "a person on a two-wheeled vehicle",
+    "an athlete in a cycling competition",
+    "a driver in a race car",
+    "a pilot in an airplane cockpit",
+    "a sleeping kitten on a pillow"
+  ],
+  "food_img_0.png": [
+    "a delicious pizza with melted cheese and toppings",
+    "an Italian flatbread dish",
+    "a baked food with cheese",
+    "an Asian noodle soup",
+    "a fresh fruit salad",
+    "a running sports car"
+  ],
+  "food_img_1.png": [
+    "a juicy hamburger with lettuce and tomato",
+    "a beef sandwich with toppings",
+    "a fast food meal",
+    "a healthy green salad",
+    "a bowl of rice",
+    "a flying airplane"
+  ],
+  "food_img_2.png": [
+    "a fresh healthy salad with vegetables",
+    "a bowl of mixed greens",
+    "a nutritious vegetable dish",
+    "a greasy fried chicken",
+    "a chocolate dessert cake",
+    "a laptop computer on desk"
+  ],
+  "food_img_3.png": [
+    "a plate of pasta with tomato sauce",
+    "Italian noodles with marinara",
+    "a carbohydrate-rich meal",
+    "a grilled steak dinner",
+    "a fruit smoothie drink",
+    "a mountain landscape view"
+  ],
+  "food_img_4.png": [
+    "a stack of fluffy pancakes with syrup",
+    "a breakfast dish with maple syrup",
+    "a sweet morning meal",
+    "a savory dinner steak",
+    "a bowl of spicy soup",
+    "a snowy winter scene"
+  ],
+  "food_img_5.png": [
+    "a glazed donut with colorful sprinkles",
+    "a sweet fried pastry",
+    "a sugary breakfast treat",
+    "a healthy vegetable wrap",
+    "a grilled fish fillet",
+    "an electric guitar"
+  ],
+  "food_img_6.png": [
+    "a healthy bowl with vegetables and grains",
+    "a nutritious balanced meal",
+    "a colorful food arrangement",
+    "a greasy fast food burger",
+    "a sugary chocolate cake",
+    "a pair of running shoes"
+  ],
+  "food_img_7.png": [
+    "a beautifully plated gourmet dish",
+    "an artistically arranged meal",
+    "a colorful food presentation",
+    "a simple plain sandwich",
+    "a can of soda drink",
+    "a barking dog"
+  ],
+  "food_img_8.png": [
+    "a breakfast plate with eggs and bacon",
+    "a morning meal with protein",
+    "a traditional American breakfast",
+    "a light dinner salad",
+    "an exotic Asian cuisine",
+    "a musical concert stage"
+  ],
+  "food_img_9.png": [
+    "french toast with berries and powdered sugar",
+    "a sweet breakfast bread dish",
+    "a brunch meal with fruit",
+    "a spicy Indian curry",
+    "a cold ice cream cone",
+    "a basketball game"
+  ],
+  "architecture_img_0.png": [
+    "a modern glass office building",
+    "a contemporary architectural structure",
+    "a tall building in a city",
+    "an old wooden cabin",
+    "a natural rock formation",
+    "a swimming dolphin"
+  ],
+  "architecture_img_1.png": [
+    "a cozy residential house with a garden",
+    "a suburban family home",
+    "a dwelling with a roof",
+    "a tall skyscraper",
+    "an industrial factory",
+    "a tropical fruit"
+  ],
+  "architecture_img_2.png": [
+    "a historic church with steeple",
+    "a religious building with spire",
+    "an old stone structure",
+    "a modern shopping mall",
+    "a sports stadium",
+    "a cute puppy"
+  ],
+  "architecture_img_3.png": [
+    "a tall glass skyscraper reaching the sky",
+    "a modern high-rise tower",
+    "a very tall urban building",
+    "a small country cottage",
+    "a wooden beach hut",
+    "a bowl of spaghetti"
+  ],
+  "architecture_img_4.png": [
+    "a modern luxury house with pool",
+    "a contemporary residential home",
+    "an expensive private dwelling",
+    "an old abandoned warehouse",
+    "a medieval castle",
+    "a racing motorcycle"
+  ],
+  "architecture_img_5.png": [
+    "a suspension bridge spanning a river",
+    "an engineering structure connecting lands",
+    "a transportation infrastructure",
+    "a residential apartment building",
+    "a shopping center",
+    "a plate of sushi"
+  ],
+  "architecture_img_6.png": [
+    "a city skyline with multiple skyscrapers",
+    "an urban downtown panorama",
+    "a metropolitan cityscape view",
+    "a rural countryside farm",
+    "an empty desert landscape",
+    "a cute kitten playing"
+  ],
+  "architecture_img_7.png": [
+    "a luxurious mansion with elegant design",
+    "an upscale residential property",
+    "a large expensive home",
+    "a small studio apartment",
+    "a camping tent in woods",
+    "a pizza delivery"
+  ],
+  "architecture_img_8.png": [
+    "a classical building with columns",
+    "a neoclassical architectural structure",
+    "a historic government building",
+    "a futuristic glass tower",
+    "a wooden log cabin",
+    "an ocean sunset"
+  ],
+  "architecture_img_9.png": [
+    "a resort hotel with palm trees",
+    "a vacation destination building",
+    "a hospitality establishment",
+    "an industrial power plant",
+    "a prison facility",
+    "a roaring lion"
+  ],
+  "nature_img_0.png": [
+    "a serene mountain lake with reflection",
+    "a peaceful body of water in mountains",
+    "a natural water landscape",
+    "a busy urban street",
+    "an industrial factory area",
+    "a smartphone screen"
+  ],
+  "nature_img_1.png": [
+    "a lush green forest with sunlight",
+    "a dense woodland area",
+    "a natural area with many trees",
+    "a dry sandy desert",
+    "a concrete parking lot",
+    "a plate of french fries"
+  ],
+  "nature_img_2.png": [
+    "a tropical beach with clear blue water",
+    "a sandy shoreline by the ocean",
+    "a coastal vacation destination",
+    "a snowy mountain peak",
+    "a dense jungle forest",
+    "a computer keyboard"
+  ],
+  "nature_img_3.png": [
+    "a majestic mountain range with peaks",
+    "a scenic alpine landscape",
+    "a high elevation natural view",
+    "a flat prairie grassland",
+    "an underground cave system",
+    "a birthday cake with candles"
+  ],
+  "nature_img_4.png": [
+    "a vast desert with sand dunes",
+    "an arid landscape with minimal vegetation",
+    "a dry hot climate region",
+    "a rainy tropical forest",
+    "a frozen arctic tundra",
+    "a pet hamster in cage"
+  ],
+  "nature_img_5.png": [
+    "rolling green hills under blue sky",
+    "a pastoral countryside landscape",
+    "a grassy meadow area",
+    "a rocky mountain terrain",
+    "an urban city block",
+    "a grand piano"
+  ],
+  "nature_img_6.png": [
+    "a powerful waterfall cascading down rocks",
+    "a rushing water feature in nature",
+    "a natural water formation",
+    "a still quiet pond",
+    "a dry cracked riverbed",
+    "a sports car"
+  ],
+  "nature_img_7.png": [
+    "a misty foggy forest with tall trees",
+    "an atmospheric woodland scene",
+    "a mysterious natural setting",
+    "a clear sunny beach",
+    "a bright desert midday",
+    "a chocolate milkshake"
+  ],
+  "nature_img_8.png": [
+    "foggy mountains with dramatic clouds",
+    "a misty mountain landscape",
+    "an atmospheric high elevation view",
+    "a clear tropical island",
+    "an urban city at night",
+    "a sleeping cat"
+  ],
+  "nature_img_9.png": [
+    "a waterfall near a stone bridge in forest",
+    "a scenic natural water feature",
+    "a picturesque outdoor location",
+    "a modern city highway",
+    "an indoor shopping mall",
+    "a tennis racket"
+  ],
+  "sports_img_0.png": [
+    "a basketball on a wooden court",
+    "an orange sports ball for hoops",
+    "athletic equipment for team sports",
+    "a soccer ball on grass",
+    "a golf club and ball",
+    "a slice of birthday cake"
+  ],
+  "sports_img_1.png": [
+    "a black and white soccer ball on grass",
+    "a football for the beautiful game",
+    "a spherical ball for team sports",
+    "a basketball in a gym",
+    "a tennis ball and racket",
+    "a laptop computer"
+  ],
+  "sports_img_2.png": [
+    "a swimmer doing laps in a pool",
+    "an athlete swimming in water",
+    "aquatic sports activity",
+    "a runner on a track",
+    "a cyclist on a mountain",
+    "a delicious hamburger"
+  ],
+  "sports_img_3.png": [
+    "a tennis player hitting the ball",
+    "a racket sport athlete in action",
+    "a person playing court sports",
+    "a football player tackling",
+    "a golfer on the green",
+    "a cute sleeping puppy"
+  ],
+  "sports_img_4.png": [
+    "a cyclist racing on a road bike",
+    "a person riding a bicycle fast",
+    "an endurance sports athlete",
+    "a swimmer in a pool",
+    "a weightlifter in gym",
+    "a grand piano"
+  ],
+  "sports_img_5.png": [
+    "a golfer swinging a club on green",
+    "a person playing golf",
+    "a precision sport athlete",
+    "a basketball player dunking",
+    "a boxer in the ring",
+    "a bowl of cereal"
+  ],
+  "sports_img_6.png": [
+    "a runner jogging on a trail",
+    "an athlete doing cardio exercise",
+    "a person running outdoors",
+    "a swimmer in water",
+    "a weightlifter with barbell",
+    "a house with garden"
+  ],
+  "sports_img_7.png": [
+    "gym weights and dumbbells for training",
+    "fitness equipment for strength",
+    "exercise tools for building muscle",
+    "a soccer field with goals",
+    "a swimming pool",
+    "a cat napping"
+  ],
+  "sports_img_8.png": [
+    "a person doing yoga poses",
+    "a flexible athlete stretching",
+    "a mindful exercise practice",
+    "an intense boxing match",
+    "a fast sprinting race",
+    "a hot cup of coffee"
+  ],
+  "sports_img_9.png": [
+    "athletes running on a track",
+    "sprinters in a race competition",
+    "track and field athletes",
+    "swimmers in pool lanes",
+    "hockey players on ice",
+    "a fresh pizza"
+  ],
+  "technology_img_0.png": [
+    "a laptop computer on a desk",
+    "a portable personal computer",
+    "an electronic computing device",
+    "a vintage typewriter",
+    "a paper notebook",
+    "a tropical beach sunset"
+  ],
+  "technology_img_1.png": [
+    "a modern smartphone with touchscreen",
+    "a mobile communication device",
+    "a handheld electronic gadget",
+    "an old rotary telephone",
+    "a handwritten letter",
+    "a grazing cow in field"
+  ],
+  "technology_img_2.png": [
+    "a green circuit board with electronic components",
+    "computer hardware with microchips",
+    "electronic circuitry and processors",
+    "a mechanical watch",
+    "a wooden abacus",
+    "a fluffy rabbit"
+  ],
+  "technology_img_3.png": [
+    "a retro gaming console and controller",
+    "vintage video game equipment",
+    "electronic entertainment system",
+    "a modern VR headset",
+    "a board game with pieces",
+    "a mountain landscape"
+  ],
+  "technology_img_4.png": [
+    "wireless headphones for audio",
+    "personal audio listening device",
+    "electronic music equipment",
+    "a vinyl record player",
+    "acoustic musical instruments",
+    "a swimming fish"
+  ],
+  "technology_img_5.png": [
+    "digital code and matrix on screen",
+    "computer programming visualization",
+    "software and data representation",
+    "handwritten notes on paper",
+    "a printed photograph",
+    "a fresh salad bowl"
+  ],
+  "technology_img_6.png": [
+    "a sleek laptop on a modern desk",
+    "a work computer setup",
+    "a digital workspace station",
+    "an old manual typewriter",
+    "pen and paper notes",
+    "a beautiful flower garden"
+  ],
+  "technology_img_7.png": [
+    "multiple laptops in a meeting",
+    "team working on computers",
+    "collaborative digital workspace",
+    "people reading physical books",
+    "a board meeting with papers",
+    "a roaring waterfall"
+  ],
+  "technology_img_8.png": [
+    "a flying drone with camera",
+    "an unmanned aerial vehicle",
+    "remote controlled flying device",
+    "a kite flying in wind",
+    "a paper airplane",
+    "a grilled steak dinner"
+  ],
+  "technology_img_9.png": [
+    "a hand holding a smartphone",
+    "a person using mobile device",
+    "mobile technology in use",
+    "a hand holding a book",
+    "writing with a pen",
+    "a sleeping kitten"
+  ],
+  "instruments_img_0.png": [
+    "an electric guitar with shiny finish",
+    "a stringed musical instrument",
+    "a rock music guitar",
+    "a classical piano keyboard",
+    "a brass trumpet",
+    "a pepperoni pizza"
+  ],
+  "instruments_img_1.png": [
+    "a grand piano with black and white keys",
+    "a keyboard musical instrument",
+    "a classical concert piano",
+    "a drum set",
+    "a wind instrument flute",
+    "a race car"
+  ],
+  "instruments_img_2.png": [
+    "a drum set with cymbals and snare",
+    "percussion instruments for music",
+    "a rhythmic musical equipment",
+    "a string violin",
+    "a brass saxophone",
+    "a cute hamster"
+  ],
+  "instruments_img_3.png": [
+    "a violin with bow",
+    "a classical stringed instrument",
+    "an orchestral music instrument",
+    "an electric bass guitar",
+    "a set of drums",
+    "a hamburger meal"
+  ],
+  "instruments_img_4.png": [
+    "a golden saxophone",
+    "a brass woodwind instrument",
+    "a jazz music horn",
+    "a classical violin",
+    "a grand piano",
+    "a soccer ball"
+  ],
+  "instruments_img_5.png": [
+    "sheet music with musical notes",
+    "written musical notation",
+    "a musical score on paper",
+    "a blank notebook",
+    "a computer screen",
+    "a tropical beach"
+  ],
+  "instruments_img_6.png": [
+    "a live concert performance on stage",
+    "musicians playing to audience",
+    "a music show with lights",
+    "an empty concert hall",
+    "a quiet library",
+    "a sleeping dog"
+  ],
+  "instruments_img_7.png": [
+    "a professional microphone for singing",
+    "an audio recording device",
+    "a vocal performance equipment",
+    "a camera for photography",
+    "a telescope for stargazing",
+    "a bowl of salad"
+  ],
+  "instruments_img_8.png": [
+    "concert stage with colorful lights",
+    "a live music performance venue",
+    "an entertainment event setting",
+    "a quiet art museum",
+    "an office workspace",
+    "a flying bird"
+  ],
+  "instruments_img_9.png": [
+    "an acoustic guitar made of wood",
+    "a folk music stringed instrument",
+    "a portable guitar for playing",
+    "an electronic synthesizer",
+    "a set of bongo drums",
+    "a glass of orange juice"
+  ],
+  "clothing_img_0.png": [
+    "a rack of colorful t-shirts",
+    "casual clothing on hangers",
+    "fabric garments for wearing",
+    "formal business suits",
+    "athletic sports gear",
+    "a slice of cake"
+  ],
+  "clothing_img_1.png": [
+    "colorful clothes hanging on a rack",
+    "various garments on display",
+    "fabric items for fashion",
+    "leather accessories",
+    "footwear shoes",
+    "a mountain view"
+  ],
+  "clothing_img_2.png": [
+    "blue denim jeans pants",
+    "casual leg wear clothing",
+    "cotton trousers for everyday",
+    "formal dress pants",
+    "athletic shorts",
+    "a laptop computer"
+  ],
+  "clothing_img_3.png": [
+    "fashionable sneakers shoes",
+    "athletic footwear for sports",
+    "comfortable walking shoes",
+    "formal dress shoes",
+    "winter snow boots",
+    "a plate of pasta"
+  ],
+  "clothing_img_4.png": [
+    "a clothes rack in a store",
+    "retail fashion display",
+    "garments for sale",
+    "a food market stall",
+    "an electronics store",
+    "a cute puppy"
+  ],
+  "clothing_img_5.png": [
+    "a fashion model on runway",
+    "a person wearing designer clothes",
+    "high fashion photography",
+    "casual everyday outfit",
+    "workout gym clothes",
+    "a tropical fish"
+  ],
+  "clothing_img_6.png": [
+    "an elegant dress on a mannequin",
+    "formal feminine attire",
+    "a beautiful gown",
+    "casual jeans outfit",
+    "athletic sportswear",
+    "a hamburger"
+  ],
+  "clothing_img_7.png": [
+    "a stylish jacket or coat",
+    "outerwear clothing item",
+    "a warm winter garment",
+    "a summer swimsuit",
+    "exercise yoga pants",
+    "a piano keyboard"
+  ],
+  "clothing_img_8.png": [
+    "inside a clothing retail store",
+    "a fashion boutique interior",
+    "a shopping destination for clothes",
+    "a grocery supermarket",
+    "an electronics store",
+    "a forest trail"
+  ],
+  "clothing_img_9.png": [
+    "fabric and sewing materials",
+    "textile crafting supplies",
+    "materials for making clothes",
+    "finished ready garments",
+    "leather shoe making",
+    "a swimming pool"
+  ],
+  "space_img_0.png": [
+    "planet Earth viewed from space",
+    "our blue planet from orbit",
+    "a celestial body with oceans",
+    "the moon surface",
+    "a distant galaxy",
+    "a cup of coffee"
+  ],
+  "space_img_1.png": [
+    "an astronaut in a space suit",
+    "a space explorer in orbit",
+    "a person in space gear",
+    "a deep sea diver",
+    "a mountain climber",
+    "a slice of pizza"
+  ],
+  "space_img_2.png": [
+    "a colorful nebula in deep space",
+    "cosmic gas clouds with stars",
+    "an astronomical phenomenon",
+    "a clear blue sky",
+    "an ocean sunset",
+    "a running dog"
+  ],
+  "space_img_3.png": [
+    "the moon with craters visible",
+    "Earth's natural satellite",
+    "a lunar surface view",
+    "the sun at sunset",
+    "a planet with rings",
+    "a chocolate cake"
+  ],
+  "space_img_4.png": [
+    "Earth at night with city lights",
+    "our planet illuminated from space",
+    "nighttime view from orbit",
+    "a sunny daytime landscape",
+    "a dark cave interior",
+    "a basketball game"
+  ],
+  "space_img_5.png": [
+    "a starry night sky full of stars",
+    "the cosmos with many stars",
+    "a clear view of the universe",
+    "a cloudy overcast sky",
+    "a bright sunny day",
+    "a plate of spaghetti"
+  ],
+  "space_img_6.png": [
+    "the International Space Station",
+    "a spacecraft orbiting Earth",
+    "a human-made structure in space",
+    "an airplane in flight",
+    "a ship on the ocean",
+    "a sleeping cat"
+  ],
+  "space_img_7.png": [
+    "a spiral galaxy with billions of stars",
+    "a cosmic star formation",
+    "an astronomical deep space view",
+    "a weather pattern on Earth",
+    "a hurricane from above",
+    "a tennis match"
+  ],
+  "space_img_8.png": [
+    "a rocket launching into space",
+    "a spacecraft during liftoff",
+    "a space vehicle ascending",
+    "an airplane taking off",
+    "a hot air balloon rising",
+    "a delicious burger"
+  ],
+  "space_img_9.png": [
+    "the Milky Way galaxy stretching across sky",
+    "our home galaxy visible at night",
+    "a band of stars across the heavens",
+    "a single bright star",
+    "a cloudy night sky",
+    "a house with garden"
+  ]
+}

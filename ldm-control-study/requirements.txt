@@ -1,0 +1,36 @@
+# Requirements for HW12 — Controllable Generation with Latent Diffusion Models
+# CS6078 Generative AI, University of Cincinnati
+#
+# torch, diffusers, transformers, and genaibook are the versions the March 2026
+# notebooks printed (cell 1); that output is not in this repository. The other
+# versions were not recorded; the ones below are those the GA17C rerun
+# (hw12_scripts/compel_rerun.py) recorded, except pandas, matplotlib, and
+# scikit-image, which it did not record.
+# compel 2.3.1 requires transformers < 5.
+
+# --- Core ML framework ---
+torch==2.10.0
+
+# --- Diffusion models and prompt weighting ---
+diffusers==0.37.0
+transformers==4.57.6
+accelerate==1.13.0
+safetensors==0.7.0
+huggingface_hub==0.36.2
+tokenizers==0.22.2
+compel==2.3.1
+pyparsing==3.3.2
+
+# --- Textbook support library (notebooks and course scripts) ---
+genaibook==0.1.1
+
+# --- Data processing, measurement, and figures ---
+# (scikit-image is used only by compel_rerun_analysis.py; 0.20.0 has wheels for Python 3.8 to 3.11)
+numpy==1.26.4
+pandas==2.3.3
+matplotlib==3.10.7
+Pillow==10.0.1
+scikit-image==0.20.0
+# figures/site/make_site_figures.py only (fontTools reads the site's WOFF2 font):
+fonttools==4.25.0
+brotlipy==0.7.0

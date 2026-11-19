@@ -1,0 +1,37 @@
+\section{Bark}\label{sec:bark}
+
+The Bark runs made \N{n_clips} clips: one default, \N{n_e6} in Experiment~6 (seeds on one text in 6A, text length in 6B, kind of text in 6C, and the round trip in 6D), and eight in Experiment~7 (Table~\ref{tab:runs}). They are \N{n_clips_distinct} distinct files. Each repeat of a text and seed gave a byte-identical WAV file, \N{n_clip_repeats} times in \N{n_clip_repeat_groups} groups, including copies made more than \N{rep_gap_min} minutes apart: 6B's 17-word clips are 6A's seed-42 and seed-123 files, 6D's clips are 6B's and 6C's seed-42 files, and Experiment~7's first five seeds are 6A's clips, so only its last \N{n_e7_new} seeds are new. The rows of Table~\ref{tab:bark} therefore share files and are not independent samples.
+
+\begin{table}[t]
+\centering
+\caption{Bark's clips by set: 6A, five seeds (ranges); 6B and 6C, seeds 42 / 123; Experiment 7, eight seeds (ranges). RMS is the waveform's level on a full scale of 1, not loudness. The 6B ladybug clips are the 6A seed-42 and seed-123 files, and Experiment 7 includes all five 6A clips.}
+\label{tab:bark}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{table_bark.tex}
+\end{table}
+
+\textbf{Generation time follows the length of the audio.} Over the \N{fit_r_n} calls after the first, generation time is \N{fit_r_icpt}~s plus \N{fit_r_slope}~s per second of audio ($R^2$ \N{fit_r_r2}; Fig.~\ref{fig:bark}); with the first call included, it is \N{fit_a_icpt}~s plus \N{fit_a_slope}~s per second ($R^2$ \N{fit_a_r2}). Each of those \N{fit_r_n} calls took \N{b_spas_lo} to \N{b_spas_hi}~s per second of audio (median \N{b_spas_med}), and the first call took \N{b_first_spas}. Bark therefore made audio at about \N{b_rt_factor} times real time on this GPU. The number of words predicts time less well ($R^2$ \N{fitw_r_r2}): the same 17-word text took \N{b6a_t_lo} to \N{b6a_t_hi}~s across the five 6A seeds, while its clips ran from \N{b6a_dur_lo} to \N{b6a_dur_hi}~s.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=\columnwidth, height=4.6cm, xmin=0, xmax=16, ymin=0, ymax=37,
+  xlabel={Clip duration (s)}, ylabel={Generation time (s)}, xlabel style={font=\scriptsize}, ylabel style={font=\scriptsize},
+  tick label style={font=\scriptsize}, legend style={font=\scriptsize, at={(0.02,0.98)}, anchor=north west, draw=none, fill=none}, legend cell align=left]
+\addplot[only marks, mark=*, mark size=1.4pt, black] coordinates {\barkDistinct};
+\addplot[only marks, mark=o, mark size=2.4pt, gray] coordinates {\barkRepeat};
+\addplot[only marks, mark=x, mark size=3pt, black, thick] coordinates {\barkFirst};
+\addplot[domain=0:16, samples=2, gray, dashed] {\barkIcpt + \barkSlope*x};
+\legend{first copy of a file, repeated file, first call of the run, line fit (later calls)}
+\end{axis}
+\end{tikzpicture}
+\caption{Bark's generation time against the duration of the clip it made, for all \N{n_clips} calls. Repeated files (open circles) are calls that produced a file already made; they sit on the earlier copies' durations. The line is the fit over the \N{fit_r_n} calls after the first. Data: \texttt{hw13\_experiments/\allowbreak measures/\allowbreak bark\_clips.csv}.}
+\label{fig:bark}
+\end{figure}
+
+\textbf{The seed changes the clip.} The 6A clips of one 17-word text run from \N{b6a_dur_lo} to \N{b6a_dur_hi}~s (mean \N{b6a_dur_mean}~s, coefficient of variation \N{b6a_dur_cv}\%), with RMS levels from \N{b6a_rms_lo} to \N{b6a_rms_hi}, a factor of \N{b6a_rms_ratio}. Experiment~7's eight seeds of the same text, five of them the same files, give \N{b7_dur_lo} to \N{b7_dur_hi}~s (coefficient of variation \N{b7_dur_cv}\%). Their generation times vary by \N{b7_t_cv}\% and track the durations ($r = \N{b7_r}$), so that spread is the spread of clip lengths, not a separate measure of sensitivity to the seed. Whether the seeds change the words Bark says was not measured: none of these clips was transcribed.
+
+\textbf{Text.} Table~\ref{tab:bark} lists 6B and 6C. Each text has two seeds, and the length and the content of the texts change together, while one text's RMS varies by a factor of \N{b6a_rms_ratio} across seeds. With one clip per text and seed, a difference in RMS between texts at the same seed cannot be told apart from the seed-to-seed spread, which for one text spans a factor of \N{b6a_rms_ratio}; in duration, the two 4-word clips and \N{b6c_shorter} of the six 13- and 14-word clips are shorter than every clip of the 17-word text, and \N{b6b_long_longer} of the two 30-word clips is longer.
+
+\textbf{Round trip.} Whisper-medium's transcripts of the three 6D clips (seed 42, one clip per text): ``Hello, how are you?'' came back as ``How are you?'' (\N{rt_shor_err} word error against \N{rt_shor_words} reference words, WER \N{rt_shor_wer}); the technical sentence as ``\ldots processes in PEP tensors through sequential layers of LARM filters.'' (\N{rt_tech_err} word errors against \N{rt_tech_words}, WER \N{rt_tech_wer}: \N{rt_tech_sub} words wrong and \N{rt_tech_ins} extra), where the text has ``input tensors'' and ``learned filters''; and the proper-noun sentence exactly (WER \N{rt_prop_wer}). A transcript is what the recognizer wrote, and no one listened to the clips, so these results do not say whether an error is Bark's or Whisper's.

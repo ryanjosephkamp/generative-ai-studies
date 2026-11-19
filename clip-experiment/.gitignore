@@ -1,0 +1,79 @@
+# Hidden folders and files
+.etc/
+.venv/
+.0_submission/
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.tiff
+*.svg
+
+# OS
+.DS_Store
+Thumbs.db
+
+# LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+
+# Byte-compiled
+*.pyc
+*.pyo
+
+# Files kamp_hw6.py writes in the project folder; study outputs too large to keep
+/results.csv
+/HW6_PRINTOUT.txt
+/HW6_PRINTOUT_IMAGES.md
+study/results/candidates/sets.npz
+study/results/candidates/strings.json
+study/results/scores/draws_*.npz
+!study/results/figures/*.png
+
+# The study's photos ship with the repository (credit in HW6_images/README.md)
+!HW6_images/*_images/*.png
+
+# The chapter page's figures in the course book's style, light and dark (figures/site/make_site_figures.py)
+!figures/site/*.svg
+!figures/site/*.webp

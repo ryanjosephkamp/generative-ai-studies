@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-19",
+ "passed": 438,
+ "failed": 0,
+ "line": "Checked November 19, 2026: 438 checks hold this plate's pairs, ratios, ranges, labels, and sentences to the study's summary, its runs and code, and the paper, and 0 failed.",
+ "groups": [
+  {
+   "name": "every value in the plate's data is its row of summary.csv, and each pair's two runs share their seed's randomness",
+   "passed": 26,
+   "failed": 0
+  },
+  {
+   "name": "every value the paper prints about the pairs matches the rows rounded here",
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "name": "every readout, short line, and sentence for each measure and seed matches one built here from the rows",
+   "passed": 59,
+   "failed": 0
+  },
+  {
+   "name": "the plot maps every value inside its scale with one mapping, keeps the seed labels apart, and the tour visits every seed",
+   "passed": 325,
+   "failed": 0
+  },
+  {
+   "name": "the view renders the model's labels and is wired as the review asked, and the title, tag, caption, and place say what the plate shows",
+   "passed": 18,
+   "failed": 0
+  }
+ ]
+}

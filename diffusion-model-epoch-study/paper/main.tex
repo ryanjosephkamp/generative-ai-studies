@@ -1,0 +1,37 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{url}
+\input{numbers.tex}
+
+% the PDF's own title and author, as a viewer's tab and file details show them
+\pdfinfo{/Title (Fine-tuning a small butterfly DDPM for one to ten more epochs: what the training loss can and cannot show) /Author (Ryan Kamp)}
+\begin{document}
+
+\title{Fine-tuning a small butterfly DDPM for one to ten more epochs: what the training loss can and cannot show}
+
+\author{\IEEEauthorblockN{Ryan Kamp}
+\IEEEauthorblockA{CS 6078 Generative AI, University of Cincinnati\\
+Coursework, Spring 2026; Revised November 2026}}
+
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/revision}
+\input{sections/introduction}
+\input{sections/setup}
+\input{sections/loss}
+\input{sections/noise}
+\input{sections/samples}
+\input{sections/samplers}
+\input{sections/limitations}
+\input{sections/conclusion}
+{\raggedright\input{sections/reproducibility}\par}
+\input{sections/references}
+
+\end{document}

@@ -1,0 +1,29 @@
+\section{The training loss}\label{sec:loss}
+
+\begin{table*}[t]
+\centering
+\caption{Recorded training loss of every epoch, by run and total epochs. Run $k$ restarts from the \N{base_epoch}-epoch checkpoint and trains $k$ epochs; its first epoch (bold) is always epoch 51. Each value is the mean of the epoch's 63 batch losses during training; Mean is the run's mean over all its epochs. Values are rounded to four decimals; the summaries in the text use the unrounded values.}
+\label{tab:loss}
+\input{table_loss.tex}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../hw7_output/colab_results/hw7_results_20260208_185411/loss_by_run.png}
+\caption{The \N{n_epochs_all} recorded losses against total epochs. Blue: the first epoch of each run, all started from the same weights. Gray lines join the epochs of one run. Shaded: the mean of the \N{n_later} later epochs $\pm$ two SDs.}
+\label{fig:loss}
+\end{figure}
+
+Table~\ref{tab:loss} lists all \N{n_epochs_all} recorded losses and Fig.~\ref{fig:loss} plots them. Every value lies between \N{all_min} and \N{all_max}. Two patterns can be tested with one value per run.
+
+\subsection{In most runs, the first epoch is higher than the mean of the rest (exploratory)}
+
+In \N{n_first_higher} of the \N{n_multi} runs with two or more epochs, the first epoch's loss is above the mean of the rest of its run. The mean difference over all nine runs is \N{diff_mean} (95\% interval \N{diff_lo} to \N{diff_hi}), or \N{diff_rel}\% of the rest of the run on average. Counting each run once, the sign test gives $p=\N{sign_p}$ and a one-sample $t$ test gives $t=\N{diff_t}$, $p=\N{diff_t_p}$. The Wilcoxon signed-rank test gives $p=\N{wilcoxon_p}$; it weighs differences by their rank, and the one run in the other direction, run~\N{neg_run} (\N{neg_diff}), has the second-largest difference in size. Because the contrast was chosen after looking at the data, this is an exploratory result.
+
+The files cannot show what makes the first epoch's loss higher. Both readings involve the restart, which builds a new AdamW optimizer at a learning rate ten times below the one GA7F uses. In one, the checkpoint's loss was at the higher level, and the lower learning rate let it settle lower during the first epoch. In the other, the checkpoint's loss was at the lower level, and the fresh optimizer's first steps pushed it up for part of the epoch. Neither reading was tested. Telling them apart would need the per-batch losses, which were not saved, or the checkpoint's own loss on the training images, which was never measured.
+
+\subsection{No detectable trend after the first epoch}
+
+Over the \N{n_later} later epochs, the loss stays between \N{later_lo5} and \N{later_hi5}. Among the later epochs, it rises at least once from one epoch to the next in \N{n_rise_later} of the \N{n_slope_runs} runs that have two or more of them. One least-squares slope per run, over the later epochs of the \N{n_slope_runs} runs that have two or more, is positive in \N{n_slopes_up} runs and negative in the rest; the mean slope is \N{slope_mean} per epoch, with a 95\% interval of \N{slope_lo} to \N{slope_hi} ($t$ test $p=\N{slope_p}$; sign test $p=\N{slope_sign_p}$). Over the \N{slope_steps} steps from epoch 52 to epoch 60, the ends of that interval are a change of \N{slope_lo_span} to \N{slope_hi_span}, or \N{slope_lo_pct}\% to \N{slope_hi_pct}\% of the later epochs' mean, \N{later_mean4}. For reference, a single regression over all \N{n_later} later epochs, which treats them as independent, gives a slope of \N{pooled_slope} per epoch ($p=\N{pooled_p}$), with an interval of \N{pooled_lo_pct}\% to \N{pooled_hi_pct}\% over the same steps. A run's length does not detectably predict the value of its last epoch either (Spearman $\rho={}$\N{last_rho}, $p=\N{last_rho_p}$; without run~1, whose only epoch is a first epoch, $\rho={}$\N{last_rho_2}, $p=\N{last_rho_2_p}$). Run~10, the only run to reach epoch 60, ended at \N{run10_last} after values between \N{run10_floor5} and \N{run10_ceil5}.
+
+So after the first epoch, no trend in the loss is detectable, but a change of \N{slope_lo_pct}\% to \N{slope_hi_pct}\% from epoch 52 to epoch 60 cannot be excluded. Section~\ref{sec:noise} shows how large the noise of one recorded loss is.

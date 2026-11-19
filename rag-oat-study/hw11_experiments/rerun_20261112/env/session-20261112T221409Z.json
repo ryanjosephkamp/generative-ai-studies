@@ -1,0 +1,138 @@
+{
+ "started_utc": "2026-11-12T22:14:09.725162+00:00",
+ "argv": [
+  "hw11_rerun/rerun.py",
+  "--device",
+  "cuda",
+  "--texts",
+  "$TEXTS",
+  "--out",
+  "$RESULTS/rag-rerun"
+ ],
+ "gpu": {
+  "device": "cuda",
+  "name": "NVIDIA A10",
+  "capability": "8.6",
+  "memory_gb": 23.7,
+  "torch_cuda": "12.8",
+  "cudnn": 91002,
+  "nvidia_smi": "NVIDIA A10, 580.105.08, 23028 MiB",
+  "driver_cuda": "13.0"
+ },
+ "versions": {
+  "python": "3.10.12",
+  "torch": "2.9.1+cu128",
+  "transformers": "5.3.0",
+  "sentence-transformers": "5.3.0",
+  "tokenizers": "0.22.2",
+  "huggingface-hub": "1.7.1",
+  "safetensors": "0.7.0",
+  "pypdf": "6.8.0",
+  "langchain-community": "0.4.1",
+  "langchain-text-splitters": "1.1.1",
+  "langchain-core": "1.7.7",
+  "numpy": "2.2.6",
+  "jinja2": "3.1.6",
+  "accelerate": null
+ },
+ "git": {
+  "commit": "5a1c57bba908d1adab3e5358d71550aaa3d67508",
+  "dirty": false
+ },
+ "models": {
+  "generator": {
+   "repo_id": "HuggingFaceTB/SmolLM-135M-Instruct",
+   "revision": "fcc320f490e08fdb4b99d935b2c58d40bf35b0d0",
+   "path": "$HF_HOME/hub/models--HuggingFaceTB--SmolLM-135M-Instruct/snapshots/fcc320f490e08fdb4b99d935b2c58d40bf35b0d0",
+   "bytes": 271170142,
+   "sha256": {
+    "generation_config.json": "42d3ca95148e3caf72ca9765f96319a92ee080596274d4d14a313e443cd69fcc",
+    "model.safetensors": "c1464c9ebccc6fb497aa4ccc8d74d29b33f9a9eddc4638a4575719357f532f2d"
+   }
+  },
+  "embedder": {
+   "repo_id": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "path": "$HF_HOME/hub/models--BAAI--bge-small-en-v1.5/snapshots/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "bytes": 134411157,
+   "sha256": {
+    "model.safetensors": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad"
+   }
+  }
+ },
+ "documents": {
+  "The-AI-Act": {
+   "path": "$TEXTS/The-AI-Act.pdf",
+   "sha256": "ab5622444fdf788fd64bdb7305b38017eed5741ef5fa88f7534a6cd6485b1d18",
+   "matches": true
+  },
+  "AIA-Trilogue-Coreper": {
+   "path": "$TEXTS/AIA-Trilogue-Coreper.pdf",
+   "sha256": "85b17a7fa0bdfdde74748a26e98b5573623e5e25c03073210f734d1d16986880",
+   "matches": true
+  },
+  "Foundation_Models_EU_AI_Act_arxiv_2310.13625": {
+   "path": "$TEXTS/Foundation_Models_EU_AI_Act_arxiv_2310.13625.pdf",
+   "sha256": "fe49b47e402852daf4d7d5351c09999d0523f1a459787dd33381fea80566a071",
+   "matches": true
+  }
+ },
+ "window": 2048,
+ "determinism": {
+  "cudnn_benchmark": false,
+  "deterministic_algorithms": "warn_only",
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+ },
+ "code_sha256": {
+  "hw11_rerun/rerun.py": "1a149555d12c9a399763b50603e7a531c299f2df75e239e5c819b5316ef8b5bc",
+  "hw11_scripts/rag_pipeline.py": "3cd4f6eec9dd452d686e3e521ca1d24bb4ea981eae7fd6fb8b618704f5a09caa",
+  "hw11_scripts/experiment_runner.py": "d05b0ca8dc8849db565ca5aca32cdcedf5c010a411a647ecf4d17098a4eaa4d5"
+ },
+ "generator_config": {
+  "vocab_size": 49152,
+  "max_position_embeddings": 2048,
+  "hidden_size": 576,
+  "intermediate_size": 1536,
+  "num_hidden_layers": 30,
+  "num_attention_heads": 9,
+  "num_key_value_heads": 3,
+  "hidden_act": "silu",
+  "initializer_range": 0.02,
+  "rms_norm_eps": 1e-05,
+  "pretraining_tp": 1,
+  "use_cache": true,
+  "attention_bias": false,
+  "attention_dropout": 0.0,
+  "mlp_bias": false,
+  "head_dim": 64,
+  "rope_parameters": {
+   "rope_theta": 10000.0,
+   "rope_type": "default"
+  },
+  "tie_word_embeddings": true,
+  "pad_token_id": 2,
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "return_dict": true,
+  "output_hidden_states": false,
+  "dtype": "bfloat16",
+  "chunk_size_feed_forward": 0,
+  "is_encoder_decoder": false,
+  "architectures": [
+   "LlamaForCausalLM"
+  ],
+  "id2label": {
+   "0": "LABEL_0",
+   "1": "LABEL_1"
+  },
+  "label2id": {
+   "LABEL_0": 0,
+   "LABEL_1": 1
+  },
+  "problem_type": null,
+  "_name_or_path": "$HF_HOME/hub/models--HuggingFaceTB--SmolLM-135M-Instruct/snapshots/fcc320f490e08fdb4b99d935b2c58d40bf35b0d0",
+  "transformers_version": "5.3.0",
+  "model_type": "llama",
+  "output_attentions": false
+ }
+}

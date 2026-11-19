@@ -1,0 +1,18 @@
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}l r l r l r l@{}}
+\toprule
+ & \multicolumn{2}{c}{Shakespeare} & \multicolumn{2}{c}{Bible} & \multicolumn{2}{c@{}}{War of the Worlds} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Parameter & Range & Best & Range & Best & Range & Best \\
+\midrule
+Iterations & 0.816 (3) & 5,000 & 0.920 (3) & 10,000$^{*}$ & 2.974 (1) & 1,000$^{*}$ \\
+Layers & 0.521 (5) & 8$^{*}$ & 0.082$^{\dagger}$ (7) & 2$^{*}$ & 0.227 (4) & 6$^{*}$ \\
+Heads & 0.238 (7) & 8$^{*}$ & 0.137$^{\dagger}$ (5) & 8$^{*}$ & 0.108$^{\dagger}$ (7) & 8$^{*}$ \\
+Embedding & 1.267 (1) & 128 & 1.139 (1) & 128$^{*}$ & 0.982 (2) & 64$^{*}$ \\
+Batch & 0.569 (4) & 64$^{*}$ & 0.377 (4) & 64$^{*}$ & 0.187 (5) & 64$^{*}$ \\
+Context & 0.275 (6) & 64$^{*}$ & 0.088$^{\dagger}$ (6) & 64$^{*}$ & 0.138$^{\dagger}$ (6) & 64$^{*}$ \\
+Learning rate & 1.171 (2) & 0.001$^{*}$ & 1.090 (2) & 0.001$^{*}$ & 0.643 (3) & 0.001 \\
+\midrule
+Pooled SD & 0.082 &  & 0.076 &  & 0.075 &  \\
+\bottomrule
+\end{tabular}

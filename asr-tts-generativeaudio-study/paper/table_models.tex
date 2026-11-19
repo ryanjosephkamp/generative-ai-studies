@@ -1,0 +1,12 @@
+\begin{tabular}{@{}l l r r r r@{}}
+\toprule
+System & Dev. & Mean (SD) & 95\% CI & Corpus & CER \\
+\midrule
+wav2vec 2.0 & GPU & 0.407 (.338) & .275--.564 & 0.424 & 0.211 \\
+Whisper-tiny & GPU & 0.259 (.267) & .152--.379 & 0.255 & 0.145 \\
+Whisper-small & GPU & 0.180 (.233) & .089--.284 & 0.196 & 0.103 \\
+Whisper-medium & GPU & 0.172 (.225) & .084--.274 & 0.180 & 0.100 \\
+Whisper-small pipeline & GPU & 0.201 (.287) & .090--.333 & 0.193 & 0.113 \\
+SpeechT5, capped & CPU & 0.610 (.410) & .438--.786 & 0.702 & 0.456 \\
+\bottomrule
+\end{tabular}

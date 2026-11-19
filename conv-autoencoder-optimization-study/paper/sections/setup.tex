@@ -1,0 +1,26 @@
+\section{Setup}
+\label{sec:setup}
+\subsection{Data, models, and training}
+MNIST has 60,000 training and 10,000 test images of 28$\times$28 pixels. The study loads it through the Hugging Face \texttt{datasets} library~\cite{lhoest2021} and scales pixels to $[0,1]$. Every test MSE in this paper is the mean squared error per pixel over all 10,000 test images, evaluated in evaluation mode. Times are wall-clock seconds of the training loop: in Experiments~1 and~2, they leave out evaluation, and in Experiment~3, they include the periodic test passes. There is no validation split: the test set both scores the runs and, in the discussion below, selects the best setting.
+
+Two models are used, and results are compared only between runs of the same model.
+\begin{itemize}
+\item \textbf{Course model} (Experiments~1 and~2; \N{p_course}~million parameters). The encoder has four blocks of a 4$\times$4 stride-2 convolution, batch normalization~\cite{ioffe2015}, and ReLU, with 128, 256, 512, and 1024 channels, followed by a linear layer to 16 dimensions. The decoder is a linear layer and three transposed convolutions, each followed by batch normalization and ReLU, including the output layer. It ran on a CPU.
+\item \textbf{Configurable model} (Experiment~3; \N{p_std}~million parameters). The encoder is the same. The decoder has a linear layer, four transposed convolutions, and a final 5$\times$5 convolution to one channel, with a linear output unless a sigmoid is added. It ran on an NVIDIA A100 GPU.
+\end{itemize}
+Both use AdamW~\cite{loshchilov2019} at a learning rate of $10^{-4}$, $\epsilon = 10^{-5}$, and the default weight decay of 0.01, with an MSE loss, and train for one epoch unless stated. No random seed is set, and each changed setting ran once. A checkpoint is saved after each epoch of Experiment~2; no run resumed from one.
+
+\subsection{Experiment 3 variants}
+Each variant except the shallow model changes one thing from the standard configuration (latent size 16, linear output, constant learning rate, batch size 64, \N{p_std}~million parameters).
+\begin{itemize}
+\item \textbf{Latent size:} 2, 8, or 16 dimensions.
+\item \textbf{Output:} linear, or a sigmoid on the decoder output.
+\item \textbf{Learning-rate schedule,} stepped after every batch of the \N{batches} batches: step (halve every \N{step_every} batches), exponential (multiply by \N{gamma} after every batch), cosine to 0, or linear from 1$\times$ to \N{lin_end}$\times$ of the starting rate.
+\item \textbf{Model size:} a ``shallow'' model (\N{p_shallow}~million parameters) with three encoder layers, average pooling of the 3$\times$3 map, and a decoder with three transposed convolutions instead of four that starts from 512 channels at 4$\times$4; the standard model; and a ``deep'' model (\N{p_wide}~million) that keeps the standard encoder and layer count and doubles the widths of the decoder's four transposed convolutions. The ``deep'' model is a wider decoder, not a deeper network, so this paper says ``wide decoder''. The result files call these runs \texttt{depth}.
+\item \textbf{Evaluation interval:} a test pass every 50, 100, or 200 batches (every 100 in the other runs).
+\end{itemize}
+The cosine schedule~\cite{loshchilov2017} is the cosine annealing of that paper without restarts.
+
+\subsection{Replicates and the comparison}
+\label{sec:replicates}
+Seven runs share every training setting: the four runs labeled latent size 16, linear output, constant rate, and standard model, which have the same configuration, and the three evaluation-interval runs, because a test pass does not change training. Their test MSE has mean \N{rep_mean}, sample standard deviation \N{rep_sd}, and range \N{rep_lo} to \N{rep_hi}. A changed run is called \emph{outside the replicate range} if it falls outside that interval, and every Experiment~3 test-MSE percentage in this paper is against the replicate mean unless a sentence names another baseline. Where a test is given, it is a $t$ statistic for one new run against the \N{rep_n} replicates, $t = (x-\bar{x})/(s\sqrt{1+1/n})$ on \N{df} degrees of freedom, with Holm's adjustment~\cite{holm1979} over the \N{holm_family} changed-run comparisons. The test assumes that the replicates' spread is the run-to-run spread. The Experiment~3 runs were made with a notebook version of \texttt{kamp\_hw4\_3.py} that is not saved. If it loaded data as the script does, with one shuffle at loading, all runs saw the same batches in the same order, and the true spread is probably larger than the replicates show.

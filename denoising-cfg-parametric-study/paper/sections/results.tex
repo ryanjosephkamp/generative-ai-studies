@@ -1,0 +1,185 @@
+\section{Results}
+
+\begin{table*}[t]
+\centering
+\caption{The seven pre-stated predictions, with each judge's median over the 12 pairs (guidance 7.5 unless stated). Prediction 1: CLIP score minus the noise baseline at 1, 2, and 3 steps. Prediction 2: trailing minus leading at 2 steps for PNDM and DDIM; then trailing minus noise at 1 step. Prediction 3: trailing minus leading at 10 steps; then the median image cosine between the trailing and leading images. Predictions 4 and 5: median settled steps (``never'' counts as 50); Prediction 5 pools guidance 4 with 7.5 and 20 with 30 (\N{nc_hi_n} values each). Prediction 6: median $G_\mathrm{sat}$; then the median score at guidance 30 and 12. Prediction 7: identical images; median image cosine; median MAD (of 255). * marks the deciding judge where it is LAION's; elsewhere it is OpenAI's. A verdict ``at the edge'' means a measured value lies at or just inside a bound, or that the other judge's value would fail it.}
+\label{tab:predictions}
+\footnotesize
+\input{table_predictions.tex}
+\end{table*}
+
+\subsection{Time}
+
+In the grid, the time per run fits \N{time_icpt}~s plus \N{time_slope}~s per step ($r =$~\N{time_r}; \N{time_r_den} over 3 to 30 steps), from a mean of \N{time_s0}~s at 0 steps to \N{time_s30}~s at 30. Guidance does not change it ($r =$~\N{r_gu_time_all}). That holds for this loop, which computes both predictions at every guidance value; a pipeline that skips the unconditional pass at low guidance would be faster there. On the A10, the denoising loop took \N{conv_pass_s}~s per UNet pass on the batch of two, and the time per image in arm A fits \N{a10_icpt}~s plus \N{a10_slope}~s per step ($r =$~\N{a10_r}), including decoding and saving one image and one latent. Times are compared within one run only, because sessions on the same GPU type ran at different speeds: the November T4 session ran 30 steps at guidance 7.5 in \N{as_30_75_time}~s, where February's runs at guidance 7 and 8 took \N{as_30_70_time} and \N{as_30_80_time}~s.
+
+\subsection{Below three steps}
+\label{sec:noise}
+
+At 0 steps, the VAE decodes the starting noise. With leading spacing, the only timestep at 1 step is 1, and the two at 2 steps are 501 and 1 (Table~\ref{tab:arms}), so the scheduler treats the pure-noise latent as nearly clean at 1 step and, at the first of 2 steps, as an image at timestep 501, midway through the schedule. Averaged over guidance, the grid's clipped share is \N{sm_clip0}\%, \N{sm_clip1}\%, and \N{sm_clip2}\% at 0, 1, and 2 steps and \N{sm_clip3}\% at 3, and the histogram entropy is \N{sm_ent0}, \N{sm_ent1}, and \N{sm_ent2} bits, then \N{sm_ent3} (Fig.~\ref{fig:heatmap}, the band at the bottom). These \N{grid_noise_n} runs can dominate an average that includes them. At guidance 0, \N{g0_noise_share}\% of the all-steps mean clipped share comes from them: \N{g0_clip_s0}\%, \N{g0_clip_s1}\%, and \N{g0_clip_s2}\% at 0 to 2 steps against at most \N{g0_clip_den_max}\% at 3 to 30.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{hw9_results_exp_20260226_180954/figures/heatmap_saturation_pct.png}
+\caption{The grid: clipped share (labeled ``saturation'' in the plot) for every setting of steps (vertical) and guidance (horizontal); one prompt, seed 42. The bright band at 0 to 2 steps is undenoised noise. Clipping rises from left to right with guidance; the two dark columns at the left are guidance 0 and 1.}
+\label{fig:heatmap}
+\end{figure}
+
+The follow-up repeats this for 12 pairs (Prediction 1, Table~\ref{tab:predictions}). In arm A at guidance 7.5, the median CLIP score minus the noise baseline is \N{p1_n1} at 1 step, \N{p1_n2} at 2, and \N{p1_n3} at 3 under OpenAI's judge. Under both judges, all \N{p1_within3} pairs are within 3 points of the noise at 1 and 2 steps, and all \N{p1_atleast5} are at least 5 points above it at 3 steps, where OpenAI's per-prompt medians run from \N{p1_n3_lo} to \N{p1_n3_hi}. Prediction 1 held.
+
+\subsection{Timestep spacing}
+
+Trailing spacing gives an image at 2 steps where the default PNDM with leading spacing gives noise (by the CLIP score, Fig.~\ref{fig:spacing}, and by eye, Fig.~\ref{fig:fox}). At 2 steps, the median trailing-minus-leading score is \N{p2_pndm} [\N{p2_pndm_lo}, \N{p2_pndm_hi}] OpenAI points for PNDM, with \N{p2_pndm_k} of 12 pairs positive, and \N{p2_ddim} [\N{p2_ddim_lo}, \N{p2_ddim_hi}] for DDIM, with \N{p2_ddim_k} positive (LAION: \N{p2_pndm_laion} and \N{p2_ddim_laion}, with \N{p2_pndm_laion_k} and \N{p2_ddim_laion_k} positive). Not every prompt shares the effect: with DDIM, the flower prompt's median difference is \N{p2_ddim_p_lo} under OpenAI's judge. The effect holds for both schedulers, so it is not a quirk of PNDM. DDIM with leading spacing is in between at 2 steps: its median lead over the noise is \N{ddim_lead2_clip} OpenAI points (\N{ddim_lead2_laion} LAION), with \N{ddim_lead2_k3} of 12 pairs more than 3 points above it under each judge, and in Fig.~\ref{fig:fox}, by eye, it is a speckled texture rather than a fox. Trailing spacing moves both ends of the schedule (Section~\ref{sec:background}), so these runs show that the spacing explains the failure at 2 steps, not that the first timestep alone does.
+
+Under OpenAI's judge, at 1 step, the trailing images' per-prompt median is well above the noise for two prompts only. Their median lead over the noise is \N{p2_pndm_n1} (PNDM) and \N{p2_ddim_n1} (DDIM) OpenAI points, with \N{p2_pndm_n1_k} and \N{p2_ddim_n1_k} of 12 pairs positive and \N{p2_pndm_n1_k3} and \N{p2_ddim_n1_k3} at least 3 points above the noise, but the per-prompt medians for prompts 0 and 3 are near the noise (\N{p2_pndm_n1_p0} and \N{p2_pndm_n1_p3} for PNDM). LAION's judge puts all 12 pairs above the noise, by a median \N{p2_pndm_n1_laion} (PNDM) and \N{p2_ddim_n1_laion} (DDIM). In Fig.~\ref{fig:fox}, by eye, the fox prompt's 1-step trailing images are a blurred orange shape. Prediction 2 held, its 1-step half on the median only.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\columnwidth]{hw9_results_convergence/analysis/figures/spacing_low_steps_laion.png}
+\caption{Median LAION CLIP score over the 12 pairs at guidance 7.5 for 1 to 10 steps, by scheduler and spacing. The dotted line is the median score of the decoded starting noise. Trailing spacing scores higher at 1 and 2 steps for both schedulers; from 3 steps on, the curves cross. The OpenAI judge's version (in the repository) shows the same pattern at 1 and 2 steps.}
+\label{fig:spacing}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{0.6}
+\footnotesize
+\begin{tabular}{r c c c}
+& 1 step & 2 steps & 3 steps \\
+\rotatebox{90}{\ PNDM lead.} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p1_s42_g07.5_n001.png} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p1_s42_g07.5_n002.png} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p1_s42_g07.5_n003.png} \\
+\rotatebox{90}{\ PNDM trail.} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/pndm-trailing_p1_s42_g07.5_n001.png} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/pndm-trailing_p1_s42_g07.5_n002.png} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/pndm-trailing_p1_s42_g07.5_n003.png} \\
+\rotatebox{90}{\ DDIM lead.} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/ddim-leading_p1_s42_g07.5_n001.png} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/ddim-leading_p1_s42_g07.5_n002.png} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/ddim-leading_p1_s42_g07.5_n003.png} \\
+\rotatebox{90}{\ DDIM trail.} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/ddim-trailing_p1_s42_g07.5_n001.png} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/ddim-trailing_p1_s42_g07.5_n002.png} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/ddim-trailing_p1_s42_g07.5_n003.png} \\
+& Decoded noise & PNDM lead., 50 & \\
+&
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/noise_s42.png} &
+\includegraphics[width=0.29\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p1_s42_g07.5_n050.png} & \\
+\end{tabular}
+\caption{The fox prompt, seed 42, guidance 7.5, at 1 to 3 steps in each arm, with the decoded starting noise and the default arm's 50-step image. One pair of 12, shown as an example.}
+\label{fig:fox}
+\end{figure}
+
+By 10 steps, the median difference between the spacings is small, but individual pairs differ in both directions (Prediction 3). The median difference is \N{p3_pndm} for PNDM and \N{p3_ddim} for DDIM, yet only \N{p3_pndm_within1} and \N{p3_ddim_within1} of 12 pairs are within 1 point, and PNDM's per-prompt medians run from \N{p3_pndm_p_lo} to \N{p3_pndm_p_hi}. The trailing and leading images share a median image cosine of \N{p3_pndm_cos} (PNDM) and \N{p3_ddim_cos} (DDIM) and a median SSIM of \N{sp_ssim_n10_pndm} and \N{sp_ssim_n10_ddim}. Prediction 3 held under OpenAI's judge with PNDM's cosine just above the 0.90 bound. Under LAION's judge, DDIM's cosine is \N{p3_ddim_laion_cos} and the prediction would fail. It is the one verdict on which the judges differ.
+
+\subsection{How many steps until the image stops depending on the count?}
+
+Prediction 4 failed. At guidance 7.5, the median $N_c$ is \N{p4_nc} under OpenAI's judge and \N{p4_nc_laion} under LAION's, not 15 or fewer. Among the pairs that settle by 30 steps, OpenAI's $N_c$ runs from \N{nc75_clip_lo} to \N{nc75_clip_hi}; \N{nc75_never_clip} pairs never settle under OpenAI's judge and \N{nc75_never_laion} under LAION's. By SSIM, \N{np75_never} of 12 are still below 0.90 at 30 steps. The 10-step image's median cosine to the 50-step image is \N{to50_g75_n10_clip}, against \N{to50_g75_n30_clip} at 30 steps (LAION \N{to50_g75_n10_laion} and \N{to50_g75_n30_laion}; SSIM \N{to50_g75_n10_ssim} and \N{to50_g75_n30_ssim}). Fig.~\ref{fig:curves} shows every pair's curve.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{hw9_results_convergence/analysis/figures/calibrated_curves_to_50_steps.png}
+\caption{Similarity of each arm-A image to the same pair's 50-step image, by guidance (columns) and measure (rows: OpenAI image cosine, LAION image cosine, SSIM), for steps 1 to 30. Gray lines are the 12 pairs, and blue is their median. Bands give the calibration at 50 steps: the median and range for two seeds of one prompt (orange) and two prompts with one seed (green). The dashed line is the pre-stated threshold. At guidance 0, the 12 pairs are 3 distinct images, and two prompts with one seed are identical.}
+\label{fig:curves}
+\end{figure*}
+
+The calibration explains why $N_c$ and $N_p$ cannot be ordered against each other. At 50 steps and guidance 7.5, two seeds of one prompt have a median OpenAI image cosine of \N{cal_seed_clip_median} (range \N{cal_seed_clip_min} to \N{cal_seed_clip_max}), a LAION cosine of \N{cal_seed_laion_median}, and an SSIM of \N{cal_seed_ssim_median}. On a scale where that median is 0 and identical images are 1, the OpenAI threshold of 0.95 sits at \N{thr_pos_clip}, the LAION threshold at \N{thr_pos_laion}, and the SSIM threshold of 0.90 at \N{thr_pos_ssim}. At guidance 7.5, \N{cal75_pass_clip} of the 12 other-seed pairs already pass OpenAI's threshold, \N{cal75_pass_laion} passes LAION's, and none passes SSIM's; over all eight guidance values, \N{cal_pass_clip_all} of \N{cal_seed_all_n} pass OpenAI's. So $N_c$ coming before $N_p$ is close to built in, and ``content settles before pixels'' is not a finding. Even OpenAI's lenient threshold puts the median at \N{p4_nc} steps. SSIM at this size tracks layout and tone more than subject: two prompts with one seed are more alike by SSIM (\N{cal_prompt_ssim_median}) than two seeds of one prompt (\N{cal_seed_ssim_median}).
+
+From guidance 4 up, higher guidance makes the final image depend on the step count for longer in the median (Prediction 5, Table~\ref{tab:settled}). Below 4, the order is not monotonic under OpenAI's judge and by SSIM: OpenAI's median $N_c$ is \N{nc_g0_clip} at guidance 0 and \N{nc_g2_clip} at guidance 2; LAION's medians do not dip. Prediction 5 pools two guidance values on each side: over the \N{nc_hi_n} values at guidance 4 and 7.5, LAION's median $N_c$ is \N{p5_low}, and over the \N{nc_hi_n} at 20 and 30, it is \N{p5_high} (OpenAI: \N{p5_low_clip} and \N{p5_high_clip}). The 50 is the ``never'' convention: \N{nc_hi_never} of the \N{nc_hi_n} values at guidance 20 and 30 are ``never'' under each judge, so most of those 30-step images were still below the threshold against the 50-step image. At guidance 30, the 30-step image's median SSIM to the 50-step image is \N{to50_g30_n30_ssim}, against \N{to50_g2_n30_ssim} at guidance 2. In Fig.~\ref{fig:flower}, by eye, the original prompt's 30-step and 50-step images at guidance 30 are different paintings, while at guidance 2 and 7.5, they keep the same layout. At guidance 0 to 2, most pairs settle by 30 steps by each measure (Table~\ref{tab:settled}), and at guidance 12 and above, most never do. Why higher guidance delays settling was not tested.
+
+\begin{table}[t]
+\centering
+\caption{Median settled steps over the 12 pairs (arm A; ``never'' counts as 50) and the number of pairs that do not settle by 30 steps, by guidance. At guidance 0, the 12 pairs are 3 distinct images.}
+\label{tab:settled}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{table_settled.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{0.6}
+\footnotesize
+\begin{tabular}{r c c c c}
+& 3 & 10 & 30 & 50 steps \\
+\rotatebox{90}{\ \ Guid.~0} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g00.0_n003.png} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g00.0_n010.png} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g00.0_n030.png} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g00.0_n050.png} \\
+\rotatebox{90}{\ \ Guid.~2} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g02.0_n003.png} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g02.0_n010.png} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g02.0_n030.png} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g02.0_n050.png} \\
+\rotatebox{90}{\ Guid.~7.5} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g07.5_n003.png} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g07.5_n010.png} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g07.5_n030.png} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g07.5_n050.png} \\
+\rotatebox{90}{\ \ Guid.~30} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g30.0_n003.png} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g30.0_n010.png} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g30.0_n030.png} &
+\includegraphics[width=0.225\columnwidth]{hw9_results_convergence/run/images/pndm-leading_p0_s42_g30.0_n050.png} \\
+\end{tabular}
+\caption{The original prompt, seed 42, arm A (A10), at four guidance values and four step counts. One pair of 12. At guidance 0, the prompt has no effect.}
+\label{fig:flower}
+\end{figure}
+
+\subsection{The assignment's question: 10 or 30 steps}
+
+Table~\ref{tab:assignment} and Fig.~\ref{fig:assignment} answer the assignment for the original prompt and seed. At guidance 7.5, going from 30 to 10 steps halves the time per run (\N{as_30_75_time} to \N{as_10_75_time}~s on the November T4) and leaves three pixel statistics almost unchanged: \N{as_30_75_clip}\% and \N{as_10_75_clip}\% clipped values, a standard deviation of \N{as_30_75_std} and \N{as_10_75_std}, and an entropy of \N{as_30_75_ent} and \N{as_10_75_ent} bits. The pictures are not the same: by eye, the 10-step image is a different composition of the same subject, with more and smaller flowers, and in both runs, the decoded latents after the first and middle steps are still noisy.
+
+The February grid gives the neighbors. At guidance 7, the clipped share is \N{as_30_70_clip}\% at 30 steps and \N{as_10_70_clip}\% at 10, close like the 7.5 pair; at guidance 8, it is \N{as_30_80_clip}\% and \N{as_10_80_clip}\%. With one image per setting, a one-point change of guidance turns the near tie at 7 into a gap of \N{g8_gap} points at 8, so the agreement at 7.5 is one draw, not a rule. The follow-up's 12 pairs measure the picture instead of the statistics: at guidance 7.5, the 10-step image's median cosine to the 50-step image is \N{to50_g75_n10_clip}, against \N{to50_g75_n30_clip} at 30 steps.
+
+\begin{table}[t]
+\centering
+\caption{The assignment's settings for the original prompt and seed. ``Feb.'' rows are the February grid at guidance 7 and 8; ``Nov.'' rows are the November T4 runs at guidance 7.5 and 0 (the guidance 0 pixel statistics equal February's). Times are comparable only within one run.}
+\label{tab:assignment}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{table_assignment.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{hw9_results_colab_t4/figures/assignment_comparison.png}
+\caption{The assignment's three cases from the November T4 runs: 30 steps at guidance 7.5, 10 steps at 7.5, and 30 steps at 0. Columns: the decoded latent after the first, middle, and last step, and the final image.}
+\label{fig:assignment}
+\end{figure}
+
+With guidance 0, the image ignores the prompt: by eye, at 30 steps, it shows a person in a knit sweater rather than a flower painting (Figs.~\ref{fig:flower} and~\ref{fig:assignment}). It also has low contrast and little color: \N{as_30_00_clip}\% clipped values, a standard deviation of \N{as_30_00_std}, a dynamic range of \N{as_30_00_range} (\N{as_30_75_range} at guidance 7.5), and a channel spread of \N{as_30_00_color} (\N{as_30_75_color} at 7.5). At 10 steps, the clipped share rounds to \N{as_10_00_clip}\% and the standard deviation is \N{as_10_00_std}.
+
+\subsection{Guidance}
+\label{sec:guidance}
+
+Over the grid's \N{grid_den_n} denoised runs, guidance drives contrast and clipping (Table~\ref{tab:grid}). From guidance 0 to 30, the mean clipped share rises from \N{g0_clip_den}\% to \N{g30_clip_den}\% ($r =$~\N{r_gu_clip_den}) and the pixel standard deviation from \N{g0_std_den} to \N{g30_std_den} ($r =$~\N{r_gu_std_den}). The mean entropy peaks at guidance \N{ent_max_at_den} (\N{ent_max_den} bits) and falls to \N{ent_g15_den} at 15 and \N{ent_g30_den} at 30 ($r =$~\N{r_gu_ent_den}). The variation of the guidance means is larger than that of the step means for clipped share (coefficient of variation \N{cv_clip_gu_den}\% against \N{cv_clip_st_den}\%) and for entropy (\N{cv_ent_gu_den}\% against \N{cv_ent_st_den}\%); for the mean pixel value, the two are close (\N{cv_mean_st_den}\% for steps, \N{cv_mean_gu_den}\% for guidance). Once an image exists, steps move the clipped share and entropy much less than guidance does, but they still move them: the step means of the clipped share still range from \N{sm_clip_late_lo}\% to \N{sm_clip_late_hi}\% between 10 and 30 steps.
+
+\begin{table}[t]
+\centering
+\caption{Grid statistics over all runs and over the denoised runs (steps 3 to 30). Means at guidance 0, 15, and 30; Pearson $r$ over runs; coefficients of variation (CV) of the 31 (or 28) step means and the 31 guidance means.}
+\label{tab:grid}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{table_grid.tex}
+\end{table}
+
+Including the \N{grid_noise_n} noise runs changes several of these numbers (Table~\ref{tab:grid}, all-runs column), among them the signs of both step correlations. Guidance 30's means barely change, because the noise runs' values are close to them.
+
+At 50 steps, the median CLIP score on these prompts stays within \N{s50_flat_ub} points of its highest from guidance 2 to 12 under both judges (Prediction 6). A pair's LAION score comes within 1 point of its best at a median guidance of \N{p6_gsat}, ranging from \N{gsat_laion_lo} to \N{gsat_laion_hi} over the pairs; by OpenAI's judge, the median is also \N{p6_gsat_clip}, ranging up to \N{gsat_clip_hi}. The median score over pairs peaks at guidance \N{s50_peak_laion} under LAION's judge (\N{s50_g4_0_laion}) and at \N{s50_peak_clip} under OpenAI's (\N{s50_g7_5_clip}), and it is lower at 30 than at 12 under both: \N{p6_g30} against \N{p6_g12} (LAION) and \N{p6_g30_clip} against \N{p6_g12_clip} (OpenAI). Per prompt (Fig.~\ref{fig:score}), the score at 30 is below the score at 12 for \N{n_prompts_fall} of the four prompts under LAION's judge and \N{n_prompts_fall_clip} under OpenAI's: the teapot scores higher at 30 under both judges (LAION \N{p3_laion_g30}, against \N{p3_laion_g12} at 12), and the lighthouse does under OpenAI's. Prediction 6 held at its edge: the median $G_\mathrm{sat}$ is exactly \N{p6_gsat}, the low end of the predicted range. On the grid's single prompt, the mean score over 3 to 30 steps peaks at guidance \N{gs_peak_clip} under OpenAI's judge (\N{gs_peak_clip_v}) and \N{gs_peak_laion} under LAION's (\N{gs_peak_laion_v}) and falls to \N{gs_g30_clip} and \N{gs_g30_laion} at 30. Over the grid's denoised runs, the two judges' scores correlate at $r =$~\N{gs_r_judges} (\N{gs_r_judges_g1} without guidance 0). Scores are compared within one judge and across settings for the same pairs; their absolute levels differ across judges and prompts.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\columnwidth]{hw9_results_convergence/analysis/figures/score_vs_guidance_laion.png}
+\caption{LAION CLIP score at 50 steps (arm A) by guidance, the median over three seeds for each prompt. Prompts: 0 the flower painting, 1 the fox, 2 the lighthouse, 3 the teapot.}
+\label{fig:score}
+\end{figure}
+
+Guidance 0 ignores the prompt completely in this loop. At guidance 0, the four prompts gave byte-identical images for every arm, seed, and step count, checked on the full image set. In the repository, the records agree in file size and pixel statistics in \N{g0_groups_same} of the \N{g0_groups} such groups of four, and all \N{g0_cal_n} calibration pairs of two prompts at guidance 0 have an image cosine and SSIM of 1 and a MAD of 0. The formula predicts this, since the conditional prediction is multiplied by 0; the data confirm that the code does it. At guidance 0, the 12 pairs are therefore 3 images. Against their prompts, those images mostly score below the decoded noise: at 50 steps, each pair's score minus its own noise baseline has a median of \N{g0_vs_noise_clip} (OpenAI) and \N{g0_vs_noise_laion} (LAION), with \N{g0_below_noise_clip} and \N{g0_below_noise_laion} of 12 pairs below the noise. Per prompt, the flower and fox prompts score below it and the lighthouse and teapot score about level with it.
+
+\subsection{Across GPUs}
+
+The November T4 session reproduced February exactly at its controls: all \N{t4_controls_same} of \N{t4_controls} controls were byte-identical. The A10 run, with its float16 weight files and torch 2.9.1 in place of 2.10.0, did not (Prediction 7). Of the \N{p7_shared} settings it shares with the grid (the original prompt, seed 42, and guidance 0, 1, 2, 4, 12, 20, and 30), none is pixel-identical, but the median MAD is \N{p7_mad} of 255 and the median image cosine \N{p7_cos} (LAION \N{p7_cos_laion}). Prediction 7 held. The largest differences are at high guidance, where \N{p7_hi_over3} of the \N{p7_hi_n} settings (guidance 12, 20, and 30) have a MAD above 3: the largest MAD is \N{p7_max_mad}, at \N{p7_max_steps} steps and guidance \N{p7_max_g}, with an image cosine of \N{p7_max_cos}. So the two runs agree closely at most settings but can differ by much more at high guidance. The run cannot separate the GPU, the weight files, and the torch version.

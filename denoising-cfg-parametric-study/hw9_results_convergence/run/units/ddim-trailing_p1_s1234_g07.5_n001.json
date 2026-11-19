@@ -1,0 +1,34 @@
+{
+  "id": "ddim-trailing_p1_s1234_g07.5_n001",
+  "arm": "ddim-trailing",
+  "scheduler": "ddim",
+  "spacing": "trailing",
+  "prompt_index": 1,
+  "prompt": "A photograph of a red fox sitting in fresh snow",
+  "seed": 1234,
+  "guidance": 7.5,
+  "steps": 1,
+  "timesteps": [
+    999
+  ],
+  "unet_passes": 1,
+  "unet_seconds": 0.0509,
+  "seconds": 0.2594,
+  "metrics": {
+    "num_inference_steps": 1,
+    "guidance_scale": 7.5,
+    "mean_pixel": 0.555933,
+    "std_pixel": 0.292727,
+    "saturation_pct": 8.5389,
+    "dynamic_range": 0.973877,
+    "colorfulness": 0.018448,
+    "entropy": 7.5431,
+    "generation_time_sec": 0.13
+  },
+  "files": {
+    "images/ddim-trailing_p1_s1234_g07.5_n001.png": 342926,
+    "latents/ddim-trailing_p1_s1234_g07.5_n001.npy": 32896
+  },
+  "session": "20261111_200927",
+  "finished": "2026-11-11T20:41:02"
+}

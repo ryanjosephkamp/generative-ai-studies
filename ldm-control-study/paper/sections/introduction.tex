@@ -1,0 +1,11 @@
+\section{Introduction}
+
+Chapter~8 of the course textbook~\cite{sanseviero2024} goes beyond text prompts: it starts generation from an existing image (img2img), repaints part of an image under a mask (inpainting), weights the words of a prompt (Compel), adds or removes a concept during generation (SEGA), and edits a real photo after inverting it (LEDITS++). The assignment was to run the course's script for each method at its defaults. This study extends that to one sweep of each method's main settings and a ten-run test at the defaults, and asks three questions the data can answer:
+\begin{itemize}
+\item How far does each main setting move the output?
+\item How much does the output vary from run to run at the defaults?
+\item How long does each method take on one GPU?
+\end{itemize}
+For Compel, it also asks whether mixing the encodings of two prompts by weight moves the image between them.
+
+Every method here uses one main input image or prompt, one to three runs per setting within each sweep (seeded, except for LEDITS++), and sweeps that mostly change one setting at a time, so no interaction between settings was measured. Each method also has its own combination of model and image size, so the comparisons across methods compare setups, not methods. Images were judged by eye, and the measurements say how much an image changed, not whether it is good.

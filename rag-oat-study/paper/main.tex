@@ -1,0 +1,41 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{url}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\input{numbers.tex}
+\input{plot_rank.tex}
+\input{plot_rerun.tex}
+\input{plot_time.tex}
+\newcommand{\tk}{\texttt{top\_k}}
+
+% the PDF's own title and author, as a viewer's tab and file details show them
+\pdfinfo{/Title (Chunking and retrieval settings in a small RAG pipeline: similarity scores on two AI Act texts and an off-topic paper) /Author (Ryan Kamp)}
+\begin{document}
+
+\title{Chunking and retrieval settings in a small RAG pipeline: similarity scores on two AI Act texts and an off-topic paper}
+
+\author{\IEEEauthorblockN{Ryan Kamp}
+\IEEEauthorblockA{CS 6078 Generative AI, University of Cincinnati\\
+Coursework, Spring 2026 (Assignment 11); Revised November 2026}}
+
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/methods}
+\input{sections/retrieval}
+\input{sections/answers}
+\input{sections/timing}
+\input{sections/limitations}
+\input{sections/conclusion}
+{\raggedright\input{sections/reproducibility}\par}
+\input{sections/references}
+
+\end{document}

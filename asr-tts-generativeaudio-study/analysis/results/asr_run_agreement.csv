@@ -1,0 +1,7 @@
+model,assignment_13,assignment_14,clips,same_text,experiment,rate
+wav2vec2-base-960h,"CTC (pipeline), GPU","CTC (processor), CPU",20,19,models,
+whisper-small,"generate(), GPU","generate(), CPU",20,20,models,
+wav2vec2-base-960h,CTC (pipeline),CTC (processor),9,9,speeds,8000.0
+wav2vec2-base-960h,CTC (pipeline),CTC (processor),9,9,speeds,16000.0
+whisper-small,generate(),pipeline(),9,4,speeds,8000.0
+whisper-small,generate(),pipeline(),9,7,speeds,16000.0

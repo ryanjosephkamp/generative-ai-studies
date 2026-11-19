@@ -1,0 +1,11 @@
+\section{A second implementation}
+\label{sec:second}
+The main effects were also measured in a smaller model trained in a separate notebook outside this repository: \N{s_params}~million parameters, Adam~\cite{kingma2015} at $10^{-3}$, batches reshuffled for every run and epoch, all three experiments on a GPU, and different schedule settings, with the ``linear'' schedule a warmup from 0.1$\times$ to 1$\times$ of the rate. The values here come from re-evaluating its saved models at the end of training; those models are not part of this repository either. Five of its runs share the baseline's settings (one epoch, batch size 64, latent size 8) and give a mean test MSE of \N{s_mean}, with a standard deviation of \N{s_sd_pct}\% of the mean, against \N{rep_sd_pct}\% for the seven replicates above. The comparison method is the one in Section~\ref{sec:replicates}, with \N{s_df} degrees of freedom and \N{s_family} comparisons (Table~\ref{tab:second}).
+
+\begin{table}[t]
+\caption{The second implementation: end-of-training test MSE against the mean of its five replicates (\N{s_mean}).}
+\label{tab:second}
+\centering\small
+\input{table_second.tex}
+\end{table}
+The directions agree with Experiments~1 to~3 for batch size (larger batches higher), the sigmoid (lower), latent size (2 dimensions higher and 16 lower than the baseline's 8), the exponential schedule (the highest of the schedules), and the number of epochs (the test MSE fell by \N{s_epoch_12}\% and then \N{s_epoch_23}\% over three epochs). As in Experiment~3, this implementation's two evaluation-interval runs are among its replicates. The noise is larger here, though. After the adjustment for \N{s_family} comparisons, only the two latent sizes have an adjusted $p$ below 0.05, and batch size 256, the sigmoid, and the exponential schedule have \N{s_b256_ph}, \N{s_sig_ph}, and \N{s_exp_ph}. Step, cosine, and the shallow model differ in the same direction as before, above the replicate range here but with adjusted $p$ of \N{s_step_ph}, \N{s_cos_ph}, and \N{s_shallow_ph}, and the wide decoder's penalty did not appear in this implementation's wider ``deep'' model, which doubles the widths of the encoder as well as the decoder (\N{s_wide_signed}\% from the mean, well inside the noise). This is agreement in direction between different models, optimizers, and schedules, not a replication.

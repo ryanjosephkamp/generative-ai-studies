@@ -1,0 +1,391 @@
+/* The Generative AI printing: a type foundry's specimen book. Day is bright neutral stock in black ink;
+   night is the reverse specimen, white ink on black stock. Each chapter is printed with its own spot
+   ink (--accent by day, --accent-night by night, set on the body from the course file), and the
+   twelve inks run down the fore-edge as a printer's color bar. Neutrals come from one stepped ramp.
+   Type: Bricolage Grotesque for display, Atkinson Hyperlegible Next for reading, Atkinson
+   Hyperlegible Mono for readings, all under the SIL Open Font License (fonts/OFL-*.txt). This file
+   only restyles the book's shared parts; the layout and behavior come from book.css and book.js. */
+@font-face { font-family: "Specimen Display"; src: url("fonts/bricolage-grotesque.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "Specimen Text"; src: url("fonts/atkinson-next.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "Specimen Text"; src: url("fonts/atkinson-next-italic.woff2") format("woff2"); font-weight: 200 800; font-style: italic; font-display: swap; }
+@font-face { font-family: "Specimen Mono"; src: url("fonts/atkinson-mono.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  /* the ramp: stock to ink in eleven steps */
+  --n0: #fcfcfa; --n1: #f6f6f2; --n2: #ececE7; --n3: #dcdcd6; --n4: #bdbdb6; --n5: #96968f;
+  --n6: #66665f; --n7: #50504b; --n8: #363632; --n9: #20201e; --n10: #121211;
+  --paper: var(--n1);
+  --paper-2: var(--n2);
+  --mount: var(--n0);
+  --ink: var(--n10);
+  --ink-2: var(--n7);
+  --ink-3: var(--n6);
+  --rule: var(--n3);
+  --rule-2: var(--n5);
+  --rubric: var(--n10);
+  --pencil: var(--n7);
+  --shade: 18, 18, 17;
+  --grid: rgba(18, 18, 17, 0.06);
+  --grid-2: rgba(18, 18, 17, 0.12);
+  --accent: #285cc2;
+  --accent-ink: var(--accent);
+  --serif: "Specimen Text", "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --fat: "Specimen Display", "Bricolage Grotesque", system-ui, sans-serif;
+  --hand: "Specimen Text", system-ui, sans-serif;
+  --type: "Specimen Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --measure: 36rem;
+  --edge: 12px;
+}
+body.is-chapter, .contents a, .inks span, .turn a { --accent-ink: var(--accent); }
+/* Night: the reverse specimen. Figures stay prints on white stock. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { color-scheme: dark; --paper: var(--n10); --paper-2: var(--n9); --mount: var(--n1); --ink: var(--n1); --ink-2: var(--n4); --ink-3: var(--n5); --rule: var(--n8); --rule-2: var(--n6); --rubric: var(--n1); --pencil: var(--n4); --shade: 0, 0, 0; --grid: rgba(246, 246, 242, 0.05); --grid-2: rgba(246, 246, 242, 0.1); }
+  :root:not([data-theme="light"]) body.is-chapter, :root:not([data-theme="light"]) .contents a, :root:not([data-theme="light"]) .inks span, :root:not([data-theme="light"]) .turn a { --accent-ink: var(--accent-night, var(--accent)); }
+}
+:root[data-theme="dark"] { color-scheme: dark; --paper: var(--n10); --paper-2: var(--n9); --mount: var(--n1); --ink: var(--n1); --ink-2: var(--n4); --ink-3: var(--n5); --rule: var(--n8); --rule-2: var(--n6); --rubric: var(--n1); --pencil: var(--n4); --shade: 0, 0, 0; --grid: rgba(246, 246, 242, 0.05); --grid-2: rgba(246, 246, 242, 0.1); }
+:root[data-theme="dark"] body.is-chapter, :root[data-theme="dark"] .contents a, :root[data-theme="dark"] .inks span, :root[data-theme="dark"] .turn a { --accent-ink: var(--accent-night, var(--accent)); }
+
+/* ---- the sheet ------------------------------------------------------------------------------- */
+body { font: 400 1.0625rem/1.62 var(--serif); font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; }
+body::before { opacity: 0.1; }
+:root[data-theme="dark"] body::before { opacity: 0.04; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) body::before { opacity: 0.04; } }
+::selection { background: color-mix(in srgb, var(--accent-ink) 28%, var(--paper)); color: var(--ink); }
+html { scrollbar-color: var(--rule-2) var(--paper); }
+a { text-decoration-thickness: 1px; text-underline-offset: 0.22em; text-decoration-color: var(--rule-2); }
+a:hover { color: inherit; text-decoration-color: var(--accent-ink); text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 3px; }
+code { font-family: var(--type); font-size: 0.84em; background: var(--paper-2); padding: 0.06em 0.3em; border-radius: 2px; }
+.kicker { font: 600 0.8rem/1.2 var(--fat); font-variation-settings: "opsz" 14; letter-spacing: 0.01em; text-transform: none; color: var(--ink-2); }
+.pencil { font: italic 400 1rem/1.55 var(--serif); color: var(--ink-2); }
+
+/* ---- the running head ------------------------------------------------------------------------ */
+.head { height: 52px; border-bottom: 1px solid var(--ink); }
+.brand { font: 800 clamp(0.95rem, 4.3vw, 1.06rem)/1 var(--fat); font-variation-settings: "opsz" 24; letter-spacing: -0.012em; }
+.brand .folio { margin-left: 0.55em; padding-left: 0.55em; border-left: 1px solid var(--rule-2); color: var(--accent-ink); }
+.head nav a { font: 600 0.86rem/1 var(--fat); font-variation-settings: "opsz" 14; font-style: normal; }
+/* The glyph book.js writes stays in the button at size 0 (a flex item of no size), so the drawn mark centers. */
+.mode { font-size: 0; color: var(--ink); display: inline-flex; align-items: center; justify-content: center; }
+.mode::before { content: ""; width: 18px; height: 18px; background: currentColor;
+  -webkit-mask: var(--mode-icon) center / contain no-repeat; mask: var(--mode-icon) center / contain no-repeat;
+  --mode-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Ccircle cx='9' cy='9' r='7.6' fill='none' stroke='black' stroke-width='1.8'/%3E%3Cpath d='M9 1.4a7.6 7.6 0 0 1 0 15.2z'/%3E%3C/svg%3E"); }
+.mode[aria-label*="day"]::before { --mode-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Ccircle cx='9' cy='9' r='7.6' fill='none' stroke='black' stroke-width='1.8'/%3E%3C/svg%3E"); }
+.mode[aria-label*="night"]::before { --mode-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Ccircle cx='9' cy='9' r='8.5'/%3E%3C/svg%3E"); }
+.mode:focus-visible { outline-color: var(--accent-ink); }
+
+/* The fore-edge: twelve spot inks down the side of the book, a printer's color bar. */
+.edge { top: 60px; gap: 0; }
+.edge a { min-height: 22px; }
+.edge a::before { border-radius: 0; box-shadow: none; }
+.edge a:first-child { --tab: var(--n6); }
+:root[data-theme="dark"] .edge a { --tab: var(--c-night, var(--c)); }
+:root[data-theme="dark"] .edge a:first-child { --tab: var(--n6); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .edge a { --tab: var(--c-night, var(--c)); }
+  :root:not([data-theme="light"]) .edge a:first-child { --tab: var(--n6); }
+}
+.edge a[aria-current="page"]::before, .edge a.is-on::before { transform: scaleX(1.8); }
+/* On a touch screen each tab answers 48 px in from the edge, so a thumb lands on it without starting the system's
+   edge swipe, and the page's own column stays clear of that strip. A thumb pressed on the edge scrubs the tabs
+   (book.js); the strip doesn't scroll the page. */
+/* A mouse gets a 24 px strip; a plate, table, or proof reaches past the text column only as far as the strip allows. */
+:root { --edge-hit: 24px; --edge-pad: var(--edge); --breakout: max(0px, calc(var(--edge-pad) + var(--gutter) - var(--edge-hit))); }
+.edge { width: var(--edge-hit); }
+@media (pointer: coarse) {
+  :root { --edge-hit: 48px; --edge-pad: max(var(--edge), calc(var(--edge-hit) - var(--gutter))); }
+  body { padding-right: var(--edge-pad); }
+  .head { margin-right: calc(var(--edge) - var(--edge-pad)); }
+  .edge { top: 56px; bottom: 8px; width: var(--edge-hit); touch-action: none; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+  .edge a { min-height: 24px; -webkit-tap-highlight-color: transparent; }
+}
+/* On a screen too short for thirteen 24 px tabs (a phone held sideways), the tabs share the height so all stay
+   reachable; the running head's Contents link and each chapter's page turn reach every chapter too. */
+@media (pointer: coarse) and (max-height: 400px) {
+  .edge { bottom: 4px; }
+  .edge a { min-height: 0; }
+}
+
+/* ---- the title page: one specimen showing -------------------------------------------------- */
+.title-page { display: flex; flex-direction: column; text-align: left; max-width: 52rem; padding-top: clamp(40px, 9vh, 104px); padding-bottom: 0; }
+.title-page .t { order: 1; font: 800 clamp(3.4rem, 15.5vw, 6rem)/0.9 var(--fat); font-variation-settings: "opsz" 96; letter-spacing: -0.035em; color: var(--ink); margin: 0 0 0.3em; text-wrap: balance; max-width: 9ch; font-variation-settings: "opsz" 96, "wght" 800; animation: ink-in 1.2s cubic-bezier(0.16, 0.84, 0.24, 1) backwards 0.05s; }
+.title-page .inks { order: 2; display: grid; grid-template-columns: repeat(12, 1fr); height: 14px; margin: 0 0 18px; }
+.title-page .inks span { background: var(--accent-ink); }
+.title-page .kicker, .title-page .sub, .title-page .by { order: 3; margin: 0; padding: 10px 0; border-top: 1px solid var(--rule-2); font: 600 0.9rem/1.35 var(--fat); font-variation-settings: "opsz" 14; letter-spacing: 0.005em; color: var(--ink-2); text-transform: none; font-style: normal; }
+.title-page .by { order: 4; border-bottom: 1px solid var(--rule-2); color: var(--ink); }
+.title-page .rule { display: none; }
+.how { text-align: left; max-width: 52rem; margin: 1.6rem auto 0; font-size: 0.98rem; }
+
+/* Contents: a specimen index, each chapter's numeral in its own ink. */
+.contents { max-width: 52rem; margin-top: 2.8rem; }
+.contents h2 { font: 800 0.95rem/1 var(--fat); font-variation-settings: "opsz" 18; text-align: left; letter-spacing: 0.08em; text-transform: uppercase; margin: 0; padding-bottom: 0.7rem; border-bottom: 3px solid var(--ink); }
+.contents li a { grid-template-columns: 4.4rem 1fr; gap: 0 14px; padding: 18px 0 20px; border-bottom: 1px solid var(--rule); align-items: baseline; }
+.contents .no { grid-row: span 2; font: 800 2.5rem/0.86 var(--fat); font-variation-settings: "opsz" 72; font-variant: normal; letter-spacing: -0.03em; color: var(--accent-ink); }
+.contents .name { font: 750 1.22rem/1.18 var(--fat); font-variation-settings: "opsz" 28; letter-spacing: -0.012em; text-wrap: balance; }
+.contents .sum { font-size: 0.94rem; line-height: 1.5; margin-top: 5px; color: var(--ink-2); }
+.contents li a:hover .name { text-decoration: underline; text-decoration-color: var(--accent-ink); text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+
+/* ---- a chapter opens with its numeral set large in the chapter's ink -------------------------- */
+.chapter > header { text-align: left; margin-bottom: 2.4rem; }
+.chapter .kicker { display: flex; align-items: flex-end; margin: 0 0 1rem; padding-bottom: 12px; border-bottom: 1px solid var(--ink); font-size: 0; color: var(--ink-2); }
+.chapter .kicker .num { order: -1; font: 800 clamp(4.2rem, 19vw, 6rem)/0.8 var(--fat); letter-spacing: -0.04em; color: var(--accent-ink); font-variation-settings: "opsz" 96, "wght" 800; animation: ink-in 1.1s cubic-bezier(0.16, 0.84, 0.24, 1) backwards 0.05s; }
+/* The signature: a numeral inks in along the weight axis, light to heavy, once. (The axis itself is
+   animated: animating font-weight leaves some browsers drawing the light weight.) */
+.is-inked { font-variation-settings: "opsz" 95.9, "wght" 800 !important; }
+@keyframes ink-in { from { font-variation-settings: "opsz" 96, "wght" 200; } to { font-variation-settings: "opsz" 96, "wght" 800; } }
+.chapter h1 { font: 800 clamp(2rem, 7.4vw, 3.05rem)/1.02 var(--fat); font-variation-settings: "opsz" 72; letter-spacing: -0.026em; margin: 0 0 1rem; max-width: 20ch; text-wrap: balance; }
+.chapter h1 em { font-style: normal; }
+.chapter .front { font: italic 400 0.95rem/1.5 var(--serif); color: var(--ink-2); }
+.chapter .papers { justify-content: flex-start; gap: 8px; margin-top: 1.1rem; font-style: normal; }
+.chapter .papers a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid var(--ink); font: 650 0.86rem/1 var(--fat); font-variation-settings: "opsz" 14; text-decoration: none; transition: background-color 0.15s, color 0.15s; }
+.chapter .papers a:hover { background: var(--ink); color: var(--paper); }
+
+/* Sections: a full rule with a short bar of the chapter's ink on it. */
+.chapter h2 { font: 750 1.42rem/1.18 var(--fat); font-variation-settings: "opsz" 32; letter-spacing: -0.014em; font-style: normal; text-align: left; margin: 3rem 0 0.9rem; padding-top: 0.85rem; border-top: 1px solid var(--rule-2); position: relative; text-wrap: balance; }
+.chapter h2::before { content: ""; position: absolute; left: 0; top: -2px; width: 2.6rem; height: 3px; margin: 0; background: var(--accent-ink); display: block; }
+/* Hyphenate only on a phone's short line, never inside code or a file name. */
+@media (max-width: 640px) { .chapter p, .chapter li { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 8 4 3; } }
+code { hyphens: manual; -webkit-hyphens: manual; }
+.chapter ul { padding-left: 1.25rem; }
+.chapter ol { padding-left: 1.6rem; }
+.chapter li { margin-bottom: 0.45em; }
+.chapter li::marker { color: var(--ink-3); font-weight: 700; }
+
+/* ---- plates: prints mounted on white stock with a hairline -------------------------------- */
+.plate > button.lift { padding: 12px; background: var(--mount); border: 1px solid var(--rule-2); border-radius: 0; box-shadow: 0 1px 2px rgba(var(--shade), 0.08), 0 12px 24px -16px rgba(var(--shade), 0.35); }
+.plate > button.lift:hover { transform: translateY(-2px); }
+.plate .hint { font: 600 0.78rem/1 var(--fat); font-variation-settings: "opsz" 14; color: var(--ink-3); transform: none; margin-top: 6px; }
+.plate figcaption, .plate-live figcaption { font-size: 0.9rem; line-height: 1.5; color: var(--ink-2); }
+/* Captions name the study's files; a long path breaks rather than run past a phone's edge. */
+.plate figcaption, .plate-live figcaption, .table figcaption { overflow-wrap: anywhere; }
+.plate figcaption b, .plate-live figcaption b, .table figcaption b { font: 750 0.8rem/1 var(--fat); font-variation-settings: "opsz" 14; font-variant: normal; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent-ink); margin-right: 0.35em; }
+.lifted { background: rgba(18, 18, 17, 0.96); }
+.lifted .bar { font: 650 0.88rem/1 var(--fat); font-variation-settings: "opsz" 14; font-style: normal; }
+/* The viewer's close button: a drawn cross in place of the glyph book.js's markup carries. */
+.lifted .bar button.close { font-size: 0; display: inline-flex; align-items: center; justify-content: center; }
+.lifted .bar button.close::before { content: ""; width: 16px; height: 16px; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 2l12 12M14 2L2 14' stroke='black' stroke-width='1.8' stroke-linecap='square'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 2l12 12M14 2L2 14' stroke='black' stroke-width='1.8' stroke-linecap='square'/%3E%3C/svg%3E") center / contain no-repeat; }
+.lifted .lift-cap { font-family: var(--serif); color: var(--n2); }
+
+/* ---- live plates: printed on a press proof, with registration marks and a tint bar ---------- */
+.plate-live { margin: 2.4rem calc(-1 * min(9vw, 6rem, var(--breakout))); }
+.plate-live .plate-live-stage { position: relative; background: var(--paper-2); border: 1px solid var(--rule-2); box-shadow: none; padding: clamp(20px, 3.4vw, 30px) clamp(14px, 3vw, 28px) clamp(16px, 3vw, 26px); }
+.plate-live .plate-live-stage::before { content: ""; position: absolute; inset: 5px; pointer-events: none; background: var(--ink-3);
+  --reg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cg fill='none' stroke='black' stroke-width='1'%3E%3Ccircle cx='7' cy='7' r='3.6'/%3E%3Cpath d='M7 0v14M0 7h14'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask: var(--reg) 0 0 / 13px 13px no-repeat, var(--reg) 100% 0 / 13px 13px no-repeat, var(--reg) 0 100% / 13px 13px no-repeat, var(--reg) 100% 100% / 13px 13px no-repeat;
+          mask: var(--reg) 0 0 / 13px 13px no-repeat, var(--reg) 100% 0 / 13px 13px no-repeat, var(--reg) 0 100% / 13px 13px no-repeat, var(--reg) 100% 100% / 13px 13px no-repeat; }
+.plate-live .plate-live-stage::after { content: ""; position: absolute; top: 9px; right: 26px; width: 72px; height: 7px; pointer-events: none;
+  background: linear-gradient(90deg, var(--accent-ink) 0 25%, color-mix(in srgb, var(--accent-ink) 70%, var(--paper-2)) 25% 50%, color-mix(in srgb, var(--accent-ink) 40%, var(--paper-2)) 50% 75%, color-mix(in srgb, var(--accent-ink) 15%, var(--paper-2)) 75% 100%); }
+.plate-live h3 { font: 800 1.3rem/1.1 var(--fat); font-variation-settings: "opsz" 28; letter-spacing: -0.016em; margin: 0 0 0.5rem; padding-right: 84px; }
+/* What the plate shows, as a mark: solid for measured values, open for an exploration, half for computed. */
+.plate-live .exploration { display: inline-flex; align-items: flex-start; gap: 8px; margin: 0 0 1rem; padding: 0; border: 0; font: 600 0.82rem/1.35 var(--fat); font-variation-settings: "opsz" 14; text-transform: none; letter-spacing: 0.005em; color: var(--ink-2); }
+.plate-live .exploration::before { content: ""; flex: none; width: 10px; height: 10px; margin-top: 0.3em; box-sizing: border-box; border: 1.5px solid var(--ink); background: var(--ink); }
+.plate-live .exploration[data-state="exploration"]::before { background: transparent; }
+.plate-live .exploration[data-state="computed"]::before { background: linear-gradient(135deg, var(--ink) 0 50%, transparent 50%); }
+.plate-live figcaption { margin: 0.8rem min(9vw, 6rem, var(--breakout)) 0; }
+.demo-root { min-height: 120px; }
+.demo-root:empty::before { content: "Loading the live plate…"; display: block; padding: 40px 0; text-align: center; font: 600 0.88rem/1 var(--fat); font-variation-settings: "opsz" 14; color: var(--ink-2); }
+
+/* ---- tables: specimen tables, figures in tabular lining numerals ----------------------------- */
+.table { margin: 2.2rem calc(-1 * min(6vw, 4rem, var(--breakout))); }
+.table figcaption { font-size: 0.9rem; line-height: 1.5; color: var(--ink-2); margin: 0 0 0.7rem; }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.table-scroll:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+/* Tables are set in the display face at its text size: its tabular figures have an open zero, which reads
+   better in columns of decimals than the reading face's slashed one. */
+table.data { border-collapse: collapse; width: 100%; font: 400 0.92rem/1.35 var(--fat); font-variation-settings: "opsz" 14; font-variant-numeric: lining-nums tabular-nums; }
+table.data th, table.data td { padding: 0.42rem 0.65rem; text-align: left; white-space: nowrap; vertical-align: baseline; }
+table.data thead th { font: 700 0.8rem/1.25 var(--fat); font-variation-settings: "opsz" 14; letter-spacing: 0.01em; border-bottom: 1px solid var(--ink); vertical-align: bottom; }
+table.data tbody tr + tr td { border-top: 1px solid var(--rule); }
+table.data tbody tr.grp td { border-top: 1px solid var(--rule-2); }
+table.data td:first-child, table.data th:first-child { padding-left: 0.15rem; }
+
+/* What is still to come, on the preview only. */
+.to-come { margin: 1.8rem 0; padding: 12px 16px; border: 1px dashed var(--rule-2); color: var(--ink-2); font-size: 0.9rem; background: transparent; }
+.to-come p { margin: 0; }
+.to-come b { font: 700 0.8rem/1 var(--fat); font-variation-settings: "opsz" 14; color: var(--ink); margin-right: 0.4em; }
+
+/* ---- the foot -------------------------------------------------------------------------------- */
+/* The foot sits on the page's own column: the title page's (border-box, like its contents) or the chapter's measure. */
+.foot { margin: 72px auto 0; max-width: 52rem; padding: 0 var(--gutter); border-top: 0; box-sizing: border-box; }
+body.is-chapter .foot { max-width: var(--measure); box-sizing: content-box; }
+.foot-inner { max-width: none; border-top: 3px solid var(--ink); padding: 22px 0 32px; }
+.foot-title { font: 800 1.3rem/1 var(--fat); font-variation-settings: "opsz" 28; letter-spacing: -0.015em; }
+.foot nav { font: 650 0.9rem/1.3 var(--fat); font-variation-settings: "opsz" 14; }
+.site-credit { --credit-accent: var(--ink); --credit-heart: var(--ink); }
+
+@media (max-width: 640px) {
+  .plate-live, .table, .chapter .plate { margin-left: 0; margin-right: 0; }
+  .chapter .plate figcaption { margin-left: 0; margin-right: 0; }
+  .plate-live figcaption { margin-left: 0; margin-right: 0; }
+  .contents li a { grid-template-columns: 3.4rem 1fr; }
+  .contents .no { font-size: 2rem; }
+  .chapter h2 { font-size: 1.28rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chapter .kicker .num, .title-page .t { animation: none; }
+  .proof-sheet > *, .proof-sheet > .is-shown, .proof-steps button::before { transition: none; }
+}
+
+/* Words for a screen reader only */
+.vh { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* The thumb index's flag, and links in the header and footer at least 40 px tall to the finger */
+.edge-flag { font: 650 0.82rem/1.2 var(--fat); font-variation-settings: "opsz" 14; right: var(--edge-hit); pointer-events: auto; }
+.edge-flag .flag-no { font-weight: 800; color: var(--flag-ink, inherit); margin-right: 0.5em; }
+/* scrubbing with a thumb: a larger flag beside the thumb, clear of it */
+.edge-flag.is-scrub { right: 66px; pointer-events: none; padding: 10px 14px 11px; font-size: 1rem; box-shadow: 0 10px 24px -10px rgba(var(--shade), 0.55); transition: opacity 0.12s; }
+.edge-flag.is-scrub .flag-no { font-size: 1.3rem; }
+.edge-flag.is-off { opacity: 0.6; }
+.brand, .head nav a, .foot nav a { display: inline-flex; align-items: center; min-height: 40px; }
+/* the credit row's name link: a 40 px tall target without moving the line */
+.site-credit-made a { padding-block: 9px; }
+
+/* ---- a desk: larger type and a wider track ------------------------------------------------- */
+/* From a laptop up the whole printing is set larger (the root size, so captions and plates keep their
+   proportions) and the measure stays near 65 to 70 characters. Plates and tables take a wider track than the
+   text, centered on it, so a live plate's controls and readings lie side by side. */
+:root { --wide: min(72rem, calc(100vw - var(--edge) - 2 * var(--gutter))); --plate-w: min(60rem, calc(100vw - var(--edge) - 2 * var(--gutter))); }
+@media (min-width: 1024px) {
+  html { font-size: 112.5%; }
+  :root { --measure: 37rem; }
+  .chapter .plate-live { width: var(--wide); margin-left: calc((100% - var(--wide)) / 2); margin-right: calc((100% - var(--wide)) / 2); }
+  .chapter .plate, .chapter .table { width: var(--plate-w); margin-left: calc((100% - var(--plate-w)) / 2); margin-right: calc((100% - var(--plate-w)) / 2); }
+  .chapter .plate.wide { width: var(--wide); margin-left: calc((100% - var(--wide)) / 2); margin-right: calc((100% - var(--wide)) / 2); }
+  .chapter .plate figcaption, .chapter .plate-live figcaption, .chapter .table figcaption { max-width: var(--measure); margin-left: auto; margin-right: auto; }
+  .chapter .plate .hint { max-width: var(--measure); margin-left: auto; margin-right: auto; }
+}
+@media (min-width: 1600px) { html { font-size: 118.75%; } }
+.plate { margin-left: calc(-1 * min(8vw, 5rem, var(--breakout))); margin-right: calc(-1 * min(8vw, 5rem, var(--breakout))); }
+.plate figcaption { margin-left: min(8vw, 5rem, var(--breakout)); margin-right: min(8vw, 5rem, var(--breakout)); }
+/* A print is never blown up past its own size: the mount fits the picture, centered on the track. */
+.plate > button.lift { width: fit-content; max-width: 100%; margin: 0 auto; }
+.plate img { width: auto; max-width: 100%; }
+
+/* ---- a figure printed for each printing ------------------------------------------------------ */
+/* A figure redrawn in the book's inks comes as a day print and a night print; the page shows the one that
+   matches its printing, and the mount takes the page's own stock. */
+.plate.duo > button.lift { background: var(--mount); width: min(100%, 52rem); }
+.plate.duo.wide > button.lift { width: 100%; }
+.plate.duo img { width: 100%; }
+.plate .fig-night { display: none; }
+:root[data-theme="dark"] .plate.duo > button.lift { background: var(--paper-2); }
+:root[data-theme="dark"] .plate .fig-day { display: none; }
+:root[data-theme="dark"] .plate .fig-night { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .plate.duo > button.lift { background: var(--paper-2); }
+  :root:not([data-theme="light"]) .plate .fig-day { display: none; }
+  :root:not([data-theme="light"]) .plate .fig-night { display: block; }
+}
+.lifted .sheet.is-night { background: var(--n9); }
+
+/* ---- the hero: a chapter opens on its showing ------------------------------------------------- */
+/* The chapter's numeral and title, its finding set large as the specimen's sample sentence, a press proof of the
+   study's own outputs that turns through them on its own, the chapter's readings, and its live plates. */
+.chapter.has-hero > .hero { text-align: left; margin-bottom: 2.6rem; }
+.hero .hero-head h1 { margin-bottom: 0.85rem; }
+.hero .finding { font: 400 clamp(1.18rem, 4.7vw, 1.42rem)/1.38 var(--serif); letter-spacing: -0.004em; color: var(--ink); margin: 0 0 1.5rem; max-width: 36ch; text-wrap: pretty; }
+.proof { margin: 0 0 1.5rem; }
+.proof-stage { position: relative; background: var(--paper-2); border: 1px solid var(--rule-2); padding: 24px clamp(14px, 3vw, 22px) 12px; }
+.proof-stage::before { content: ""; position: absolute; inset: 5px; pointer-events: none; background: var(--ink-3);
+  --reg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cg fill='none' stroke='black' stroke-width='1'%3E%3Ccircle cx='7' cy='7' r='3.6'/%3E%3Cpath d='M7 0v14M0 7h14'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask: var(--reg) 0 0 / 13px 13px no-repeat, var(--reg) 100% 0 / 13px 13px no-repeat, var(--reg) 0 100% / 13px 13px no-repeat, var(--reg) 100% 100% / 13px 13px no-repeat;
+          mask: var(--reg) 0 0 / 13px 13px no-repeat, var(--reg) 100% 0 / 13px 13px no-repeat, var(--reg) 0 100% / 13px 13px no-repeat, var(--reg) 100% 100% / 13px 13px no-repeat; }
+.proof-sheet { display: grid; place-items: center; }
+.proof-sheet > * { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.75s cubic-bezier(0.16, 0.84, 0.24, 1), visibility 0s linear 0.75s; }
+.proof-sheet > .is-shown { opacity: 1; visibility: visible; transition: opacity 0.75s cubic-bezier(0.16, 0.84, 0.24, 1), visibility 0s; }
+.proof-sheet img { width: 100%; height: auto; max-height: min(42vh, 360px); object-fit: contain; }
+.proof-label { margin: 10px 0 0; min-height: 1.2em; font: 400 0.82rem/1.2 var(--type); font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.proof-lines { place-items: start stretch; }
+blockquote.proof-item { margin: 0; }
+.proof-who { display: flex; align-items: center; gap: 8px; margin: 0 0 0.55rem; font: 650 0.8rem/1.2 var(--fat); font-variation-settings: "opsz" 14; color: var(--ink-2); }
+.proof-who::before { content: ""; width: 9px; height: 9px; background: var(--accent-ink); flex: none; }
+.proof-text { margin: 0; font: 400 clamp(1.04rem, 3.9vw, 1.22rem)/1.45 var(--serif); color: var(--ink); text-wrap: pretty; }
+.proof-lines + .proof-label { display: none; }
+/* the proof's tint bar: one step per frame, the frame on show in the chapter's ink */
+.proof-controls { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+/* the controls keep their room before the script shows them, so nothing below the proof moves */
+.proof-controls[hidden] { display: flex; visibility: hidden; }
+.proof-play { all: unset; box-sizing: border-box; cursor: pointer; flex: none; width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid var(--rule-2); background: var(--paper); }
+.proof-play::before { content: ""; width: 12px; height: 12px; background: var(--ink);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 1h3v10H2zM7 1h3v10H7z'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 1h3v10H2zM7 1h3v10H7z'/%3E%3C/svg%3E") center / contain no-repeat; }
+.proof-play.is-paused::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 1l8 5-8 5z'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 1l8 5-8 5z'/%3E%3C/svg%3E"); }
+.proof-play:hover { border-color: var(--ink); }
+.proof-play:focus-visible, .proof-steps button:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+.proof-steps { flex: 1; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 3px; }
+.proof-steps button { all: unset; box-sizing: border-box; cursor: pointer; height: 40px; display: flex; align-items: center; }
+.proof-steps button::before { content: ""; flex: 1; height: 8px; box-sizing: border-box; border: 1.5px solid var(--accent-ink); background: transparent; transition: background-color 0.3s, height 0.2s; }
+.proof-steps button:hover::before { background: color-mix(in srgb, var(--accent-ink) 35%, transparent); }
+.proof-steps button[aria-pressed="true"]::before { height: 14px; background: var(--accent-ink); }
+.proof figcaption { margin: 0.55rem 0 0; font-size: 0.86rem; line-height: 1.45; color: var(--ink-2); overflow-wrap: anywhere; }
+/* the readings: each of the chapter's numbers on a rule, its ink bar over it, as a specimen gives its sizes */
+.readings { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.4rem, 1fr)); gap: 14px 18px; margin: 0 0 1.5rem; }
+.readings > div { position: relative; display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 6px; padding-top: 11px; border-top: 1px solid var(--rule-2); }
+.readings > div::before { content: ""; position: absolute; left: 0; top: -2px; width: 2.6rem; height: 3px; background: var(--accent-ink); }
+.readings dd { margin: 0; font: 800 clamp(1.45rem, 6.2vw, 2rem)/1 var(--fat); font-variation-settings: "opsz" 48; letter-spacing: -0.02em; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.readings dt { font-size: 0.84rem; line-height: 1.38; color: var(--ink-2); }
+/* chips to the live plates, each with the plate's mark */
+.chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 1.1rem; }
+.chips-h { flex-basis: 100%; font: 650 0.8rem/1.2 var(--fat); font-variation-settings: "opsz" 14; color: var(--ink-2); }
+.chips a { display: inline-flex; align-items: center; gap: 9px; min-height: 40px; padding: 4px 14px 4px 12px; border: 1px solid var(--rule-2); background: var(--paper-2); font: 650 0.86rem/1.25 var(--fat); font-variation-settings: "opsz" 14; text-decoration: none; transition: border-color 0.15s; }
+.chips a::before { content: ""; flex: none; width: 9px; height: 9px; box-sizing: border-box; border: 1.5px solid var(--ink); background: var(--ink); }
+.chips a[data-state="exploration"]::before { background: transparent; }
+.chips a[data-state="computed"]::before { background: linear-gradient(135deg, var(--ink) 0 50%, transparent 50%); }
+.chips a:hover { border-color: var(--ink); color: inherit; }
+.hero-foot .front { margin-top: 0.4rem; }
+@media (min-width: 1024px) {
+  .chapter.has-hero > .hero { width: var(--wide); margin-left: calc((100% - var(--wide)) / 2); margin-right: calc((100% - var(--wide)) / 2);
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "head proof" "readings proof" "foot proof"; grid-template-rows: auto auto 1fr; column-gap: clamp(36px, 4.5vw, 72px); align-items: start; }
+  .hero-head { grid-area: head; } .proof { grid-area: proof; margin: 0; } .readings { grid-area: readings; } .hero-foot { grid-area: foot; }
+  .proof-sheet img { max-height: min(60vh, 560px); }
+}
+
+/* ---- the end of a chapter: turn the page, or take down another course book --------------------- */
+.turn { max-width: var(--measure); margin: 3.6rem auto 0; padding: 0 var(--gutter); box-sizing: content-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0 20px; }
+.turn a { display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: 12px; padding: 12px 0 18px; border-top: 3px solid var(--accent-ink, var(--ink)); text-decoration: none; }
+.turn .dir { grid-column: 1 / -1; margin-bottom: 8px; font: 650 0.8rem/1.2 var(--fat); font-variation-settings: "opsz" 14; color: var(--ink-2); }
+.turn .no { font: 800 2.3rem/0.86 var(--fat); font-variation-settings: "opsz" 72; letter-spacing: -0.03em; color: var(--accent-ink); }
+.turn .name { font: 750 1.1rem/1.2 var(--fat); font-variation-settings: "opsz" 24; letter-spacing: -0.01em; text-wrap: balance; }
+.turn a:not(:has(.no)) .name { grid-column: 1 / -1; }
+.turn a:hover .name { text-decoration: underline; text-decoration-color: var(--accent-ink, var(--ink)); text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+.shelf { max-width: var(--measure); margin: 2.6rem auto 0; padding: 0 var(--gutter); box-sizing: content-box; }
+body.is-title .shelf { max-width: 52rem; box-sizing: border-box; margin-top: 3rem; }
+.shelf h2 { margin: 0; padding-bottom: 0.7rem; border-bottom: 3px solid var(--ink); font: 800 0.95rem/1 var(--fat); font-variation-settings: "opsz" 18; letter-spacing: 0.08em; text-transform: uppercase; }
+body.is-chapter .shelf h2 { font-size: 0.8rem; border-bottom-width: 1px; }
+.shelf ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0 20px; }
+.shelf a { display: grid; gap: 3px; padding: 13px 0 15px; border-bottom: 1px solid var(--rule); text-decoration: none; }
+.shelf .course { font: 600 0.8rem/1.3 var(--fat); font-variation-settings: "opsz" 14; color: var(--ink-2); }
+.shelf .title { font: 750 1.12rem/1.2 var(--fat); font-variation-settings: "opsz" 24; letter-spacing: -0.01em; }
+.shelf a:hover .title { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+
+/* ---- turning a page --------------------------------------------------------------------------- */
+/* Moving between pages of the book turns the leaf about its spine, the page's left edge: forward, the page you
+   leave lifts and turns away over the next; back, the earlier page turns back over this one. The running head and
+   the fore-edge stay put. Where a browser can't, it simply goes to the page; asked for less motion, it cuts. */
+@view-transition { navigation: auto; }
+.head { view-transition-name: running-head; }
+.edge { view-transition-name: fore-edge; }
+::view-transition-group(root) { animation-duration: 0.56s; }
+::view-transition-old(root), ::view-transition-new(root) { mix-blend-mode: normal; animation-duration: 0.56s; animation-fill-mode: both; }
+::view-transition-old(root) { z-index: 2; transform-origin: 0 50%; animation-name: leaf-away; animation-timing-function: cubic-bezier(0.5, 0.05, 0.3, 1); }
+::view-transition-new(root) { z-index: 1; animation-name: leaf-under; animation-timing-function: cubic-bezier(0.2, 0.6, 0.3, 1); }
+html:active-view-transition-type(back)::view-transition-old(root) { z-index: 1; transform-origin: 50% 50%; animation-name: leaf-covered; animation-timing-function: cubic-bezier(0.5, 0.05, 0.3, 1); }
+html:active-view-transition-type(back)::view-transition-new(root) { z-index: 2; transform-origin: 0 50%; animation-name: leaf-back; animation-timing-function: cubic-bezier(0.25, 0.6, 0.3, 1); }
+@keyframes leaf-away {
+  from { transform: perspective(2200px) rotateY(0deg); filter: brightness(1); box-shadow: 0 0 0 rgba(0, 0, 0, 0); }
+  35% { box-shadow: 18px 0 40px rgba(0, 0, 0, 0.22); }
+  to { transform: perspective(2200px) rotateY(-92deg); filter: brightness(0.78); box-shadow: 40px 0 60px rgba(0, 0, 0, 0.3); }
+}
+@keyframes leaf-under { from { filter: brightness(0.86); } to { filter: brightness(1); } }
+@keyframes leaf-back {
+  from { transform: perspective(2200px) rotateY(-92deg); filter: brightness(0.78); box-shadow: 40px 0 60px rgba(0, 0, 0, 0.3); }
+  to { transform: perspective(2200px) rotateY(0deg); filter: brightness(1); box-shadow: 0 0 0 rgba(0, 0, 0, 0); }
+}
+@keyframes leaf-covered { from { filter: brightness(1); } to { filter: brightness(0.86); } }
+::view-transition-old(running-head), ::view-transition-new(running-head), ::view-transition-old(fore-edge), ::view-transition-new(fore-edge) { animation-duration: 0.2s; }
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }

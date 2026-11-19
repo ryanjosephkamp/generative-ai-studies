@@ -1,0 +1,393 @@
+{
+  "project": "asr-tts-generativeaudio-study",
+  "chapter": "VIII",
+  "renderer": "asr-tts-generativeaudio-study/figures/site/make_site_figures.py",
+  "style": "site_style.py",
+  "style_sha256": "1cdf15e4deffe8437b177e5099ea5cd2b7411ea19bf6794ca2c55a17968950d9",
+  "fonts": {
+    "docs/assets/themes/specimen/fonts/bricolage-grotesque.woff2": "a79fdb52d4a5c76552452f69202add96e287401fff03d3e8c0e38b4dcb5a99cd"
+  },
+  "versions": {
+    "python": "3.11.5",
+    "numpy": "1.26.4",
+    "matplotlib": "3.10.7",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "PIL": "10.0.1",
+    "fontTools": "4.25.0",
+    "librosa": "0.11.0",
+    "soundfile": "0.13.1",
+    "libwebp": "1.3.2"
+  },
+  "background": {
+    "light": "#fcfcfa",
+    "dark": "#121211",
+    "note": "Charts have transparent backgrounds and are drawn for these papers; pictures carry their own mat."
+  },
+  "themes": {
+    "light": {
+      "paper": "#fcfcfa",
+      "ink": "#121211",
+      "ink2": "#50504b",
+      "ink3": "#66665f",
+      "axis": "#96968f",
+      "grid": "#dcdcd6",
+      "accent": "#944f04",
+      "s1": "#121211",
+      "s2": "#96968f",
+      "s3": "#50504b",
+      "s4": "#bdbdb6"
+    },
+    "dark": {
+      "paper": "#121211",
+      "ink": "#f6f6f2",
+      "ink2": "#bdbdb6",
+      "ink3": "#96968f",
+      "axis": "#66665f",
+      "grid": "#363632",
+      "accent": "#fca864",
+      "s1": "#f6f6f2",
+      "s2": "#96968f",
+      "s3": "#dcdcd6",
+      "s4": "#50504b"
+    }
+  },
+  "figures": [
+    {
+      "name": "asr_models_wer",
+      "shown_as": "asr_models_wer.png",
+      "kind": "chart",
+      "source": "analysis/speech_analysis.py (figures)",
+      "data": [
+        {
+          "path": "hw13_experiments/exp5_ga19b_asr/exp5_ga19b_asr.csv",
+          "sha256": "e94b7f9c58001e4f1793604e528585abd0f1583c382d23b25c38dcb428612b69"
+        },
+        {
+          "path": "hw14_experiments/group_a_asr/exp2_shortform_asr/exp2_shortform_asr.csv",
+          "sha256": "18ea23f66ad48832673b741e4193c8fb86ebf7520fb8de3cddba591490e03ac1"
+        },
+        {
+          "path": "hw14_experiments/group_a_asr/exp3_asr_sensitivity/exp3_asr_sensitivity.csv",
+          "sha256": "74b86303733f9b6afa94eabeec2aa6638c36f06e3c17a892ea803970441c7298"
+        }
+      ],
+      "committed": {
+        "path": "analysis/figures/asr_models_wer.png",
+        "sha256": "a09151495ad4181557be8a47de1a5df4d8c410a1a67acfd321d6396f7e2c3957"
+      },
+      "outputs": {
+        "light": {
+          "path": "asr_models_wer.light.svg",
+          "format": "svg",
+          "bytes": 84285,
+          "sha256": "eb6a4271190849e1f1498ef6f29b0b2dd940a9a17fd9bee588d8d564118e1a6f",
+          "css_px": [
+            614,
+            317
+          ]
+        },
+        "dark": {
+          "path": "asr_models_wer.dark.svg",
+          "format": "svg",
+          "bytes": 84285,
+          "sha256": "16e6d73680ea52df30ef58d4a9e6b5e8b80b1d784acd58021964e8cadb048f12",
+          "css_px": [
+            614,
+            317
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 5,
+        "arrays_sha256": "9150f3db29965153e5c0d14a8e113e1f8da314db226e92ca5efb201044f7cdb4",
+        "series_sha256": [
+          "f91a1820d3c2e6ee",
+          "b0946dbab852dc38",
+          "c667578539d20642",
+          "0115254633144636",
+          "c3660380fb299fdd"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#1f4e79": "accent",
+        "#7f9fbf": "s2",
+        "#b03a2e": "s1"
+      },
+      "note": "Mean WER takes the chapter's ink, with gray interval bars, and corpus WER takes the book's ink.",
+      "source_sha256": "9dc600d8365c74f195ac1f4d4e3833dc64bc03755315354280a4c039d415aba1",
+      "replay_inputs": [
+        {
+          "path": "hw13_experiments",
+          "sha256": "5e238326256da44dfe9ac8ca68ebe6d9eba0b5b17a463bd3596a704439b6fe48"
+        },
+        {
+          "path": "hw14_experiments",
+          "sha256": "a307f7e0a00f77cd16b68e3da17abe35caa429c74b1b44d8db12c2cb18fba35b"
+        }
+      ]
+    },
+    {
+      "name": "asr_speed_mismatch",
+      "shown_as": "asr_speed_mismatch.png",
+      "kind": "chart",
+      "source": "analysis/speech_analysis.py (figures)",
+      "data": [
+        {
+          "path": "hw13_experiments/exp5_ga19b_asr/exp5_ga19b_asr.csv",
+          "sha256": "e94b7f9c58001e4f1793604e528585abd0f1583c382d23b25c38dcb428612b69"
+        },
+        {
+          "path": "hw14_experiments/group_a_asr/exp2_shortform_asr/exp2_shortform_asr.csv",
+          "sha256": "18ea23f66ad48832673b741e4193c8fb86ebf7520fb8de3cddba591490e03ac1"
+        },
+        {
+          "path": "hw14_experiments/group_a_asr/exp3_asr_sensitivity/exp3_asr_sensitivity.csv",
+          "sha256": "74b86303733f9b6afa94eabeec2aa6638c36f06e3c17a892ea803970441c7298"
+        }
+      ],
+      "committed": {
+        "path": "analysis/figures/asr_speed_mismatch.png",
+        "sha256": "58944f95f57ca1bbf9cd53a0cd27c5082ede99797bf6e166a9209d157b5a11f6"
+      },
+      "outputs": {
+        "light": {
+          "path": "asr_speed_mismatch.light.svg",
+          "format": "svg",
+          "bytes": 92353,
+          "sha256": "4ed510c4346418efcf242faa6943263207e8170a517246cac8ee17eeb5dc70a0",
+          "css_px": [
+            614,
+            403
+          ]
+        },
+        "dark": {
+          "path": "asr_speed_mismatch.dark.svg",
+          "format": "svg",
+          "bytes": 92353,
+          "sha256": "2af86c4ee973c5ab14ea37285334a2534a0473cbb7c88d0758ca03c9d881ba72",
+          "css_px": [
+            614,
+            403
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 5,
+        "arrays_sha256": "467fc0165a10801c86c0018cbdaea281f2b5e377c543a2550555c189a35efd3b",
+        "series_sha256": [
+          "c5d0c3cdbe88b9d6",
+          "75c455a6bed0773b",
+          "bd2e206c278d1c3e",
+          "bb70e282e9206e57",
+          "4bf3606e9482918e"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#b03a2e": "accent",
+        "#1f4e79": "s1",
+        "#6c6c6c": "s2"
+      },
+      "note": "Whisper-small's two runs take the chapter's ink, wav2vec 2.0's the book's ink, and SpeechT5 gray; markers and line styles are unchanged.",
+      "source_sha256": "9dc600d8365c74f195ac1f4d4e3833dc64bc03755315354280a4c039d415aba1",
+      "replay_inputs": [
+        {
+          "path": "hw13_experiments",
+          "sha256": "5e238326256da44dfe9ac8ca68ebe6d9eba0b5b17a463bd3596a704439b6fe48"
+        },
+        {
+          "path": "hw14_experiments",
+          "sha256": "a307f7e0a00f77cd16b68e3da17abe35caa429c74b1b44d8db12c2cb18fba35b"
+        }
+      ]
+    },
+    {
+      "name": "speecht5_speaker_spectrograms",
+      "shown_as": "speecht5_speaker_spectrograms.png",
+      "kind": "chart",
+      "source": "analysis/speech_analysis.py (figures)",
+      "data": [
+        {
+          "path": "hw14_experiments/group_b_structured_tts/exp5_speecht5_tts/ga20f_exp5_hello_dog_helper_embedding.wav",
+          "sha256": "b5ec9bda064d6f8861f35d829b1253fe44413ee645de8bea09fd0e15604636d9"
+        },
+        {
+          "path": "hw14_experiments/group_b_structured_tts/exp5_speecht5_tts/ga20f_exp5_hello_dog_zero_vector.wav",
+          "sha256": "0c3e90bd88d9d58b24b04f32fb0d3fd5f18054e15b8616702217278453f6dc91"
+        }
+      ],
+      "committed": {
+        "path": "analysis/figures/speecht5_speaker_spectrograms.png",
+        "sha256": "f5577416d4641c2aa70162abb2e77e8688094f52019840e26af091e4895ab282"
+      },
+      "outputs": {
+        "light": {
+          "path": "speecht5_speaker_spectrograms.light.webp",
+          "format": "webp",
+          "bytes": 442070,
+          "sha256": "74154e8a5727ee6a48733cf53f17d4bdf89c3126044d0f76f7b7156a0c39892c",
+          "css_px": [
+            614,
+            364
+          ]
+        },
+        "dark": {
+          "path": "speecht5_speaker_spectrograms.dark.webp",
+          "format": "webp",
+          "bytes": 442542,
+          "sha256": "91e34cc945bbef090c80efc5f3daa1f29dd9051973abd388f71620fb7f12edd3",
+          "css_px": [
+            614,
+            364
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 2,
+        "arrays_sha256": "5b6bf4b1090b229016dd5b0c76eafa055ecf0a8ece9dc3dbfec921b66eda7bc3",
+        "series_sha256": [
+          "6c7ee54ff3dc312e",
+          "a54151ef80ef16de"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {},
+      "note": "The spectrograms keep their magma colormap and color limits (-70 to 0 dB); computed from the two committed WAVs.",
+      "source_sha256": "9dc600d8365c74f195ac1f4d4e3833dc64bc03755315354280a4c039d415aba1",
+      "replay_inputs": [
+        {
+          "path": "hw13_experiments",
+          "sha256": "5e238326256da44dfe9ac8ca68ebe6d9eba0b5b17a463bd3596a704439b6fe48"
+        },
+        {
+          "path": "hw14_experiments",
+          "sha256": "a307f7e0a00f77cd16b68e3da17abe35caa429c74b1b44d8db12c2cb18fba35b"
+        }
+      ]
+    },
+    {
+      "name": "mms_speaking_rate",
+      "shown_as": "mms_speaking_rate.png",
+      "kind": "chart",
+      "source": "analysis/speech_analysis.py (figures)",
+      "data": [
+        {
+          "path": "hw14_experiments/group_b_structured_tts/exp6_mms_tts/exp6_mms_tts.csv",
+          "sha256": "869f96c7a2b1ca28b3453660392d5ce7934e855d5ff10f8af7d9e7bb895c08a0"
+        }
+      ],
+      "committed": {
+        "path": "analysis/figures/mms_speaking_rate.png",
+        "sha256": "8974685481d906b7624398d13935e0d69d1b1c333c85d3e0cda13e5fb2b56706"
+      },
+      "outputs": {
+        "light": {
+          "path": "mms_speaking_rate.light.svg",
+          "format": "svg",
+          "bytes": 51810,
+          "sha256": "4fcb1eb19e50d898112dc7f9117dff20e6e086a46af077b452003a6b89eddfbf",
+          "css_px": [
+            442,
+            288
+          ]
+        },
+        "dark": {
+          "path": "mms_speaking_rate.dark.svg",
+          "format": "svg",
+          "bytes": 51810,
+          "sha256": "bb8e18ea0dbc78b8c7e8f7423f8032016fea5ef97bb74e9e7e3e140400c3a8eb",
+          "css_px": [
+            442,
+            288
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 5,
+        "arrays_sha256": "dae05575c626ef0759b838110bb38f35023240c604486340b7c3a8a84813e30f",
+        "series_sha256": [
+          "2db19431a8c7ee65",
+          "1c44c9b99015374e",
+          "952483d74d711b10",
+          "8e49ad376e12fcef",
+          "b9c23ee20d59b430"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#1f77b4": "accent",
+        "#ff7f0e": "s2"
+      },
+      "note": "The banking sentence takes the chapter's ink and the dog sentence gray; the dotted lines (duration at rate 1.0 divided by the rate) stay in the book's ink.",
+      "source_sha256": "9dc600d8365c74f195ac1f4d4e3833dc64bc03755315354280a4c039d415aba1",
+      "replay_inputs": [
+        {
+          "path": "hw13_experiments",
+          "sha256": "5e238326256da44dfe9ac8ca68ebe6d9eba0b5b17a463bd3596a704439b6fe48"
+        },
+        {
+          "path": "hw14_experiments",
+          "sha256": "a307f7e0a00f77cd16b68e3da17abe35caa429c74b1b44d8db12c2cb18fba35b"
+        }
+      ]
+    }
+  ]
+}

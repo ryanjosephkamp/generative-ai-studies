@@ -1,0 +1,13 @@
+\begin{tabular}{@{}c p{0.36\textwidth} p{0.17\textwidth} p{0.17\textwidth} p{0.11\textwidth}@{}}
+\toprule
+\# & Prediction (guidance 7.5 unless stated) & OpenAI judge & LAION judge & Verdict \\
+\midrule
+1 & PNDM leading: $N{=}1, 2$ within 3 of noise; $N{=}3$ at least 5 above & $-$0.01, 0.39, 13.77 & $-$0.01, 0.83, 19.65 & Held \\
+2 & $N{=}2$: trailing beats leading by $\geq 5$, interval above 0 (PNDM, DDIM); $N{=}1$ trailing $\geq 3$ above noise & 9.63, 11.49; 7.36, 7.03 & 13.87, 12.83; 5.23, 5.10 & Held \\
+3 & $N{=}10$: $|$median(trailing $-$ leading)$| < 1$ and median image cosine $\geq 0.90$ (both schedulers) & 0.81, $-$0.30; 0.905, 0.948 & 0.69, 0.62; 0.907, 0.884 & Held, at the edge \\
+4 & $N_c \leq 15$ and $N_p \geq 25$ & 25, 50 & 30, 50 & Did not hold \\
+5 & $N_c$ at guidance 20, 30 at least 5 steps later than at 4, 7.5 & 20 $\to$ 50 & 25 $\to$ 50* & Held \\
+6 & At 50 steps, $G_\mathrm{sat}$ in $[4, 12]$; score at 30 at most 1 above score at 12 & 4; 28.36 vs. 29.09 & 4; 32.06 vs. 34.26* & Held, at the edge \\
+7 & 91 settings shared with the grid: none identical; median cosine $\geq 0.99$; median MAD $\leq 3$ & 0; 0.9996; 0.46 & 0; 0.9990; 0.46 & Held \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-02-26 18:09:54",
+  "preset": "full",
+  "param_grid_info": {
+    "min_steps": 0,
+    "max_steps": 30,
+    "step_inc": 1,
+    "min_guidance": 0.0,
+    "max_guidance": 30.0,
+    "guidance_inc": 1.0
+  },
+  "total_cases": 961,
+  "prompt": "Acrylic palette knife painting of a flower",
+  "seed": 42,
+  "height": 512,
+  "width": 512,
+  "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "platform": "Google Colab",
+  "pytorch_version": "2.10.0+cu128",
+  "cuda_available": true,
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "gpu_memory": "15.6 GB"
+}

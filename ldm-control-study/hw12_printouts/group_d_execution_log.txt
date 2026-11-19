@@ -1,0 +1,220 @@
+
+============================================================
+[SESSION START] 2026-03-29T21:46:00.833614
+============================================================
+[GROUP D] Started: 2026-03-29 21:46:00
+[GROUP D] CUDA available: True
+[GROUP D] GPU: NVIDIA H100 80GB HBM3
+[GROUP D] VRAM: 85.0 GB
+[GROUP D] Experiments dir: /content/drive/MyDrive/kamp_hw12/hw12_experiments
+
+✅ Modules imported, console capture started.
+
+============================================================
+[GROUP D] Loading SD v1.4 (SEGA)...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:94: UserWarning: 
+The secret `HF_TOKEN` does not exist in your Colab secrets.
+To authenticate with the Hugging Face Hub, create a token in your settings tab (https://huggingface.co/settings/tokens), set it as secret in your Google Colab and restart your session.
+You will be able to reuse this secret in all of your notebooks.
+Please note that authentication is recommended but still optional to access public models or datasets.
+  warnings.warn(
+[GROUP D] Model loaded.
+
+[GROUP D] Exp 1: GA17D Baseline (4 variants)
+[TIMER] GA17D edit='None' seed=96: 3.543s
+[IMG] ga17d_baseline_d1_noedit_seed96.png: ga17d_baseline_d1_noedit_seed96.png (479.1 KB)
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.642s
+[IMG] ga17d_baseline_d2_smile_seed96.png: ga17d_baseline_d2_smile_seed96.png (472.9 KB)
+[TIMER] GA17D edit='glasses, wearing glasses' seed=96: 1.309s
+[IMG] ga17d_baseline_d3_glasses_seed96.png: ga17d_baseline_d3_glasses_seed96.png (481.1 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=96: 1.504s
+[IMG] ga17d_baseline_d4_both_seed96.png: ga17d_baseline_d4_both_seed96.png (468.5 KB)
+
+[GROUP D] Exp 5: SEGA parameter sensitivity
+[CSV] Initialized: /content/drive/MyDrive/kamp_hw12/hw12_experiments/exp5_ga17d_sega/exp5_ga17d_sega.csv
+  [5A] Guidance scale sweep: 8 values x 3 seeds
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.319s
+[IMG] ga17d_5a_gs1_seed42.png: ga17d_5a_gs1_seed42.png (441.2 KB)
+[TIMER] GA17D edit='smiling, smile' seed=123: 1.292s
+[IMG] ga17d_5a_gs1_seed123.png: ga17d_5a_gs1_seed123.png (405.0 KB)
+[TIMER] GA17D edit='smiling, smile' seed=456: 1.379s
+[IMG] ga17d_5a_gs1_seed456.png: ga17d_5a_gs1_seed456.png (405.5 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.356s
+[IMG] ga17d_5a_gs2_seed42.png: ga17d_5a_gs2_seed42.png (441.2 KB)
+[TIMER] GA17D edit='smiling, smile' seed=123: 1.330s
+[IMG] ga17d_5a_gs2_seed123.png: ga17d_5a_gs2_seed123.png (407.8 KB)
+[TIMER] GA17D edit='smiling, smile' seed=456: 1.379s
+[IMG] ga17d_5a_gs2_seed456.png: ga17d_5a_gs2_seed456.png (406.3 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.373s
+[IMG] ga17d_5a_gs4_seed42.png: ga17d_5a_gs4_seed42.png (439.8 KB)
+[TIMER] GA17D edit='smiling, smile' seed=123: 1.381s
+[IMG] ga17d_5a_gs4_seed123.png: ga17d_5a_gs4_seed123.png (409.8 KB)
+[TIMER] GA17D edit='smiling, smile' seed=456: 1.391s
+[IMG] ga17d_5a_gs4_seed456.png: ga17d_5a_gs4_seed456.png (404.9 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.417s
+[IMG] ga17d_5a_gs6_seed42.png: ga17d_5a_gs6_seed42.png (439.3 KB)
+[TIMER] GA17D edit='smiling, smile' seed=123: 1.371s
+[IMG] ga17d_5a_gs6_seed123.png: ga17d_5a_gs6_seed123.png (412.2 KB)
+[TIMER] GA17D edit='smiling, smile' seed=456: 1.332s
+[IMG] ga17d_5a_gs6_seed456.png: ga17d_5a_gs6_seed456.png (409.3 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.344s
+[IMG] ga17d_5a_gs8_seed42.png: ga17d_5a_gs8_seed42.png (438.6 KB)
+[TIMER] GA17D edit='smiling, smile' seed=123: 1.265s
+[IMG] ga17d_5a_gs8_seed123.png: ga17d_5a_gs8_seed123.png (414.0 KB)
+[TIMER] GA17D edit='smiling, smile' seed=456: 1.271s
+[IMG] ga17d_5a_gs8_seed456.png: ga17d_5a_gs8_seed456.png (412.7 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.276s
+[IMG] ga17d_5a_gs12_seed42.png: ga17d_5a_gs12_seed42.png (434.9 KB)
+[TIMER] GA17D edit='smiling, smile' seed=123: 1.295s
+[IMG] ga17d_5a_gs12_seed123.png: ga17d_5a_gs12_seed123.png (418.0 KB)
+[TIMER] GA17D edit='smiling, smile' seed=456: 1.335s
+[IMG] ga17d_5a_gs12_seed456.png: ga17d_5a_gs12_seed456.png (404.5 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.438s
+[IMG] ga17d_5a_gs16_seed42.png: ga17d_5a_gs16_seed42.png (435.1 KB)
+[TIMER] GA17D edit='smiling, smile' seed=123: 1.421s
+[IMG] ga17d_5a_gs16_seed123.png: ga17d_5a_gs16_seed123.png (421.0 KB)
+[TIMER] GA17D edit='smiling, smile' seed=456: 1.358s
+[IMG] ga17d_5a_gs16_seed456.png: ga17d_5a_gs16_seed456.png (402.2 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.387s
+[IMG] ga17d_5a_gs20_seed42.png: ga17d_5a_gs20_seed42.png (435.3 KB)
+[TIMER] GA17D edit='smiling, smile' seed=123: 1.417s
+[IMG] ga17d_5a_gs20_seed123.png: ga17d_5a_gs20_seed123.png (424.7 KB)
+[TIMER] GA17D edit='smiling, smile' seed=456: 1.415s
+[IMG] ga17d_5a_gs20_seed456.png: ga17d_5a_gs20_seed456.png (399.3 KB)
+  [5B] Threshold sweep: 5 values x 2 seeds
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.416s
+[IMG] ga17d_5b_t0.75_seed96.png: ga17d_5b_t0.75_seed96.png (470.2 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.482s
+[IMG] ga17d_5b_t0.75_seed42.png: ga17d_5b_t0.75_seed42.png (439.2 KB)
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.368s
+[IMG] ga17d_5b_t0.85_seed96.png: ga17d_5b_t0.85_seed96.png (470.8 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.314s
+[IMG] ga17d_5b_t0.85_seed42.png: ga17d_5b_t0.85_seed42.png (438.0 KB)
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.328s
+[IMG] ga17d_5b_t0.9_seed96.png: ga17d_5b_t0.9_seed96.png (472.2 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.308s
+[IMG] ga17d_5b_t0.9_seed42.png: ga17d_5b_t0.9_seed42.png (436.1 KB)
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.314s
+[IMG] ga17d_5b_t0.95_seed96.png: ga17d_5b_t0.95_seed96.png (472.7 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.302s
+[IMG] ga17d_5b_t0.95_seed42.png: ga17d_5b_t0.95_seed42.png (436.7 KB)
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.338s
+[IMG] ga17d_5b_t0.99_seed96.png: ga17d_5b_t0.99_seed96.png (472.9 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.370s
+[IMG] ga17d_5b_t0.99_seed42.png: ga17d_5b_t0.99_seed42.png (439.8 KB)
+  [5C] Warmup steps sweep: 7 values x 2 seeds
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.402s
+[IMG] ga17d_5c_w0_seed96.png: ga17d_5c_w0_seed96.png (468.3 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.404s
+[IMG] ga17d_5c_w0_seed42.png: ga17d_5c_w0_seed42.png (439.0 KB)
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.323s
+[IMG] ga17d_5c_w1_seed96.png: ga17d_5c_w1_seed96.png (468.5 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.410s
+[IMG] ga17d_5c_w1_seed42.png: ga17d_5c_w1_seed42.png (438.9 KB)
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.399s
+[IMG] ga17d_5c_w3_seed96.png: ga17d_5c_w3_seed96.png (470.4 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.402s
+[IMG] ga17d_5c_w3_seed42.png: ga17d_5c_w3_seed42.png (439.9 KB)
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.422s
+[IMG] ga17d_5c_w5_seed96.png: ga17d_5c_w5_seed96.png (471.4 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.459s
+[IMG] ga17d_5c_w5_seed42.png: ga17d_5c_w5_seed42.png (440.0 KB)
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.358s
+[IMG] ga17d_5c_w8_seed96.png: ga17d_5c_w8_seed96.png (471.7 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.342s
+[IMG] ga17d_5c_w8_seed42.png: ga17d_5c_w8_seed42.png (440.2 KB)
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.322s
+[IMG] ga17d_5c_w12_seed96.png: ga17d_5c_w12_seed96.png (475.0 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.294s
+[IMG] ga17d_5c_w12_seed42.png: ga17d_5c_w12_seed42.png (440.1 KB)
+[TIMER] GA17D edit='smiling, smile' seed=96: 1.292s
+[IMG] ga17d_5c_w20_seed96.png: ga17d_5c_w20_seed96.png (478.2 KB)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.297s
+[IMG] ga17d_5c_w20_seed42.png: ga17d_5c_w20_seed42.png (440.2 KB)
+  [5D] Attribute removal (glasses): 5 scales x 2 seeds
+[TIMER] GA17D edit='glasses, wearing glasses' seed=96: 1.411s
+[IMG] ga17d_5d_gs2_seed96.png: ga17d_5d_gs2_seed96.png (472.4 KB)
+[TIMER] GA17D edit='glasses, wearing glasses' seed=42: 1.421s
+[IMG] ga17d_5d_gs2_seed42.png: ga17d_5d_gs2_seed42.png (443.1 KB)
+[TIMER] GA17D edit='glasses, wearing glasses' seed=96: 1.328s
+[IMG] ga17d_5d_gs4_seed96.png: ga17d_5d_gs4_seed96.png (471.5 KB)
+[TIMER] GA17D edit='glasses, wearing glasses' seed=42: 1.406s
+[IMG] ga17d_5d_gs4_seed42.png: ga17d_5d_gs4_seed42.png (443.4 KB)
+[TIMER] GA17D edit='glasses, wearing glasses' seed=96: 1.408s
+[IMG] ga17d_5d_gs6_seed96.png: ga17d_5d_gs6_seed96.png (469.3 KB)
+[TIMER] GA17D edit='glasses, wearing glasses' seed=42: 1.404s
+[IMG] ga17d_5d_gs6_seed42.png: ga17d_5d_gs6_seed42.png (444.6 KB)
+[TIMER] GA17D edit='glasses, wearing glasses' seed=96: 1.411s
+[IMG] ga17d_5d_gs8_seed96.png: ga17d_5d_gs8_seed96.png (468.8 KB)
+[TIMER] GA17D edit='glasses, wearing glasses' seed=42: 1.414s
+[IMG] ga17d_5d_gs8_seed42.png: ga17d_5d_gs8_seed42.png (445.1 KB)
+[TIMER] GA17D edit='glasses, wearing glasses' seed=96: 1.390s
+[IMG] ga17d_5d_gs12_seed96.png: ga17d_5d_gs12_seed96.png (464.0 KB)
+[TIMER] GA17D edit='glasses, wearing glasses' seed=42: 1.365s
+[IMG] ga17d_5d_gs12_seed42.png: ga17d_5d_gs12_seed42.png (436.3 KB)
+  [5E] Multi-attribute composition: 7 combos x 2 seeds
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=96: 1.392s
+[IMG] ga17d_5e_gs2_2_seed96.png: ga17d_5e_gs2_2_seed96.png (488.9 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=42: 1.353s
+[IMG] ga17d_5e_gs2_2_seed42.png: ga17d_5e_gs2_2_seed42.png (442.4 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=96: 1.370s
+[IMG] ga17d_5e_gs4_4_seed96.png: ga17d_5e_gs4_4_seed96.png (477.3 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=42: 1.399s
+[IMG] ga17d_5e_gs4_4_seed42.png: ga17d_5e_gs4_4_seed42.png (444.9 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=96: 1.432s
+[IMG] ga17d_5e_gs6_6_seed96.png: ga17d_5e_gs6_6_seed96.png (468.5 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=42: 1.458s
+[IMG] ga17d_5e_gs6_6_seed42.png: ga17d_5e_gs6_6_seed42.png (444.6 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=96: 1.423s
+[IMG] ga17d_5e_gs8_8_seed96.png: ga17d_5e_gs8_8_seed96.png (463.2 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=42: 1.496s
+[IMG] ga17d_5e_gs8_8_seed42.png: ga17d_5e_gs8_8_seed42.png (436.3 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=96: 1.452s
+[IMG] ga17d_5e_gs4_8_seed96.png: ga17d_5e_gs4_8_seed96.png (463.7 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=42: 1.462s
+[IMG] ga17d_5e_gs4_8_seed42.png: ga17d_5e_gs4_8_seed42.png (441.5 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=96: 1.458s
+[IMG] ga17d_5e_gs8_4_seed96.png: ga17d_5e_gs8_4_seed96.png (473.9 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=42: 1.440s
+[IMG] ga17d_5e_gs8_4_seed42.png: ga17d_5e_gs8_4_seed42.png (439.4 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=96: 1.412s
+[IMG] ga17d_5e_gs2_6_seed96.png: ga17d_5e_gs2_6_seed96.png (473.5 KB)
+[TIMER] GA17D edit='['smiling, smile', 'glasses, wearing glasses']' seed=42: 1.411s
+[IMG] ga17d_5e_gs2_6_seed42.png: ga17d_5e_gs2_6_seed42.png (445.2 KB)
+  [5F] Alternative concepts: 3 concepts x 1 seed
+[TIMER] GA17D edit='beard, facial hair' seed=96: 1.301s
+[IMG] ga17d_5f_beard_seed96.png: ga17d_5f_beard_seed96.png (485.6 KB)
+[TIMER] GA17D edit='young, youthful' seed=96: 1.283s
+[IMG] ga17d_5f_young_seed96.png: ga17d_5f_young_seed96.png (479.1 KB)
+[TIMER] GA17D edit='angry, frowning' seed=96: 1.362s
+[IMG] ga17d_5f_angry_seed96.png: ga17d_5f_angry_seed96.png (484.0 KB)
+
+[GROUP D] Exp 7: Seed sensitivity (GA17D)
+[TIMER] GA17D edit='smiling, smile' seed=42: 1.361s
+[IMG] ga17d_seed_seed42.png: ga17d_seed_seed42.png (439.8 KB)
+[TIMER] GA17D edit='smiling, smile' seed=123: 1.286s
+[IMG] ga17d_seed_seed123.png: ga17d_seed_seed123.png (409.8 KB)
+[TIMER] GA17D edit='smiling, smile' seed=456: 1.381s
+[IMG] ga17d_seed_seed456.png: ga17d_seed_seed456.png (404.9 KB)
+[TIMER] GA17D edit='smiling, smile' seed=789: 1.403s
+[IMG] ga17d_seed_seed789.png: ga17d_seed_seed789.png (424.3 KB)
+[TIMER] GA17D edit='smiling, smile' seed=1024: 1.398s
+[IMG] ga17d_seed_seed1024.png: ga17d_seed_seed1024.png (437.2 KB)
+[TIMER] GA17D edit='smiling, smile' seed=2048: 1.404s
+[IMG] ga17d_seed_seed2048.png: ga17d_seed_seed2048.png (386.8 KB)
+[TIMER] GA17D edit='smiling, smile' seed=3000: 1.347s
+[IMG] ga17d_seed_seed3000.png: ga17d_seed_seed3000.png (498.6 KB)
+[TIMER] GA17D edit='smiling, smile' seed=4096: 1.315s
+[IMG] ga17d_seed_seed4096.png: ga17d_seed_seed4096.png (384.8 KB)
+[TIMER] GA17D edit='smiling, smile' seed=5555: 1.251s
+[IMG] ga17d_seed_seed5555.png: ga17d_seed_seed5555.png (512.8 KB)
+[TIMER] GA17D edit='smiling, smile' seed=9999: 1.233s
+[IMG] ga17d_seed_seed9999.png: ga17d_seed_seed9999.png (426.0 KB)
+[VRAM] Unloaded: SD v1.4 (SEGA)
+[GROUP D] Complete.
+
+✅ Group D execution complete: 2026-03-29 21:48:35
+
+============================================================
+[SESSION END] 2026-03-29T21:48:35.011961
+============================================================

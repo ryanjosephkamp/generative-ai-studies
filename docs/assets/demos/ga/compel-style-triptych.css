@@ -1,0 +1,93 @@
+/* Chapter VI's second live plate "One robot prompt, three styles": a comparison specimen. Three columns, one
+   per style prompt, set side by side between hairlines, each headed by its name in display type, with
+   its image, its two similarities, and a ladder of rungs from style weight 0 to 1. A rung's bar leans
+   left in the book's ink (closer to the robot prompt) or right in the chapter's ink (closer to the style
+   prompt); rungs not run are hatched. Every rule is scoped to the plate. */
+[data-demo="compel-style-triptych"] .cst { container-type: inline-size; display: grid; gap: 18px; color: var(--ink); font-family: var(--serif); }
+[data-demo="compel-style-triptych"] .cst p { margin: 0; }
+[data-demo="compel-style-triptych"] .cst-msg { font-style: italic; color: var(--ink-2); padding: 30px 0; }
+
+/* ---- the controls --------------------------------------------------------------------------------- */
+[data-demo="compel-style-triptych"] .cst-controls { display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: flex-end; }
+[data-demo="compel-style-triptych"] fieldset { border: 0; margin: 0; padding: 0; min-width: 0; display: flex; flex-wrap: wrap; }
+[data-demo="compel-style-triptych"] legend { float: left; width: 100%; padding: 0; margin: 0 0 6px; font: 600 0.76rem/1.2 var(--serif); color: var(--ink-2); }
+[data-demo="compel-style-triptych"] .cst-sort { position: relative; display: inline-flex; }
+[data-demo="compel-style-triptych"] .cst-sort + .cst-sort > span { border-left: 0; }
+[data-demo="compel-style-triptych"] .cst-sort input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
+[data-demo="compel-style-triptych"] .cst-sort > span { display: grid; align-content: center; justify-items: center; min-height: 42px; padding: 0 11px; border: 1px solid var(--ink); background: var(--paper); font: 500 0.82rem/1 var(--type); font-variant-numeric: tabular-nums; cursor: pointer; user-select: none; transition: background-color 0.12s, color 0.12s; }
+[data-demo="compel-style-triptych"] .cst-sort.is-wide > span { justify-items: start; gap: 2px; padding: 5px 11px; max-width: 13.5rem; }
+[data-demo="compel-style-triptych"] .cst-sort.is-wide b { font: 600 0.9rem/1.1 var(--serif); }
+[data-demo="compel-style-triptych"] .cst-sort.is-wide i { font: 400 0.72rem/1.2 var(--serif); font-style: normal; color: var(--ink-2); }
+[data-demo="compel-style-triptych"] .cst-sort:hover > span { background: color-mix(in oklab, var(--ink) 7%, var(--paper)); }
+[data-demo="compel-style-triptych"] .cst-sort input:checked + span { background: var(--ink); color: var(--paper); }
+[data-demo="compel-style-triptych"] .cst-sort input:checked + span i { color: color-mix(in oklab, var(--paper) 75%, var(--ink)); }
+[data-demo="compel-style-triptych"] .cst-sort input:focus-visible + span { outline: 2px solid var(--accent-ink); outline-offset: 2px; position: relative; z-index: 1; }
+
+/* ---- the spread: a gutter of weights, then three columns ------------------------------------------ */
+[data-demo="compel-style-triptych"] .cst-spread { display: grid; grid-template-columns: 34px repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(5, auto); align-items: start; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 12px 0 10px; }
+/* each column, and the gutter, span the five rows (name, prompt, image, readings, ladder), so the ladders line up with the gutter */
+[data-demo="compel-style-triptych"] .cst-gutter, [data-demo="compel-style-triptych"] .cst-col { grid-row: span 5; display: grid; grid-template-rows: subgrid; }
+[data-demo="compel-style-triptych"] .cst-glad { grid-row: 5; }
+/* the ladders' axis, set over the rung figures beside the readings */
+[data-demo="compel-style-triptych"] .cst-gl { grid-row: 4; align-self: end; padding: 0 3px 2px 0; text-align: right; font: 400 0.66rem/1.1 var(--serif); color: var(--ink-2); hyphens: none; }
+[data-demo="compel-style-triptych"] .cst-gutter { row-gap: 6px; }
+@container (min-width: 560px) { [data-demo="compel-style-triptych"] .cst-gutter { row-gap: 8px; } }
+[data-demo="compel-style-triptych"] .cst-glad { display: block; overflow: visible; }
+[data-demo="compel-style-triptych"] .cst-glad text { font: 400 9.5px var(--type); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+[data-demo="compel-style-triptych"] .cst-glad text.is-run { fill: var(--ink); font-weight: 700; font-size: 10.5px; }
+[data-demo="compel-style-triptych"] .cst-col { row-gap: 6px; align-content: start; min-width: 0; padding: 0 6px; border-left: 1px solid var(--rule-2); }
+@container (min-width: 560px) { [data-demo="compel-style-triptych"] .cst-col { padding: 0 12px; row-gap: 8px; } }
+[data-demo="compel-style-triptych"] .cst-name { margin: 0; font: 800 clamp(0.84rem, 4.4cqi, 1.7rem)/1 var(--fat); font-variation-settings: "opsz" 48; letter-spacing: -0.02em; align-self: end; }
+[data-demo="compel-style-triptych"] .cst-prompt { font: italic 400 0.74rem/1.3 var(--serif); color: var(--ink-2); }
+[data-demo="compel-style-triptych"] .cst-plate { position: relative; }
+[data-demo="compel-style-triptych"] .cst-plate canvas { display: block; width: 100%; aspect-ratio: 1; background: var(--n4); outline: 1px solid rgba(var(--shade), 0.25); }
+[data-demo="compel-style-triptych"] .cst-wait { position: absolute; inset: 0; display: grid; place-items: center; padding: 8px; text-align: center; font: italic 400 0.76rem/1.3 var(--serif); color: var(--ink-2); background: var(--paper-2); }
+[data-demo="compel-style-triptych"] .cst-wait[hidden] { display: none; }
+[data-demo="compel-style-triptych"] .cst-read { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding-bottom: 4px; border-bottom: 1px solid var(--rule); }
+[data-demo="compel-style-triptych"] .cst-read > span { display: grid; gap: 1px; }
+[data-demo="compel-style-triptych"] .cst-read > span + span { text-align: right; }
+[data-demo="compel-style-triptych"] .cst-read i { font: 400 0.68rem/1.2 var(--serif); font-style: normal; color: var(--ink-2); }
+[data-demo="compel-style-triptych"] .cst-read b { font: 500 0.86rem/1.1 var(--type); font-variant-numeric: tabular-nums; color: var(--ink-2); }
+[data-demo="compel-style-triptych"] .cst-read[data-ahead="robot"] .cst-rc b { font-weight: 700; color: var(--ink); }
+[data-demo="compel-style-triptych"] .cst-read[data-ahead="style"] .cst-rs b { font-weight: 700; color: var(--ink); text-decoration: underline 2px var(--accent-ink); text-underline-offset: 3px; }
+[data-demo="compel-style-triptych"] .cst-read[data-ahead="robot"] .cst-rc b { text-decoration: underline 2px var(--ink); text-underline-offset: 3px; }
+
+/* the ladder */
+[data-demo="compel-style-triptych"] .cst-lad { display: block; width: 100%; overflow: visible; }
+[data-demo="compel-style-triptych"] .cst-lad .hatch { stroke: var(--rule-2); stroke-width: 1; }
+[data-demo="compel-style-triptych"] .cst-lad .rung { stroke: var(--rule); stroke-width: 1; }
+[data-demo="compel-style-triptych"] .cst-lad .axis { stroke: var(--ink-3); stroke-width: 1; }
+[data-demo="compel-style-triptych"] .cst-lad .on { fill: color-mix(in srgb, var(--accent-ink) 14%, transparent); }
+[data-demo="compel-style-triptych"] .cst-lad .bar.robot { fill: var(--ink); }
+[data-demo="compel-style-triptych"] .cst-lad .bar.style { fill: var(--accent-ink); }
+[data-demo="compel-style-triptych"] .cst-lad .bar.is-4b { opacity: 0.75; }
+[data-demo="compel-style-triptych"] .cst-lad .num { font: 500 9.5px var(--type); fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+[data-demo="compel-style-triptych"] .cst-lad .num.in { fill: var(--paper-2); font-weight: 700; }
+[data-demo="compel-style-triptych"] .cst-lad .cross { fill: none; stroke: var(--accent-ink); stroke-width: 2; }
+
+[data-demo="compel-style-triptych"] .cst-key { display: flex; flex-wrap: wrap; gap: 4px 16px; font: 400 0.8rem/1.35 var(--serif); color: var(--ink-2); }
+[data-demo="compel-style-triptych"] .cst-key span { display: inline-flex; align-items: center; gap: 7px; }
+[data-demo="compel-style-triptych"] .cst-key i { display: inline-block; flex: none; }
+[data-demo="compel-style-triptych"] .k-robot { width: 14px; height: 8px; background: var(--ink); }
+[data-demo="compel-style-triptych"] .k-style { width: 14px; height: 8px; background: var(--accent-ink); }
+[data-demo="compel-style-triptych"] .k-cross { width: 6px; height: 14px; border: 2px solid var(--accent-ink); border-left: 0; }
+[data-demo="compel-style-triptych"] .k-none { width: 14px; height: 9px; background: repeating-linear-gradient(135deg, var(--rule-2) 0 1px, transparent 1px 3px); }
+[data-demo="compel-style-triptych"] .k-4b { width: 14px; height: 4px; background: var(--ink); opacity: 0.75; }
+
+[data-demo="compel-style-triptych"] .cst-say { font: 400 0.98rem/1.5 var(--serif); max-width: 46rem; }
+[data-demo="compel-style-triptych"] .cst-status { font: italic 400 0.8rem/1.3 var(--serif); color: var(--ink-3); min-height: 1em; }
+[data-demo="compel-style-triptych"] .cst-notes { display: grid; gap: 8px; padding-top: 10px; border-top: 1px solid var(--rule-2); font-size: 0.84rem; line-height: 1.5; color: var(--ink-2); }
+[data-demo="compel-style-triptych"] .cst-notes b { font-weight: 600; color: var(--ink); }
+[data-demo="compel-style-triptych"] .cst-checked { font: 400 0.76rem/1.4 var(--serif); color: var(--ink-3); }
+[data-demo="compel-style-triptych"] .cst-checked:empty { display: none; }
+@container (max-width: 519px) {
+  [data-demo="compel-style-triptych"] .cst-sort > span { padding: 0 7px; font-size: 0.74rem; }
+  [data-demo="compel-style-triptych"] .cst-prompt { font-size: 0.66rem; }
+  [data-demo="compel-style-triptych"] .cst-read { grid-template-columns: 1fr; gap: 3px; }
+  [data-demo="compel-style-triptych"] .cst-read > span { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; }
+  [data-demo="compel-style-triptych"] .cst-read > span + span { text-align: left; }
+  [data-demo="compel-style-triptych"] .cst-read i { font-size: 0.62rem; }
+  [data-demo="compel-style-triptych"] .cst-read b { font-size: 0.74rem; }
+}
+
+[data-demo="compel-style-triptych"] figcaption .cap { overflow-wrap: anywhere; }

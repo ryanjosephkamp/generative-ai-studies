@@ -1,0 +1,18 @@
+\section{Discussion and limitations}\label{sec:discussion}
+
+When the caption is true and the false captions are held fixed, CLIP's mean score for the caption rises as it gets more specific, for both LAION-2B sizes and in the same direction for OpenAI's checkpoint. Most of the rise is from superordinate to basic; the subordinate step is small, and it is about half as large without the captions that name a particular thing. That is a statement about CLIP's similarity score, not about which caption a person would call more accurate: no human ratings were collected beyond the approval of the captions. The original assignment's opposite reading came from captions that did not fit (on one reader's labels, made after the scores were seen) and from a design that made true captions compete. The far arm gives the methods lesson: matching false captions to each level made them easier from L1 to L4 and would have credited \N{far41_share_l14}\% of ViT-L/14's margin gain to specificity that belongs to the false captions.
+
+\textit{Limitations.}
+\begin{itemize}
+\item \emph{Captions.} The captions use one template, in English only. The captions and near misses were drafted from the center crop and approved by one person, with no second rater; some kind calls are judgment calls (a dog read as a border collie could be an Australian shepherd). The conflict list had no photo-by-photo review.
+\item \emph{A pilot shaped the analysis.} The primary arm and measure were chosen after a draft run (Section~\ref{sec:method}); the final run used inputs approved before it ran.
+\item \emph{Intervals.} They are conditional on these \N{n_study} photos and these captions. The caption pool is not resampled, one photo's false captions are other photos' captions, and stratifying by category, with about ten photos each, may make them slightly narrow (not measured).
+\item \emph{The floor.} All \N{fam_levels} significant level contrasts sit at the bootstrap $p$ floor, so their adjusted $p$ is a bound, $p<$~\N{holm_bound}, not a value.
+\item \emph{L3.} Only \N{n_l3} photos have an L3, so every L3 contrast is over a different, smaller set than L2$-$L1, and level means at L3 are not comparable to the others.
+\item \emph{Photos.} The photos came from the original URL list, not a sample, and, by eye, mostly show one clear subject; the results may not hold for cluttered scenes. Category differences are not tested (\N{cat_vehicles} to \N{cat_nature} photos per category).
+\item \emph{Sizes.} The two sizes come from one family and also differ in patch size and training run; nothing here says how a larger model behaves.
+\item \emph{Near misses} are closer to the true caption at higher levels by construction, so the near arm cannot compare levels.
+\item \emph{Provenance.} The LAION checkpoints were trained on data that LAION later withdrew (Section~\ref{sec:method}).
+\end{itemize}
+
+A second rater on a subset of captions, photos chosen before any scoring, more model sizes, and near misses built to be equally hard at every level would each make the result stronger.

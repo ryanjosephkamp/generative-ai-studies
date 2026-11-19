@@ -1,0 +1,20 @@
+\begin{tabular}{@{}l r r r r@{}}
+\toprule
+Setting & \multicolumn{2}{c}{Change from off} & \multicolumn{2}{c}{Overlap, painting} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+ & 42 & 123 & 42 & 123 \\
+\midrule
+Adapter off (3B \texttt{block\_2}) & 0 & 0 & 0.16 & 0.16 \\
+Layer 1 only & 13.11 & 17.28 & 0.17 & 0.16 \\
+Layer 2 only (default) & 40.43 & 34.76 & 0.34 & 0.36 \\
+Layer 3 only & 5.50 & 5.55 & 0.17 & 0.19 \\
+Layers 1 and 2 & 37.99 & 37.38 & 0.36 & 0.39 \\
+Layers 2 and 3 & 43.14 & 37.52 & 0.34 & 0.39 \\
+All three layers & 40.86 & 39.77 & 0.37 & 0.45 \\
+Layer 2 of up block 1 & 5.03 & 14.03 & 0.16 & 0.16 \\
+Layer 2 at 0.25 & 9.35 & 14.38 & 0.16 & 0.17 \\
+Layer 2 at 0.5 & 29.48 & 24.16 & 0.17 & 0.21 \\
+Layer 2 at 0.75 & 33.20 & 30.06 & 0.26 & 0.33 \\
+Layer 2 at 1.5 & 45.25 & 37.41 & 0.34 & 0.36 \\
+\bottomrule
+\end{tabular}

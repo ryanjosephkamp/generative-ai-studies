@@ -1,0 +1,13 @@
+sub,prompt,voice,seed,header_rate,save_mode,duration_sec,time_sec,heard,wer_logged,wer_all_prompt_words,wer_spoken_words,wer_spoken_words_no_uh,spoken_words,time_per_audio_sec
+7A,plain,,42,24000,native,9.466666666666669,52.99601133299984,"Hello, my name is Tuno and I like pizza, but I also have other interests such as playing tic-tac-toe.",0.0476190476190476,0.047619047619047616,0.047619047619047616,0.047619047619047616,21,5.598170211232376
+7A,plain,,123,24000,native,9.253333333333334,52.47562730499999,"Hello, my name is Suno and I like pizza, but I also have other interests such as playing tic-tac-toe.",0.0,0.0,0.0,0.0,21,5.6709971871397675
+7A,expr,,42,24000,native,13.44,78.92332546700004,"Hello, my name is Suno and I like pizza, but I also have other interests such as playing tic-tac-toe.",0.125,0.125,0.08695652173913043,0.045454545454545456,23,5.87227124010417
+7A,expr,,123,24000,native,10.88,62.569254942999805,"Oh, my name is Suno and I like gates. But I also have other interests such as playing to Tecto.",0.3333333333333333,0.3333333333333333,0.30434782608695654,0.2727272727272727,23,5.750850638143364
+7A,strong_expr,,42,24000,native,13.04,76.95816322400015,Hello! My name is Suno. I absolutely love pizza. I also have other interests such as playing to dead dough.,0.2608695652173913,0.2608695652173913,0.19047619047619047,0.19047619047619047,21,5.901699633742343
+7A,strong_expr,,123,24000,native,11.813333333333333,69.39808062799989,"Hello, my name is Suno. I absolutely love pizza. But I also have other interests such as playing tic-tac-toe.",0.0869565217391304,0.08695652173913043,0.0,0.0,21,5.874555357900668
+7B,,no_preset,42,24000,native,3.0533333333333332,18.356803092000064,"Hello, my dog is cute.",0.0,0.0,0.0,0.0,5,6.012053414410501
+7B,,no_preset,123,24000,native,2.68,16.39110414999982,"Hello, my dog is cute.",0.0,0.0,0.0,0.0,5,6.116083638059633
+7B,,preset5,42,24000,native,4.64,35.24049694099995,Hello. My dog is cute.,0.0,0.0,0.0,0.0,5,7.594934685560334
+7B,,preset5,123,24000,native,3.56,27.44128815199997,Hello. My dog is cute.,0.0,0.0,0.0,0.0,5,7.7082270089887555
+7B,,preset6,42,24000,native,3.48,27.168009570000095,"Hello, my dog is cute.",0.0,0.0,0.0,0.0,5,7.806899301724165
+7B,,preset6,123,24000,native,4.4,33.58761180599981,"Hello, my God, this queue.",0.6,0.6,0.6,0.6,5,7.63354813772723

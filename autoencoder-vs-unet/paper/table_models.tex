@@ -1,0 +1,12 @@
+\begin{tabular}{lrrl}
+\toprule
+Model & Parameters & Narrowest layer & Output \\
+\midrule
+Autoencoder & 16,978,051 & 2 values & sigmoid \\
+VAE & 16,986,245 & 2 values & sigmoid \\
+Skip-free UNet (saved) & 309,057 & 4,096 values & SiLU \\
+UNet with skips & 309,057 & 4,096 values (main path) & SiLU \\
+16-value bottleneck UNet & 444,241 & 16 values & SiLU \\
+2-value bottleneck UNet & 329,539 & 2 values & SiLU \\
+\bottomrule
+\end{tabular}

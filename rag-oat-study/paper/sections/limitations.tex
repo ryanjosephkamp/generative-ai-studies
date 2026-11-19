@@ -1,0 +1,11 @@
+\section{Limitations}
+
+\begin{itemize}
+\item \textbf{Similarity, not relevance.} No query has relevance labels, and the March runs did not save the retrieved chunks, so nobody can say from this repository whether a retrieved chunk answers its query. The scores come from one embedding model, used without the query instruction its card suggests.
+\item \textbf{Few queries and documents.} Three queries, and three documents that differ in topic, genre, length, and layout at once. Retrieval is deterministic, so repeats would not change the scores; the limit is the design.
+\item \textbf{Nominal overlap.} The overlap the splitter produces differs from the nominal one (at a nominal 50 characters, it averages \N{ro_kyc_50} to \N{ro_cou_50}), and the realized values come from a check that is not in this repository.
+\item \textbf{The March answers.} They were sampled without a seed, with settings that were not logged, and never scored; most stopped at the token budget, and \N{k20_over} of the \N{k20_rows} \tk\ 20 answers ran past the generator's window.
+\item \textbf{The rerun.} It keeps every prompt inside the window and gives the answers room to finish (\N{rs_cap_768} of \N{rs_n_768} still stopped at \N{cap} tokens), but it packs \tk\ 15 and 20 to \N{pk_lo} or \N{pk_hi} chunks, and it is a new sample on another GPU, with three seeds per setting, three queries, and unscored answers. Its tests pool documents and queries and treat seeds as independent.
+\item \textbf{Timing.} One run per machine; the CPU's chip and the H100 run's library versions were not logged, and the CPU run's whole time was not either.
+\item \textbf{A 135-million-parameter generator.} Nothing here says how a larger model would use more or longer context.
+\end{itemize}

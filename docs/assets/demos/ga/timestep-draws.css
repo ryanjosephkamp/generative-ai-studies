@@ -1,0 +1,106 @@
+/* The timestep-draws plate (chapter IV): a scatter of the 6,000 drawn images' losses by timestep above a
+   stack of strips, one per evaluation, each a tick for every recorded timestep, sharing one broken
+   timestep axis. Every rule is scoped to the plate. The chapter's ink marks the chosen evaluation and the
+   cutoff the reader moves; the book's ink is everything else. Words are set in the reading face; the
+   mono face is kept for numbers. */
+[data-demo="timestep-draws"] .td { container-type: inline-size; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; color: var(--ink); font-family: var(--serif); }
+[data-demo="timestep-draws"] .td p { margin: 0; }
+[data-demo="timestep-draws"] .td-fail { font-style: italic; color: var(--ink-2); padding: 30px 0; }
+[data-demo="timestep-draws"] .td-h { font: 700 0.9rem/1.3 var(--fat); font-variation-settings: "opsz" 16; letter-spacing: 0; color: var(--ink); }
+
+/* ---- the cutoff -------------------------------------------------------------------------------- */
+[data-demo="timestep-draws"] .td-cuts { border: 0; margin: 0; padding: 0; min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+[data-demo="timestep-draws"] .td-cuts legend { float: left; padding: 0; margin: 0; font: 400 0.95rem/1.3 var(--serif); color: var(--ink-2); }
+[data-demo="timestep-draws"] .td-cutset { display: flex; }
+[data-demo="timestep-draws"] .td-cutset button { min-width: 3.2rem; min-height: 42px; padding: 0 12px; margin-left: -1px; border: 1px solid var(--ink); border-radius: 0; background: var(--paper-2); color: var(--ink); font: 600 0.86rem/1 var(--type); font-variant-numeric: tabular-nums; cursor: pointer; }
+[data-demo="timestep-draws"] .td-cutset button:first-child { margin-left: 0; }
+[data-demo="timestep-draws"] .td-cutset button:hover { background: color-mix(in srgb, var(--ink) 8%, var(--paper-2)); }
+[data-demo="timestep-draws"] .td-cutset button[aria-checked="true"] { position: relative; z-index: 1; background: var(--accent-ink); border-color: var(--accent-ink); color: var(--paper-2); }
+[data-demo="timestep-draws"] .td-cutset button:focus-visible { position: relative; z-index: 2; outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+
+/* ---- the scatter and the strips share one column grid ---------------------------------------- */
+[data-demo="timestep-draws"] .td-grid { --cols: 4.8rem minmax(0, 1fr) 3.6rem; display: grid; grid-template-columns: var(--cols); column-gap: 10px; align-items: start; }
+@container (min-width: 560px) { [data-demo="timestep-draws"] .td-grid { --cols: 6rem minmax(0, 1fr) 6.6rem; } }
+[data-demo="timestep-draws"] .td-h-a { grid-column: 1 / -1; padding-bottom: 8px; }
+[data-demo="timestep-draws"] .td-yl { position: relative; grid-column: 1; }
+[data-demo="timestep-draws"] .td-yl span { position: absolute; right: 0; transform: translateY(50%); font: 500 0.7rem/1 var(--type); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+[data-demo="timestep-draws"] .td-yl em { position: absolute; left: 0; top: 0; max-width: 4.2rem; font: italic 400 0.76rem/1.25 var(--serif); color: var(--ink-2); }
+[data-demo="timestep-draws"] .td-sc { grid-column: 2; min-width: 0; }
+[data-demo="timestep-draws"] .td-scatter { display: block; max-width: 100%; }
+[data-demo="timestep-draws"] .td-ticks { grid-column: 2; position: relative; min-height: 38px; border-top: 1px solid var(--ink); }
+[data-demo="timestep-draws"] .td-ticks span { position: absolute; top: 0; transform: translateX(-50%); padding-top: 7px; font: 500 0.68rem/1 var(--type); color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+[data-demo="timestep-draws"] .td-ticks span::before { content: ""; position: absolute; left: 50%; top: 0; width: 1px; height: 4px; background: var(--ink); }
+[data-demo="timestep-draws"] .td-ticks span:first-of-type { transform: none; }
+[data-demo="timestep-draws"] .td-ticks span:first-of-type::before { left: 0; }
+[data-demo="timestep-draws"] .td-ticks span:last-of-type { transform: translateX(-100%); }
+[data-demo="timestep-draws"] .td-ticks span:last-of-type::before { left: auto; right: 0; }
+/* the note on the widened part starts at the plot's left edge and wraps within that part, so it never runs past the plot */
+[data-demo="timestep-draws"] .td-ticks em { display: block; max-width: 40%; padding: 22px 0 4px; font: italic 400 0.76rem/1.25 var(--serif); color: var(--ink-2); }
+[data-demo="timestep-draws"] .td-h-b { grid-column: 1 / 3; padding: 14px 0 8px; }
+[data-demo="timestep-draws"] .td-ch { grid-column: 3; align-self: end; padding-bottom: 8px; text-align: right; font: 600 0.74rem/1.2 var(--type); color: var(--accent-ink); }
+[data-demo="timestep-draws"] .td-rows { grid-column: 1 / -1; display: grid; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+[data-demo="timestep-draws"] .td-row { display: grid; grid-template-columns: var(--cols); column-gap: 10px; align-items: center; min-height: 40px; border-bottom: 1px solid var(--rule); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+[data-demo="timestep-draws"] .td-row:last-child { border-bottom: 0; }
+[data-demo="timestep-draws"] .td-row.is-even { border-top: 1px solid var(--rule-2); }
+[data-demo="timestep-draws"] .td-row:hover { background: color-mix(in srgb, var(--ink) 4%, var(--paper-2)); }
+[data-demo="timestep-draws"] .td-row[aria-checked="true"] { background: color-mix(in srgb, var(--accent-ink) 9%, var(--paper-2)); }
+[data-demo="timestep-draws"] .td-row:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 1px; }
+[data-demo="timestep-draws"] .td-rl { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 6px; padding-left: 4px; }
+[data-demo="timestep-draws"] .td-rl b { font: 400 0.92rem/1.2 var(--serif); white-space: nowrap; }
+[data-demo="timestep-draws"] .td-row.is-even .td-rl b { white-space: normal; }
+[data-demo="timestep-draws"] .td-row.is-even { padding: 4px 0; }
+/* the chosen row's words in the chapter's ink, deepened a little with the ink so they read at 4.5:1 on its tint */
+[data-demo="timestep-draws"] .td-row[aria-checked="true"] .td-rl b { font-weight: 700; color: color-mix(in srgb, var(--accent-ink) 85%, var(--ink)); }
+[data-demo="timestep-draws"] .td-rl small { font: 500 0.7rem/1.2 var(--type); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+[data-demo="timestep-draws"] .td-row.is-even .td-rl small { font: italic 400 0.8rem/1.2 var(--serif); }
+[data-demo="timestep-draws"] .td-bar { display: block; max-width: 100%; }
+[data-demo="timestep-draws"] .td-rc { display: flex; justify-content: flex-end; align-items: baseline; gap: 5px; padding-right: 4px; }
+[data-demo="timestep-draws"] .td-rc b { font: 700 1rem/1 var(--type); font-variant-numeric: tabular-nums; }
+[data-demo="timestep-draws"] .td-row[aria-checked="true"] .td-rc b { color: color-mix(in srgb, var(--accent-ink) 85%, var(--ink)); }
+[data-demo="timestep-draws"] .td-rc small { font: italic 400 0.74rem/1 var(--serif); color: var(--ink-2); }
+@container (max-width: 559px) { [data-demo="timestep-draws"] .td-rc small { display: none; } }
+
+/* ---- the gauge of SDs -------------------------------------------------------------------------- */
+[data-demo="timestep-draws"] .td-gauge { display: grid; gap: 6px; }
+[data-demo="timestep-draws"] .td-g { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) 8.8rem; align-items: center; gap: 10px; min-height: 30px; padding: 4px 0; }
+@container (max-width: 559px) { [data-demo="timestep-draws"] .td-g { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "l v" "b b"; row-gap: 3px; } [data-demo="timestep-draws"] .td-gl { grid-area: l; } [data-demo="timestep-draws"] .td-gv { grid-area: v; } [data-demo="timestep-draws"] .td-gb, [data-demo="timestep-draws"] .td-gsc { grid-area: b; } [data-demo="timestep-draws"] .td-g.td-gs { grid-template-areas: "b b"; row-gap: 0; } [data-demo="timestep-draws"] .td-gs .td-gl, [data-demo="timestep-draws"] .td-gs .td-gv { display: none; } }
+[data-demo="timestep-draws"] .td-gl { font: 400 0.9rem/1.3 var(--serif); color: var(--ink-2); }
+[data-demo="timestep-draws"] .td-g.is-on .td-gl { color: var(--ink); font-weight: 700; }
+[data-demo="timestep-draws"] .td-gb { position: relative; height: 10px; background: repeating-linear-gradient(90deg, var(--rule-2) 0 1px, transparent 1px 12.5%); }
+[data-demo="timestep-draws"] .td-gb i { position: absolute; left: 0; top: 2px; bottom: 2px; background: var(--ink-3); }
+[data-demo="timestep-draws"] .td-g.is-on .td-gb i { background: var(--accent-ink); }
+[data-demo="timestep-draws"] .td-gv { font: 700 0.86rem/1 var(--type); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+/* the bars' scale, its figures under the bars' ends and middle */
+[data-demo="timestep-draws"] .td-g.td-gs { min-height: 0; padding: 0; margin-top: -4px; }
+[data-demo="timestep-draws"] .td-gsc { position: relative; height: 14px; }
+[data-demo="timestep-draws"] .td-gsc b { position: absolute; top: 0; transform: translateX(-50%); font: 500 0.7rem/1 var(--type); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+[data-demo="timestep-draws"] .td-gsc b:first-child { transform: none; }
+[data-demo="timestep-draws"] .td-gsc b:last-child { transform: translateX(-100%); }
+[data-demo="timestep-draws"] .td-gv small { font-weight: 500; color: var(--ink-2); }
+
+/* ---- the sentences and the foot ---------------------------------------------------------------- */
+[data-demo="timestep-draws"] .td-say { font: 400 0.98rem/1.55 var(--serif); min-height: 6.2em; max-width: 46rem; }
+@container (max-width: 560px) { [data-demo="timestep-draws"] .td-say { min-height: 13.5em; } }
+[data-demo="timestep-draws"] .td-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+[data-demo="timestep-draws"] .td-play { min-height: 40px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 0; background: var(--paper-2); color: var(--ink); font: 500 0.8rem/1 var(--type); cursor: pointer; }
+[data-demo="timestep-draws"] .td-play:hover { background: color-mix(in srgb, var(--ink) 8%, var(--paper-2)); }
+[data-demo="timestep-draws"] .td-play[aria-pressed="true"] { background: var(--ink); color: var(--paper-2); }
+[data-demo="timestep-draws"] .td-play:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+[data-demo="timestep-draws"] .td-note { flex: 1 1 16rem; font: italic 400 0.84rem/1.45 var(--serif); color: var(--ink-2); }
+[data-demo="timestep-draws"] .td-checked { font: 500 0.72rem/1.4 var(--type); color: var(--ink-3); }
+[data-demo="timestep-draws"] .td-play:disabled { cursor: default; border-color: var(--rule-2); color: var(--ink-2); background: var(--paper-2); }
+
+[data-demo="timestep-draws"] .td-steps { grid-column: 2 / -1; margin-top: 4px !important; font: italic 400 0.84rem/1.4 var(--serif); color: var(--ink-2); }
+[data-demo="timestep-draws"] .td-gnote { font: italic 400 0.84rem/1.45 var(--serif); color: var(--ink-2); max-width: 46rem; }
+/* on a phone, the chart and the strips span the full width; each row's name and count sit above its strip */
+@container (max-width: 559px) {
+  [data-demo="timestep-draws"] .td-grid { grid-template-columns: minmax(0, 1fr); }
+  [data-demo="timestep-draws"] .td-yl, [data-demo="timestep-draws"] .td-yr, [data-demo="timestep-draws"] .td-tl, [data-demo="timestep-draws"] .td-tr { display: none; }
+  [data-demo="timestep-draws"] .td-h-a, [data-demo="timestep-draws"] .td-sc, [data-demo="timestep-draws"] .td-ticks, [data-demo="timestep-draws"] .td-steps, [data-demo="timestep-draws"] .td-h-b, [data-demo="timestep-draws"] .td-ch, [data-demo="timestep-draws"] .td-rows { grid-column: 1 / -1; }
+  [data-demo="timestep-draws"] .td-h-b { padding-bottom: 2px; }
+  [data-demo="timestep-draws"] .td-ch { text-align: left; padding-bottom: 6px; }
+  [data-demo="timestep-draws"] .td-row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "l c" "b b"; row-gap: 3px; padding: 6px 0; }
+  [data-demo="timestep-draws"] .td-rl { grid-area: l; }
+  [data-demo="timestep-draws"] .td-rc { grid-area: c; }
+  [data-demo="timestep-draws"] .td-bar { grid-area: b; }
+}

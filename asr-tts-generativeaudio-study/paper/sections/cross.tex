@@ -1,0 +1,14 @@
+\section{Three TTS systems on three sentences}\label{sec:cross}
+
+Table~\ref{tab:cross} gives each system's clip of each sentence and what Whisper heard. Against \N{x8_words} reference words, Whisper's transcripts had \N{x8_err_t5} word error for SpeechT5 (``Lamas'' for ``llamas''), \N{x8_err_mms} for MMS-TTS, and \N{x8_err_bark} for Bark, all \N{x8_err_bark} on one clip: ``There are llamas all around.'' came back as ``Error, I'm sorry.'' All three systems' banking clips came back exact. With one clip per sentence and one seed (none for SpeechT5), these counts do not rank the systems, and round-trip WER is what Whisper transcribed, not a measure of how natural the speech sounds.
+
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\caption{The three TTS systems on the three sentences, one clip each, on the CPU, transcribed by Whisper-small. Bark's hello\_dog clip is the preset-test clip; the SpeechT5 clips are unseeded and were made by the older code.}
+\label{tab:cross}
+\footnotesize
+\input{table_cross.tex}
+\end{table}
+
+The SpeechT5 clips here are unseeded and were made by the older code, not the seeded clips of Table~\ref{tab:speecht5}; the llamas clip runs \N{x8_t5_llamas}~s against \N{x5_t5_llamas}~s. On the CPU, the mean time per clip was \N{x8_time_t5}~s for SpeechT5, \N{x8_time_mms}~s for MMS-TTS, and \N{x8_time_bark}~s for Bark, \N{x8_bark_over_t5} and \N{x8_bark_over_mms} times as long.

@@ -1,0 +1,213 @@
+{
+  "project": "autoencoder-vs-unet",
+  "made_by": "figures/site/make_site_figures.py",
+  "style": {
+    "fonts": "Bricolage Grotesque (opsz 14, weights 400 and 650), from docs/assets/themes/specimen/fonts",
+    "ink": {
+      "light": "#06717a",
+      "dark": "#2ad5e5"
+    },
+    "ink_used": "no: the four figures are image grids and a chart kept as drawn",
+    "background": "transparent (digit grids); opaque mat (kept figures)",
+    "tile_hairline": {
+      "light": "none",
+      "dark": "#96968f, 2 px outside each tile"
+    },
+    "light_mount": "#fcfcfa",
+    "dark_mount": "#20201e",
+    "mat": {
+      "light": "#fcfcfa",
+      "dark": "#f6f6f2"
+    },
+    "mat_border_px": 32,
+    "density": "every output is drawn for 2x: css_px is half its pixel size"
+  },
+  "figures": [
+    {
+      "name": "reconstructions_saved_models",
+      "kind": "image grid",
+      "chapter_figure": "hw8_experiments/unet_skip_study_20261111/figures/reconstructions_saved_models.png",
+      "source_script": "hw8_scripts/hw8_implementation/unet_study_figures.py (image_rows)",
+      "data": [
+        "hw8_experiments/unet_skip_study_20261111/figures/reconstructions_saved_models.png (its 48 images, read back from its nearest-neighbor blocks: scale 3.5667, largest spread inside a block 0)"
+      ],
+      "outputs": {
+        "light": "reconstructions_saved_models.light.webp",
+        "dark": "reconstructions_saved_models.dark.webp"
+      },
+      "bytes": {
+        "light": 52930,
+        "dark": 53020
+      },
+      "css_px": {
+        "light": [
+          675,
+          442
+        ],
+        "dark": [
+          675,
+          442
+        ]
+      },
+      "check": {
+        "light": {
+          "tiles": 48,
+          "expected": 48,
+          "match": true,
+          "mismatched": [],
+          "image_rows_pixels_differing": 0
+        },
+        "dark": {
+          "tiles": 48,
+          "expected": 48,
+          "match": true,
+          "mismatched": [],
+          "image_rows_pixels_differing": 0
+        },
+        "method": "Read each 32 x 32 image back from the committed figure (every one of its blocks a single gray level, so the image is exact). Then read the written file back and compared all 48 cells of the original 6-by-8 grid, at positions computed separately from the drawing, pixel for pixel, with their images enlarged 4x with nearest-neighbor resampling; and passed the images at those positions, with the original title and row labels, to unet_study_figures.image_rows, which drew the committed figure again, pixel for pixel. The autoencoder and VAE weights and the MNIST test images are not in the repository, so these reconstructions are not drawn again here."
+      }
+    },
+    {
+      "name": "reconstructions_unet_variants",
+      "kind": "image grid",
+      "chapter_figure": "hw8_experiments/unet_skip_study_20261111/figures/reconstructions_unet_variants.png",
+      "source_script": "hw8_scripts/hw8_implementation/unet_study_figures.py (image_rows)",
+      "data": [
+        "hw8_experiments/unet_skip_study_20261111/figures/reconstructions_unet_variants.png (its 48 images, read back from its nearest-neighbor blocks: scale 3.5667, largest spread inside a block 0)"
+      ],
+      "outputs": {
+        "light": "reconstructions_unet_variants.light.webp",
+        "dark": "reconstructions_unet_variants.dark.webp"
+      },
+      "bytes": {
+        "light": 48060,
+        "dark": 48142
+      },
+      "css_px": {
+        "light": [
+          675,
+          442
+        ],
+        "dark": [
+          675,
+          442
+        ]
+      },
+      "check": {
+        "light": {
+          "tiles": 48,
+          "expected": 48,
+          "match": true,
+          "mismatched": [],
+          "image_rows_pixels_differing": 0
+        },
+        "dark": {
+          "tiles": 48,
+          "expected": 48,
+          "match": true,
+          "mismatched": [],
+          "image_rows_pixels_differing": 0
+        },
+        "method": "Read each 32 x 32 image back from the committed figure (every one of its blocks a single gray level, so the image is exact). Then read the written file back and compared all 48 cells of the original 6-by-8 grid, at positions computed separately from the drawing, pixel for pixel, with their images enlarged 4x with nearest-neighbor resampling; and passed the images at those positions, with the original title and row labels, to unet_study_figures.image_rows, which drew the committed figure again, pixel for pixel. The autoencoder and VAE weights and the MNIST test images are not in the repository, so these reconstructions are not drawn again here."
+      }
+    },
+    {
+      "name": "generator_unet_variants",
+      "kind": "image grid",
+      "chapter_figure": "hw8_experiments/unet_skip_study_20261111/figures/generator_unet_variants.png",
+      "source_script": "hw8_scripts/hw8_implementation/unet_study_figures.py (image_rows)",
+      "data": [
+        "hw8_experiments/unet_skip_study_20261111/figures/generator_unet_variants.png (its 40 images, read back from its nearest-neighbor blocks: scale 3.5667, largest spread inside a block 0)",
+        "hw8_experiments/hw8_results_20260210_202355/models/UNet_NoSkip.pt (weights: the samples drawn again for the check)",
+        "hw8_experiments/unet_skip_study_20261111/units/unet_skip_seed42/model.pt (weights: the samples drawn again for the check)",
+        "hw8_experiments/unet_skip_study_20261111/units/unet_noskip_seed42/model.pt (weights: the samples drawn again for the check)",
+        "hw8_experiments/unet_skip_study_20261111/units/unet_noskip_latent16_seed42/model.pt (weights: the samples drawn again for the check)",
+        "hw8_experiments/unet_skip_study_20261111/units/unet_noskip_latent2_seed42/model.pt (weights: the samples drawn again for the check)"
+      ],
+      "outputs": {
+        "light": "generator_unet_variants.light.webp",
+        "dark": "generator_unet_variants.dark.webp"
+      },
+      "bytes": {
+        "light": 44628,
+        "dark": 44786
+      },
+      "css_px": {
+        "light": [
+          675,
+          374
+        ],
+        "dark": [
+          675,
+          374
+        ]
+      },
+      "check": {
+        "light": {
+          "tiles": 40,
+          "expected": 40,
+          "match": true,
+          "mismatched": [],
+          "image_rows_pixels_differing": 0,
+          "tiles_same_as_redrawn": 40,
+          "largest_difference": 0
+        },
+        "dark": {
+          "tiles": 40,
+          "expected": 40,
+          "match": true,
+          "mismatched": [],
+          "image_rows_pixels_differing": 0,
+          "tiles_same_as_redrawn": 40,
+          "largest_difference": 0
+        },
+        "method": "Read each 32 x 32 image back from the committed figure (every one of its blocks a single gray level, so the image is exact). Then read the written file back and compared all 40 cells of the original 5-by-8 grid, at positions computed separately from the drawing, pixel for pixel, with their images enlarged 4x with nearest-neighbor resampling; and passed the images at those positions, with the original title and row labels, to unet_study_figures.image_rows, which drew the committed figure again, pixel for pixel. Also drew the 40 samples again from the committed weights with unet_study_figures.generate on the CPU and compared them, through the gray colormap, with the recovered images."
+      }
+    },
+    {
+      "name": "latent_space_comparison",
+      "kind": "chart, no saved data",
+      "chapter_figure": "hw8_experiments/hw8_results_20260210_202355/figures/latent_space_comparison.png",
+      "source_script": "hw8_scripts/hw8_implementation/kamp_hw8_colab.ipynb (cell 25)",
+      "data": [],
+      "why": "The chart plots the 2-value codes of the 10,000 test images from the autoencoder and the VAE (means). The notebook computed them in memory and never saved them, and the two models' weights are not in the repository, so the chart is kept as drawn, on a mat.",
+      "outputs": {
+        "light": "latent_space_comparison.light.webp",
+        "dark": "latent_space_comparison.dark.webp"
+      },
+      "bytes": {
+        "light": 401494,
+        "dark": 403022
+      },
+      "css_px": {
+        "light": [
+          1082,
+          482
+        ],
+        "dark": [
+          1082,
+          482
+        ]
+      },
+      "check": {
+        "light": {
+          "images": 1,
+          "size": [
+            2164,
+            964
+          ],
+          "match": true
+        },
+        "dark": {
+          "images": 1,
+          "size": [
+            2164,
+            964
+          ],
+          "match": true
+        },
+        "method": "Read the written file back: exactly the original's size plus a 32 px border on each side, the original figure's pixels unchanged inside it, and the mat's color everywhere else."
+      }
+    }
+  ]
+}

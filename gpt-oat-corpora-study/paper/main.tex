@@ -1,0 +1,38 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{url}
+\input{numbers.tex}
+\graphicspath{{../hw10_rerun/analysis/figures/}}
+
+% the PDF's own title and author, as a viewer's tab and file details show them
+\pdfinfo{/Title (Hyperparameter sensitivity of a small GPT on held-out text: seven parameters, three texts, three seeds) /Author (Ryan Kamp)}
+\begin{document}
+
+\title{Hyperparameter sensitivity of a small GPT on held-out text: seven parameters, three texts, three seeds}
+
+\author{\IEEEauthorblockN{Ryan Kamp}
+\IEEEauthorblockA{CS 6078 Generative AI, University of Cincinnati\\
+Coursework, Spring 2026 (Assignment 10); Extended November 2026}}
+
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/texts}
+\input{sections/design}
+\input{sections/curves}
+\input{sections/sweeps}
+\input{sections/ranking}
+\input{sections/march}
+\input{sections/limitations}
+\input{sections/conclusion}
+{\raggedright\input{sections/reproducibility}\par}
+\input{sections/references}
+
+\end{document}

@@ -1,0 +1,16 @@
+experiment,script,seed,prompt,strength,num_inference_steps,guidance_scale,image_path,generation_time_sec,timestamp
+exp1,baseline,GA17A,42,"Astronaut in a jungle, cold color palette, muted colors, detailed, 8k",default,toy_astronauts,0.5,,,exp1_baselines/ga17a_baseline_strength_0.50_seed42.png,3.116,2026-03-29 19:21:46
+exp1,baseline,GA17B,42,A majestic tiger sitting on a bench,default,0.8,50,40,,exp1_baselines/ga17b_baseline_s0.80_n50_seed42.png,6.409,2026-03-29 20:03:38
+exp1,baseline,GA17B,42,A majestic tiger sitting on a bench,default,0.8,50,40,,exp1_baselines/ga17b_baseline_s0.80_n50_seed42.png,3.317,2026-03-29 20:10:44
+exp1,baseline_c2,GA17C,42,a humanoid+++ robot eating pasta,,,,,,,30,exp1_baselines/ga17c_baseline_c2_seed42.png,4.395,2026-03-29 20:58:09
+exp1,baseline_c1,GA17C,42,a humanoid robot eating pasta,,,,,,,30,exp1_baselines/ga17c_baseline_c1_seed42.png,2.627,2026-03-29 21:08:55
+exp1,baseline_c2,GA17C,42,a humanoid+++ robot eating pasta,,,,,,,30,exp1_baselines/ga17c_baseline_c2_seed42.png,1.622,2026-03-29 21:08:58
+exp1,baseline_c3,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.8, 0.2)",,,,,,,30,exp1_baselines/ga17c_baseline_c3_seed42.png,1.621,2026-03-29 21:09:00
+exp1,baseline_d1_noedit,GA17D,96,a photo of the face of a man,none,None,None,None,,,None,50,exp1_baselines/ga17d_baseline_d1_noedit_seed96.png,4.4,2026-03-29 21:40:15
+exp1,baseline_d1_noedit,GA17D,96,a photo of the face of a man,none,None,None,None,,,None,50,exp1_baselines/ga17d_baseline_d1_noedit_seed96.png,3.543,2026-03-29 21:46:22
+exp1,baseline_d2_smile,GA17D,96,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp1_baselines/ga17d_baseline_d2_smile_seed96.png,1.642,2026-03-29 21:46:25
+exp1,baseline_d3_glasses,GA17D,96,a photo of the face of a man,"glasses, wearing glasses",4,10,0.99,0.3,0.6,False,50,exp1_baselines/ga17d_baseline_d3_glasses_seed96.png,1.309,2026-03-29 21:46:26
+exp1,baseline_d4_both,GA17D,96,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[6, 6]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp1_baselines/ga17d_baseline_d4_both_seed96.png,1.504,2026-03-29 21:46:29
+exp1,baseline,GA17E,42,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp1_baselines/ga17e_baseline_skip0.20_seed42.png,4.561,3.223,7.784,2026-03-29 22:21:34
+exp1,baseline,GA17E,42,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp1_baselines/ga17e_baseline_skip0.20_seed42.png,5.366,3.612,8.978,2026-03-29 22:47:27
+exp1,baseline,GA17E,42,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp1_baselines/ga17e_baseline_skip0.20_seed42.png,3.233,2.532,5.765000000000001,2026-03-29 23:06:20

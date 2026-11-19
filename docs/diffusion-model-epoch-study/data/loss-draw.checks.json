@@ -1,0 +1,38 @@
+{
+ "date": "2026-11-19",
+ "passed": 56011,
+ "failed": 0,
+ "line": "Checked November 19, 2026: 56,011 checks hold this plate's losses, percentages, labels, draws, and sentences to the six recorded evaluations, the run's epoch losses, and the paper, and 0 failed.",
+ "groups": [
+  {
+   "name": "the six frozen-model losses are the means of the batch losses recorded in seed1.npz to seed6.npz",
+   "passed": 27,
+   "failed": 0
+  },
+  {
+   "name": "the later epochs are each run's second epoch on, as all_results.json and loss_by_run.csv record them",
+   "passed": 93,
+   "failed": 0
+  },
+  {
+   "name": "every value the paper prints matches the sources rounded here, and the paper's condition on stand-in images is restated",
+   "passed": 164,
+   "failed": 0
+  },
+  {
+   "name": "every percentage, label, readout, and sentence matches one built here from the sources, over all 720 draw orders",
+   "passed": 29627,
+   "failed": 0
+  },
+  {
+   "name": "a complete manual draw ends with all six sorts, the latest's callout, and the six's bracket, with and without motion; the strips hold every mark",
+   "passed": 26067,
+   "failed": 0
+  },
+  {
+   "name": "the view renders the model's labels and is wired as the review asked, and the title, tag, and caption say what the plate shows",
+   "passed": 33,
+   "failed": 0
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+\section{Introduction}
+
+CLIP scores how well a caption matches an image as the cosine similarity of their embeddings, scaled by a learned constant, and turns a set of such scores into probabilities with a softmax~\cite{radford2021}. Zero-shot classification, prompt writing, and the use of CLIP as an automatic judge all rest on that score. One natural question is whether a true caption scores higher when it says more: ``a photo of a red-eyed tree frog on a branch'' against ``a photo of an animal.''
+
+A course assignment for Chapter~3 of the course textbook~\cite{sanseviero2024} asked that question with OpenAI's CLIP ViT-L/14. It wrote six captions per photo, meant to run from most to least accurate, put all six in one softmax, and found that the caption written as most accurate won only \N{o_win1} of its \N{orig_n} trials. Section~\ref{sec:original} shows that its conclusion does not hold. The arithmetic was right, but on one reader's post hoc labels, many of the ``most accurate'' captions did not fit their photos, and the design let true captions compete with each other and let length grow with specificity.
+
+This paper reruns the question with controls. Each of \N{n_study} photos gets true captions at the superordinate, basic, and, where one fits, subordinate levels of Rosch et al.~\cite{rosch1976}, plus an attribute level, all in one template. The primary comparison scores them against the same nine false captions at every level, so a change in the score can come only from the true caption. Two CLIP sizes trained on the same data set (ViT-B/32 and ViT-L/14 on LAION-2B~\cite{cherti2023,schuhmann2022}) give the size contrast, and the original checkpoint is reported beside them.
+
+The contributions are:
+\begin{itemize}
+\item an audit of the original experiment, with a rerun that reproduces its log;
+\item a design that separates the true caption's score from the false captions', and a measure of how much level-matched false captions would have distorted the answer;
+\item results for two model sizes, with length control, a check without named subordinate captions, near misses, and calibration where accuracy is at most \N{cal_max}.
+\end{itemize}
+
+\textit{Related work.} Radford et al. showed that the prompt template matters for zero-shot accuracy~\cite{radford2021}. Menon and Vondrick classified with descriptions of each class written by a language model~\cite{menon2023}, and Roth et al. found that random words and broad concepts in the prompt give much of the same gain~\cite{roth2023}. Yuksekgonul et al.~\cite{yuksekgonul2023} and Thrush et al.~\cite{thrush2022} showed that CLIP-style models often ignore word order and composition, which is related to the near-miss results here (Section~\ref{sec:near}). This study asks a narrower question: for one photo and fixed false captions, does a more specific true caption get a higher score?

@@ -1,0 +1,2999 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="302.4pt" viewBox="0 0 460.8 302.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.4 
+L 460.8 302.4 
+L 460.8 0 
+L 0 0 
+L 0 302.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.87 202.192 
+L 451.08 202.192 
+L 451.08 22.2 
+L 41.87 22.2 
+L 41.87 202.192 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mark0" d="M 0 0 
+L 0 3.5 
+" style="stroke: #96968f; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mark0" x="60.470455" y="202.192" style="fill: #96968f; stroke: #96968f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- 0.33x -->
+      <g style="fill: #50504b" transform="translate(50.37483 214.792) scale(0.08 -0.08)">
+       <defs>
+        <path id="SpecimenChartRegular-30" d="M 2086 -90 
+Q 1702 -90 1388 64 
+Q 1075 218 854 506 
+Q 634 794 515 1194 
+Q 397 1594 397 2086 
+Q 397 2790 614 3286 
+Q 832 3782 1216 4044 
+Q 1600 4307 2099 4307 
+Q 2618 4307 2992 4028 
+Q 3366 3750 3568 3254 
+Q 3770 2758 3770 2093 
+Q 3770 1606 3654 1203 
+Q 3539 800 3315 512 
+Q 3091 224 2784 67 
+Q 2477 -90 2086 -90 
+z
+M 2086 416 
+Q 2323 416 2521 521 
+Q 2720 627 2870 838 
+Q 3021 1050 3104 1366 
+Q 3187 1683 3187 2112 
+Q 3187 2643 3049 3020 
+Q 2912 3398 2665 3603 
+Q 2419 3808 2093 3808 
+Q 1798 3808 1545 3632 
+Q 1293 3456 1136 3081 
+Q 979 2707 979 2112 
+Q 979 1696 1062 1379 
+Q 1146 1062 1293 848 
+Q 1440 634 1641 525 
+Q 1843 416 2086 416 
+z
+" transform="scale(0.015625)"/>
+        <path id="SpecimenChartRegular-2e" d="M 563 -77 
+Q 358 -77 256 12 
+Q 154 102 154 301 
+Q 154 493 259 582 
+Q 365 672 563 672 
+Q 774 672 880 582 
+Q 986 493 986 294 
+Q 986 -77 563 -77 
+z
+" transform="scale(0.015625)"/>
+        <path id="SpecimenChartRegular-33" d="M 1766 -90 
+Q 1376 -90 1091 -3 
+Q 806 83 617 246 
+Q 429 410 329 637 
+Q 230 864 211 1139 
+L 755 1299 
+Q 768 1037 861 861 
+Q 954 685 1101 585 
+Q 1248 486 1424 444 
+Q 1600 403 1766 403 
+Q 2067 403 2307 483 
+Q 2547 563 2694 742 
+Q 2842 922 2842 1203 
+Q 2842 1568 2624 1773 
+Q 2406 1978 2019 2061 
+Q 1632 2144 1107 2125 
+L 1107 2509 
+L 2592 3686 
+L 2592 3738 
+L 378 3725 
+L 378 4224 
+L 3181 4224 
+L 3181 3597 
+L 1805 2496 
+L 1805 2451 
+Q 2387 2451 2742 2291 
+Q 3098 2131 3261 1849 
+Q 3424 1568 3424 1216 
+Q 3424 819 3238 528 
+Q 3053 237 2685 73 
+Q 2317 -90 1766 -90 
+z
+" transform="scale(0.015625)"/>
+        <path id="SpecimenChartRegular-78" d="M 154 0 
+L 1274 1651 
+L 141 3309 
+L 826 3309 
+L 1606 1978 
+L 1690 1978 
+L 2458 3309 
+L 3136 3309 
+L 2016 1651 
+L 3162 0 
+L 2477 0 
+L 1690 1338 
+L 1606 1338 
+L 838 0 
+L 154 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#SpecimenChartRegular-30"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(65.099991 0)"/>
+       <use xlink:href="#SpecimenChartRegular-33" transform="translate(82.799988 0)"/>
+       <use xlink:href="#SpecimenChartRegular-33" transform="translate(141.799973 0)"/>
+       <use xlink:href="#SpecimenChartRegular-78" transform="translate(200.799957 0)"/>
+      </g>
+      <!-- -19.0 st -->
+      <g style="fill: #50504b" transform="translate(47.45108 222.80825) scale(0.08 -0.08)">
+       <defs>
+        <path id="SpecimenChartRegular-2d" d="M 211 1434 
+L 211 1971 
+L 1914 1971 
+L 1914 1434 
+L 211 1434 
+z
+" transform="scale(0.015625)"/>
+        <path id="SpecimenChartRegular-31" d="M 819 0 
+L 819 3238 
+L 211 3238 
+L 211 3757 
+Q 499 3757 694 3846 
+Q 890 3936 947 4224 
+L 1408 4224 
+L 1408 0 
+L 819 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="SpecimenChartRegular-39" d="M 1920 -96 
+Q 1613 -96 1357 -22 
+Q 1101 51 909 192 
+Q 717 333 592 541 
+Q 467 749 422 1024 
+L 973 1171 
+Q 1018 947 1117 803 
+Q 1216 659 1347 579 
+Q 1478 499 1628 464 
+Q 1779 429 1933 429 
+Q 2259 429 2483 557 
+Q 2707 685 2841 912 
+Q 2976 1139 3033 1436 
+Q 3091 1734 3091 2067 
+Q 3091 2253 3075 2429 
+Q 3059 2605 3033 2774 
+Q 3008 2944 2976 3098 
+L 2893 3098 
+Q 2931 2714 2841 2438 
+Q 2752 2163 2569 1987 
+Q 2387 1811 2150 1724 
+Q 1914 1638 1670 1638 
+Q 1325 1638 1033 1792 
+Q 742 1946 563 2237 
+Q 384 2528 384 2944 
+Q 384 3213 473 3459 
+Q 563 3706 742 3901 
+Q 922 4096 1200 4205 
+Q 1478 4314 1862 4314 
+Q 2426 4314 2829 4054 
+Q 3232 3795 3446 3286 
+Q 3661 2778 3661 2035 
+Q 3661 1382 3475 902 
+Q 3290 422 2906 163 
+Q 2522 -96 1920 -96 
+z
+M 1824 2086 
+Q 2086 2086 2288 2208 
+Q 2490 2330 2605 2550 
+Q 2720 2771 2720 3066 
+Q 2720 3366 2601 3529 
+Q 2483 3693 2297 3757 
+Q 2112 3821 1914 3821 
+Q 1658 3821 1475 3744 
+Q 1293 3667 1184 3542 
+Q 1075 3418 1024 3261 
+Q 973 3104 973 2944 
+Q 973 2662 1094 2470 
+Q 1216 2278 1408 2182 
+Q 1600 2086 1824 2086 
+z
+" transform="scale(0.015625)"/>
+        <path id="SpecimenChartRegular-20" transform="scale(0.015625)"/>
+        <path id="SpecimenChartRegular-73" d="M 1734 -83 
+Q 1389 -83 1120 -9 
+Q 851 64 672 201 
+Q 493 339 397 531 
+Q 301 723 294 954 
+L 787 1082 
+Q 774 870 892 713 
+Q 1011 557 1232 473 
+Q 1453 390 1766 390 
+Q 2144 390 2352 518 
+Q 2560 646 2560 870 
+Q 2560 1050 2445 1149 
+Q 2330 1248 2128 1309 
+Q 1926 1370 1651 1421 
+Q 1421 1472 1190 1536 
+Q 960 1600 771 1705 
+Q 582 1811 467 1984 
+Q 352 2157 352 2413 
+Q 352 2714 512 2931 
+Q 672 3149 966 3270 
+Q 1261 3392 1670 3392 
+Q 2080 3392 2368 3267 
+Q 2656 3142 2822 2918 
+Q 2989 2694 3008 2394 
+L 2502 2266 
+Q 2496 2477 2390 2624 
+Q 2285 2771 2093 2844 
+Q 1901 2918 1645 2918 
+Q 1306 2918 1107 2790 
+Q 909 2662 909 2438 
+Q 909 2272 1027 2169 
+Q 1146 2067 1350 2009 
+Q 1555 1952 1805 1894 
+Q 2061 1843 2294 1779 
+Q 2528 1715 2713 1612 
+Q 2899 1510 3008 1340 
+Q 3117 1171 3117 909 
+Q 3117 582 2944 361 
+Q 2771 141 2460 29 
+Q 2150 -83 1734 -83 
+z
+" transform="scale(0.015625)"/>
+        <path id="SpecimenChartRegular-74" d="M 1536 -64 
+Q 1075 -64 851 185 
+Q 627 435 627 947 
+L 627 2822 
+L 128 2822 
+L 134 3309 
+L 448 3309 
+Q 608 3309 681 3366 
+Q 755 3424 768 3558 
+L 832 4058 
+L 1190 4058 
+L 1190 3309 
+L 2144 3309 
+L 2144 2816 
+L 1190 2816 
+L 1190 960 
+Q 1190 704 1308 592 
+Q 1427 480 1651 480 
+Q 1773 480 1904 512 
+Q 2035 544 2163 640 
+L 2163 58 
+Q 1978 -13 1821 -38 
+Q 1664 -64 1536 -64 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#SpecimenChartRegular-2d"/>
+       <use xlink:href="#SpecimenChartRegular-31" transform="translate(33.199997 0)"/>
+       <use xlink:href="#SpecimenChartRegular-39" transform="translate(63.799988 0)"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(127.299973 0)"/>
+       <use xlink:href="#SpecimenChartRegular-30" transform="translate(144.999969 0)"/>
+       <use xlink:href="#SpecimenChartRegular-20" transform="translate(210.09996 0)"/>
+       <use xlink:href="#SpecimenChartRegular-73" transform="translate(235.399948 0)"/>
+       <use xlink:href="#SpecimenChartRegular-74" transform="translate(288.399933 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mark0" x="204.383216" y="202.192" style="fill: #96968f; stroke: #96968f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- 0.67x -->
+      <g style="fill: #50504b" transform="translate(194.503841 214.792) scale(0.08 -0.08)">
+       <defs>
+        <path id="SpecimenChartRegular-36" d="M 2195 -96 
+Q 1350 -96 873 448 
+Q 397 992 397 2067 
+Q 397 2752 598 3257 
+Q 800 3763 1190 4038 
+Q 1581 4314 2150 4314 
+Q 2445 4314 2691 4237 
+Q 2938 4160 3123 4006 
+Q 3309 3853 3430 3625 
+Q 3552 3398 3584 3098 
+L 3027 2957 
+Q 2995 3251 2870 3436 
+Q 2746 3622 2557 3712 
+Q 2368 3802 2138 3802 
+Q 1824 3802 1600 3654 
+Q 1376 3507 1235 3257 
+Q 1094 3008 1030 2691 
+Q 966 2374 966 2022 
+Q 966 1811 998 1574 
+Q 1030 1338 1088 1126 
+L 1146 1126 
+Q 1120 1523 1219 1801 
+Q 1318 2080 1504 2253 
+Q 1690 2426 1926 2509 
+Q 2163 2592 2413 2592 
+Q 2758 2592 3052 2445 
+Q 3347 2298 3529 2010 
+Q 3712 1722 3712 1293 
+Q 3712 1018 3625 768 
+Q 3539 518 3353 323 
+Q 3168 128 2880 16 
+Q 2592 -96 2195 -96 
+z
+M 2150 403 
+Q 2419 403 2604 480 
+Q 2790 557 2905 685 
+Q 3021 813 3072 969 
+Q 3123 1126 3123 1293 
+Q 3123 1581 2998 1766 
+Q 2874 1952 2678 2041 
+Q 2483 2131 2259 2131 
+Q 1978 2131 1770 2009 
+Q 1562 1888 1443 1670 
+Q 1325 1453 1325 1165 
+Q 1325 934 1398 787 
+Q 1472 640 1593 557 
+Q 1715 474 1859 438 
+Q 2003 403 2150 403 
+z
+" transform="scale(0.015625)"/>
+        <path id="SpecimenChartRegular-37" d="M 896 0 
+Q 896 461 979 957 
+Q 1062 1453 1241 1945 
+Q 1421 2438 1699 2886 
+Q 1978 3334 2368 3686 
+L 2368 3738 
+L 179 3718 
+L 179 4224 
+L 2918 4224 
+L 2918 3661 
+Q 2586 3341 2326 2941 
+Q 2067 2541 1888 2077 
+Q 1709 1613 1616 1091 
+Q 1523 570 1523 0 
+L 896 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#SpecimenChartRegular-30"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(65.099991 0)"/>
+       <use xlink:href="#SpecimenChartRegular-36" transform="translate(82.799988 0)"/>
+       <use xlink:href="#SpecimenChartRegular-37" transform="translate(146.899979 0)"/>
+       <use xlink:href="#SpecimenChartRegular-78" transform="translate(195.399963 0)"/>
+      </g>
+      <!-- -7.0 st -->
+      <g style="fill: #50504b" transform="translate(193.187591 222.80825) scale(0.08 -0.08)">
+       <use xlink:href="#SpecimenChartRegular-2d"/>
+       <use xlink:href="#SpecimenChartRegular-37" transform="translate(33.199997 0)"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(81.699982 0)"/>
+       <use xlink:href="#SpecimenChartRegular-30" transform="translate(99.399979 0)"/>
+       <use xlink:href="#SpecimenChartRegular-20" transform="translate(164.499969 0)"/>
+       <use xlink:href="#SpecimenChartRegular-73" transform="translate(189.799957 0)"/>
+       <use xlink:href="#SpecimenChartRegular-74" transform="translate(242.799942 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mark0" x="221.977378" y="202.192" style="fill: #96968f; stroke: #96968f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!--  -->
+      <g style="fill: #50504b" transform="translate(221.977378 214.792) scale(0.08 -0.08)"/>
+      <!--  -->
+      <g style="fill: #50504b" transform="translate(221.977378 222.80825) scale(0.08 -0.08)"/>
+      <!-- 0.73x -->
+      <g style="fill: #50504b" transform="translate(212.301753 230.8245) scale(0.08 -0.08)">
+       <use xlink:href="#SpecimenChartRegular-30"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(65.099991 0)"/>
+       <use xlink:href="#SpecimenChartRegular-37" transform="translate(82.799988 0)"/>
+       <use xlink:href="#SpecimenChartRegular-33" transform="translate(131.299973 0)"/>
+       <use xlink:href="#SpecimenChartRegular-78" transform="translate(190.299957 0)"/>
+      </g>
+      <!-- -5.6 st -->
+      <g style="fill: #50504b" transform="translate(210.385503 238.84075) scale(0.08 -0.08)">
+       <defs>
+        <path id="SpecimenChartRegular-35" d="M 1856 -90 
+Q 1402 -90 1072 48 
+Q 742 186 563 442 
+Q 384 698 378 1050 
+L 922 1184 
+Q 954 819 1174 617 
+Q 1395 416 1843 416 
+Q 2310 416 2569 662 
+Q 2829 909 2829 1434 
+Q 2829 1626 2787 1802 
+Q 2746 1978 2653 2115 
+Q 2560 2253 2400 2333 
+Q 2240 2413 2003 2413 
+Q 1805 2413 1654 2361 
+Q 1504 2310 1401 2224 
+Q 1299 2138 1232 2032 
+Q 1165 1926 1126 1811 
+L 467 1811 
+L 602 4224 
+L 3226 4224 
+L 3226 3712 
+L 1107 3712 
+L 1011 2202 
+L 1088 2202 
+Q 1222 2579 1520 2736 
+Q 1818 2893 2163 2893 
+Q 2598 2893 2876 2710 
+Q 3155 2528 3292 2205 
+Q 3430 1882 3430 1446 
+Q 3430 896 3222 557 
+Q 3014 218 2659 64 
+Q 2304 -90 1856 -90 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#SpecimenChartRegular-2d"/>
+       <use xlink:href="#SpecimenChartRegular-35" transform="translate(33.199997 0)"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(92.599991 0)"/>
+       <use xlink:href="#SpecimenChartRegular-36" transform="translate(110.299988 0)"/>
+       <use xlink:href="#SpecimenChartRegular-20" transform="translate(174.399979 0)"/>
+       <use xlink:href="#SpecimenChartRegular-73" transform="translate(199.699966 0)"/>
+       <use xlink:href="#SpecimenChartRegular-74" transform="translate(252.699951 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mark0" x="288.566784" y="202.192" style="fill: #96968f; stroke: #96968f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- 1x -->
+      <g style="fill: #50504b" transform="translate(285.279284 214.792) scale(0.08 -0.08)">
+       <use xlink:href="#SpecimenChartRegular-31"/>
+       <use xlink:href="#SpecimenChartRegular-78" transform="translate(30.599991 0)"/>
+      </g>
+      <!-- +0.0 st -->
+      <g style="fill: #50504b" transform="translate(275.995534 222.80825) scale(0.08 -0.08)">
+       <defs>
+        <path id="SpecimenChartRegular-2b" d="M 1376 710 
+L 1376 3200 
+L 1888 3200 
+L 1888 710 
+L 1376 710 
+z
+M 390 1715 
+L 390 2195 
+L 2874 2195 
+L 2874 1715 
+L 390 1715 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#SpecimenChartRegular-2b"/>
+       <use xlink:href="#SpecimenChartRegular-30" transform="translate(50.999985 0)"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(116.099976 0)"/>
+       <use xlink:href="#SpecimenChartRegular-30" transform="translate(133.799973 0)"/>
+       <use xlink:href="#SpecimenChartRegular-20" transform="translate(198.899963 0)"/>
+       <use xlink:href="#SpecimenChartRegular-73" transform="translate(224.199951 0)"/>
+       <use xlink:href="#SpecimenChartRegular-74" transform="translate(277.199936 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mark0" x="432.479545" y="202.192" style="fill: #96968f; stroke: #96968f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <!-- 2x -->
+      <g style="fill: #50504b" transform="translate(428.12392 214.792) scale(0.08 -0.08)">
+       <defs>
+        <path id="SpecimenChartRegular-32" d="M 314 0 
+L 314 685 
+L 1818 1830 
+Q 1958 1946 2105 2077 
+Q 2253 2208 2377 2368 
+Q 2502 2528 2582 2707 
+Q 2662 2886 2662 3091 
+Q 2662 3302 2566 3462 
+Q 2470 3622 2281 3708 
+Q 2093 3795 1811 3795 
+Q 1619 3795 1452 3744 
+Q 1286 3693 1164 3565 
+Q 1043 3437 982 3225 
+Q 922 3014 922 2701 
+L 358 2797 
+Q 346 3258 506 3600 
+Q 666 3942 995 4128 
+Q 1325 4314 1824 4314 
+Q 2253 4314 2573 4173 
+Q 2893 4032 3069 3766 
+Q 3245 3501 3245 3136 
+Q 3245 2835 3142 2582 
+Q 3040 2330 2880 2122 
+Q 2720 1914 2531 1750 
+Q 2342 1587 2163 1459 
+L 954 538 
+L 954 480 
+L 3347 506 
+L 3347 0 
+L 314 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#SpecimenChartRegular-32"/>
+       <use xlink:href="#SpecimenChartRegular-78" transform="translate(57.299988 0)"/>
+      </g>
+      <!-- +12.0 st -->
+      <g style="fill: #50504b" transform="translate(418.99642 222.80825) scale(0.08 -0.08)">
+       <use xlink:href="#SpecimenChartRegular-2b"/>
+       <use xlink:href="#SpecimenChartRegular-31" transform="translate(50.999985 0)"/>
+       <use xlink:href="#SpecimenChartRegular-32" transform="translate(81.599976 0)"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(138.899963 0)"/>
+       <use xlink:href="#SpecimenChartRegular-30" transform="translate(156.59996 0)"/>
+       <use xlink:href="#SpecimenChartRegular-20" transform="translate(221.699951 0)"/>
+       <use xlink:href="#SpecimenChartRegular-73" transform="translate(246.999939 0)"/>
+       <use xlink:href="#SpecimenChartRegular-74" transform="translate(299.999924 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_6">
+     <!-- playback speed heard by the model (16 kHz / array rate) and pitch shift in semitones -->
+     <g style="fill: #121211" transform="translate(69.738906 250.535438) scale(0.09 -0.09)">
+      <defs>
+       <path id="SpecimenChartRegular-70" d="M 506 -1037 
+L 506 1651 
+L 506 3309 
+L 1030 3309 
+L 998 2458 
+L 1094 2458 
+Q 1171 2739 1308 2947 
+Q 1446 3155 1664 3273 
+Q 1882 3392 2189 3392 
+Q 2643 3392 2947 3165 
+Q 3251 2938 3404 2544 
+Q 3558 2150 3558 1651 
+Q 3558 1152 3404 761 
+Q 3251 371 2953 144 
+Q 2656 -83 2227 -83 
+Q 1882 -83 1654 61 
+Q 1427 205 1292 441 
+Q 1158 678 1082 934 
+L 973 934 
+Q 1011 762 1036 576 
+Q 1062 390 1078 208 
+Q 1094 26 1094 -141 
+L 1094 -1037 
+L 506 -1037 
+z
+M 2080 422 
+Q 2362 422 2554 585 
+Q 2746 749 2848 1030 
+Q 2950 1312 2950 1664 
+Q 2950 2042 2844 2310 
+Q 2739 2579 2547 2729 
+Q 2355 2880 2080 2880 
+Q 1843 2880 1660 2774 
+Q 1478 2669 1350 2493 
+Q 1222 2317 1155 2109 
+Q 1088 1901 1088 1696 
+L 1088 1619 
+Q 1088 1491 1126 1334 
+Q 1165 1178 1241 1018 
+Q 1318 858 1436 723 
+Q 1555 589 1715 505 
+Q 1875 422 2080 422 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-6c" d="M 506 0 
+L 506 4480 
+L 1088 4480 
+L 1088 0 
+L 506 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-61" d="M 1267 -83 
+Q 998 -83 780 22 
+Q 563 128 435 336 
+Q 307 544 307 864 
+Q 307 1101 393 1280 
+Q 480 1459 662 1587 
+Q 845 1715 1133 1798 
+Q 1421 1882 1837 1939 
+Q 2074 1971 2224 2003 
+Q 2374 2035 2444 2108 
+Q 2515 2182 2515 2330 
+Q 2515 2573 2348 2739 
+Q 2182 2906 1824 2906 
+Q 1638 2906 1446 2842 
+Q 1254 2778 1110 2627 
+Q 966 2477 928 2208 
+L 390 2387 
+Q 442 2618 560 2803 
+Q 678 2989 864 3120 
+Q 1050 3251 1296 3321 
+Q 1542 3392 1843 3392 
+Q 2259 3392 2537 3251 
+Q 2816 3110 2953 2819 
+Q 3091 2528 3091 2074 
+L 3091 1338 
+Q 3091 1139 3100 905 
+Q 3110 672 3129 438 
+Q 3149 205 3168 0 
+L 2630 0 
+Q 2611 205 2595 409 
+Q 2579 614 2573 819 
+L 2490 819 
+Q 2394 582 2234 377 
+Q 2074 173 1834 45 
+Q 1594 -83 1267 -83 
+z
+M 1440 390 
+Q 1581 390 1725 435 
+Q 1869 480 2013 582 
+Q 2157 685 2288 845 
+Q 2419 1005 2522 1229 
+L 2522 1869 
+L 2688 1837 
+Q 2586 1734 2416 1683 
+Q 2246 1632 2041 1600 
+Q 1837 1568 1632 1533 
+Q 1427 1498 1257 1430 
+Q 1088 1363 985 1241 
+Q 883 1120 883 909 
+Q 883 653 1036 521 
+Q 1190 390 1440 390 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-79" d="M 1696 -1114 
+Q 1434 -1114 1181 -1053 
+Q 928 -992 717 -870 
+Q 506 -749 371 -557 
+L 666 -134 
+Q 813 -352 1081 -467 
+Q 1350 -582 1670 -582 
+Q 2029 -582 2269 -425 
+Q 2509 -269 2630 60 
+Q 2752 390 2758 883 
+L 2829 1549 
+L 2707 1549 
+Q 2637 1082 2486 803 
+Q 2336 525 2115 403 
+Q 1894 282 1606 282 
+Q 1248 282 1001 464 
+Q 755 646 627 1001 
+Q 499 1357 499 1869 
+L 499 3309 
+L 1082 3309 
+L 1082 1997 
+Q 1082 1376 1258 1085 
+Q 1434 794 1786 794 
+Q 1978 794 2131 890 
+Q 2285 986 2397 1171 
+Q 2509 1357 2576 1641 
+Q 2643 1926 2662 2304 
+L 2662 3309 
+L 3245 3309 
+L 3245 851 
+Q 3245 461 3187 147 
+Q 3130 -166 3005 -400 
+Q 2880 -634 2694 -794 
+Q 2509 -954 2259 -1034 
+Q 2010 -1114 1696 -1114 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-62" d="M 2221 -83 
+Q 1901 -83 1673 45 
+Q 1446 173 1308 393 
+Q 1171 614 1101 896 
+L 998 896 
+L 1030 0 
+L 506 0 
+L 506 1632 
+L 506 4480 
+L 1094 4480 
+L 1094 3443 
+Q 1094 3277 1078 3094 
+Q 1062 2912 1033 2720 
+Q 1005 2528 973 2349 
+L 1088 2349 
+Q 1158 2618 1292 2854 
+Q 1427 3091 1654 3238 
+Q 1882 3386 2221 3386 
+Q 2643 3386 2940 3165 
+Q 3238 2944 3398 2553 
+Q 3558 2163 3558 1645 
+Q 3558 1146 3401 755 
+Q 3245 365 2947 141 
+Q 2650 -83 2221 -83 
+z
+M 2080 429 
+Q 2355 429 2547 576 
+Q 2739 723 2844 998 
+Q 2950 1274 2950 1638 
+Q 2950 1997 2848 2275 
+Q 2746 2554 2554 2717 
+Q 2362 2880 2080 2880 
+Q 1875 2880 1715 2800 
+Q 1555 2720 1436 2585 
+Q 1318 2451 1241 2291 
+Q 1165 2131 1126 1971 
+Q 1088 1811 1088 1677 
+L 1088 1600 
+Q 1088 1408 1155 1203 
+Q 1222 998 1350 822 
+Q 1478 646 1664 537 
+Q 1850 429 2080 429 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-63" d="M 1926 -83 
+Q 1491 -83 1187 57 
+Q 883 198 694 435 
+Q 506 672 419 979 
+Q 333 1286 333 1619 
+Q 333 1984 429 2304 
+Q 525 2624 720 2870 
+Q 915 3117 1206 3254 
+Q 1498 3392 1888 3392 
+Q 2266 3392 2554 3261 
+Q 2842 3130 3024 2893 
+Q 3206 2656 3258 2330 
+L 2701 2176 
+Q 2688 2355 2595 2521 
+Q 2502 2688 2323 2793 
+Q 2144 2899 1882 2899 
+Q 1632 2899 1456 2803 
+Q 1280 2707 1161 2534 
+Q 1043 2362 982 2131 
+Q 922 1901 922 1632 
+Q 922 1261 1027 985 
+Q 1133 710 1357 556 
+Q 1581 403 1926 403 
+Q 2195 403 2380 496 
+Q 2566 589 2675 758 
+Q 2784 928 2816 1158 
+L 3354 1037 
+Q 3309 762 3187 550 
+Q 3066 339 2880 201 
+Q 2694 64 2454 -9 
+Q 2214 -83 1926 -83 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-6b" d="M 506 0 
+L 506 4480 
+L 1088 4480 
+L 1088 1926 
+Q 1338 2061 1568 2233 
+Q 1798 2406 1996 2598 
+Q 2195 2790 2339 2976 
+Q 2483 3162 2560 3309 
+L 3245 3309 
+Q 3123 3072 2934 2832 
+Q 2746 2592 2515 2384 
+Q 2285 2176 2032 2029 
+Q 1779 1882 1517 1818 
+L 1517 1741 
+Q 1837 1766 2080 1664 
+Q 2323 1562 2512 1370 
+Q 2701 1178 2861 931 
+Q 3021 685 3168 410 
+L 3366 0 
+L 2707 0 
+L 2566 294 
+Q 2394 621 2214 886 
+Q 2035 1152 1804 1305 
+Q 1574 1459 1254 1459 
+L 1088 1459 
+L 1088 0 
+L 506 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-65" d="M 1926 -83 
+Q 1536 -83 1238 35 
+Q 941 154 736 378 
+Q 531 602 428 909 
+Q 326 1216 326 1600 
+Q 326 1990 428 2316 
+Q 531 2643 729 2886 
+Q 928 3130 1216 3261 
+Q 1504 3392 1875 3392 
+Q 2202 3392 2470 3283 
+Q 2739 3174 2928 2947 
+Q 3117 2720 3213 2377 
+Q 3309 2035 3290 1574 
+L 691 1555 
+L 691 1952 
+L 2938 1971 
+L 2739 1702 
+Q 2771 2106 2662 2368 
+Q 2554 2630 2352 2764 
+Q 2150 2899 1875 2899 
+Q 1581 2899 1357 2745 
+Q 1133 2592 1014 2304 
+Q 896 2016 896 1606 
+Q 896 1018 1158 707 
+Q 1421 397 1933 397 
+Q 2138 397 2288 445 
+Q 2438 493 2544 579 
+Q 2650 666 2717 781 
+Q 2784 896 2822 1030 
+L 3334 909 
+Q 3277 678 3158 496 
+Q 3040 314 2864 186 
+Q 2688 58 2457 -12 
+Q 2227 -83 1926 -83 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-64" d="M 1670 -83 
+Q 1248 -83 947 141 
+Q 646 365 489 755 
+Q 333 1146 333 1651 
+Q 333 2157 486 2547 
+Q 640 2938 934 3162 
+Q 1229 3386 1658 3386 
+Q 2010 3386 2234 3238 
+Q 2458 3091 2595 2857 
+Q 2733 2624 2797 2349 
+L 2912 2349 
+Q 2880 2534 2854 2736 
+Q 2829 2938 2809 3133 
+Q 2790 3328 2790 3482 
+L 2790 4480 
+L 3379 4480 
+L 3379 1632 
+L 3379 0 
+L 2854 0 
+L 2886 896 
+L 2784 896 
+Q 2707 608 2566 387 
+Q 2426 166 2208 41 
+Q 1990 -83 1670 -83 
+z
+M 1805 429 
+Q 2035 429 2220 537 
+Q 2406 646 2534 822 
+Q 2662 998 2729 1203 
+Q 2797 1408 2797 1600 
+L 2797 1677 
+Q 2797 1811 2758 1968 
+Q 2720 2125 2646 2285 
+Q 2573 2445 2454 2582 
+Q 2336 2720 2176 2800 
+Q 2016 2880 1818 2880 
+Q 1530 2880 1334 2717 
+Q 1139 2554 1040 2272 
+Q 941 1990 941 1638 
+Q 941 1274 1043 1002 
+Q 1146 730 1341 579 
+Q 1536 429 1805 429 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-68" d="M 506 0 
+L 506 2010 
+L 506 4480 
+L 1107 4480 
+L 1107 3450 
+Q 1107 3309 1097 3165 
+Q 1088 3021 1072 2873 
+Q 1056 2726 1037 2576 
+Q 1018 2426 992 2272 
+L 1101 2272 
+Q 1197 2650 1344 2896 
+Q 1491 3142 1712 3267 
+Q 1933 3392 2240 3392 
+Q 2803 3392 3081 2998 
+Q 3360 2605 3360 1824 
+L 3360 0 
+L 2771 0 
+L 2771 1766 
+Q 2771 2342 2595 2608 
+Q 2419 2874 2067 2874 
+Q 1773 2874 1568 2701 
+Q 1363 2528 1244 2233 
+Q 1126 1939 1088 1562 
+L 1088 0 
+L 506 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-72" d="M 506 0 
+L 506 1792 
+L 506 3309 
+L 1030 3309 
+L 979 2157 
+L 1088 2157 
+Q 1146 2534 1267 2809 
+Q 1389 3085 1590 3238 
+Q 1792 3392 2093 3392 
+Q 2157 3392 2240 3382 
+Q 2323 3373 2432 3334 
+L 2400 2726 
+Q 2304 2765 2208 2781 
+Q 2112 2797 2022 2797 
+Q 1773 2797 1590 2637 
+Q 1408 2477 1286 2205 
+Q 1165 1933 1088 1594 
+L 1088 0 
+L 506 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-6d" d="M 506 0 
+L 506 2048 
+L 506 3309 
+L 1024 3309 
+L 966 2259 
+L 1075 2259 
+Q 1158 2637 1299 2889 
+Q 1440 3142 1648 3267 
+Q 1856 3392 2125 3392 
+Q 2445 3392 2649 3235 
+Q 2854 3078 2953 2828 
+Q 3053 2579 3053 2278 
+L 3155 2278 
+Q 3226 2637 3373 2886 
+Q 3520 3136 3737 3264 
+Q 3955 3392 4237 3392 
+Q 4493 3392 4685 3289 
+Q 4877 3187 5011 2985 
+Q 5146 2784 5210 2489 
+Q 5274 2195 5274 1811 
+L 5274 0 
+L 4691 0 
+L 4691 1734 
+Q 4691 2112 4620 2365 
+Q 4550 2618 4412 2742 
+Q 4275 2867 4064 2867 
+Q 3827 2867 3638 2704 
+Q 3450 2541 3331 2249 
+Q 3213 1958 3174 1587 
+L 3174 0 
+L 2605 0 
+L 2605 1677 
+Q 2605 2074 2534 2336 
+Q 2464 2598 2326 2732 
+Q 2189 2867 1971 2867 
+Q 1715 2867 1529 2691 
+Q 1344 2515 1232 2220 
+Q 1120 1926 1088 1562 
+L 1088 0 
+L 506 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-6f" d="M 1926 -83 
+Q 1453 -83 1091 125 
+Q 730 333 528 723 
+Q 326 1114 326 1670 
+Q 326 2246 540 2627 
+Q 755 3008 1113 3200 
+Q 1472 3392 1914 3392 
+Q 2374 3392 2736 3190 
+Q 3098 2989 3309 2601 
+Q 3520 2214 3520 1645 
+Q 3520 1075 3312 691 
+Q 3104 307 2742 112 
+Q 2381 -83 1926 -83 
+z
+M 1952 397 
+Q 2259 397 2480 547 
+Q 2701 698 2819 973 
+Q 2938 1248 2938 1626 
+Q 2938 2016 2813 2301 
+Q 2688 2586 2457 2742 
+Q 2227 2899 1901 2899 
+Q 1600 2899 1379 2758 
+Q 1158 2618 1036 2346 
+Q 915 2074 915 1683 
+Q 915 1082 1193 739 
+Q 1472 397 1952 397 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-28" d="M 1722 4403 
+Q 1536 4064 1405 3721 
+Q 1274 3379 1194 3049 
+Q 1114 2720 1075 2397 
+Q 1037 2074 1037 1766 
+Q 1037 1280 1120 838 
+Q 1203 397 1356 -6 
+Q 1510 -410 1722 -774 
+L 1075 -774 
+Q 838 -346 694 83 
+Q 550 512 489 944 
+Q 429 1376 429 1805 
+Q 429 2234 489 2669 
+Q 550 3104 691 3539 
+Q 832 3974 1069 4403 
+L 1722 4403 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-48" d="M 3354 0 
+L 3354 4224 
+L 3942 4224 
+L 3942 0 
+L 3354 0 
+z
+M 550 0 
+L 550 4224 
+L 1139 4224 
+L 1139 0 
+L 550 0 
+z
+M 845 1907 
+L 845 2413 
+L 3590 2413 
+L 3590 1907 
+L 845 1907 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-7a" d="M 230 0 
+L 230 531 
+L 2106 2733 
+L 2106 2816 
+L 243 2816 
+L 243 3309 
+L 2880 3309 
+L 2880 2810 
+L 966 582 
+L 966 499 
+L 2893 499 
+L 2893 0 
+L 230 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-2f" d="M 13 -531 
+L 1658 4480 
+L 2221 4480 
+L 576 -531 
+L 13 -531 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-29" d="M 51 4403 
+L 704 4403 
+Q 941 3974 1081 3539 
+Q 1222 3104 1283 2669 
+Q 1344 2234 1344 1805 
+Q 1344 1376 1283 944 
+Q 1222 512 1078 83 
+Q 934 -346 698 -774 
+L 51 -774 
+Q 262 -410 416 -6 
+Q 570 397 653 838 
+Q 736 1280 736 1766 
+Q 736 2074 697 2397 
+Q 659 2720 579 3049 
+Q 499 3379 368 3721 
+Q 237 4064 51 4403 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-6e" d="M 506 0 
+L 506 2054 
+L 506 3309 
+L 1030 3309 
+L 973 2259 
+L 1082 2259 
+Q 1171 2650 1321 2899 
+Q 1472 3149 1702 3270 
+Q 1933 3392 2240 3392 
+Q 2790 3392 3075 2998 
+Q 3360 2605 3360 1824 
+L 3360 0 
+L 2771 0 
+L 2771 1773 
+Q 2771 2336 2595 2605 
+Q 2419 2874 2080 2874 
+Q 1773 2874 1558 2682 
+Q 1344 2490 1222 2176 
+Q 1101 1862 1088 1498 
+L 1088 0 
+L 506 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-69" d="M 514 0 
+L 514 3309 
+L 1096 3309 
+L 1096 0 
+L 514 0 
+z
+M 810 3885 
+Q 605 3885 502 3968 
+Q 400 4051 400 4218 
+Q 400 4384 502 4467 
+Q 605 4550 803 4550 
+Q 1008 4550 1110 4467 
+Q 1213 4384 1213 4218 
+Q 1213 4058 1110 3971 
+Q 1008 3885 810 3885 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-66" d="M 768 0 
+L 768 2336 
+L 179 2336 
+L 179 2803 
+L 1005 2752 
+L 1005 2861 
+Q 845 2925 739 3037 
+Q 634 3149 579 3296 
+Q 525 3443 525 3610 
+Q 525 3878 643 4076 
+Q 762 4275 982 4390 
+Q 1203 4506 1510 4506 
+Q 1754 4506 1949 4438 
+Q 2144 4371 2272 4262 
+L 2202 3718 
+Q 2080 3834 1907 3901 
+Q 1734 3968 1562 3968 
+Q 1350 3968 1216 3833 
+Q 1082 3699 1082 3418 
+Q 1082 3258 1126 3142 
+Q 1171 3027 1244 2947 
+Q 1318 2867 1395 2816 
+L 2214 2816 
+L 2208 2336 
+L 1344 2336 
+L 1344 0 
+L 768 0 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#SpecimenChartRegular-70"/>
+      <use xlink:href="#SpecimenChartRegular-6c" transform="translate(60.799988 0)"/>
+      <use xlink:href="#SpecimenChartRegular-61" transform="translate(85.599976 0)"/>
+      <use xlink:href="#SpecimenChartRegular-79" transform="translate(141.299973 0)"/>
+      <use xlink:href="#SpecimenChartRegular-62" transform="translate(199.799957 0)"/>
+      <use xlink:href="#SpecimenChartRegular-61" transform="translate(260.599945 0)"/>
+      <use xlink:href="#SpecimenChartRegular-63" transform="translate(316.299942 0)"/>
+      <use xlink:href="#SpecimenChartRegular-6b" transform="translate(371.199936 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(425.799927 0)"/>
+      <use xlink:href="#SpecimenChartRegular-73" transform="translate(451.099915 0)"/>
+      <use xlink:href="#SpecimenChartRegular-70" transform="translate(504.099899 0)"/>
+      <use xlink:href="#SpecimenChartRegular-65" transform="translate(564.899887 0)"/>
+      <use xlink:href="#SpecimenChartRegular-65" transform="translate(621.299881 0)"/>
+      <use xlink:href="#SpecimenChartRegular-64" transform="translate(677.699875 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(738.399872 0)"/>
+      <use xlink:href="#SpecimenChartRegular-68" transform="translate(763.69986 0)"/>
+      <use xlink:href="#SpecimenChartRegular-65" transform="translate(823.29985 0)"/>
+      <use xlink:href="#SpecimenChartRegular-61" transform="translate(879.699844 0)"/>
+      <use xlink:href="#SpecimenChartRegular-72" transform="translate(935.399841 0)"/>
+      <use xlink:href="#SpecimenChartRegular-64" transform="translate(975.299835 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(1035.999832 0)"/>
+      <use xlink:href="#SpecimenChartRegular-62" transform="translate(1061.29982 0)"/>
+      <use xlink:href="#SpecimenChartRegular-79" transform="translate(1122.099808 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(1180.599792 0)"/>
+      <use xlink:href="#SpecimenChartRegular-74" transform="translate(1205.89978 0)"/>
+      <use xlink:href="#SpecimenChartRegular-68" transform="translate(1242.999771 0)"/>
+      <use xlink:href="#SpecimenChartRegular-65" transform="translate(1302.599762 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(1358.999756 0)"/>
+      <use xlink:href="#SpecimenChartRegular-6d" transform="translate(1384.299744 0)"/>
+      <use xlink:href="#SpecimenChartRegular-6f" transform="translate(1473.799728 0)"/>
+      <use xlink:href="#SpecimenChartRegular-64" transform="translate(1533.899719 0)"/>
+      <use xlink:href="#SpecimenChartRegular-65" transform="translate(1594.599716 0)"/>
+      <use xlink:href="#SpecimenChartRegular-6c" transform="translate(1650.99971 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(1675.799698 0)"/>
+      <use xlink:href="#SpecimenChartRegular-28" transform="translate(1701.099686 0)"/>
+      <use xlink:href="#SpecimenChartRegular-31" transform="translate(1730.799683 0)"/>
+      <use xlink:href="#SpecimenChartRegular-36" transform="translate(1761.399673 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(1825.499664 0)"/>
+      <use xlink:href="#SpecimenChartRegular-6b" transform="translate(1850.799652 0)"/>
+      <use xlink:href="#SpecimenChartRegular-48" transform="translate(1905.399643 0)"/>
+      <use xlink:href="#SpecimenChartRegular-7a" transform="translate(1975.499634 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(2024.299622 0)"/>
+      <use xlink:href="#SpecimenChartRegular-2f" transform="translate(2049.599609 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(2084.499603 0)"/>
+      <use xlink:href="#SpecimenChartRegular-61" transform="translate(2109.799591 0)"/>
+      <use xlink:href="#SpecimenChartRegular-72" transform="translate(2165.499588 0)"/>
+      <use xlink:href="#SpecimenChartRegular-72" transform="translate(2205.399582 0)"/>
+      <use xlink:href="#SpecimenChartRegular-61" transform="translate(2245.299576 0)"/>
+      <use xlink:href="#SpecimenChartRegular-79" transform="translate(2300.999573 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(2359.499557 0)"/>
+      <use xlink:href="#SpecimenChartRegular-72" transform="translate(2384.799545 0)"/>
+      <use xlink:href="#SpecimenChartRegular-61" transform="translate(2424.699539 0)"/>
+      <use xlink:href="#SpecimenChartRegular-74" transform="translate(2480.399536 0)"/>
+      <use xlink:href="#SpecimenChartRegular-65" transform="translate(2517.499527 0)"/>
+      <use xlink:href="#SpecimenChartRegular-29" transform="translate(2573.899521 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(2601.599518 0)"/>
+      <use xlink:href="#SpecimenChartRegular-61" transform="translate(2626.899506 0)"/>
+      <use xlink:href="#SpecimenChartRegular-6e" transform="translate(2682.599503 0)"/>
+      <use xlink:href="#SpecimenChartRegular-64" transform="translate(2742.199493 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(2802.89949 0)"/>
+      <use xlink:href="#SpecimenChartRegular-70" transform="translate(2828.199478 0)"/>
+      <use xlink:href="#SpecimenChartRegular-69" transform="translate(2888.999466 0)"/>
+      <use xlink:href="#SpecimenChartRegular-74" transform="translate(2913.999451 0)"/>
+      <use xlink:href="#SpecimenChartRegular-63" transform="translate(2951.099442 0)"/>
+      <use xlink:href="#SpecimenChartRegular-68" transform="translate(3005.999435 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(3065.599426 0)"/>
+      <use xlink:href="#SpecimenChartRegular-73" transform="translate(3090.899414 0)"/>
+      <use xlink:href="#SpecimenChartRegular-68" transform="translate(3143.899399 0)"/>
+      <use xlink:href="#SpecimenChartRegular-69" transform="translate(3203.49939 0)"/>
+      <use xlink:href="#SpecimenChartRegular-66" transform="translate(3228.499374 0)"/>
+      <use xlink:href="#SpecimenChartRegular-74" transform="translate(3265.499359 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(3302.59935 0)"/>
+      <use xlink:href="#SpecimenChartRegular-69" transform="translate(3327.899338 0)"/>
+      <use xlink:href="#SpecimenChartRegular-6e" transform="translate(3352.899323 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(3412.499313 0)"/>
+      <use xlink:href="#SpecimenChartRegular-73" transform="translate(3437.799301 0)"/>
+      <use xlink:href="#SpecimenChartRegular-65" transform="translate(3490.799286 0)"/>
+      <use xlink:href="#SpecimenChartRegular-6d" transform="translate(3547.19928 0)"/>
+      <use xlink:href="#SpecimenChartRegular-69" transform="translate(3636.699265 0)"/>
+      <use xlink:href="#SpecimenChartRegular-74" transform="translate(3661.699249 0)"/>
+      <use xlink:href="#SpecimenChartRegular-6f" transform="translate(3698.79924 0)"/>
+      <use xlink:href="#SpecimenChartRegular-6e" transform="translate(3758.899231 0)"/>
+      <use xlink:href="#SpecimenChartRegular-65" transform="translate(3818.499222 0)"/>
+      <use xlink:href="#SpecimenChartRegular-73" transform="translate(3874.899216 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <defs>
+       <path id="mark1" d="M 0 0 
+L -3.5 0 
+" style="stroke: #96968f; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mark1" x="41.87" y="202.192" style="fill: #96968f; stroke: #96968f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <!-- 0.0 -->
+      <g style="fill: #50504b" transform="translate(21.559844 205.342) scale(0.09 -0.09)">
+       <use xlink:href="#SpecimenChartRegular-30"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(65.099991 0)"/>
+       <use xlink:href="#SpecimenChartRegular-30" transform="translate(82.799988 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mark1" x="41.87" y="170.889043" style="fill: #96968f; stroke: #96968f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <!-- 0.2 -->
+      <g style="fill: #50504b" transform="translate(22.261563 174.039043) scale(0.09 -0.09)">
+       <use xlink:href="#SpecimenChartRegular-30"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(65.099991 0)"/>
+       <use xlink:href="#SpecimenChartRegular-32" transform="translate(82.799988 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mark1" x="41.87" y="139.586087" style="fill: #96968f; stroke: #96968f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- 0.4 -->
+      <g style="fill: #50504b" transform="translate(22.189844 142.736087) scale(0.09 -0.09)">
+       <defs>
+        <path id="SpecimenChartRegular-34" d="M 173 922 
+L 173 1587 
+Q 474 1888 742 2217 
+Q 1011 2547 1241 2886 
+Q 1472 3226 1651 3565 
+Q 1830 3904 1952 4230 
+L 2976 4230 
+L 2976 0 
+L 2394 0 
+L 2394 3782 
+L 2342 3782 
+Q 2138 3302 1882 2889 
+Q 1626 2477 1341 2128 
+Q 1056 1779 755 1478 
+L 755 1421 
+L 3507 1421 
+L 3507 922 
+L 173 922 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#SpecimenChartRegular-30"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(65.099991 0)"/>
+       <use xlink:href="#SpecimenChartRegular-34" transform="translate(82.799988 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mark1" x="41.87" y="108.28313" style="fill: #96968f; stroke: #96968f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <!-- 0.6 -->
+      <g style="fill: #50504b" transform="translate(21.649844 111.43313) scale(0.09 -0.09)">
+       <use xlink:href="#SpecimenChartRegular-30"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(65.099991 0)"/>
+       <use xlink:href="#SpecimenChartRegular-36" transform="translate(82.799988 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mark1" x="41.87" y="76.980174" style="fill: #96968f; stroke: #96968f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <!-- 0.8 -->
+      <g style="fill: #50504b" transform="translate(21.658281 80.130174) scale(0.09 -0.09)">
+       <defs>
+        <path id="SpecimenChartRegular-38" d="M 2048 -96 
+Q 1549 -96 1171 32 
+Q 794 160 582 419 
+Q 371 678 371 1050 
+Q 371 1363 505 1577 
+Q 640 1792 867 1926 
+Q 1094 2061 1370 2106 
+L 1370 2144 
+L 2048 2234 
+L 2720 2157 
+L 2720 2112 
+Q 2989 2080 3219 1952 
+Q 3450 1824 3587 1600 
+Q 3725 1376 3725 1050 
+Q 3725 678 3513 419 
+Q 3302 160 2924 32 
+Q 2547 -96 2048 -96 
+z
+M 2054 429 
+Q 2214 429 2403 461 
+Q 2592 493 2758 566 
+Q 2925 640 3030 771 
+Q 3136 902 3136 1101 
+Q 3136 1350 2976 1529 
+Q 2816 1709 2569 1801 
+Q 2323 1894 2048 1894 
+Q 1779 1894 1532 1801 
+Q 1286 1709 1129 1536 
+Q 973 1363 973 1114 
+Q 973 922 1075 787 
+Q 1178 653 1341 576 
+Q 1504 499 1693 464 
+Q 1882 429 2054 429 
+z
+M 2042 2381 
+Q 2266 2381 2480 2467 
+Q 2694 2554 2835 2720 
+Q 2976 2886 2976 3130 
+Q 2976 3315 2886 3440 
+Q 2797 3565 2656 3645 
+Q 2515 3725 2345 3760 
+Q 2176 3795 2022 3795 
+Q 1818 3795 1603 3731 
+Q 1389 3667 1248 3526 
+Q 1107 3386 1107 3142 
+Q 1107 2899 1241 2729 
+Q 1376 2560 1593 2470 
+Q 1811 2381 2042 2381 
+z
+M 2048 1984 
+L 1370 2086 
+L 1370 2189 
+Q 1126 2240 931 2361 
+Q 736 2483 621 2684 
+Q 506 2886 506 3168 
+Q 506 3546 704 3802 
+Q 902 4058 1248 4186 
+Q 1594 4314 2048 4314 
+Q 2522 4314 2864 4176 
+Q 3206 4038 3388 3782 
+Q 3571 3526 3571 3168 
+Q 3571 2771 3350 2524 
+Q 3130 2278 2720 2189 
+L 2720 2099 
+L 2048 1984 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#SpecimenChartRegular-30"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(65.099991 0)"/>
+       <use xlink:href="#SpecimenChartRegular-38" transform="translate(82.799988 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mark1" x="41.87" y="45.677217" style="fill: #96968f; stroke: #96968f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <!-- 1.0 -->
+      <g style="fill: #50504b" transform="translate(24.664844 48.827217) scale(0.09 -0.09)">
+       <use xlink:href="#SpecimenChartRegular-31"/>
+       <use xlink:href="#SpecimenChartRegular-2e" transform="translate(30.599991 0)"/>
+       <use xlink:href="#SpecimenChartRegular-30" transform="translate(48.299988 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_13">
+     <!-- mean WER -->
+     <g style="fill: #121211" transform="translate(16.101563 134.8985) rotate(-90) scale(0.09 -0.09)">
+      <defs>
+       <path id="SpecimenChartRegular-57" d="M 1274 0 
+L 218 4224 
+L 851 4224 
+L 1696 531 
+L 1754 531 
+L 2624 4224 
+L 3418 4224 
+L 4275 531 
+L 4333 531 
+L 5197 4224 
+L 5811 4224 
+L 4730 0 
+L 3885 0 
+L 3046 3686 
+L 2989 3686 
+L 2131 0 
+L 1274 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-45" d="M 550 0 
+L 550 4224 
+L 1139 4224 
+L 1139 0 
+L 550 0 
+z
+M 851 0 
+L 851 506 
+L 3514 506 
+L 3514 0 
+L 851 0 
+z
+M 851 1920 
+L 851 2394 
+L 3213 2394 
+L 3213 1920 
+L 851 1920 
+z
+M 851 3725 
+L 851 4224 
+L 3507 4224 
+L 3507 3725 
+L 851 3725 
+z
+" transform="scale(0.015625)"/>
+       <path id="SpecimenChartRegular-52" d="M 550 0 
+L 550 4224 
+L 2022 4224 
+Q 2342 4224 2608 4173 
+Q 2874 4122 3082 4019 
+Q 3290 3917 3434 3769 
+Q 3578 3622 3651 3427 
+Q 3725 3232 3725 2995 
+Q 3725 2771 3657 2585 
+Q 3590 2400 3456 2259 
+Q 3322 2118 3123 2032 
+Q 2925 1946 2662 1914 
+L 2662 1830 
+Q 2893 1805 3065 1709 
+Q 3238 1613 3360 1430 
+Q 3482 1248 3571 947 
+L 3840 0 
+L 3206 0 
+L 2989 864 
+Q 2931 1126 2793 1286 
+Q 2656 1446 2451 1523 
+Q 2246 1600 1971 1600 
+L 1139 1600 
+L 1139 0 
+L 550 0 
+z
+M 1139 2080 
+L 1971 2080 
+Q 2541 2080 2832 2285 
+Q 3123 2490 3123 2912 
+Q 3123 3334 2844 3536 
+Q 2566 3738 1984 3738 
+L 1139 3738 
+L 1139 2080 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#SpecimenChartRegular-6d"/>
+      <use xlink:href="#SpecimenChartRegular-65" transform="translate(89.499985 0)"/>
+      <use xlink:href="#SpecimenChartRegular-61" transform="translate(145.899979 0)"/>
+      <use xlink:href="#SpecimenChartRegular-6e" transform="translate(201.599976 0)"/>
+      <use xlink:href="#SpecimenChartRegular-20" transform="translate(261.199966 0)"/>
+      <use xlink:href="#SpecimenChartRegular-57" transform="translate(286.499954 0)"/>
+      <use xlink:href="#SpecimenChartRegular-45" transform="translate(380.699936 0)"/>
+      <use xlink:href="#SpecimenChartRegular-52" transform="translate(439.499924 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_12">
+    <path d="M 60.470455 48.685969 
+L 221.977378 94.848797 
+L 288.566784 148.881353 
+L 432.479545 48.63355 
+" clip-path="url(#clip7)" style="fill: none; stroke: #121211; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="mark2" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #121211"/>
+    </defs>
+    <g clip-path="url(#clip7)">
+     <use xlink:href="#mark2" x="60.470455" y="48.685969" style="fill: #121211; stroke: #121211"/>
+     <use xlink:href="#mark2" x="221.977378" y="94.848797" style="fill: #121211; stroke: #121211"/>
+     <use xlink:href="#mark2" x="288.566784" y="148.881353" style="fill: #121211; stroke: #121211"/>
+     <use xlink:href="#mark2" x="432.479545" y="48.63355" style="fill: #121211; stroke: #121211"/>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <path d="M 204.383216 76.282382 
+L 288.566784 148.881353 
+L 432.479545 48.63355 
+" clip-path="url(#clip7)" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #121211; stroke-width: 1.5"/>
+    <defs>
+     <path id="mark3" d="M -3 3 
+L 3 3 
+L 3 -3 
+L -3 -3 
+z
+" style="stroke: #121211; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#clip7)">
+     <use xlink:href="#mark3" x="204.383216" y="76.282382" style="fill: #121211; stroke: #121211; stroke-linejoin: miter"/>
+     <use xlink:href="#mark3" x="288.566784" y="148.881353" style="fill: #121211; stroke: #121211; stroke-linejoin: miter"/>
+     <use xlink:href="#mark3" x="432.479545" y="48.63355" style="fill: #121211; stroke: #121211; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 60.470455 49.430119 
+L 221.977378 174.249234 
+L 288.566784 181.011611 
+L 432.479545 148.331615 
+" clip-path="url(#clip7)" style="fill: none; stroke: #944f04; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="mark4" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #944f04"/>
+    </defs>
+    <g clip-path="url(#clip7)">
+     <use xlink:href="#mark4" x="60.470455" y="49.430119" style="fill: #944f04; stroke: #944f04"/>
+     <use xlink:href="#mark4" x="221.977378" y="174.249234" style="fill: #944f04; stroke: #944f04"/>
+     <use xlink:href="#mark4" x="288.566784" y="181.011611" style="fill: #944f04; stroke: #944f04"/>
+     <use xlink:href="#mark4" x="432.479545" y="148.331615" style="fill: #944f04; stroke: #944f04"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 204.383216 161.145105 
+L 288.566784 182.210958 
+L 432.479545 150.772244 
+" clip-path="url(#clip7)" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #944f04; stroke-width: 1.5"/>
+    <defs>
+     <path id="mark5" d="M -3 3 
+L 3 3 
+L 3 -3 
+L -3 -3 
+z
+" style="stroke: #944f04; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#clip7)">
+     <use xlink:href="#mark5" x="204.383216" y="161.145105" style="fill: #944f04; stroke: #944f04; stroke-linejoin: miter"/>
+     <use xlink:href="#mark5" x="288.566784" y="182.210958" style="fill: #944f04; stroke: #944f04; stroke-linejoin: miter"/>
+     <use xlink:href="#mark5" x="432.479545" y="150.772244" style="fill: #944f04; stroke: #944f04; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 204.383216 40.595569 
+L 288.566784 109.751172 
+L 432.479545 33.257518 
+" clip-path="url(#clip7)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #96968f; stroke-width: 1.5"/>
+    <defs>
+     <path id="mark6" d="M 0 -3 
+L -3 3 
+L 3 3 
+z
+" style="stroke: #96968f; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#clip7)">
+     <use xlink:href="#mark6" x="204.383216" y="40.595569" style="fill: #96968f; stroke: #96968f; stroke-linejoin: miter"/>
+     <use xlink:href="#mark6" x="288.566784" y="109.751172" style="fill: #96968f; stroke: #96968f; stroke-linejoin: miter"/>
+     <use xlink:href="#mark6" x="432.479545" y="33.257518" style="fill: #96968f; stroke: #96968f; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 41.87 202.192 
+L 41.87 22.2 
+" style="fill: none; stroke: #96968f; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 41.87 202.192 
+L 451.08 202.192 
+" style="fill: none; stroke: #96968f; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <!-- 9 clips both assignments used; every array declared as 16 kHz -->
+    <g style="fill: #121211" transform="translate(112.678047 16.2) scale(0.09 -0.09)">
+     <defs>
+      <path id="SpecimenChartSemiBold-39" d="M 1933 -96 
+Q 1606 -96 1340 -25 
+Q 1075 45 873 185 
+Q 672 326 541 537 
+Q 410 749 365 1024 
+L 1120 1229 
+Q 1165 1037 1251 912 
+Q 1338 787 1450 716 
+Q 1562 646 1690 617 
+Q 1818 589 1946 589 
+Q 2227 589 2432 707 
+Q 2637 826 2761 1034 
+Q 2886 1242 2940 1514 
+Q 2995 1786 2995 2099 
+Q 2995 2234 2985 2371 
+Q 2976 2509 2957 2649 
+Q 2938 2790 2912 2918 
+L 2842 2918 
+Q 2861 2560 2758 2313 
+Q 2656 2067 2470 1910 
+Q 2285 1754 2057 1683 
+Q 1830 1613 1613 1613 
+Q 1274 1613 982 1763 
+Q 691 1914 508 2205 
+Q 326 2496 326 2912 
+Q 326 3174 412 3427 
+Q 499 3680 684 3881 
+Q 870 4083 1168 4204 
+Q 1466 4326 1888 4326 
+Q 2502 4326 2924 4060 
+Q 3347 3795 3571 3292 
+Q 3795 2790 3795 2067 
+Q 3795 1363 3580 880 
+Q 3366 397 2950 150 
+Q 2534 -96 1933 -96 
+z
+M 1882 2195 
+Q 2106 2195 2285 2297 
+Q 2464 2400 2569 2582 
+Q 2675 2765 2675 3008 
+Q 2675 3264 2563 3408 
+Q 2451 3552 2284 3609 
+Q 2118 3667 1946 3667 
+Q 1747 3667 1593 3609 
+Q 1440 3552 1341 3446 
+Q 1242 3341 1194 3209 
+Q 1146 3078 1146 2925 
+Q 1146 2694 1245 2531 
+Q 1344 2368 1510 2281 
+Q 1677 2195 1882 2195 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-20" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-63" d="M 1958 -83 
+Q 1523 -83 1206 45 
+Q 890 173 682 406 
+Q 474 640 371 953 
+Q 269 1267 269 1632 
+Q 269 2022 374 2348 
+Q 480 2675 691 2918 
+Q 902 3162 1212 3296 
+Q 1523 3430 1926 3430 
+Q 2330 3430 2627 3296 
+Q 2925 3162 3110 2922 
+Q 3296 2682 3360 2362 
+L 2605 2125 
+Q 2592 2317 2502 2467 
+Q 2413 2618 2259 2701 
+Q 2106 2784 1894 2784 
+Q 1690 2784 1539 2704 
+Q 1389 2624 1289 2477 
+Q 1190 2330 1136 2122 
+Q 1082 1914 1082 1658 
+Q 1082 1306 1178 1056 
+Q 1274 806 1472 668 
+Q 1670 531 1965 531 
+Q 2227 531 2390 630 
+Q 2554 730 2640 890 
+Q 2726 1050 2746 1242 
+L 3462 1082 
+Q 3424 819 3315 608 
+Q 3206 397 3017 240 
+Q 2829 83 2566 0 
+Q 2304 -83 1958 -83 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-6c" d="M 454 0 
+L 454 4544 
+L 1248 4544 
+L 1248 0 
+L 454 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-69" d="M 454 0 
+L 454 3347 
+L 1261 3347 
+L 1261 0 
+L 454 0 
+z
+M 858 3866 
+Q 614 3866 483 3971 
+Q 352 4077 352 4275 
+Q 352 4474 483 4579 
+Q 614 4685 858 4685 
+Q 1114 4685 1242 4582 
+Q 1370 4480 1370 4275 
+Q 1370 4077 1238 3971 
+Q 1107 3866 858 3866 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-70" d="M 454 -1062 
+L 454 1651 
+L 454 3347 
+L 1133 3347 
+L 1126 2438 
+L 1235 2432 
+Q 1299 2752 1443 2976 
+Q 1587 3200 1811 3315 
+Q 2035 3430 2342 3430 
+Q 2790 3430 3104 3209 
+Q 3418 2989 3581 2589 
+Q 3744 2189 3744 1658 
+Q 3744 1158 3593 764 
+Q 3443 371 3139 144 
+Q 2835 -83 2387 -83 
+Q 2061 -83 1837 45 
+Q 1613 173 1472 397 
+Q 1331 621 1242 915 
+L 1126 915 
+Q 1165 742 1193 560 
+Q 1222 378 1241 202 
+Q 1261 26 1261 -134 
+L 1261 -1062 
+L 454 -1062 
+z
+M 2125 576 
+Q 2374 576 2547 713 
+Q 2720 851 2809 1097 
+Q 2899 1344 2899 1664 
+Q 2899 1997 2806 2240 
+Q 2714 2483 2534 2617 
+Q 2355 2752 2112 2752 
+Q 1901 2752 1741 2656 
+Q 1581 2560 1472 2403 
+Q 1363 2246 1312 2067 
+Q 1261 1888 1261 1715 
+L 1261 1606 
+Q 1261 1478 1296 1340 
+Q 1331 1203 1401 1065 
+Q 1472 928 1574 816 
+Q 1677 704 1817 640 
+Q 1958 576 2125 576 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-73" d="M 1754 -83 
+Q 1414 -83 1142 -16 
+Q 870 51 678 176 
+Q 486 301 371 477 
+Q 256 653 230 870 
+L 864 1107 
+Q 877 941 992 809 
+Q 1107 678 1312 601 
+Q 1517 525 1805 525 
+Q 2125 525 2301 624 
+Q 2477 723 2477 909 
+Q 2477 1043 2381 1123 
+Q 2285 1203 2102 1257 
+Q 1920 1312 1664 1363 
+Q 1427 1414 1187 1481 
+Q 947 1549 745 1661 
+Q 544 1773 419 1955 
+Q 294 2138 294 2419 
+Q 294 2726 457 2950 
+Q 621 3174 931 3302 
+Q 1242 3430 1683 3430 
+Q 2099 3430 2403 3315 
+Q 2707 3200 2899 2985 
+Q 3091 2771 3142 2477 
+L 2477 2266 
+Q 2458 2445 2355 2569 
+Q 2253 2694 2080 2758 
+Q 1907 2822 1677 2822 
+Q 1382 2822 1216 2720 
+Q 1050 2618 1050 2445 
+Q 1050 2304 1155 2221 
+Q 1261 2138 1449 2086 
+Q 1638 2035 1882 1984 
+Q 2138 1933 2378 1865 
+Q 2618 1798 2810 1689 
+Q 3002 1581 3117 1405 
+Q 3232 1229 3232 954 
+Q 3232 621 3053 387 
+Q 2874 154 2544 35 
+Q 2214 -83 1754 -83 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-62" d="M 2374 -83 
+Q 2054 -83 1824 41 
+Q 1594 166 1450 396 
+Q 1306 627 1242 947 
+L 1126 947 
+L 1133 0 
+L 454 0 
+L 454 1645 
+L 454 4544 
+L 1261 4544 
+L 1261 3462 
+Q 1261 3309 1241 3129 
+Q 1222 2950 1190 2761 
+Q 1158 2573 1120 2381 
+L 1254 2381 
+Q 1338 2688 1475 2921 
+Q 1613 3155 1837 3289 
+Q 2061 3424 2387 3424 
+Q 2803 3424 3107 3203 
+Q 3411 2982 3577 2588 
+Q 3744 2195 3744 1658 
+Q 3744 1133 3581 742 
+Q 3418 352 3114 134 
+Q 2810 -83 2374 -83 
+z
+M 2118 582 
+Q 2355 582 2534 716 
+Q 2714 851 2806 1094 
+Q 2899 1338 2899 1670 
+Q 2899 1990 2809 2233 
+Q 2720 2477 2547 2617 
+Q 2374 2758 2125 2758 
+Q 1958 2758 1817 2691 
+Q 1677 2624 1574 2512 
+Q 1472 2400 1401 2265 
+Q 1331 2131 1296 1987 
+Q 1261 1843 1261 1722 
+L 1261 1613 
+Q 1261 1453 1312 1270 
+Q 1363 1088 1472 934 
+Q 1581 781 1741 681 
+Q 1901 582 2118 582 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-6f" d="M 1939 -83 
+Q 1446 -83 1068 118 
+Q 691 320 476 713 
+Q 262 1107 262 1683 
+Q 262 2272 483 2659 
+Q 704 3046 1081 3238 
+Q 1459 3430 1933 3430 
+Q 2426 3430 2803 3232 
+Q 3181 3034 3398 2640 
+Q 3616 2246 3616 1664 
+Q 3616 1075 3398 684 
+Q 3181 294 2800 105 
+Q 2419 -83 1939 -83 
+z
+M 1971 531 
+Q 2240 531 2425 656 
+Q 2611 781 2710 1030 
+Q 2810 1280 2810 1626 
+Q 2810 1990 2704 2249 
+Q 2598 2509 2403 2649 
+Q 2208 2790 1914 2790 
+Q 1658 2790 1466 2665 
+Q 1274 2541 1174 2297 
+Q 1075 2054 1075 1696 
+Q 1075 1133 1315 832 
+Q 1555 531 1971 531 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-74" d="M 1626 -77 
+Q 1094 -77 844 208 
+Q 595 493 595 1094 
+L 595 2701 
+L 102 2701 
+L 115 3341 
+L 442 3341 
+Q 627 3341 716 3398 
+Q 806 3456 826 3603 
+L 902 4090 
+L 1370 4090 
+L 1370 3347 
+L 2253 3347 
+L 2253 2675 
+L 1370 2675 
+L 1370 1126 
+Q 1370 890 1482 781 
+Q 1594 672 1818 672 
+Q 1939 672 2057 701 
+Q 2176 730 2278 800 
+L 2278 32 
+Q 2080 -32 1917 -54 
+Q 1754 -77 1626 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-68" d="M 454 0 
+L 454 2080 
+L 454 4544 
+L 1267 4544 
+L 1267 3501 
+Q 1267 3366 1257 3225 
+Q 1248 3085 1229 2937 
+Q 1210 2790 1187 2643 
+Q 1165 2496 1139 2349 
+L 1274 2349 
+Q 1363 2694 1504 2934 
+Q 1645 3174 1865 3302 
+Q 2086 3430 2406 3430 
+Q 2989 3430 3277 3024 
+Q 3565 2618 3565 1792 
+L 3565 0 
+L 2752 0 
+L 2752 1677 
+Q 2752 2227 2589 2489 
+Q 2426 2752 2099 2752 
+Q 1830 2752 1651 2589 
+Q 1472 2426 1376 2157 
+Q 1280 1888 1261 1549 
+L 1261 0 
+L 454 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-61" d="M 1229 -83 
+Q 954 -83 736 22 
+Q 518 128 393 339 
+Q 269 550 269 864 
+Q 269 1126 368 1312 
+Q 467 1498 665 1616 
+Q 864 1734 1158 1814 
+Q 1453 1894 1850 1952 
+Q 2067 1984 2204 2016 
+Q 2342 2048 2406 2115 
+Q 2470 2182 2470 2317 
+Q 2470 2515 2332 2659 
+Q 2195 2803 1888 2803 
+Q 1702 2803 1532 2739 
+Q 1363 2675 1241 2537 
+Q 1120 2400 1075 2176 
+L 352 2400 
+Q 422 2656 556 2845 
+Q 691 3034 889 3168 
+Q 1088 3302 1344 3366 
+Q 1600 3430 1907 3430 
+Q 2374 3430 2675 3280 
+Q 2976 3130 3123 2813 
+Q 3270 2496 3270 1997 
+L 3270 1370 
+Q 3270 1152 3280 918 
+Q 3290 685 3306 451 
+Q 3322 218 3347 0 
+L 2624 0 
+Q 2598 179 2579 384 
+Q 2560 589 2547 800 
+L 2445 800 
+Q 2355 557 2188 355 
+Q 2022 154 1782 35 
+Q 1542 -83 1229 -83 
+z
+M 1549 512 
+Q 1677 512 1808 557 
+Q 1939 602 2067 691 
+Q 2195 781 2304 912 
+Q 2413 1043 2490 1222 
+L 2477 1792 
+L 2630 1766 
+Q 2522 1677 2362 1625 
+Q 2202 1574 2026 1548 
+Q 1850 1523 1674 1488 
+Q 1498 1453 1357 1398 
+Q 1216 1344 1133 1245 
+Q 1050 1146 1050 973 
+Q 1050 755 1190 633 
+Q 1331 512 1549 512 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-67" d="M 1754 -1152 
+Q 1210 -1152 861 -1069 
+Q 512 -986 345 -819 
+Q 179 -653 179 -410 
+Q 179 -115 412 73 
+Q 646 262 1107 307 
+L 1107 435 
+Q 762 429 582 509 
+Q 403 589 403 768 
+Q 403 941 579 1075 
+Q 755 1210 1165 1299 
+L 1165 1427 
+Q 774 1446 556 1673 
+Q 339 1901 339 2266 
+Q 339 2592 518 2841 
+Q 698 3091 1046 3235 
+Q 1395 3379 1894 3379 
+L 3552 3379 
+L 3552 2739 
+L 2502 2893 
+L 2502 2752 
+Q 2899 2688 3088 2528 
+Q 3277 2368 3277 2093 
+Q 3277 1830 3110 1628 
+Q 2944 1427 2627 1315 
+Q 2310 1203 1862 1203 
+Q 1779 1203 1683 1209 
+Q 1587 1216 1382 1242 
+Q 1248 1146 1165 1072 
+Q 1082 998 1082 934 
+Q 1082 883 1146 848 
+Q 1210 813 1312 800 
+Q 1414 787 1510 787 
+L 2400 787 
+Q 2528 787 2729 768 
+Q 2931 749 3132 665 
+Q 3334 582 3472 403 
+Q 3610 224 3610 -102 
+Q 3610 -467 3402 -700 
+Q 3194 -934 2781 -1043 
+Q 2368 -1152 1754 -1152 
+z
+M 1824 -499 
+Q 2221 -499 2457 -454 
+Q 2694 -410 2796 -310 
+Q 2899 -211 2899 -58 
+Q 2899 83 2835 163 
+Q 2771 243 2672 275 
+Q 2573 307 2470 313 
+Q 2368 320 2298 320 
+L 1510 320 
+Q 1203 275 1078 147 
+Q 954 19 954 -134 
+Q 954 -288 1056 -368 
+Q 1158 -448 1353 -473 
+Q 1549 -499 1824 -499 
+z
+M 1843 1645 
+Q 2176 1645 2349 1801 
+Q 2522 1958 2522 2214 
+Q 2522 2490 2346 2666 
+Q 2170 2842 1837 2842 
+Q 1504 2842 1321 2669 
+Q 1139 2496 1139 2227 
+Q 1139 2054 1219 1923 
+Q 1299 1792 1456 1718 
+Q 1613 1645 1843 1645 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-6e" d="M 454 0 
+L 454 2042 
+L 454 3347 
+L 1126 3347 
+L 1107 2323 
+L 1222 2323 
+Q 1312 2701 1462 2944 
+Q 1613 3187 1849 3308 
+Q 2086 3430 2400 3430 
+Q 2970 3430 3267 3027 
+Q 3565 2624 3565 1779 
+L 3565 0 
+L 2752 0 
+L 2752 1696 
+Q 2752 2240 2589 2493 
+Q 2426 2746 2106 2746 
+Q 1837 2746 1651 2576 
+Q 1466 2406 1366 2128 
+Q 1267 1850 1261 1517 
+L 1261 0 
+L 454 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-6d" d="M 454 0 
+L 454 2118 
+L 454 3347 
+L 1114 3347 
+L 1094 2323 
+L 1210 2323 
+Q 1299 2694 1443 2940 
+Q 1587 3187 1798 3308 
+Q 2010 3430 2285 3430 
+Q 2592 3430 2790 3289 
+Q 2989 3149 3094 2902 
+Q 3200 2656 3226 2330 
+L 3328 2330 
+Q 3411 2701 3568 2944 
+Q 3725 3187 3952 3308 
+Q 4179 3430 4454 3430 
+Q 4723 3430 4928 3321 
+Q 5133 3213 5270 3005 
+Q 5408 2797 5475 2483 
+Q 5542 2170 5542 1760 
+L 5542 0 
+L 4730 0 
+L 4730 1658 
+Q 4730 2016 4669 2253 
+Q 4608 2490 4483 2608 
+Q 4358 2726 4160 2726 
+Q 3936 2726 3769 2579 
+Q 3603 2432 3507 2166 
+Q 3411 1901 3392 1562 
+L 3392 0 
+L 2598 0 
+L 2598 1619 
+Q 2598 1990 2534 2236 
+Q 2470 2483 2342 2604 
+Q 2214 2726 2016 2726 
+Q 1786 2726 1622 2572 
+Q 1459 2419 1366 2150 
+Q 1274 1882 1261 1549 
+L 1261 0 
+L 454 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-65" d="M 1965 -83 
+Q 1562 -83 1245 32 
+Q 928 147 710 368 
+Q 493 589 377 902 
+Q 262 1216 262 1613 
+Q 262 2010 374 2342 
+Q 486 2675 697 2918 
+Q 909 3162 1213 3296 
+Q 1517 3430 1907 3430 
+Q 2272 3430 2560 3308 
+Q 2848 3187 3046 2947 
+Q 3245 2707 3341 2352 
+Q 3437 1997 3405 1530 
+L 787 1510 
+L 787 1978 
+L 2938 1997 
+L 2656 1734 
+Q 2694 2099 2598 2332 
+Q 2502 2566 2323 2678 
+Q 2144 2790 1914 2790 
+Q 1651 2790 1452 2652 
+Q 1254 2515 1148 2256 
+Q 1043 1997 1043 1626 
+Q 1043 1069 1289 793 
+Q 1536 518 1965 518 
+Q 2157 518 2288 566 
+Q 2419 614 2508 694 
+Q 2598 774 2652 876 
+Q 2707 979 2739 1094 
+L 3443 934 
+Q 3392 698 3277 512 
+Q 3162 326 2979 192 
+Q 2797 58 2547 -12 
+Q 2298 -83 1965 -83 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-75" d="M 1562 -83 
+Q 986 -83 694 310 
+Q 403 704 403 1504 
+L 403 3347 
+L 1216 3347 
+L 1216 1594 
+Q 1216 1088 1369 838 
+Q 1523 589 1843 589 
+Q 2029 589 2169 681 
+Q 2310 774 2412 944 
+Q 2515 1114 2576 1338 
+Q 2637 1562 2650 1830 
+L 2650 3347 
+L 3456 3347 
+L 3456 1376 
+L 3456 0 
+L 2790 0 
+L 2803 1056 
+L 2688 1056 
+Q 2605 653 2454 403 
+Q 2304 154 2086 35 
+Q 1869 -83 1562 -83 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-64" d="M 1651 -83 
+Q 1229 -83 918 134 
+Q 608 352 441 745 
+Q 275 1139 275 1677 
+Q 275 2182 428 2576 
+Q 582 2970 880 3197 
+Q 1178 3424 1619 3424 
+Q 1958 3424 2179 3293 
+Q 2400 3162 2541 2928 
+Q 2682 2694 2765 2381 
+L 2899 2381 
+Q 2861 2579 2829 2777 
+Q 2797 2976 2774 3158 
+Q 2752 3341 2752 3488 
+L 2752 4544 
+L 3565 4544 
+L 3565 1645 
+L 3565 0 
+L 2880 0 
+L 2893 947 
+L 2771 947 
+Q 2701 614 2553 384 
+Q 2406 154 2185 35 
+Q 1965 -83 1651 -83 
+z
+M 1907 582 
+Q 2118 582 2278 681 
+Q 2438 781 2544 934 
+Q 2650 1088 2704 1270 
+Q 2758 1453 2758 1613 
+L 2758 1722 
+Q 2758 1843 2723 1984 
+Q 2688 2125 2621 2262 
+Q 2554 2400 2448 2512 
+Q 2342 2624 2204 2691 
+Q 2067 2758 1901 2758 
+Q 1651 2758 1478 2617 
+Q 1306 2477 1213 2233 
+Q 1120 1990 1120 1664 
+Q 1120 1338 1216 1094 
+Q 1312 851 1488 716 
+Q 1664 582 1907 582 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-3b" d="M 27 -851 
+Q 142 -557 190 -307 
+Q 238 -58 248 185 
+Q 258 429 258 698 
+L 1006 698 
+Q 1006 294 958 3 
+Q 910 -288 830 -496 
+Q 750 -704 661 -851 
+L 27 -851 
+z
+M 598 2227 
+Q 336 2227 201 2342 
+Q 67 2458 67 2701 
+Q 67 2950 201 3065 
+Q 336 3181 605 3181 
+Q 874 3181 1011 3065 
+Q 1149 2950 1149 2701 
+Q 1149 2227 598 2227 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-76" d="M 1229 0 
+L 83 3341 
+L 979 3341 
+L 1754 646 
+L 1850 646 
+L 2624 3341 
+L 3494 3341 
+L 2342 0 
+L 1229 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-72" d="M 454 0 
+L 454 1677 
+L 454 3347 
+L 1133 3347 
+L 1120 2195 
+L 1235 2195 
+Q 1293 2605 1414 2877 
+Q 1536 3149 1753 3286 
+Q 1971 3424 2291 3424 
+Q 2355 3424 2428 3417 
+Q 2502 3411 2592 3386 
+L 2560 2534 
+Q 2458 2573 2352 2589 
+Q 2246 2605 2157 2605 
+Q 1907 2605 1724 2477 
+Q 1542 2349 1430 2115 
+Q 1318 1882 1261 1562 
+L 1261 0 
+L 454 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-79" d="M 1696 -1146 
+Q 1440 -1146 1177 -1094 
+Q 915 -1043 688 -937 
+Q 461 -832 307 -666 
+L 582 0 
+Q 768 -211 1062 -320 
+Q 1357 -429 1658 -429 
+Q 2010 -429 2240 -285 
+Q 2470 -141 2592 160 
+Q 2714 461 2726 909 
+L 2771 1517 
+L 2637 1517 
+Q 2573 1082 2425 810 
+Q 2278 538 2057 413 
+Q 1837 288 1542 288 
+Q 1178 288 928 473 
+Q 678 659 553 1024 
+Q 429 1389 429 1926 
+L 429 3347 
+L 1242 3347 
+L 1242 2112 
+Q 1242 1510 1389 1238 
+Q 1536 966 1837 966 
+Q 1997 966 2131 1052 
+Q 2266 1139 2358 1302 
+Q 2451 1466 2505 1709 
+Q 2560 1952 2566 2266 
+L 2566 3347 
+L 3379 3347 
+L 3379 877 
+Q 3379 474 3312 150 
+Q 3245 -173 3110 -413 
+Q 2976 -653 2774 -819 
+Q 2573 -986 2304 -1066 
+Q 2035 -1146 1696 -1146 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-31" d="M 819 0 
+L 819 3008 
+L 198 3008 
+L 198 3718 
+Q 499 3718 694 3820 
+Q 890 3923 947 4224 
+L 1632 4224 
+L 1632 0 
+L 819 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-36" d="M 2234 -96 
+Q 1318 -96 828 457 
+Q 339 1011 339 2074 
+Q 339 2790 560 3292 
+Q 781 3795 1197 4060 
+Q 1613 4326 2202 4326 
+Q 2502 4326 2758 4252 
+Q 3014 4179 3212 4028 
+Q 3411 3878 3539 3651 
+Q 3667 3424 3712 3123 
+L 2950 2925 
+Q 2918 3194 2796 3347 
+Q 2675 3501 2505 3568 
+Q 2336 3635 2157 3635 
+Q 1888 3635 1693 3510 
+Q 1498 3386 1376 3162 
+Q 1254 2938 1196 2656 
+Q 1139 2374 1139 2061 
+Q 1139 1894 1158 1692 
+Q 1178 1491 1222 1312 
+L 1280 1312 
+Q 1267 1670 1376 1920 
+Q 1485 2170 1670 2323 
+Q 1856 2477 2083 2544 
+Q 2310 2611 2534 2611 
+Q 2880 2611 3177 2467 
+Q 3475 2323 3657 2035 
+Q 3840 1747 3840 1318 
+Q 3840 1056 3753 803 
+Q 3667 550 3478 345 
+Q 3290 141 2982 22 
+Q 2675 -96 2234 -96 
+z
+M 2195 563 
+Q 2406 563 2560 620 
+Q 2714 678 2819 780 
+Q 2925 883 2976 1017 
+Q 3027 1152 3027 1306 
+Q 3027 1542 2921 1705 
+Q 2816 1869 2646 1952 
+Q 2477 2035 2266 2035 
+Q 2029 2035 1843 1932 
+Q 1658 1830 1549 1648 
+Q 1440 1466 1440 1216 
+Q 1440 1024 1507 899 
+Q 1574 774 1683 697 
+Q 1792 621 1926 592 
+Q 2061 563 2195 563 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-6b" d="M 454 0 
+L 454 4550 
+L 1248 4550 
+L 1248 1997 
+Q 1466 2131 1664 2294 
+Q 1862 2458 2028 2637 
+Q 2195 2816 2323 2998 
+Q 2451 3181 2534 3347 
+L 3462 3347 
+Q 3360 3098 3193 2854 
+Q 3027 2611 2806 2406 
+Q 2586 2202 2310 2051 
+Q 2035 1901 1722 1843 
+L 1722 1754 
+Q 2118 1811 2387 1715 
+Q 2656 1619 2841 1427 
+Q 3027 1235 3152 982 
+Q 3277 730 3386 467 
+L 3552 0 
+L 2662 0 
+L 2560 307 
+Q 2438 627 2307 873 
+Q 2176 1120 1981 1257 
+Q 1786 1395 1478 1395 
+L 1248 1395 
+L 1248 0 
+L 454 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-48" d="M 3277 0 
+L 3277 4224 
+L 4083 4224 
+L 4083 0 
+L 3277 0 
+z
+M 499 0 
+L 499 4224 
+L 1306 4224 
+L 1306 0 
+L 499 0 
+z
+M 954 1811 
+L 954 2477 
+L 3597 2477 
+L 3597 1811 
+L 954 1811 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartSemiBold-7a" d="M 224 0 
+L 224 691 
+L 2003 2598 
+L 2003 2688 
+L 250 2688 
+L 250 3347 
+L 3040 3347 
+L 3040 2669 
+L 1235 749 
+L 1235 666 
+L 3053 666 
+L 3053 0 
+L 224 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#SpecimenChartSemiBold-39"/>
+     <use xlink:href="#SpecimenChartSemiBold-20" transform="translate(64.599991 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-63" transform="translate(88.399979 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-6c" transform="translate(144.399963 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-69" transform="translate(170.999954 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-70" transform="translate(197.799942 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-73" transform="translate(260.59993 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-20" transform="translate(314.499924 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-62" transform="translate(338.299911 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-6f" transform="translate(401.099899 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-74" transform="translate(461.799896 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-68" transform="translate(500.69989 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-20" transform="translate(562.599884 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-61" transform="translate(586.399872 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-73" transform="translate(643.999863 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-73" transform="translate(697.899857 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-69" transform="translate(751.79985 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-67" transform="translate(778.599838 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-6e" transform="translate(838.099823 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-6d" transform="translate(899.999817 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-65" transform="translate(992.899811 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-6e" transform="translate(1050.499802 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-74" transform="translate(1112.399796 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-73" transform="translate(1151.299789 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-20" transform="translate(1205.199783 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-75" transform="translate(1228.999771 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-73" transform="translate(1290.099762 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-65" transform="translate(1343.999756 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-64" transform="translate(1401.599747 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-3b" transform="translate(1464.399734 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-20" transform="translate(1484.799728 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-65" transform="translate(1508.599716 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-76" transform="translate(1566.199707 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-65" transform="translate(1622.099701 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-72" transform="translate(1679.699692 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-79" transform="translate(1721.899689 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-20" transform="translate(1781.599686 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-61" transform="translate(1805.399673 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-72" transform="translate(1862.999664 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-72" transform="translate(1905.199661 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-61" transform="translate(1947.399658 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-79" transform="translate(2004.999649 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-20" transform="translate(2064.699646 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-64" transform="translate(2088.499634 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-65" transform="translate(2151.299622 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-63" transform="translate(2208.899612 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-6c" transform="translate(2264.899597 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-61" transform="translate(2291.499588 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-72" transform="translate(2349.099579 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-65" transform="translate(2391.299576 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-64" transform="translate(2448.899567 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-20" transform="translate(2511.699554 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-61" transform="translate(2535.499542 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-73" transform="translate(2593.099533 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-20" transform="translate(2646.999527 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-31" transform="translate(2670.799515 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-36" transform="translate(2704.099503 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-20" transform="translate(2769.2995 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-6b" transform="translate(2793.099487 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-48" transform="translate(2850.699478 0)"/>
+     <use xlink:href="#SpecimenChartSemiBold-7a" transform="translate(2922.299469 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_17">
+    <path d="M 53.598125 271.075 
+L 60.598125 271.075 
+L 67.598125 271.075 
+" style="fill: none; stroke: #121211; stroke-width: 1.5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mark2" x="60.598125" y="271.075" style="fill: #121211; stroke: #121211"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- wav2vec2-base-960h (assignment 13) -->
+    <g style="fill: #121211" transform="translate(73.198125 273.525) scale(0.08 -0.08)">
+     <defs>
+      <path id="SpecimenChartRegular-77" d="M 1037 0 
+L 160 3309 
+L 762 3309 
+L 1414 493 
+L 1517 493 
+L 2214 3309 
+L 2970 3309 
+L 3674 493 
+L 3770 493 
+L 4422 3309 
+L 5018 3309 
+L 4128 0 
+L 3309 0 
+L 2624 2810 
+L 2547 2810 
+L 1862 0 
+L 1037 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartRegular-76" d="M 1306 0 
+L 122 3302 
+L 768 3302 
+L 1670 493 
+L 1760 493 
+L 2656 3302 
+L 3290 3302 
+L 2112 0 
+L 1306 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartRegular-67" d="M 1741 -1120 
+Q 1216 -1120 880 -1040 
+Q 544 -960 384 -797 
+Q 224 -634 224 -390 
+Q 224 -96 454 96 
+Q 685 288 1152 352 
+L 1152 467 
+Q 813 467 640 550 
+Q 467 634 467 800 
+Q 467 973 640 1091 
+Q 813 1210 1203 1312 
+L 1203 1434 
+Q 813 1440 608 1667 
+Q 403 1894 403 2259 
+Q 403 2586 579 2826 
+Q 755 3066 1091 3197 
+Q 1427 3328 1894 3328 
+L 3456 3328 
+L 3456 2835 
+L 2432 2995 
+L 2432 2874 
+Q 2803 2797 3001 2614 
+Q 3200 2432 3200 2125 
+Q 3200 1850 3040 1645 
+Q 2880 1440 2569 1328 
+Q 2259 1216 1805 1216 
+Q 1715 1216 1616 1225 
+Q 1517 1235 1357 1261 
+Q 1184 1152 1078 1062 
+Q 973 973 973 902 
+Q 973 832 1072 790 
+Q 1171 749 1312 736 
+Q 1453 723 1574 723 
+L 2323 723 
+Q 2451 723 2646 697 
+Q 2842 672 3037 589 
+Q 3232 506 3366 333 
+Q 3501 160 3501 -147 
+Q 3501 -493 3296 -710 
+Q 3091 -928 2700 -1024 
+Q 2310 -1120 1741 -1120 
+z
+M 1754 -640 
+Q 2176 -640 2445 -585 
+Q 2714 -531 2838 -416 
+Q 2963 -301 2963 -122 
+Q 2963 45 2876 137 
+Q 2790 230 2662 268 
+Q 2534 307 2406 316 
+Q 2278 326 2189 326 
+L 1440 326 
+Q 1069 243 928 96 
+Q 787 -51 787 -218 
+Q 787 -397 915 -486 
+Q 1043 -576 1264 -608 
+Q 1485 -640 1754 -640 
+z
+M 1830 1594 
+Q 2234 1594 2438 1760 
+Q 2643 1926 2643 2208 
+Q 2643 2509 2435 2704 
+Q 2227 2899 1811 2899 
+Q 1408 2899 1193 2713 
+Q 979 2528 979 2234 
+Q 979 2042 1078 1898 
+Q 1178 1754 1366 1674 
+Q 1555 1594 1830 1594 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#SpecimenChartRegular-77"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(80.899994 0)"/>
+     <use xlink:href="#SpecimenChartRegular-76" transform="translate(136.599991 0)"/>
+     <use xlink:href="#SpecimenChartRegular-32" transform="translate(189.899979 0)"/>
+     <use xlink:href="#SpecimenChartRegular-76" transform="translate(247.199966 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(300.499954 0)"/>
+     <use xlink:href="#SpecimenChartRegular-63" transform="translate(356.899948 0)"/>
+     <use xlink:href="#SpecimenChartRegular-32" transform="translate(411.799942 0)"/>
+     <use xlink:href="#SpecimenChartRegular-2d" transform="translate(469.09993 0)"/>
+     <use xlink:href="#SpecimenChartRegular-62" transform="translate(502.299927 0)"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(563.099915 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(618.799911 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(671.799896 0)"/>
+     <use xlink:href="#SpecimenChartRegular-2d" transform="translate(728.19989 0)"/>
+     <use xlink:href="#SpecimenChartRegular-39" transform="translate(761.399887 0)"/>
+     <use xlink:href="#SpecimenChartRegular-36" transform="translate(824.899872 0)"/>
+     <use xlink:href="#SpecimenChartRegular-30" transform="translate(888.999863 0)"/>
+     <use xlink:href="#SpecimenChartRegular-68" transform="translate(954.099854 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(1013.699844 0)"/>
+     <use xlink:href="#SpecimenChartRegular-28" transform="translate(1038.999832 0)"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(1068.699829 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(1124.399826 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(1177.399811 0)"/>
+     <use xlink:href="#SpecimenChartRegular-69" transform="translate(1230.399796 0)"/>
+     <use xlink:href="#SpecimenChartRegular-67" transform="translate(1255.39978 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6e" transform="translate(1313.599777 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6d" transform="translate(1373.199768 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(1462.699753 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6e" transform="translate(1519.099747 0)"/>
+     <use xlink:href="#SpecimenChartRegular-74" transform="translate(1578.699738 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(1615.799728 0)"/>
+     <use xlink:href="#SpecimenChartRegular-31" transform="translate(1641.099716 0)"/>
+     <use xlink:href="#SpecimenChartRegular-33" transform="translate(1671.699707 0)"/>
+     <use xlink:href="#SpecimenChartRegular-29" transform="translate(1730.699692 0)"/>
+    </g>
+   </g>
+   <g id="line2d_18">
+    <path d="M 53.598125 281.6625 
+L 60.598125 281.6625 
+L 67.598125 281.6625 
+" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #121211; stroke-width: 1.5"/>
+    <g>
+     <use xlink:href="#mark3" x="60.598125" y="281.6625" style="fill: #121211; stroke: #121211; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- wav2vec2-base-960h (assignment 14) -->
+    <g style="fill: #121211" transform="translate(73.198125 284.1125) scale(0.08 -0.08)">
+     <use xlink:href="#SpecimenChartRegular-77"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(80.899994 0)"/>
+     <use xlink:href="#SpecimenChartRegular-76" transform="translate(136.599991 0)"/>
+     <use xlink:href="#SpecimenChartRegular-32" transform="translate(189.899979 0)"/>
+     <use xlink:href="#SpecimenChartRegular-76" transform="translate(247.199966 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(300.499954 0)"/>
+     <use xlink:href="#SpecimenChartRegular-63" transform="translate(356.899948 0)"/>
+     <use xlink:href="#SpecimenChartRegular-32" transform="translate(411.799942 0)"/>
+     <use xlink:href="#SpecimenChartRegular-2d" transform="translate(469.09993 0)"/>
+     <use xlink:href="#SpecimenChartRegular-62" transform="translate(502.299927 0)"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(563.099915 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(618.799911 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(671.799896 0)"/>
+     <use xlink:href="#SpecimenChartRegular-2d" transform="translate(728.19989 0)"/>
+     <use xlink:href="#SpecimenChartRegular-39" transform="translate(761.399887 0)"/>
+     <use xlink:href="#SpecimenChartRegular-36" transform="translate(824.899872 0)"/>
+     <use xlink:href="#SpecimenChartRegular-30" transform="translate(888.999863 0)"/>
+     <use xlink:href="#SpecimenChartRegular-68" transform="translate(954.099854 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(1013.699844 0)"/>
+     <use xlink:href="#SpecimenChartRegular-28" transform="translate(1038.999832 0)"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(1068.699829 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(1124.399826 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(1177.399811 0)"/>
+     <use xlink:href="#SpecimenChartRegular-69" transform="translate(1230.399796 0)"/>
+     <use xlink:href="#SpecimenChartRegular-67" transform="translate(1255.39978 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6e" transform="translate(1313.599777 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6d" transform="translate(1373.199768 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(1462.699753 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6e" transform="translate(1519.099747 0)"/>
+     <use xlink:href="#SpecimenChartRegular-74" transform="translate(1578.699738 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(1615.799728 0)"/>
+     <use xlink:href="#SpecimenChartRegular-31" transform="translate(1641.099716 0)"/>
+     <use xlink:href="#SpecimenChartRegular-34" transform="translate(1671.699707 0)"/>
+     <use xlink:href="#SpecimenChartRegular-29" transform="translate(1729.799698 0)"/>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <path d="M 53.598125 292.25 
+L 60.598125 292.25 
+L 67.598125 292.25 
+" style="fill: none; stroke: #944f04; stroke-width: 1.5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mark4" x="60.598125" y="292.25" style="fill: #944f04; stroke: #944f04"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- whisper-small generate() (assignment 13) -->
+    <g style="fill: #121211" transform="translate(73.198125 294.7) scale(0.08 -0.08)">
+     <use xlink:href="#SpecimenChartRegular-77"/>
+     <use xlink:href="#SpecimenChartRegular-68" transform="translate(80.899994 0)"/>
+     <use xlink:href="#SpecimenChartRegular-69" transform="translate(140.499985 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(165.499969 0)"/>
+     <use xlink:href="#SpecimenChartRegular-70" transform="translate(218.499954 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(279.299942 0)"/>
+     <use xlink:href="#SpecimenChartRegular-72" transform="translate(335.699936 0)"/>
+     <use xlink:href="#SpecimenChartRegular-2d" transform="translate(375.59993 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(408.799927 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6d" transform="translate(461.799911 0)"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(551.299896 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6c" transform="translate(606.999893 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6c" transform="translate(631.799881 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(656.599869 0)"/>
+     <use xlink:href="#SpecimenChartRegular-67" transform="translate(681.899857 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(740.099854 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6e" transform="translate(796.499847 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(856.099838 0)"/>
+     <use xlink:href="#SpecimenChartRegular-72" transform="translate(912.499832 0)"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(952.399826 0)"/>
+     <use xlink:href="#SpecimenChartRegular-74" transform="translate(1008.099823 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(1045.199814 0)"/>
+     <use xlink:href="#SpecimenChartRegular-28" transform="translate(1101.599808 0)"/>
+     <use xlink:href="#SpecimenChartRegular-29" transform="translate(1131.299805 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(1158.999802 0)"/>
+     <use xlink:href="#SpecimenChartRegular-28" transform="translate(1184.299789 0)"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(1213.999786 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(1269.699783 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(1322.699768 0)"/>
+     <use xlink:href="#SpecimenChartRegular-69" transform="translate(1375.699753 0)"/>
+     <use xlink:href="#SpecimenChartRegular-67" transform="translate(1400.699738 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6e" transform="translate(1458.899734 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6d" transform="translate(1518.499725 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(1607.99971 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6e" transform="translate(1664.399704 0)"/>
+     <use xlink:href="#SpecimenChartRegular-74" transform="translate(1723.999695 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(1761.099686 0)"/>
+     <use xlink:href="#SpecimenChartRegular-31" transform="translate(1786.399673 0)"/>
+     <use xlink:href="#SpecimenChartRegular-33" transform="translate(1816.999664 0)"/>
+     <use xlink:href="#SpecimenChartRegular-29" transform="translate(1875.999649 0)"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <path d="M 239.480625 271.075 
+L 246.480625 271.075 
+L 253.480625 271.075 
+" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #944f04; stroke-width: 1.5"/>
+    <g>
+     <use xlink:href="#mark5" x="246.480625" y="271.075" style="fill: #944f04; stroke: #944f04; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- whisper-small pipeline() (assignment 14) -->
+    <g style="fill: #121211" transform="translate(259.080625 273.525) scale(0.08 -0.08)">
+     <use xlink:href="#SpecimenChartRegular-77"/>
+     <use xlink:href="#SpecimenChartRegular-68" transform="translate(80.899994 0)"/>
+     <use xlink:href="#SpecimenChartRegular-69" transform="translate(140.499985 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(165.499969 0)"/>
+     <use xlink:href="#SpecimenChartRegular-70" transform="translate(218.499954 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(279.299942 0)"/>
+     <use xlink:href="#SpecimenChartRegular-72" transform="translate(335.699936 0)"/>
+     <use xlink:href="#SpecimenChartRegular-2d" transform="translate(375.59993 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(408.799927 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6d" transform="translate(461.799911 0)"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(551.299896 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6c" transform="translate(606.999893 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6c" transform="translate(631.799881 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(656.599869 0)"/>
+     <use xlink:href="#SpecimenChartRegular-70" transform="translate(681.899857 0)"/>
+     <use xlink:href="#SpecimenChartRegular-69" transform="translate(742.699844 0)"/>
+     <use xlink:href="#SpecimenChartRegular-70" transform="translate(767.699829 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(828.499817 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6c" transform="translate(884.899811 0)"/>
+     <use xlink:href="#SpecimenChartRegular-69" transform="translate(909.699799 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6e" transform="translate(934.699783 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(994.299774 0)"/>
+     <use xlink:href="#SpecimenChartRegular-28" transform="translate(1050.699768 0)"/>
+     <use xlink:href="#SpecimenChartRegular-29" transform="translate(1080.399765 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(1108.099762 0)"/>
+     <use xlink:href="#SpecimenChartRegular-28" transform="translate(1133.39975 0)"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(1163.099747 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(1218.799744 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(1271.799728 0)"/>
+     <use xlink:href="#SpecimenChartRegular-69" transform="translate(1324.799713 0)"/>
+     <use xlink:href="#SpecimenChartRegular-67" transform="translate(1349.799698 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6e" transform="translate(1407.999695 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6d" transform="translate(1467.599686 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(1557.09967 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6e" transform="translate(1613.499664 0)"/>
+     <use xlink:href="#SpecimenChartRegular-74" transform="translate(1673.099655 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(1710.199646 0)"/>
+     <use xlink:href="#SpecimenChartRegular-31" transform="translate(1735.499634 0)"/>
+     <use xlink:href="#SpecimenChartRegular-34" transform="translate(1766.099625 0)"/>
+     <use xlink:href="#SpecimenChartRegular-29" transform="translate(1824.199615 0)"/>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <path d="M 239.480625 281.6625 
+L 246.480625 281.6625 
+L 253.480625 281.6625 
+" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #96968f; stroke-width: 1.5"/>
+    <g>
+     <use xlink:href="#mark6" x="246.480625" y="281.6625" style="fill: #96968f; stroke: #96968f; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- SpeechT5 ASR, capped (assignment 14) -->
+    <g style="fill: #121211" transform="translate(259.080625 284.1125) scale(0.08 -0.08)">
+     <defs>
+      <path id="SpecimenChartRegular-53" d="M 2029 -83 
+Q 1606 -83 1289 6 
+Q 973 96 758 272 
+Q 544 448 441 704 
+Q 339 960 352 1299 
+L 883 1414 
+Q 858 1082 992 858 
+Q 1126 634 1401 522 
+Q 1677 410 2048 410 
+Q 2406 410 2656 499 
+Q 2906 589 3030 749 
+Q 3155 909 3155 1114 
+Q 3155 1344 3008 1478 
+Q 2861 1613 2614 1686 
+Q 2368 1760 2067 1824 
+Q 1773 1888 1478 1971 
+Q 1184 2054 950 2185 
+Q 717 2317 573 2531 
+Q 429 2746 429 3078 
+Q 429 3456 617 3731 
+Q 806 4006 1152 4156 
+Q 1498 4307 1965 4307 
+Q 2426 4307 2787 4160 
+Q 3149 4013 3360 3728 
+Q 3571 3443 3584 3027 
+L 3034 2893 
+Q 3034 3123 2954 3299 
+Q 2874 3475 2733 3587 
+Q 2592 3699 2393 3760 
+Q 2195 3821 1958 3821 
+Q 1670 3821 1452 3731 
+Q 1235 3642 1113 3488 
+Q 992 3334 992 3123 
+Q 992 2874 1168 2730 
+Q 1344 2586 1625 2502 
+Q 1907 2419 2227 2349 
+Q 2502 2291 2768 2211 
+Q 3034 2131 3251 2000 
+Q 3469 1869 3597 1657 
+Q 3725 1446 3725 1120 
+Q 3725 755 3536 486 
+Q 3347 218 2969 67 
+Q 2592 -83 2029 -83 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartRegular-54" d="M 1446 0 
+L 1446 4224 
+L 2035 4224 
+L 2035 0 
+L 1446 0 
+z
+M 160 3712 
+L 160 4224 
+L 3322 4224 
+L 3322 3712 
+L 160 3712 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartRegular-41" d="M 192 0 
+L 1677 4224 
+L 2534 4224 
+L 4019 0 
+L 3386 0 
+L 2144 3731 
+L 2067 3731 
+L 826 0 
+L 192 0 
+z
+M 896 947 
+L 896 1395 
+L 3386 1395 
+L 3386 947 
+L 896 947 
+z
+" transform="scale(0.015625)"/>
+      <path id="SpecimenChartRegular-2c" d="M 6 -877 
+Q 122 -576 170 -339 
+Q 218 -102 227 106 
+Q 237 314 237 518 
+L 794 518 
+Q 794 186 752 -73 
+Q 710 -333 640 -528 
+Q 570 -723 493 -877 
+L 6 -877 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#SpecimenChartRegular-53"/>
+     <use xlink:href="#SpecimenChartRegular-70" transform="translate(63.499985 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(124.299973 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(180.699966 0)"/>
+     <use xlink:href="#SpecimenChartRegular-63" transform="translate(237.09996 0)"/>
+     <use xlink:href="#SpecimenChartRegular-68" transform="translate(291.999954 0)"/>
+     <use xlink:href="#SpecimenChartRegular-54" transform="translate(351.599945 0)"/>
+     <use xlink:href="#SpecimenChartRegular-35" transform="translate(405.999939 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(465.399933 0)"/>
+     <use xlink:href="#SpecimenChartRegular-41" transform="translate(490.699921 0)"/>
+     <use xlink:href="#SpecimenChartRegular-53" transform="translate(556.399918 0)"/>
+     <use xlink:href="#SpecimenChartRegular-52" transform="translate(619.899902 0)"/>
+     <use xlink:href="#SpecimenChartRegular-2c" transform="translate(684.899887 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(699.799881 0)"/>
+     <use xlink:href="#SpecimenChartRegular-63" transform="translate(725.099869 0)"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(779.999863 0)"/>
+     <use xlink:href="#SpecimenChartRegular-70" transform="translate(835.69986 0)"/>
+     <use xlink:href="#SpecimenChartRegular-70" transform="translate(896.499847 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(957.299835 0)"/>
+     <use xlink:href="#SpecimenChartRegular-64" transform="translate(1013.699829 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(1074.399826 0)"/>
+     <use xlink:href="#SpecimenChartRegular-28" transform="translate(1099.699814 0)"/>
+     <use xlink:href="#SpecimenChartRegular-61" transform="translate(1129.399811 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(1185.099808 0)"/>
+     <use xlink:href="#SpecimenChartRegular-73" transform="translate(1238.099792 0)"/>
+     <use xlink:href="#SpecimenChartRegular-69" transform="translate(1291.099777 0)"/>
+     <use xlink:href="#SpecimenChartRegular-67" transform="translate(1316.099762 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6e" transform="translate(1374.299759 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6d" transform="translate(1433.89975 0)"/>
+     <use xlink:href="#SpecimenChartRegular-65" transform="translate(1523.399734 0)"/>
+     <use xlink:href="#SpecimenChartRegular-6e" transform="translate(1579.799728 0)"/>
+     <use xlink:href="#SpecimenChartRegular-74" transform="translate(1639.399719 0)"/>
+     <use xlink:href="#SpecimenChartRegular-20" transform="translate(1676.49971 0)"/>
+     <use xlink:href="#SpecimenChartRegular-31" transform="translate(1701.799698 0)"/>
+     <use xlink:href="#SpecimenChartRegular-34" transform="translate(1732.399689 0)"/>
+     <use xlink:href="#SpecimenChartRegular-29" transform="translate(1790.49968 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="clip7">
+   <rect x="41.87" y="22.2" width="409.21" height="179.992"/>
+  </clipPath>
+ </defs>
+</svg>

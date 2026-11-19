@@ -1,0 +1,31 @@
+{
+  "sets": 115899,
+  "strings": 2670,
+  "photos": 95,
+  "photos_with_L3": 59,
+  "far_real_set_sizes": {
+    "10": 17200
+  },
+  "far_null_set_sizes": {
+    "10": 17200
+  },
+  "near_real_set_sizes": {
+    "5": 249
+  },
+  "near_null_set_sizes": {
+    "4": 50,
+    "5": 12400
+  },
+  "fixed_real_set_sizes": {
+    "10": 17200
+  },
+  "fixed_null_set_sizes": {
+    "10": 17200
+  },
+  "far5_real_set_sizes": {
+    "5": 17200
+  },
+  "far5_null_set_sizes": {
+    "5": 17200
+  }
+}

@@ -1,0 +1,10 @@
+\section{Introduction}
+
+Chapters~8 and~9 of \emph{Hands-On Generative AI with Transformers and Diffusion Models}~\cite{sanseviero2024} cover creative uses of text-to-image models and audio generation. Assignment~13 in CS 6078 ran the course's scripts for those chapters, labeled GA18B, GA18C, GA19B, and GA19C, and then extended them. GA18B and GA18C prompt SDXL~\cite{podell2024} with a reference image through IP-Adapter~\cite{ye2023}: GA18B with one scale for every adapter layer, GA18C with the adapter on one attention layer only. GA19C generates speech with Bark~\cite{bark}. GA19B, speech recognition, ran four recognizers on recorded banking calls and tested wrongly declared sampling rates; those runs are reported, with a second assignment's on overlapping sets of the same calls, in the companion study \texttt{asr-tts-generativeaudio-study} in this repository, and this paper uses them only to name the recognizer that transcribed Bark's output.
+
+The study asks three questions, each answered for the images, prompts, and seeds that were run:
+\begin{itemize}
+\item How does IP-Adapter's scale move an image between ignoring the reference and following it, with and without a text prompt?
+\item Which attention layers carry a reference's style in GA18C's one-layer setting, and how does that setting compare with one scale on every layer?
+\item How do Bark's output and its generation time change with the seed and the text?
+\end{itemize}

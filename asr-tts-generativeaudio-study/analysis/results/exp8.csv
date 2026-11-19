@@ -1,0 +1,10 @@
+system,text,duration_sec,time_sec,heard,wer_logged,reused_from,wer,cer,word_errors,ref_words,time_per_audio_sec
+speecht5,hello_dog,1.248,0.7063840639998489,"Hello, my dog is cute.",0.0,,0.0,0.0,0,5,0.5660128717947507
+speecht5,llamas,1.536,0.8444231620001119,There are Lamas all around.,0.2,,0.2,0.037037037037037035,1,5,0.5497546627604896
+speecht5,banking_request,3.136,1.468268203999969,I need to transfer money from savings to checking today.,0.0,,0.0,0.0,0,10,0.46819776913264316
+mms_tts,hello_dog,2.08,0.4450884909999786,Tella my dog is cute.,0.2,,0.2,0.1,1,5,0.2139848514422974
+mms_tts,llamas,2.736,0.4299687479999647,There are little emiss all around.,0.4,,0.4,0.2962962962962963,2,5,0.15715232017542569
+mms_tts,banking_request,4.064,0.5656841219999933,I need to transfer money from savings to checking today.,0.0,,0.0,0.0,0,10,0.13919392765747865
+bark_preset,hello_dog,4.64,35.24049694099995,Hello. My dog is cute.,0.0,exp7_bark,0.0,0.0,0,5,7.594934685560334
+bark_preset,llamas,2.0,17.61263234299986,"Error, I'm sorry.",1.0,,1.0,0.7407407407407407,5,5,8.80631617149993
+bark_preset,banking_request,4.76,35.25001994599984,I need to transfer money from savings to checking today.,0.0,,0.0,0.0,0,10,7.40546637521005

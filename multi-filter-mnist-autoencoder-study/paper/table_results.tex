@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrrr}
+\toprule
+Filter & Model MSE & Model MAE & Identity$^{\mathrm{a}}$ & Affine input & Mean image \\
+\midrule
+BLUR & 0.0013 & 0.0208 & 0.0467 & 0.0192 & 0.0175 \\
+SMOOTH & 0.0034 & 0.0263 & 0.0055 & \textbf{0.0033} & 0.0451 \\
+EMBOSS & 0.0094 & 0.0514 & 0.1894 & 0.0483 & 0.0242 \\
+SHARPEN & 0.0131 & 0.0380 & \textbf{0.0019} & \textbf{0.0018} & 0.0771 \\
+EDGE\_ENHANCE & 0.0171 & 0.0419 & \textbf{0.0055} & \textbf{0.0053} & 0.0829 \\
+FIND\_EDGES & 0.0246 & 0.0583 & \textbf{0.0181} & \textbf{0.0166} & 0.0739 \\
+CONTOUR & 0.0317 & 0.0786 & 0.5824 & 0.1770 & 0.0858 \\
+\bottomrule
+\end{tabular}

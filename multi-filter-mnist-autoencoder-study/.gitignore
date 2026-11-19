@@ -1,0 +1,53 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Hidden/internal folders
+.etc/
+.hw5_submission/
+latex/figures/
+
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# MNIST raw data (large binary files)
+data/MNIST/raw/
+
+# PyTorch model files (large)
+*.pt
+*.pth
+
+# OS files
+Thumbs.db
+ehthumbs.db
+
+# Large media files (if any)
+*.png
+
+# Figures drawn from the full-test results are kept
+!hw5_results/full_filter_comparison/*/full_test/figures/*.png

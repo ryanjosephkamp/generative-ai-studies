@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-19",
+ "passed": 3412,
+ "failed": 0,
+ "line": "Checked November 19, 2026: 3,412 checks hold every per-image error, row value, rank, readout, and sentence on this plate to the study's per-image results, summary, and paper, and 0 failed.",
+ "groups": [
+  {
+   "name": "all 70,000 per-image errors and 10,000 labels are the study's, exactly, with the summary's baselines",
+   "passed": 45,
+   "failed": 0
+  },
+  {
+   "name": "every row value and rank, under all three measures and for all ten digits and the whole test, is worked out the same way here, with the paper's ranks and digit extremes",
+   "passed": 333,
+   "failed": 0
+  },
+  {
+   "name": "the scale holds every value under one log mapping, keeps each strip's shape under division, and all 210,000 image readouts, the marks, the picker, and the pointer rows say the study's values",
+   "passed": 2912,
+   "failed": 0
+  },
+  {
+   "name": "the sentence and the short announcement for every measure and digit say the values worked out here",
+   "passed": 74,
+   "failed": 0
+  },
+  {
+   "name": "the plate stands after the normalized-error figure, says what it measures, mounts its labels, waits for the reader, and its inks read in both printings",
+   "passed": 48,
+   "failed": 0
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# Speech study: analysis of the logged results (analysis/speech_analysis.py).
+# These are the versions that produced the committed tables and figures.
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.16.3
+jiwer==4.0.0
+matplotlib==3.10.7
+librosa==0.11.0

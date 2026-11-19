@@ -1,0 +1,55 @@
+experiment,script,seed,prompt,parameters_json,image_path,generation_time_sec,timestamp
+exp7,seed,GA17A,42,"Astronaut in a jungle, cold color palette, muted colors, detailed, 8k",default,toy_astronauts,0.5,,,exp7_seed_sensitivity/ga17a_seed_strength_0.50_seed42.png,1.609,2026-03-29 19:23:34
+exp7,seed,GA17A,123,"Astronaut in a jungle, cold color palette, muted colors, detailed, 8k",default,toy_astronauts,0.5,,,exp7_seed_sensitivity/ga17a_seed_strength_0.50_seed123.png,1.609,2026-03-29 19:23:36
+exp7,seed,GA17A,456,"Astronaut in a jungle, cold color palette, muted colors, detailed, 8k",default,toy_astronauts,0.5,,,exp7_seed_sensitivity/ga17a_seed_strength_0.50_seed456.png,1.615,2026-03-29 19:23:38
+exp7,seed,GA17A,789,"Astronaut in a jungle, cold color palette, muted colors, detailed, 8k",default,toy_astronauts,0.5,,,exp7_seed_sensitivity/ga17a_seed_strength_0.50_seed789.png,1.615,2026-03-29 19:23:40
+exp7,seed,GA17A,1024,"Astronaut in a jungle, cold color palette, muted colors, detailed, 8k",default,toy_astronauts,0.5,,,exp7_seed_sensitivity/ga17a_seed_strength_0.50_seed1024.png,1.614,2026-03-29 19:23:42
+exp7,seed,GA17A,2048,"Astronaut in a jungle, cold color palette, muted colors, detailed, 8k",default,toy_astronauts,0.5,,,exp7_seed_sensitivity/ga17a_seed_strength_0.50_seed2048.png,1.615,2026-03-29 19:23:44
+exp7,seed,GA17A,3000,"Astronaut in a jungle, cold color palette, muted colors, detailed, 8k",default,toy_astronauts,0.5,,,exp7_seed_sensitivity/ga17a_seed_strength_0.50_seed3000.png,1.613,2026-03-29 19:23:46
+exp7,seed,GA17A,4096,"Astronaut in a jungle, cold color palette, muted colors, detailed, 8k",default,toy_astronauts,0.5,,,exp7_seed_sensitivity/ga17a_seed_strength_0.50_seed4096.png,1.614,2026-03-29 19:23:48
+exp7,seed,GA17A,5555,"Astronaut in a jungle, cold color palette, muted colors, detailed, 8k",default,toy_astronauts,0.5,,,exp7_seed_sensitivity/ga17a_seed_strength_0.50_seed5555.png,1.613,2026-03-29 19:23:49
+exp7,seed,GA17A,9999,"Astronaut in a jungle, cold color palette, muted colors, detailed, 8k",default,toy_astronauts,0.5,,,exp7_seed_sensitivity/ga17a_seed_strength_0.50_seed9999.png,1.615,2026-03-29 19:23:51
+exp7,seed,GA17B,42,A majestic tiger sitting on a bench,default,0.8,50,40,,exp7_seed_sensitivity/ga17b_seed_s0.80_n50_seed42.png,4.545,2026-03-29 20:04:54
+exp7,seed,GA17B,42,A majestic tiger sitting on a bench,default,0.8,50,40,,exp7_seed_sensitivity/ga17b_seed_s0.80_n50_seed42.png,1.788,2026-03-29 20:12:28
+exp7,seed,GA17B,123,A majestic tiger sitting on a bench,default,0.8,50,40,,exp7_seed_sensitivity/ga17b_seed_s0.80_n50_seed123.png,1.783,2026-03-29 20:12:31
+exp7,seed,GA17B,456,A majestic tiger sitting on a bench,default,0.8,50,40,,exp7_seed_sensitivity/ga17b_seed_s0.80_n50_seed456.png,1.828,2026-03-29 20:12:32
+exp7,seed,GA17B,789,A majestic tiger sitting on a bench,default,0.8,50,40,,exp7_seed_sensitivity/ga17b_seed_s0.80_n50_seed789.png,1.765,2026-03-29 20:12:34
+exp7,seed,GA17B,1024,A majestic tiger sitting on a bench,default,0.8,50,40,,exp7_seed_sensitivity/ga17b_seed_s0.80_n50_seed1024.png,1.797,2026-03-29 20:12:36
+exp7,seed,GA17B,2048,A majestic tiger sitting on a bench,default,0.8,50,40,,exp7_seed_sensitivity/ga17b_seed_s0.80_n50_seed2048.png,1.791,2026-03-29 20:12:38
+exp7,seed,GA17B,3000,A majestic tiger sitting on a bench,default,0.8,50,40,,exp7_seed_sensitivity/ga17b_seed_s0.80_n50_seed3000.png,1.772,2026-03-29 20:12:40
+exp7,seed,GA17B,4096,A majestic tiger sitting on a bench,default,0.8,50,40,,exp7_seed_sensitivity/ga17b_seed_s0.80_n50_seed4096.png,1.804,2026-03-29 20:12:42
+exp7,seed,GA17B,5555,A majestic tiger sitting on a bench,default,0.8,50,40,,exp7_seed_sensitivity/ga17b_seed_s0.80_n50_seed5555.png,1.849,2026-03-29 20:12:44
+exp7,seed,GA17B,9999,A majestic tiger sitting on a bench,default,0.8,50,40,,exp7_seed_sensitivity/ga17b_seed_s0.80_n50_seed9999.png,1.787,2026-03-29 20:12:46
+exp7,seed,GA17C,42,a humanoid robot eating pasta,,,,,,,30,exp7_seed_sensitivity/ga17c_seed_seed42.png,3.467,2026-03-29 20:59:16
+exp7,seed,GA17C,42,a humanoid robot eating pasta,,,,,,,30,exp7_seed_sensitivity/ga17c_seed_seed42.png,1.62,2026-03-29 21:11:11
+exp7,seed,GA17C,123,a humanoid robot eating pasta,,,,,,,30,exp7_seed_sensitivity/ga17c_seed_seed123.png,1.62,2026-03-29 21:11:14
+exp7,seed,GA17C,456,a humanoid robot eating pasta,,,,,,,30,exp7_seed_sensitivity/ga17c_seed_seed456.png,1.622,2026-03-29 21:11:16
+exp7,seed,GA17C,789,a humanoid robot eating pasta,,,,,,,30,exp7_seed_sensitivity/ga17c_seed_seed789.png,1.623,2026-03-29 21:11:18
+exp7,seed,GA17C,1024,a humanoid robot eating pasta,,,,,,,30,exp7_seed_sensitivity/ga17c_seed_seed1024.png,1.621,2026-03-29 21:11:20
+exp7,seed,GA17C,2048,a humanoid robot eating pasta,,,,,,,30,exp7_seed_sensitivity/ga17c_seed_seed2048.png,1.624,2026-03-29 21:11:22
+exp7,seed,GA17C,3000,a humanoid robot eating pasta,,,,,,,30,exp7_seed_sensitivity/ga17c_seed_seed3000.png,1.624,2026-03-29 21:11:24
+exp7,seed,GA17C,4096,a humanoid robot eating pasta,,,,,,,30,exp7_seed_sensitivity/ga17c_seed_seed4096.png,1.621,2026-03-29 21:11:26
+exp7,seed,GA17C,5555,a humanoid robot eating pasta,,,,,,,30,exp7_seed_sensitivity/ga17c_seed_seed5555.png,1.619,2026-03-29 21:11:28
+exp7,seed,GA17C,9999,a humanoid robot eating pasta,,,,,,,30,exp7_seed_sensitivity/ga17c_seed_seed9999.png,1.623,2026-03-29 21:11:30
+exp7,seed,GA17D,42,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp7_seed_sensitivity/ga17d_seed_seed42.png,2.554,2026-03-29 21:41:25
+exp7,seed,GA17D,42,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp7_seed_sensitivity/ga17d_seed_seed42.png,1.361,2026-03-29 21:48:21
+exp7,seed,GA17D,123,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp7_seed_sensitivity/ga17d_seed_seed123.png,1.286,2026-03-29 21:48:23
+exp7,seed,GA17D,456,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp7_seed_sensitivity/ga17d_seed_seed456.png,1.381,2026-03-29 21:48:24
+exp7,seed,GA17D,789,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp7_seed_sensitivity/ga17d_seed_seed789.png,1.403,2026-03-29 21:48:26
+exp7,seed,GA17D,1024,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp7_seed_sensitivity/ga17d_seed_seed1024.png,1.398,2026-03-29 21:48:27
+exp7,seed,GA17D,2048,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp7_seed_sensitivity/ga17d_seed_seed2048.png,1.404,2026-03-29 21:48:29
+exp7,seed,GA17D,3000,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp7_seed_sensitivity/ga17d_seed_seed3000.png,1.347,2026-03-29 21:48:30
+exp7,seed,GA17D,4096,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp7_seed_sensitivity/ga17d_seed_seed4096.png,1.315,2026-03-29 21:48:32
+exp7,seed,GA17D,5555,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp7_seed_sensitivity/ga17d_seed_seed5555.png,1.251,2026-03-29 21:48:33
+exp7,seed,GA17D,9999,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp7_seed_sensitivity/ga17d_seed_seed9999.png,1.233,2026-03-29 21:48:34
+exp7,seed,GA17E,123,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp7_seed_sensitivity/ga17e_seed_skip0.20_seed123.png,2.918,3.228,6.146000000000001,2026-03-29 22:53:40
+exp7,seed,GA17E,42,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp7_seed_sensitivity/ga17e_seed_skip0.20_seed42.png,1.334,1.497,2.8310000000000004,2026-03-29 23:09:29
+exp7,seed,GA17E,123,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp7_seed_sensitivity/ga17e_seed_skip0.20_seed123.png,1.34,1.529,2.8689999999999998,2026-03-29 23:09:33
+exp7,seed,GA17E,456,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp7_seed_sensitivity/ga17e_seed_skip0.20_seed456.png,1.364,1.469,2.833,2026-03-29 23:09:36
+exp7,seed,GA17E,789,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp7_seed_sensitivity/ga17e_seed_skip0.20_seed789.png,1.288,1.51,2.798,2026-03-29 23:09:38
+exp7,seed,GA17E,1024,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp7_seed_sensitivity/ga17e_seed_skip0.20_seed1024.png,1.348,1.525,2.873,2026-03-29 23:09:41
+exp7,seed,GA17E,2048,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp7_seed_sensitivity/ga17e_seed_skip0.20_seed2048.png,1.33,1.509,2.839,2026-03-29 23:09:44
+exp7,seed,GA17E,3000,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp7_seed_sensitivity/ga17e_seed_skip0.20_seed3000.png,1.38,1.515,2.8949999999999996,2026-03-29 23:09:47
+exp7,seed,GA17E,4096,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp7_seed_sensitivity/ga17e_seed_skip0.20_seed4096.png,1.327,1.502,2.8289999999999997,2026-03-29 23:09:50
+exp7,seed,GA17E,5555,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp7_seed_sensitivity/ga17e_seed_skip0.20_seed5555.png,1.363,1.524,2.887,2026-03-29 23:09:53
+exp7,seed,GA17E,9999,man_in_glasses,['glasses'],[True],0.2,50,[1.5],[0.95],exp7_seed_sensitivity/ga17e_seed_skip0.20_seed9999.png,1.304,1.525,2.8289999999999997,2026-03-29 23:09:56

@@ -1,0 +1,39 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{url}
+\input{numbers.tex}
+\graphicspath{{../analysis/figures/}}
+
+% the PDF's own title and author, as a viewer's tab and file details show them
+\pdfinfo{/Title (Speech recognition on banking requests, and speech synthesis: model size, wrongly declared sampling rates, and three TTS systems checked by Whisper) /Author (Ryan Kamp)}
+\begin{document}
+
+\title{Speech recognition on banking requests, and speech synthesis: model size, wrongly declared sampling rates, and three TTS systems checked by Whisper}
+
+\author{\IEEEauthorblockN{Ryan Kamp}
+\IEEEauthorblockA{CS 6078 Generative AI, University of Cincinnati\\
+Coursework, Spring 2026 (Assignments 13 and 14); Combined and Revised November 2026}}
+
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/revision}
+\input{sections/introduction}
+\input{sections/methods}
+\input{sections/recognition}
+\input{sections/speed}
+\input{sections/longform}
+\input{sections/tts}
+\input{sections/cross}
+\input{sections/limitations}
+\input{sections/conclusion}
+{\raggedright\input{sections/reproducibility}\par}
+\input{sections/references}
+
+\end{document}

@@ -1,0 +1,36 @@
+{
+  "id": "pndm-trailing_p3_s42_g12.0_n002",
+  "arm": "pndm-trailing",
+  "scheduler": "pndm",
+  "spacing": "trailing",
+  "prompt_index": 3,
+  "prompt": "A close-up photo of a ceramic teapot on a wooden table",
+  "seed": 42,
+  "guidance": 12.0,
+  "steps": 2,
+  "timesteps": [
+    999,
+    499,
+    499
+  ],
+  "unet_passes": 3,
+  "unet_seconds": 0.1635,
+  "seconds": 0.3334,
+  "metrics": {
+    "num_inference_steps": 2,
+    "guidance_scale": 12.0,
+    "mean_pixel": 0.449308,
+    "std_pixel": 0.30587,
+    "saturation_pct": 19.9291,
+    "dynamic_range": 1.0,
+    "colorfulness": 0.022436,
+    "entropy": 7.317,
+    "generation_time_sec": 0.241
+  },
+  "files": {
+    "images/pndm-trailing_p3_s42_g12.0_n002.png": 424180,
+    "latents/pndm-trailing_p3_s42_g12.0_n002.npy": 32896
+  },
+  "session": "20261111_200927",
+  "finished": "2026-11-11T20:36:21"
+}

@@ -1,0 +1,76 @@
+experiment,sub_experiment,script,seed,base_prompt,edit_concepts,edit_guidance_scale,edit_warmup_steps,edit_threshold,edit_momentum_scale,edit_mom_beta,reverse_editing_direction,num_inference_steps,image_path,generation_time_sec,timestamp
+exp5,5a_gs1,GA17D,42,a photo of the face of a man,"smiling, smile",1,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs1_seed42.png,1.319,2026-03-29 21:46:30
+exp5,5a_gs1,GA17D,123,a photo of the face of a man,"smiling, smile",1,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs1_seed123.png,1.292,2026-03-29 21:46:32
+exp5,5a_gs1,GA17D,456,a photo of the face of a man,"smiling, smile",1,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs1_seed456.png,1.379,2026-03-29 21:46:33
+exp5,5a_gs2,GA17D,42,a photo of the face of a man,"smiling, smile",2,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs2_seed42.png,1.356,2026-03-29 21:46:35
+exp5,5a_gs2,GA17D,123,a photo of the face of a man,"smiling, smile",2,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs2_seed123.png,1.33,2026-03-29 21:46:36
+exp5,5a_gs2,GA17D,456,a photo of the face of a man,"smiling, smile",2,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs2_seed456.png,1.379,2026-03-29 21:46:38
+exp5,5a_gs4,GA17D,42,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs4_seed42.png,1.373,2026-03-29 21:46:39
+exp5,5a_gs4,GA17D,123,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs4_seed123.png,1.381,2026-03-29 21:46:41
+exp5,5a_gs4,GA17D,456,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs4_seed456.png,1.391,2026-03-29 21:46:42
+exp5,5a_gs6,GA17D,42,a photo of the face of a man,"smiling, smile",6,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs6_seed42.png,1.417,2026-03-29 21:46:44
+exp5,5a_gs6,GA17D,123,a photo of the face of a man,"smiling, smile",6,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs6_seed123.png,1.371,2026-03-29 21:46:45
+exp5,5a_gs6,GA17D,456,a photo of the face of a man,"smiling, smile",6,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs6_seed456.png,1.332,2026-03-29 21:46:47
+exp5,5a_gs8,GA17D,42,a photo of the face of a man,"smiling, smile",8,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs8_seed42.png,1.344,2026-03-29 21:46:48
+exp5,5a_gs8,GA17D,123,a photo of the face of a man,"smiling, smile",8,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs8_seed123.png,1.265,2026-03-29 21:46:49
+exp5,5a_gs8,GA17D,456,a photo of the face of a man,"smiling, smile",8,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs8_seed456.png,1.271,2026-03-29 21:46:51
+exp5,5a_gs12,GA17D,42,a photo of the face of a man,"smiling, smile",12,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs12_seed42.png,1.276,2026-03-29 21:46:52
+exp5,5a_gs12,GA17D,123,a photo of the face of a man,"smiling, smile",12,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs12_seed123.png,1.295,2026-03-29 21:46:54
+exp5,5a_gs12,GA17D,456,a photo of the face of a man,"smiling, smile",12,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs12_seed456.png,1.335,2026-03-29 21:46:55
+exp5,5a_gs16,GA17D,42,a photo of the face of a man,"smiling, smile",16,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs16_seed42.png,1.438,2026-03-29 21:46:57
+exp5,5a_gs16,GA17D,123,a photo of the face of a man,"smiling, smile",16,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs16_seed123.png,1.421,2026-03-29 21:46:58
+exp5,5a_gs16,GA17D,456,a photo of the face of a man,"smiling, smile",16,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs16_seed456.png,1.358,2026-03-29 21:47:00
+exp5,5a_gs20,GA17D,42,a photo of the face of a man,"smiling, smile",20,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs20_seed42.png,1.387,2026-03-29 21:47:01
+exp5,5a_gs20,GA17D,123,a photo of the face of a man,"smiling, smile",20,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs20_seed123.png,1.417,2026-03-29 21:47:03
+exp5,5a_gs20,GA17D,456,a photo of the face of a man,"smiling, smile",20,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5a_gs20_seed456.png,1.415,2026-03-29 21:47:04
+exp5,5b_t0.75,GA17D,96,a photo of the face of a man,"smiling, smile",4,10,0.75,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5b_t0.75_seed96.png,1.416,2026-03-29 21:47:06
+exp5,5b_t0.75,GA17D,42,a photo of the face of a man,"smiling, smile",4,10,0.75,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5b_t0.75_seed42.png,1.482,2026-03-29 21:47:07
+exp5,5b_t0.85,GA17D,96,a photo of the face of a man,"smiling, smile",4,10,0.85,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5b_t0.85_seed96.png,1.368,2026-03-29 21:47:09
+exp5,5b_t0.85,GA17D,42,a photo of the face of a man,"smiling, smile",4,10,0.85,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5b_t0.85_seed42.png,1.314,2026-03-29 21:47:10
+exp5,5b_t0.9,GA17D,96,a photo of the face of a man,"smiling, smile",4,10,0.9,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5b_t0.9_seed96.png,1.328,2026-03-29 21:47:12
+exp5,5b_t0.9,GA17D,42,a photo of the face of a man,"smiling, smile",4,10,0.9,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5b_t0.9_seed42.png,1.308,2026-03-29 21:47:13
+exp5,5b_t0.95,GA17D,96,a photo of the face of a man,"smiling, smile",4,10,0.95,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5b_t0.95_seed96.png,1.314,2026-03-29 21:47:14
+exp5,5b_t0.95,GA17D,42,a photo of the face of a man,"smiling, smile",4,10,0.95,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5b_t0.95_seed42.png,1.302,2026-03-29 21:47:16
+exp5,5b_t0.99,GA17D,96,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5b_t0.99_seed96.png,1.338,2026-03-29 21:47:17
+exp5,5b_t0.99,GA17D,42,a photo of the face of a man,"smiling, smile",4,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5b_t0.99_seed42.png,1.37,2026-03-29 21:47:19
+exp5,5c_w0,GA17D,96,a photo of the face of a man,"smiling, smile",4,0,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w0_seed96.png,1.402,2026-03-29 21:47:20
+exp5,5c_w0,GA17D,42,a photo of the face of a man,"smiling, smile",4,0,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w0_seed42.png,1.404,2026-03-29 21:47:22
+exp5,5c_w1,GA17D,96,a photo of the face of a man,"smiling, smile",4,1,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w1_seed96.png,1.323,2026-03-29 21:47:23
+exp5,5c_w1,GA17D,42,a photo of the face of a man,"smiling, smile",4,1,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w1_seed42.png,1.41,2026-03-29 21:47:25
+exp5,5c_w3,GA17D,96,a photo of the face of a man,"smiling, smile",4,3,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w3_seed96.png,1.399,2026-03-29 21:47:26
+exp5,5c_w3,GA17D,42,a photo of the face of a man,"smiling, smile",4,3,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w3_seed42.png,1.402,2026-03-29 21:47:28
+exp5,5c_w5,GA17D,96,a photo of the face of a man,"smiling, smile",4,5,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w5_seed96.png,1.422,2026-03-29 21:47:29
+exp5,5c_w5,GA17D,42,a photo of the face of a man,"smiling, smile",4,5,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w5_seed42.png,1.459,2026-03-29 21:47:31
+exp5,5c_w8,GA17D,96,a photo of the face of a man,"smiling, smile",4,8,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w8_seed96.png,1.358,2026-03-29 21:47:32
+exp5,5c_w8,GA17D,42,a photo of the face of a man,"smiling, smile",4,8,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w8_seed42.png,1.342,2026-03-29 21:47:33
+exp5,5c_w12,GA17D,96,a photo of the face of a man,"smiling, smile",4,12,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w12_seed96.png,1.322,2026-03-29 21:47:35
+exp5,5c_w12,GA17D,42,a photo of the face of a man,"smiling, smile",4,12,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w12_seed42.png,1.294,2026-03-29 21:47:36
+exp5,5c_w20,GA17D,96,a photo of the face of a man,"smiling, smile",4,20,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w20_seed96.png,1.292,2026-03-29 21:47:38
+exp5,5c_w20,GA17D,42,a photo of the face of a man,"smiling, smile",4,20,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5c_w20_seed42.png,1.297,2026-03-29 21:47:39
+exp5,5d_gs2,GA17D,96,a photo of the face of a man,"glasses, wearing glasses",2,1,0.99,0.3,0.6,True,50,exp5_ga17d_sega/ga17d_5d_gs2_seed96.png,1.411,2026-03-29 21:47:41
+exp5,5d_gs2,GA17D,42,a photo of the face of a man,"glasses, wearing glasses",2,1,0.99,0.3,0.6,True,50,exp5_ga17d_sega/ga17d_5d_gs2_seed42.png,1.421,2026-03-29 21:47:42
+exp5,5d_gs4,GA17D,96,a photo of the face of a man,"glasses, wearing glasses",4,1,0.99,0.3,0.6,True,50,exp5_ga17d_sega/ga17d_5d_gs4_seed96.png,1.328,2026-03-29 21:47:43
+exp5,5d_gs4,GA17D,42,a photo of the face of a man,"glasses, wearing glasses",4,1,0.99,0.3,0.6,True,50,exp5_ga17d_sega/ga17d_5d_gs4_seed42.png,1.406,2026-03-29 21:47:45
+exp5,5d_gs6,GA17D,96,a photo of the face of a man,"glasses, wearing glasses",6,1,0.99,0.3,0.6,True,50,exp5_ga17d_sega/ga17d_5d_gs6_seed96.png,1.408,2026-03-29 21:47:46
+exp5,5d_gs6,GA17D,42,a photo of the face of a man,"glasses, wearing glasses",6,1,0.99,0.3,0.6,True,50,exp5_ga17d_sega/ga17d_5d_gs6_seed42.png,1.404,2026-03-29 21:47:48
+exp5,5d_gs8,GA17D,96,a photo of the face of a man,"glasses, wearing glasses",8,1,0.99,0.3,0.6,True,50,exp5_ga17d_sega/ga17d_5d_gs8_seed96.png,1.411,2026-03-29 21:47:50
+exp5,5d_gs8,GA17D,42,a photo of the face of a man,"glasses, wearing glasses",8,1,0.99,0.3,0.6,True,50,exp5_ga17d_sega/ga17d_5d_gs8_seed42.png,1.414,2026-03-29 21:47:51
+exp5,5d_gs12,GA17D,96,a photo of the face of a man,"glasses, wearing glasses",12,1,0.99,0.3,0.6,True,50,exp5_ga17d_sega/ga17d_5d_gs12_seed96.png,1.39,2026-03-29 21:47:53
+exp5,5d_gs12,GA17D,42,a photo of the face of a man,"glasses, wearing glasses",12,1,0.99,0.3,0.6,True,50,exp5_ga17d_sega/ga17d_5d_gs12_seed42.png,1.365,2026-03-29 21:47:54
+exp5,5e_gs2_2,GA17D,96,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[2, 2]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs2_2_seed96.png,1.392,2026-03-29 21:47:55
+exp5,5e_gs2_2,GA17D,42,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[2, 2]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs2_2_seed42.png,1.353,2026-03-29 21:47:57
+exp5,5e_gs4_4,GA17D,96,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[4, 4]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs4_4_seed96.png,1.37,2026-03-29 21:47:58
+exp5,5e_gs4_4,GA17D,42,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[4, 4]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs4_4_seed42.png,1.399,2026-03-29 21:48:00
+exp5,5e_gs6_6,GA17D,96,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[6, 6]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs6_6_seed96.png,1.432,2026-03-29 21:48:01
+exp5,5e_gs6_6,GA17D,42,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[6, 6]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs6_6_seed42.png,1.458,2026-03-29 21:48:03
+exp5,5e_gs8_8,GA17D,96,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[8, 8]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs8_8_seed96.png,1.423,2026-03-29 21:48:04
+exp5,5e_gs8_8,GA17D,42,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[8, 8]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs8_8_seed42.png,1.496,2026-03-29 21:48:06
+exp5,5e_gs4_8,GA17D,96,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[4, 8]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs4_8_seed96.png,1.452,2026-03-29 21:48:08
+exp5,5e_gs4_8,GA17D,42,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[4, 8]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs4_8_seed42.png,1.462,2026-03-29 21:48:09
+exp5,5e_gs8_4,GA17D,96,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[8, 4]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs8_4_seed96.png,1.458,2026-03-29 21:48:11
+exp5,5e_gs8_4,GA17D,42,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[8, 4]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs8_4_seed42.png,1.44,2026-03-29 21:48:12
+exp5,5e_gs2_6,GA17D,96,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[2, 6]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs2_6_seed96.png,1.412,2026-03-29 21:48:14
+exp5,5e_gs2_6,GA17D,42,a photo of the face of a man,"['smiling, smile', 'glasses, wearing glasses']","[2, 6]","[10, 10]","[0.99, 0.99]",0.3,0.6,"[False, False]",50,exp5_ga17d_sega/ga17d_5e_gs2_6_seed42.png,1.411,2026-03-29 21:48:15
+exp5,5f_beard,GA17D,96,a photo of the face of a man,"beard, facial hair",4,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5f_beard_seed96.png,1.301,2026-03-29 21:48:17
+exp5,5f_young,GA17D,96,a photo of the face of a man,"young, youthful",4,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5f_young_seed96.png,1.283,2026-03-29 21:48:18
+exp5,5f_angry,GA17D,96,a photo of the face of a man,"angry, frowning",4,10,0.99,0.3,0.6,False,50,exp5_ga17d_sega/ga17d_5f_angry_seed96.png,1.362,2026-03-29 21:48:19

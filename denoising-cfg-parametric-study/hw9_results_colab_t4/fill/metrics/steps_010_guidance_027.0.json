@@ -1,0 +1,47 @@
+{
+  "unit": "fill/steps_010_guidance_027.0",
+  "part": "fill",
+  "setting": "steps_010_guidance_027.0",
+  "num_inference_steps": 10,
+  "guidance_scale": 27.0,
+  "metrics": {
+    "num_inference_steps": 10,
+    "guidance_scale": 27.0,
+    "mean_pixel": 0.485525,
+    "std_pixel": 0.339428,
+    "saturation_pct": 25.2021,
+    "dynamic_range": 1.0,
+    "colorfulness": 0.015385,
+    "entropy": 7.1542,
+    "generation_time_sec": 3.184
+  },
+  "files": {
+    "final.png": {
+      "bytes": 706047,
+      "sha256": "9a7fb139c95e5fd353f8361d347ec7358fdf47ead997e158aa142d473449c0cf"
+    },
+    "final_hq.png": {
+      "bytes": 503579,
+      "sha256": "39667b8086dd8ac7ad524e0b0ab970d19f1209591b5ef9288e79ac5f8524ec21",
+      "pixel_sha256": "08b4b1385f18fcd76481d51e5aa10b748d37e47f6d465880a031522cda7af0d6"
+    },
+    "step_first.png": {
+      "bytes": 574047,
+      "sha256": "33a1080c96b87473a5898cfc34ada8ef47a8860b0543af7d3fc9a7567f4ff9fb",
+      "pixel_sha256": "6b07a6fc0d25ed5b6b93511e62da024ae6f374cd938fe73c82204d85bdc5cfd2"
+    },
+    "step_last.png": {
+      "bytes": 503579,
+      "sha256": "39667b8086dd8ac7ad524e0b0ab970d19f1209591b5ef9288e79ac5f8524ec21",
+      "pixel_sha256": "08b4b1385f18fcd76481d51e5aa10b748d37e47f6d465880a031522cda7af0d6"
+    },
+    "step_middle.png": {
+      "bytes": 546025,
+      "sha256": "69c1c0c591ae77e071c9dfb3f5d89291a6507cd50cfeb45f32fe5fe017f5b606",
+      "pixel_sha256": "09373b66add8afc5efa91ebcf886fb116563b9903e154dd226b8817758f75e10"
+    }
+  },
+  "session": "20261111_200000",
+  "gpu": "Tesla T4",
+  "finished": "2026-11-11T20:05:22"
+}

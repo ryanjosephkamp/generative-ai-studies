@@ -1,0 +1,27 @@
+\section{The original experiment}\label{sec:original}
+
+The assignment's script took \N{orig_n} photo files from Unsplash, ten per category, and six captions per photo, written to run from ``very accurate'' (position~1) to ``very inaccurate'' (position~6). For each photo, OpenAI's ViT-L/14 scored the six captions and a softmax over them gave six probabilities. Table~\ref{tab:original} gives the logged result: mean probability fell at every position, and position~1 won \N{o_win1} photos (Wilson 95\% interval~\cite{wilson1927} \N{o_win1_lo} to \N{o_win1_hi}\%).
+
+\begin{table}[t]
+\caption{The original run: mean probability and its SD over the \N{orig_n} photos, wins, and mean words per caption, by position (\texttt{results/\allowbreak results.csv}).}
+\label{tab:original}
+\centering
+\input{table_original.tex}
+\end{table}
+
+\textit{The rerun.} OpenAI's ViT-L/14 at the pinned revision \texttt{\N{rev_oai}}, with the PIL-based image processor, reproduces every logged probability, with a largest difference of $\N{rep_max}$, and the winner of all \N{rep_winners} photos. The computation was right; the problems are in the inputs and the design.
+
+\textit{Captions that did not fit.} The captions and their descriptions followed the labels in the photo URL list, not the photos. On one reader's look at each photo, \N{o_wrong_n} of the \N{orig_n} position-1 captions name a subject that is not in the photo (the ``zebra'' is a red-eyed tree frog; the ``rocket'' is the Sun), and \N{o_det_n} more get a stated detail wrong. Where the caption fits, it won \N{o_fit_wins} of \N{o_fit_n} rows (mean probability \N{o_fit_p1}\%); where the subject is wrong, \N{o_wrong_wins} of \N{o_wrong_n} (\N{o_wrong_p1}\%). The labels were made after the probabilities were known, and the split is post hoc. The counts are rows of the log: two pairs of rows are the same photo file, and on distinct photos (keeping the cyclist photo's sports filing, as the study does), the comparison is \N{o_fit_wins_d} of \N{o_fit_n_d} against \N{o_wrong_wins_d} of \N{o_wrong_n_d}. The gap is large: Wilson intervals \N{o_fit_lo} to \N{o_fit_hi}\% against \N{o_wrong_lo} to \N{o_wrong_hi}\%, Fisher's exact test~\cite{fisher1922} of fitting against wrong-subject rows (two-sided) $p=$~\N{o_fisher} on rows (\N{o_fit_lo_d} to \N{o_fit_hi_d}\% against \N{o_wrong_lo_d} to \N{o_wrong_hi_d}\%, $p=$~\N{o_fisher_d} on distinct photos); the test takes the labels as given. In \N{o_wrong_over50} of the \N{o_wrong_n} wrong-subject rows, the winning caption still got more than half the probability.
+
+\textit{True captions competed.} Positions 1 to 3 were meant to be true at falling specificity and positions 4 to 6 false, so one softmax made the true captions rivals. Where those captions fit the photo, a win by position~2 means CLIP gave a less specific caption a higher score, not that it chose a wrong one; on the wrong-subject rows, all three were written from the same wrong label (only position~1 was labeled), and \N{o_p2_wins_wrong} of the \N{o_p2_wins} position-2 wins are on those rows. The designed boundary held more often than the order within it: all three true-meant captions outscored all three false-meant ones in \N{o_true_above} rows, while position~1 outscored position~2 in \N{o_p12}, and the three were in order in \N{o_ordered}.
+
+\textit{Length grew with specificity.} Position~1 averaged \N{o_words1} words against \N{o_words2} to \N{o_words6} for the rest (Table~\ref{tab:original}) and was the longest caption in \N{o_longest} photos (strictly in \N{o_longest_strict}). Within a photo, word count and logit correlate at $r=$~\N{o_len_r} (pooled after centering each photo), so specificity and length cannot be told apart.
+
+\textit{Probabilities carry the logit scale.} The softmax acts on $s\cos$, with $s$ the checkpoint's learned logit scale, about \N{scale_round}. The median cosine gap between a photo's best and second caption is only \N{o_cosgap}; $s$ multiplies it before the softmax. Recomputing the logged run at $s=$~\N{t_scales} changes every mean in Table~\ref{tab:original} (position~1 falls from \N{t100_1}\% to \N{t10_1}\% at $s=10$) but not their order by position, and, as any rescaling must, no winner (Fig.~\ref{fig:temperature}). The scale sets how far apart the position means are, so ranks and margins, not mean probabilities, carry the comparison. A probability is also relative to the photo's other candidates: the same cyclist photo was filed twice with different captions, and its position-1 caption got \N{o_cyc_veh}\% in one filing and \N{o_cyc_sport}\% in the other.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\columnwidth]{fig7_temperature.pdf}
+\caption{The original run's mean probability by position, recomputed from the logged probabilities at logit scales 100, 50, 25, and 10. The winner of each photo is the same at every scale, as it must be when the logits are only rescaled.}
+\label{fig:temperature}
+\end{figure}

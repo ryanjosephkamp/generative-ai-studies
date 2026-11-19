@@ -1,0 +1,36 @@
+\section{The samples}\label{sec:samples}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.94\textwidth]{../hw7_output/colab_results/hw7_results_20260208_185411/samples_grid.png}
+\caption{All \N{n_images} final samples, one row per fine-tuned model (total epochs 51 to 60), with four images each from GA7E, GA7G, and GA7H, left to right. No seed was set; each image is a random draw from its model.}
+\label{fig:samples}
+\end{figure*}
+
+Fig.~\ref{fig:samples} shows every sample. By eye (one viewer, not blinded), every model produces recognizable butterflies with blurred wing patterns and some broken shapes, and the samples from epoch 51 and epoch 60 look alike in quality. What differs most visibly between rows is color.
+
+\subsection{The recorded statistics show no detectable trend with epochs}
+
+For each script and statistic, the run recorded one value per model, the mean over that script's four images. None of the \N{n_series} series of ten values trends detectably with epochs: Spearman's $\rho$ runs from \N{rho_min} to \N{rho_max}, with $p$ from \N{rho_p_min} to \N{rho_p_max}, and \N{n_series_sig} of \N{n_series} are below 0.05. With ten points, $|\rho|$ must exceed about \N{rho_crit} for $p<0.05$ (by the $t$ approximation SciPy uses), so these results say that no trend is detectable, not that there is none.
+
+The original report read an improvement into dynamic range. GA7E's dynamic range is \N{ga7e_dr_first} at epoch 51 and \N{ga7e_dr_last} at epoch 60 (\N{ga7e_dr_change}\%), and GA7G's rises \N{ga7g_dr_change}\%. But GA7H's changes \N{ga7h_dr_change}\%, and GA7E's value at epoch 56 (\N{ga7e_dr_56}) is below its value at epoch 51. Each comparison sets four random images against four others. For GA7E, the ten models' mean dynamic ranges have an SD of \N{ga7e_dr_sdm}, no more than the \N{ga7e_dr_noise_sd} that four random images from one model would give from the spread within a model. At epoch 51 alone, GA7E's four images have a dynamic-range SD of \N{ga7e_dr_within_first}.
+
+\subsection{The models differ in color, with no detectable order by epoch}
+
+\begin{table}[t]
+\centering
+\caption{Per-image statistics of the \N{n_images} samples, \N{n_per_model} per model. Across models: one-way ANOVA and the share of variance between models (intraclass correlation). With epoch: Spearman's $\rho$ of the ten model means. Samplers: $F$ test for the three scripts in the model-by-script layout, against the variation within each model and script. $p$ values are not corrected for the five statistics.}
+\label{tab:models}
+\input{table_models.tex}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Mean red, blue, and brightness of each model's \N{n_per_model} samples, and how many of them are bluer than red (mean blue above mean red).}
+\label{tab:color}
+\input{table_color.tex}
+\end{table}
+
+The \N{n_images} images were read back from the committed figures; their statistics reproduce the stored values of all three scripts to floating-point precision; \texttt{sample\_statistics.md} lists the differences. Table~\ref{tab:models} tests each per-image statistic. Blue minus red (the mean of the blue channel minus the mean of the red) differs between models far beyond chance ($F=\N{m_bmr_F}$, $p=\N{m_bmr_p}$), and \N{m_bmr_share_pct}\% of its variance lies between models; brightness also differs ($p=\N{m_br_p}$, \N{m_br_share_pct}\% between models). Neither shows a detectable relation to epoch order ($\rho=\N{m_bmr_rho}$, $p=\N{m_bmr_rho_p}$; $\rho=\N{m_br_rho}$, $p=\N{m_br_rho_p}$). Brightness SD and edge density differ between models with smaller shares and larger $p$ values (\N{m_brsd_p} and \N{m_ed_p}), and for dynamic range, no difference between models is detectable ($p=\N{m_dr_p}$, share \N{m_dr_share}). A rank test (Kruskal--Wallis) gives $p=\N{m_dr_kw_p}$ for dynamic range and \N{m_ed_kw_p} for edge density, so those two verdicts depend on the test. None of the five shows a detectable relation to epoch order. Table~\ref{tab:color} gives each model's mean color. Some models lean strongly one way and others are split: \N{c57_nb} of epoch \N{nb_lo_epoch}'s \N{n_per_model} samples are bluer than red, against \N{c59_nb} of epoch \N{nb_hi_epoch}'s. Epoch \N{br_hi_epoch}'s samples are the brightest (\N{c58_br}).
+
+A likely reading, not tested here, is that without an average of the weights over training, which Ho et al.~use \cite{ho2020}, each run's last updates set the colors of its model's samples. Whatever the cause, the mean color varies from run to run with no detectable relation to how many epochs the run trained.

@@ -1,0 +1,173 @@
+{
+  "stages": [
+    {
+      "stage": "check",
+      "seconds": 2.12,
+      "models": null
+    },
+    {
+      "stage": "candidates",
+      "seconds": 2.9,
+      "models": null
+    },
+    {
+      "stage": "embed",
+      "seconds": 1.3,
+      "models": [
+        "laion-b32",
+        "laion-l14",
+        "openai-l14"
+      ]
+    },
+    {
+      "stage": "replicate",
+      "seconds": 35.09,
+      "models": null
+    },
+    {
+      "stage": "score",
+      "seconds": 7.26,
+      "models": [
+        "laion-b32",
+        "laion-l14",
+        "openai-l14"
+      ]
+    },
+    {
+      "stage": "stats",
+      "seconds": 6.09,
+      "models": [
+        "laion-b32",
+        "laion-l14",
+        "openai-l14"
+      ]
+    },
+    {
+      "stage": "figures",
+      "seconds": 3.22,
+      "models": null
+    }
+  ],
+  "photos_changed": [],
+  "environment": {
+    "python": "3.11.5",
+    "platform": "macOS-26.3.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.9.1",
+    "transformers": "5.3.0",
+    "Pillow": "10.0.1",
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "torch_threads": 2
+  },
+  "config": {
+    "models": [
+      {
+        "key": "laion-b32",
+        "label": "ViT-B/32 (LAION-2B)",
+        "repo": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+        "revision": "1a25a446712ba5ee05982a381eed697ef9b435cf"
+      },
+      {
+        "key": "laion-l14",
+        "label": "ViT-L/14 (LAION-2B)",
+        "repo": "laion/CLIP-ViT-L-14-laion2B-s32B-b82K",
+        "revision": "1627032197142fbe2a7cfec626f4ced3ae60d07a"
+      },
+      {
+        "key": "openai-l14",
+        "label": "ViT-L/14 (OpenAI)",
+        "repo": "openai/clip-vit-large-patch14",
+        "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41"
+      }
+    ],
+    "primary_models": [
+      "laion-b32",
+      "laion-l14"
+    ],
+    "size_contrast": {
+      "small": "laion-b32",
+      "large": "laion-l14"
+    },
+    "replication_model": "openai-l14",
+    "categories": [
+      "animals",
+      "vehicles",
+      "food",
+      "architecture",
+      "nature",
+      "sports",
+      "technology",
+      "instruments",
+      "clothing",
+      "space"
+    ],
+    "levels": [
+      "L1",
+      "L2",
+      "L3",
+      "L4"
+    ],
+    "near_levels": [
+      "L2",
+      "L3",
+      "L4"
+    ],
+    "contrasts": [
+      [
+        "L2",
+        "L1"
+      ],
+      [
+        "L3",
+        "L2"
+      ],
+      [
+        "L4",
+        "L3"
+      ]
+    ],
+    "primary_arm": "fixed",
+    "primary_metrics": [
+      "logit_margin"
+    ],
+    "k": 10,
+    "near_k": 5,
+    "far5_k": 5,
+    "fixed_level": "L2",
+    "calibration_max_accuracy": 0.95,
+    "draws": 50,
+    "token_tolerance": 2,
+    "filler_adjectives": [
+      "clear",
+      "sharp",
+      "bright",
+      "detailed",
+      "vivid",
+      "crisp"
+    ],
+    "filler_last": "color",
+    "seed": 2026,
+    "bootstrap": 10000,
+    "ece_bins": 10,
+    "temperature_folds": 5,
+    "threads": 2,
+    "image_batch": 8,
+    "text_batch": 64,
+    "explainer_photo": "animals_img_7",
+    "explainer_level": "L3",
+    "temperature_scales": [
+      100,
+      50,
+      25,
+      10
+    ]
+  },
+  "inputs": {
+    "captions.csv": "7be2a1aac0223c443bd4eb1b08e97b71be5391093de2ad10c837b4c04f0e597b",
+    "conflicts.csv": "1523d6d4e84cec1e093b808c9545554c390955f66259a397af47261c15942f98",
+    "near-misses.csv": "0db1af1add171e8eba6616f7ddefa11f6d6185c9b1b3e473bdc79911785581d3"
+  }
+}

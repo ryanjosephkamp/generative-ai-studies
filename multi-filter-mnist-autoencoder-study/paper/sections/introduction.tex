@@ -1,0 +1,4 @@
+\section{Introduction}
+The assignment asks for the course autoencoder to be trained to map an MNIST digit to its FIND\_EDGES version and for its test results. This study extends that to seven image filters from the Pillow library~\cite{pillowdocs}, with a smaller autoencoder, one model per filter. The question is: for which filters does an autoencoder with a 16-number code beat baselines that use no trained model, and how does its error compare across filters once each target's scale is taken into account?
+
+An autoencoder compresses its input into a short code and rebuilds the input from the code~\cite{hinton2006}. Here, the target is a filtered copy of the input, so the model has to rebuild a different image from 16 numbers. The digits come from MNIST~\cite{lecun1998}.

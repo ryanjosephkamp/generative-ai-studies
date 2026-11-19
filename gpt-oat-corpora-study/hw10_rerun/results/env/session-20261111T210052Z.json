@@ -1,0 +1,101 @@
+{
+ "session": "20261111T210052Z",
+ "started_utc": "2026-11-11T21:00:53+00:00",
+ "argv": [
+  "hw10_rerun/rerun.py",
+  "--device",
+  "cuda",
+  "--tokenizer-dir",
+  "/home/ubuntu/gpt2-tokenizer",
+  "--out",
+  "/home/ubuntu/results/gpt-oat-rerun"
+ ],
+ "device": "cuda",
+ "gpu": {
+  "name": "NVIDIA A10",
+  "capability": [
+   8,
+   6
+  ],
+  "memory_gb": 23.7,
+  "nvidia_smi": "NVIDIA A10, 580.105.08, 23028 MiB",
+  "driver_cuda_version": "13.0",
+  "torch_cuda_version": "12.8",
+  "cudnn_version": 91002
+ },
+ "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+ "platform": "Linux-6.8.0-1064-nvidia-x86_64-with-glibc2.35",
+ "machine": "x86_64",
+ "cpu_threads": 2,
+ "libraries": {
+  "torch": "2.9.1+cu128",
+  "numpy": "2.2.6",
+  "tiktoken": "0.9.0",
+  "tqdm": "4.70.1",
+  "regex": "2026.9.29"
+ },
+ "determinism": {
+  "float32_matmul_precision": "highest",
+  "cuda_matmul_allow_tf32": false,
+  "cudnn_benchmark": false,
+  "cudnn_deterministic": true,
+  "deterministic_algorithms": true,
+  "deterministic_warn_only": true,
+  "cublas_workspace_config": ":4096:8",
+  "attention_backend": "scaled_dot_product_attention, math backend only"
+ },
+ "seeds": {
+  "runs": [
+   0,
+   1,
+   2
+  ],
+  "init": "torch.manual_seed(seed)",
+  "batches": "torch.Generator seeded 10000 + seed",
+  "samples": "torch.Generator seeded 20000 + seed"
+ },
+ "git": {
+  "commit": "8e2dbf00080ce3a3b29f5154f95fae05e8edc031",
+  "dirty": false
+ },
+ "code_sha256": {
+  "rerun.py": "0b9b46a96d47b6665e21de383f55455818eb9d7fc55ca0013f562d8a5ca2ebe4",
+  "design.py": "7d2b041f18bf813f9fc4685dea9d94dc5afd4d6e50612c392176846ffc74e735",
+  "gpt_model.py": "aab6f684a214eceaff53325ac79beb489cfa4200db8cefef3170ed63438c59d4"
+ },
+ "tokenizer": {
+  "encoding": "tiktoken gpt2",
+  "files_from": "/home/ubuntu/gpt2-tokenizer",
+  "sha256": {
+   "vocab.bpe": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+   "encoder.json": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+  }
+ },
+ "texts": {
+  "shakespeare": {
+   "file": "tinyshakespeare.txt",
+   "file_sha256": "a29d649defa42cc30feade39d794c74a4f54c23e7dac87b44ed9b9e3f20da95b",
+   "tokens": 338025,
+   "tokens_sha256": "25c01b32b32f41897a6359dd222ec114992dc30c357bcafbfe6c56672f76cd31",
+   "train_tokens": 304222,
+   "heldout_tokens": 33803
+  },
+  "bible": {
+   "file": "bible.txt",
+   "file_sha256": "a053c63cd958522c40d9222b0fce5fd5a49af866f0bfc69648f5a4d384346537",
+   "tokens": 1024247,
+   "tokens_sha256": "d3b34b9dfa6a7a076e1eeb69557323e02f2d788693f068cd9d65c2d17a91f9f1",
+   "train_tokens": 921822,
+   "heldout_tokens": 102425
+  },
+  "war_of_the_worlds": {
+   "file": "gutenberg_36.txt",
+   "file_sha256": "87fb3ca7d0cf5dd335d6489edf6429f74d8c18f2604e3501363528990d4d0269",
+   "tokens": 84996,
+   "tokens_sha256": "422d284f0783c820770d1c150a59641a0751a22f9a8e3ebcbc28128c868db26d",
+   "train_tokens": 76496,
+   "heldout_tokens": 8500
+  }
+ },
+ "models_downloaded": []
+}

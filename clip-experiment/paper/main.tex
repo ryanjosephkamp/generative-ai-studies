@@ -1,0 +1,35 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{url}
+\input{numbers.tex}
+\graphicspath{{../study/results/figures/}}
+
+% the PDF's own title and author, as a viewer's tab and file details show them
+\pdfinfo{/Title (Does CLIP score more specific true captions higher? A controlled rerun of a caption-ranking experiment) /Author (Ryan Kamp)}
+\begin{document}
+
+\title{Does CLIP score more specific true captions higher? A controlled rerun of a caption-ranking experiment}
+
+\author{\IEEEauthorblockN{Ryan Kamp}
+\IEEEauthorblockA{CS 6078 Generative AI, University of Cincinnati\\
+Coursework, Spring 2026 (Assignment 6); Revised November 2026}}
+
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/original}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+{\raggedright\input{sections/reproducibility}\par}
+\input{sections/references}
+
+\end{document}

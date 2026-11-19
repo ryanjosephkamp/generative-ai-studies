@@ -1,0 +1,23 @@
+\section{Training length and held-out loss}
+\label{sec:curves}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_learning_curves.png}
+\caption{Learning curves of the 10,000-step run (seed means): native held-out loss (solid, shaded over the seed range), fixed-context held-out loss (dotted), and training loss (dashed), against steps (bottom axis, log scale) and passes over the rerun's training part (top axis). Hollow circles are the March runs' training-batch loss at the five iteration settings, one run each; they measure a different quantity, and the March Bible was a different file.}
+\label{fig:curves}
+\end{figure*}
+
+Fig.~\ref{fig:curves} shows the 10,000-step run on each text. Training loss falls at every scoring step on all three texts and in every seed. Held-out loss does not.
+
+\textbf{The War of the Worlds.} Native held-out loss is lowest at \N{cmin_w_seed0} steps (\N{cp_w_750} passes) in seeds 0 and 2 and at \N{cmin_w_seed1} steps (\N{cp_w_1500} passes) in seed 1. From 750 to 2,000 steps, the seed mean stays between \N{w_flat_lo_bound} and \N{w_flat_hi_bound}; after that, it rises at every scoring step in every seed, to \N{c_w_10000} at 10,000 steps (\N{cp_w_10000} passes), while training loss falls to \N{ct_w_10000}. The gap between them grows from \N{gap_w_2} at the baseline's 1,000 steps to \N{gap_w_5} at 10,000. Past \N{cp_w_2000} passes, more training on this text lowers the loss on the training part and raises it on the held-out part.
+
+\textbf{Tiny Shakespeare.} Held-out loss is lowest at \N{cmin_s} steps (\N{cp_s_5000} passes) in all three seeds (\N{cminv_s_seed0}, \N{cminv_s_seed1}, and \N{cminv_s_seed2}), and the seed mean at 10,000 steps is \N{s_5k_10k} higher than at 5,000. The gap at 10,000 steps is \N{gap_s_5}.
+
+\textbf{King James Bible.} The seed mean falls at every scoring step, to \N{c_b_10000} at 10,000 steps (\N{cp_b_10000} passes), though it moves little at the end (\N{c_b_8000} at 8,000 steps), and one seed's lowest point is at \N{cmin_b_seed2} steps. Training here covers the fewest passes of the three texts, and by this measure, its seed mean has not yet reached the point where held-out loss turns up.
+
+\textbf{Against the baseline.} Two of the named contrasts concern training length (Table~\ref{tab:contrasts}). Ten thousand steps beat 1,000 on held-out text by \N{k_h_b_it10k_abs} on the Bible and \N{k_h_s_it10k_abs} on Shakespeare and are worse by \N{k_h_w_it10k_abs} on The War of the Worlds; all three intervals exclude zero, under both scores. From 1,000 to 2,000 steps, only the Bible's interval excludes zero. The fixed-context curves stay within \N{fxgap_sb_bound} of the native ones on Shakespeare and the Bible; on The War of the Worlds, the largest gap between them is \N{fxgap_w}, at 10,000 steps (Fig.~\ref{fig:curves}).
+
+So on two texts, held-out loss reaches its lowest point within the 10,000 steps, at \N{cp_w_750} to \N{cp_w_1500} passes on The War of the Worlds (depending on the seed) and \N{cp_s_5000} on Shakespeare, and on the third, its seed mean is still falling at \N{cp_b_10000} passes. At the baseline's batch size and context length, that fits a reading in which passes over the text, not steps, decide where training stops helping. It is a description of three texts that differ in size, genre, era, and held-out content, not a tested rule. On The War of the Worlds, the batch and context runs that see two or four times the baseline's tokens per step (batch 64 and contexts 128 and 256) do not fit it: their seed means are lowest at \N{fast_w_smin_lo} to \N{fast_w_smin_hi} steps, at \N{fast_w_pmin_lo} to \N{fast_w_pmin_hi} passes, against \N{cp_w_750} for the baseline shape.
+
+\textbf{Samples.} The samples do not show the memorization directly. The longest run of consecutive words from any 10,000-step sample (prompt excluded; words matched exactly, with punctuation and case) that appears anywhere in its own text is \N{verb_s_10000} words for Shakespeare, \N{verb_b_10000} for the Bible, and \N{verb_w_10000} for The War of the Worlds. There are three such samples per text (one per seed), drawn at temperature 1, so this says only that they do not recite long passages; the evidence for memorization is how the gap between held-out and training loss grows with passes over the text.

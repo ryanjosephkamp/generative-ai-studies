@@ -1,0 +1,40 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{url}
+\input{numbers.tex}
+\graphicspath{{../hw12_experiments/exp4_ga17c_compel_rerun/analysis/figures/}}
+
+% the PDF's own title and author, as a viewer's tab and file details show them
+\pdfinfo{/Title (Five ways to steer Stable Diffusion: parameter sweeps for img2img, inpainting, Compel, SEGA, and LEDITS++) /Author (Ryan Kamp)}
+\begin{document}
+
+\title{Five ways to steer Stable Diffusion: parameter sweeps for img2img, inpainting, Compel, SEGA, and LEDITS++}
+
+\author{\IEEEauthorblockN{Ryan Kamp}
+\IEEEauthorblockA{CS 6078 Generative AI, University of Cincinnati\\
+Coursework, Spring 2026; Revised November 2026}}
+
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/revision}
+\input{sections/introduction}
+\input{sections/methods}
+\input{sections/img2img}
+\input{sections/inpainting}
+\input{sections/compel}
+\input{sections/sega}
+\input{sections/ledits}
+\input{sections/seed}
+\input{sections/limitations}
+\input{sections/conclusion}
+{\raggedright\input{sections/reproducibility}\par}
+\input{sections/references}
+
+\end{document}

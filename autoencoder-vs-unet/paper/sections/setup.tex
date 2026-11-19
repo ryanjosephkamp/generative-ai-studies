@@ -1,0 +1,19 @@
+\section{Setup}
+\label{sec:setup}
+\subsection{Data and models}
+MNIST has 60,000 training and 10,000 test images, resized from 28$\times$28 to 32$\times$32 pixels (bilinear) and scaled to $[0,1]$. Every mean squared error (MSE), PSNR, and SSIM in this paper is over all 10,000 test images; the copy tests use the first 2,000. Table~\ref{tab:models} lists the models. The autoencoder and the VAE compress each image through 2 values (\N{compress_ae}:1), and the VAE's encoder outputs a 2-value mean and a 2-value log-variance. The skip-free UNet is the course UNet with the lines that store and add the skip features removed. Its narrowest layer is 64 channels of 8$\times$8, 4,096 values, which is \N{narrow_over_pixels} times the 1,024 pixels of a 32$\times$32 image and \N{narrow_over_orig} times the 784 pixels of the original digit. The middle layer is therefore an expansion of the image, not a compression. The UNet has \N{param_ratio} times fewer parameters than the autoencoder.
+
+\begin{table}[t]
+\caption{The models. The two bottleneck variants add a linear map to 16 or 2 values, and one back to 4,096, between the skip-free UNet's down and up paths.}
+\label{tab:models}
+\centering\small
+\resizebox{\columnwidth}{!}{\input{table_models.tex}}
+\end{table}
+
+\subsection{Training}
+\textbf{Original run.} The autoencoder, the VAE, and the skip-free UNet were each trained once, for 20 epochs with batch size 64 and learning rate $10^{-4}$, on one NVIDIA A100 GPU in Google Colab, with the random seed set once at the start, so each model began from a different random state. The autoencoder and the VAE use AdamW~\cite{loshchilov2019} (weight decay 0.01, $\epsilon=10^{-5}$) and batch normalization~\cite{ioffe2015}; the UNet uses Adam and no batch normalization. The autoencoder trains on clean images with the mean squared error; the VAE adds a Kullback--Leibler term with weight 1 to the squared error summed over pixels; the UNet trains on corrupted images $x(1-a)+u\,a$ with $a\sim U(0,1)$ per image and $u\sim U(0,1)$ per pixel, against the clean image. The three training losses are not comparable with each other.
+
+\textbf{Skip and bottleneck study.} The UNet with skips, the skip-free UNet, and the two bottleneck UNets use the UNet recipe above, with seeds 42, 43, and 44 each (\N{study_units} runs including the re-scoring of the three saved models, on one NVIDIA A10 GPU). Within a seed, the variants see the same batches and noise and start from the same convolution weights. Across seeds, the initial weights, batches, and training noise all differ, so the range over seeds is the run-to-run variation; with three runs, it is a range, not a confidence interval.
+
+\subsection{Evaluation}
+Test MSE is the mean over images of each image's mean squared pixel error against the clean image. PSNR is $10\log_{10}(1/\mathrm{MSE})$ computed from the mean MSE. SSIM is the standard one~\cite{wang2004} (11$\times$11 Gaussian window, $\sigma=1.5$, $K_1=0.01$, $K_2=0.03$, data range 1); the single-window version the notebook computed over the whole image is used only to check that it orders the UNets with and without skips as the MSE does. Every model is scored on the same clean inputs and on the same 30\%-noise inputs ($a=0.3$), one fixed noise draw, so that no comparison mixes inputs. The VAE is decoded from its mean latent; the originally reported score came from decoding a sampled latent. Copy tests give a model a transformed digit or a random picture and measure the MSE between its output and its own input, with no noise, on the first 2,000 test images: rotated 90$^\circ$, flipped left to right, shifted 6 pixels down and to the right, and inverted, plus 2,000 images of three random white rectangles. Training times are not reported as model cost.

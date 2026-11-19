@@ -1,0 +1,13 @@
+\begin{tabular}{lp{4.0cm}r}
+\toprule
+Filter & Operation & Offset \\
+\midrule
+BLUR & Average of the 16 pixels on a ring around the center & 0 \\
+SMOOTH & Weighted 3$\times$3 average & 0 \\
+EMBOSS & Diagonal first difference & 128 \\
+SHARPEN & Twice the center minus the neighbor mean & 0 \\
+EDGE\_ENHANCE & Center plus half the Laplacian & 0 \\
+FIND\_EDGES & Laplacian, negatives clipped to 0 & 0 \\
+CONTOUR & Laplacian on a white background & 255 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,150 @@
+/* Chapter XI's live plate "How far each setting moves held-out loss": a printer's line gauge. A ruled
+   scale along the top in the chosen text's own loss, seven lines below it set in rank order (a large
+   rank figure, the parameter's name, its sweep as a rule with a mark at each value, and its range in
+   figures), the baseline as a dashed rule through all of them, and the noise rule at the foot. The
+   line being read prints in the chapter's ink and opens to show each value's three seeds. Every rule
+   is scoped to the plate. */
+[data-demo="gpt-sweep-gauge"] .gg { container-type: inline-size; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; font-family: var(--serif); color: var(--ink);
+  --rk: 44px; --nm: 10.6rem; --rg: 100px; --tint: color-mix(in srgb, var(--accent-ink) 11%, var(--paper-2)); }
+[data-demo="gpt-sweep-gauge"] .gg p { margin: 0; }
+[data-demo="gpt-sweep-gauge"] .gg-error { font-style: italic; color: var(--ink-2); padding: 30px 0; }
+
+/* ---- controls: square type sorts, the chosen one printed reversed ---------------------------- */
+[data-demo="gpt-sweep-gauge"] .gg-controls { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: flex-end; }
+[data-demo="gpt-sweep-gauge"] fieldset { border: 0; margin: 0; padding: 0; min-width: 0; display: flex; flex-wrap: wrap; gap: 0; }
+[data-demo="gpt-sweep-gauge"] legend { float: left; width: 100%; padding: 0; margin: 0 0 6px; font: 500 0.7rem/1.2 var(--type); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); }
+[data-demo="gpt-sweep-gauge"] .gg-opt { position: relative; display: inline-flex; margin-left: -1px; }
+[data-demo="gpt-sweep-gauge"] .gg-opt:first-of-type { margin-left: 0; }
+[data-demo="gpt-sweep-gauge"] .gg-opt input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
+[data-demo="gpt-sweep-gauge"] .gg-opt > span { display: inline-grid; align-content: center; justify-items: start; gap: 1px; min-height: 42px; padding: 4px 11px; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); cursor: pointer; user-select: none; transition: background-color 0.12s ease, color 0.12s ease; }
+[data-demo="gpt-sweep-gauge"] .gg-opt b { font: 600 0.8rem/1.15 var(--type); }
+[data-demo="gpt-sweep-gauge"] .gg-opt i { font: 400 0.64rem/1.1 var(--type); font-style: normal; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+[data-demo="gpt-sweep-gauge"] .gg-opt:hover > span { background: color-mix(in srgb, var(--ink) 7%, var(--paper)); }
+[data-demo="gpt-sweep-gauge"] .gg-opt input:checked + span { background: var(--ink); color: var(--paper); position: relative; z-index: 1; }
+[data-demo="gpt-sweep-gauge"] .gg-opt input:checked + span i { color: color-mix(in srgb, var(--paper) 74%, var(--ink)); }
+[data-demo="gpt-sweep-gauge"] .gg-opt input:focus-visible + span { outline: 2px solid var(--accent-ink); outline-offset: 2px; position: relative; z-index: 2; }
+
+[data-demo="gpt-sweep-gauge"] .gg-view { font: 500 0.76rem/1.45 var(--type); color: var(--ink-2); max-width: 62ch; }
+
+/* ---- the gauge -------------------------------------------------------------------------------- */
+[data-demo="gpt-sweep-gauge"] .gg-gauge { position: relative; padding: 4px 0 0; }
+/* the scale: a line gauge, its ticks hanging from a ruled edge */
+[data-demo="gpt-sweep-gauge"] .gg-scale { position: relative; height: 30px; margin: 0 var(--rg) 0 calc(var(--rk) + var(--nm)); border-bottom: 1.5px solid var(--ink); }
+[data-demo="gpt-sweep-gauge"] .gg-scale-in { position: absolute; inset: 0; }
+[data-demo="gpt-sweep-gauge"] .gg-rghead { position: absolute; top: 4px; right: 0; width: var(--rg); display: grid; justify-items: end; gap: 2px; font: 500 0.62rem/1 var(--type); color: var(--ink-2); }
+[data-demo="gpt-sweep-gauge"] .gg-rghead b { font-weight: 700; color: var(--ink); font-size: 0.68rem; }
+[data-demo="gpt-sweep-gauge"] .gg-t { position: absolute; bottom: 0; width: 1px; height: 5px; background: var(--ink-3); }
+[data-demo="gpt-sweep-gauge"] .gg-t.is-major { height: 10px; background: var(--ink); }
+[data-demo="gpt-sweep-gauge"] .gg-t i { position: absolute; bottom: 12px; left: 0; transform: translateX(-50%); font: 500 0.68rem/1 var(--type); font-style: normal; font-variant-numeric: tabular-nums; color: var(--ink-2); white-space: nowrap; }
+
+[data-demo="gpt-sweep-gauge"] .gg-lines { position: relative; margin-top: 4px; outline: none; }
+/* the baseline: the one configuration every sweep contains */
+[data-demo="gpt-sweep-gauge"] .gg-base { position: absolute; top: 0; bottom: -8px; left: calc(var(--rk) + var(--nm)); right: var(--rg); pointer-events: none; z-index: 1; }
+[data-demo="gpt-sweep-gauge"] .gg-base-line { position: absolute; top: 0; bottom: 0; left: var(--x); width: 0; border-left: 1px dashed var(--ink); }
+[data-demo="gpt-sweep-gauge"] .gg-base-tag { position: absolute; top: 100%; left: var(--x); transform: translateX(-50%); margin-top: 2px; padding: 1px 4px; background: var(--paper-2); font: 600 0.68rem/1.2 var(--type); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* a line: rank, name, sweep, range */
+[data-demo="gpt-sweep-gauge"] .gg-row { --c: 50%; position: absolute; left: 0; right: 0; top: 0; height: var(--h, 48px); transform: translateY(var(--y, 0)); display: grid; grid-template-columns: var(--rk) var(--nm) minmax(0, 1fr) var(--rg); grid-template-areas: "rank name track range"; align-items: center; border-bottom: 1px solid var(--rule); cursor: pointer; transition: background-color 0.3s ease; -webkit-tap-highlight-color: transparent; }
+[data-demo="gpt-sweep-gauge"] .gg-row:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: -2px; }
+[data-demo="gpt-sweep-gauge"] .gg-row:hover { background: color-mix(in srgb, var(--ink) 4%, transparent); }
+[data-demo="gpt-sweep-gauge"] .gg-row.is-on { --c: 38px; background: var(--tint); }
+[data-demo="gpt-sweep-gauge"] .gg-rank { grid-area: rank; align-self: center; font: 800 1.55rem/1 var(--fat); font-variation-settings: "opsz" 48, "wght" 800; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; text-align: center; color: var(--ink); }
+[data-demo="gpt-sweep-gauge"] .gg-name { grid-area: name; padding-right: 10px; min-width: 0; white-space: nowrap; }
+[data-demo="gpt-sweep-gauge"] .gg-name b { font: 400 1.06rem/1.1 var(--fat); font-variation-settings: "opsz" 20, "wght" var(--wght, 500); letter-spacing: -0.008em; transition: color 0.3s ease; }
+[data-demo="gpt-sweep-gauge"] .gg-row.is-on .gg-rank, [data-demo="gpt-sweep-gauge"] .gg-row.is-on .gg-name b { color: var(--accent-ink); }
+[data-demo="gpt-sweep-gauge"] .gg-track { grid-area: track; position: relative; align-self: stretch; }
+[data-demo="gpt-sweep-gauge"] .gg-span { position: absolute; top: var(--c); height: 5px; margin-top: -2.5px; background: var(--ink-2); }
+[data-demo="gpt-sweep-gauge"] .gg-row.is-on .gg-span { background: var(--accent-ink); }
+/* a value: a stroke across the rule, its figure above it or, where figures would touch, below */
+[data-demo="gpt-sweep-gauge"] .gg-mk { position: absolute; top: var(--c); width: 0; height: 0; }
+[data-demo="gpt-sweep-gauge"] .gg-mk::before { content: ""; position: absolute; left: -1px; top: -8px; width: 2px; height: 16px; background: var(--ink); }
+[data-demo="gpt-sweep-gauge"] .gg-mk.is-base::before { left: -3.5px; top: -3.5px; width: 7px; height: 7px; box-sizing: border-box; border: 1.5px solid var(--ink); background: var(--paper-2); }
+[data-demo="gpt-sweep-gauge"] .gg-row.is-on .gg-mk::before { background: var(--accent-ink); }
+[data-demo="gpt-sweep-gauge"] .gg-row.is-on .gg-mk.is-base::before { background: var(--paper-2); border-color: var(--accent-ink); }
+[data-demo="gpt-sweep-gauge"] .gg-mk.is-val::before { left: -2px; top: -10px; width: 4px; height: 20px; }
+[data-demo="gpt-sweep-gauge"] .gg-mk.is-val.is-base::before { left: -5.5px; top: -5.5px; width: 11px; height: 11px; }
+[data-demo="gpt-sweep-gauge"] .gg-fig { position: absolute; left: var(--dx, 0px); transform: translateX(-50%); font: 500 0.66rem/1 var(--type); font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--ink-2); pointer-events: none; }
+[data-demo="gpt-sweep-gauge"] .gg-mk[data-lane="0"] .gg-fig { bottom: 9px; }
+[data-demo="gpt-sweep-gauge"] .gg-mk[data-lane="1"] .gg-fig { top: 9px; }
+[data-demo="gpt-sweep-gauge"] .gg-mk[data-lane="-1"] .gg-fig { display: none; }
+[data-demo="gpt-sweep-gauge"] .gg-row.is-on .gg-fig { color: var(--ink); }
+[data-demo="gpt-sweep-gauge"] .gg-mk.is-val .gg-fig { color: var(--accent-ink); font-weight: 700; }
+/* the seeds of a value, on their own short rule under the line being read */
+[data-demo="gpt-sweep-gauge"] .gg-sd { display: none; position: absolute; left: 0; top: calc(24px + var(--k) * 6px); height: 0; }
+[data-demo="gpt-sweep-gauge"] .gg-row.is-on .gg-sd { display: block; }
+[data-demo="gpt-sweep-gauge"] .gg-sd::before { content: ""; position: absolute; left: var(--a); width: calc(var(--b) - var(--a)); top: 0; height: 1px; background: var(--ink-3); }
+[data-demo="gpt-sweep-gauge"] .gg-sd i { position: absolute; top: -2.5px; width: 1.5px; height: 6px; margin-left: -0.75px; background: var(--ink); }
+[data-demo="gpt-sweep-gauge"] .gg-sd i.is-this { top: -4px; width: 3px; height: 9px; margin-left: -1.5px; background: var(--accent-ink); }
+[data-demo="gpt-sweep-gauge"] .gg-range { grid-area: range; display: grid; justify-items: end; gap: 3px; padding-left: 8px; }
+[data-demo="gpt-sweep-gauge"] .gg-range b { font: 700 0.92rem/1 var(--type); font-variant-numeric: tabular-nums; }
+[data-demo="gpt-sweep-gauge"] .gg-range i { font: 400 0.62rem/1 var(--type); font-style: normal; font-variant-numeric: tabular-nums; color: var(--ink-2); white-space: nowrap; }
+[data-demo="gpt-sweep-gauge"] .gg-row.is-on .gg-range b { color: var(--accent-ink); }
+/* the joins between ranks: ≈ for neighbors within twice the pooled seed SD, > otherwise */
+[data-demo="gpt-sweep-gauge"] .gg-join { position: absolute; left: 0; top: 0; width: var(--rk); height: 0; transform: translateY(var(--y, 0)); z-index: 2; pointer-events: none; }
+[data-demo="gpt-sweep-gauge"] .gg-join:empty { display: none; }
+[data-demo="gpt-sweep-gauge"] .gg-join b { position: absolute; left: 50%; top: -8px; width: 16px; margin-left: -8px; height: 16px; display: grid; place-items: center; font: 600 0.78rem/1 var(--type); color: var(--ink-3); }
+/* ≈: a bracket in the margin joins the two ranks it holds within noise */
+[data-demo="gpt-sweep-gauge"] .gg-join.is-approx::before { content: ""; position: absolute; left: 1px; top: calc(-1 * var(--up) + 10px); height: calc(var(--up) + var(--dn) - 20px); width: 4px; border: 1.5px solid var(--ink); border-right: 0; }
+[data-demo="gpt-sweep-gauge"] .gg-join.is-approx b { color: var(--ink); font-weight: 700; font-size: 0.92rem; }
+
+/* the noise rule at the foot */
+[data-demo="gpt-sweep-gauge"] .gg-noise { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 30px var(--rg) 0 calc(var(--rk) + var(--nm)); }
+[data-demo="gpt-sweep-gauge"] .gg-noise-bar { position: relative; height: 9px; min-width: 3px; border-left: 1.5px solid var(--ink); border-right: 1.5px solid var(--ink); }
+[data-demo="gpt-sweep-gauge"] .gg-noise-bar::before { content: ""; position: absolute; left: 0; right: 0; top: 3px; height: 3px; background: var(--ink); }
+[data-demo="gpt-sweep-gauge"] .gg-noise-say { font: 500 0.7rem/1.3 var(--type); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+
+/* ---- the ranking, as the chapter writes it ---------------------------------------------------- */
+[data-demo="gpt-sweep-gauge"] .gg-ranking { font: 400 1.18rem/1.45 var(--fat); letter-spacing: -0.008em; padding-top: 12px; border-top: 1px solid var(--ink); text-wrap: balance; }
+[data-demo="gpt-sweep-gauge"] .gg-op { font: 500 0.92rem/1 var(--type); color: var(--ink-2); padding: 0 1px; }
+[data-demo="gpt-sweep-gauge"] .gg-w { white-space: nowrap; font-variation-settings: "opsz" 24, "wght" var(--wght, 600); transition: color 0.3s ease; }
+[data-demo="gpt-sweep-gauge"] .gg-w.is-on { color: var(--accent-ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+[data-demo="gpt-sweep-gauge"] .gg-rsay { font-size: 0.95rem; line-height: 1.5; max-width: 64ch; }
+[data-demo="gpt-sweep-gauge"] .gg-help { font-size: 0.82rem; line-height: 1.4; color: var(--ink-2); }
+[data-demo="gpt-sweep-gauge"] .gg-status { font: 500 0.7rem/1.3 var(--type); color: var(--ink-3); min-height: 1.3em; }
+
+/* ---- the slip: the line being read, value by value -------------------------------------------- */
+[data-demo="gpt-sweep-gauge"] .gg-slip { display: grid; gap: 8px; padding: 12px 14px 14px; background: var(--paper); border: 1px solid var(--ink); min-height: 15.5em; }
+[data-demo="gpt-sweep-gauge"] .gg-slip-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
+[data-demo="gpt-sweep-gauge"] .gg-slip-head b { font: 800 1.12rem/1.1 var(--fat); font-variation-settings: "opsz" 24; color: var(--accent-ink); }
+[data-demo="gpt-sweep-gauge"] .gg-slip-head span { font: 500 0.7rem/1.3 var(--type); color: var(--ink-2); }
+[data-demo="gpt-sweep-gauge"] .gg-tab { display: grid; font: 400 0.76rem/1.3 var(--type); font-variant-numeric: tabular-nums; border-top: 1.5px solid var(--ink); border-bottom: 1px solid var(--ink); }
+[data-demo="gpt-sweep-gauge"] button.gg-tr { -webkit-appearance: none; appearance: none; width: 100%; margin: 0; border: 0; border-top: 1px solid var(--rule); border-radius: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+[data-demo="gpt-sweep-gauge"] button.gg-tr:hover { background: color-mix(in srgb, var(--ink) 5%, transparent); }
+[data-demo="gpt-sweep-gauge"] button.gg-tr:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: -2px; }
+@media (pointer: coarse) { [data-demo="gpt-sweep-gauge"] button.gg-tr { min-height: 40px; align-items: center; } }
+[data-demo="gpt-sweep-gauge"] .gg-tr { display: grid; grid-template-columns: minmax(5.6em, 1.1fr) 4.6em minmax(12.6em, 2fr) 5em; gap: 6px; padding: 3px 4px; border-top: 1px solid var(--rule); }
+[data-demo="gpt-sweep-gauge"] .gg-tr > span:nth-child(n+2) { text-align: right; }
+[data-demo="gpt-sweep-gauge"] .gg-th { border-top: 0; color: var(--ink-2); font-size: 0.68rem; }
+[data-demo="gpt-sweep-gauge"] .gg-tr em { font-style: normal; font-size: 0.62rem; color: var(--ink-2); }
+[data-demo="gpt-sweep-gauge"] .gg-tr u { text-decoration: none; }
+[data-demo="gpt-sweep-gauge"] .gg-tr u.is-this { color: var(--accent-ink); font-weight: 700; }
+[data-demo="gpt-sweep-gauge"] .gg-tr.is-val { background: var(--tint); }
+[data-demo="gpt-sweep-gauge"] .gg-tr.is-val > span:first-child { color: var(--accent-ink); font-weight: 700; }
+[data-demo="gpt-sweep-gauge"] .gg-say { font-size: 0.93rem; line-height: 1.5; }
+
+[data-demo="gpt-sweep-gauge"] .gg-notes { display: grid; gap: 6px; font-size: 0.84rem; line-height: 1.5; color: var(--ink-2); }
+[data-demo="gpt-sweep-gauge"] .gg-checked { font: 500 0.7rem/1.4 var(--type); color: var(--ink-3); }
+
+/* ---- a phone: the name over its rule ------------------------------------------------------------ */
+@container (max-width: 559px) {
+  [data-demo="gpt-sweep-gauge"] .gg-gauge { --rk: 28px; --nm: 0px; --rg: 70px; }
+  [data-demo="gpt-sweep-gauge"] .gg-row { grid-template-columns: var(--rk) minmax(0, 1fr) var(--rg); grid-template-rows: 18px minmax(0, 1fr); grid-template-areas: "rank name range" "rank track range"; --c: 20px; }
+  [data-demo="gpt-sweep-gauge"] .gg-row.is-on { --c: 30px; }
+  [data-demo="gpt-sweep-gauge"] .gg-sd { top: calc(22px + var(--k) * 5px); }
+  [data-demo="gpt-sweep-gauge"] .gg-fig { font-size: 0.62rem; }
+  /* a phone has room under the rule only on the line being read */
+  [data-demo="gpt-sweep-gauge"] .gg-row:not(.is-on) .gg-mk[data-lane="1"] .gg-fig { display: none; }
+  [data-demo="gpt-sweep-gauge"] .gg-name { align-self: end; padding: 0; }
+  [data-demo="gpt-sweep-gauge"] .gg-name b { font-size: 0.9rem; }
+  [data-demo="gpt-sweep-gauge"] .gg-rank { font-size: 1.25rem; }
+  [data-demo="gpt-sweep-gauge"] .gg-range { padding-left: 6px; }
+  [data-demo="gpt-sweep-gauge"] .gg-range b { font-size: 0.8rem; }
+  [data-demo="gpt-sweep-gauge"] .gg-range i { font-size: 0.56rem; }
+  [data-demo="gpt-sweep-gauge"] .gg-ranking { font-size: 0.96rem; }
+  [data-demo="gpt-sweep-gauge"] .gg-opt > span { padding: 4px 9px; }
+  [data-demo="gpt-sweep-gauge"] .gg-tr { grid-template-columns: minmax(3.6em, 1fr) 3.6em minmax(10.2em, 2fr) 3.8em; gap: 4px; padding: 3px 2px; font-size: 0.64rem; }
+  [data-demo="gpt-sweep-gauge"] .gg-slip { padding: 10px 10px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-demo="gpt-sweep-gauge"] * { transition: none !important; animation: none !important; }
+}

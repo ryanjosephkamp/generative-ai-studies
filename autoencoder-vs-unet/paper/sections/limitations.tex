@@ -1,0 +1,13 @@
+\section{Limitations}
+\begin{itemize}
+\item The UNet variants have three seeds each, a range and not an interval. The autoencoder and the VAE have one run each, with the seed set once.
+\item The study's seed-mean training losses fell by \N{last10_lo}\% to \N{last10_hi}\% over the last ten of the \N{epochs} epochs, so its comparisons are at that budget, not at convergence.
+\item The 2-value UNet differs from the autoencoder in encoder and decoder architecture and size, output activation, objective, optimizer, and batch normalization.
+\item No sampling from the prior or interpolation was run for the autoencoder or the VAE, and no metric was computed for the generator samples.
+\item The two families use different optimizers, and their parameter counts differ by a factor of \N{param_ratio} between the autoencoder and the UNets without a bottleneck.
+\item A 2-value code is a severe choice for the autoencoders, but it lets the codes be plotted directly (Fig.~\ref{fig:latent}).
+\item The standard SSIM favors the skip-free UNet at \N{ssim_noskip_higher_n} of three seeds, unlike the MSE, and the cause was not isolated.
+\item The images were resized from 28$\times$28 to 32$\times$32.
+\item The original run and the study ran on different GPUs, so their times are not comparable, and neither measures model cost.
+\item Only MNIST was used for training; nothing here concerns larger or more complex images.
+\end{itemize}

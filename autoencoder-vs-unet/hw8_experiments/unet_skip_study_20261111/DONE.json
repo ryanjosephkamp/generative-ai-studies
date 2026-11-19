@@ -1,0 +1,61 @@
+{
+ "units_total": 13,
+ "units_done": 13,
+ "units": [
+  "reference",
+  "unet_skip_seed42",
+  "unet_noskip_seed42",
+  "unet_noskip_latent2_seed42",
+  "unet_noskip_latent16_seed42",
+  "unet_skip_seed43",
+  "unet_noskip_seed43",
+  "unet_noskip_latent2_seed43",
+  "unet_noskip_latent16_seed43",
+  "unet_skip_seed44",
+  "unet_noskip_seed44",
+  "unet_noskip_latent2_seed44",
+  "unet_noskip_latent16_seed44"
+ ],
+ "wall_seconds_this_start": 1056.008838891983,
+ "unit_seconds": {
+  "reference": 14.221744775772095,
+  "unet_skip_seed42": 81.11796998977661,
+  "unet_noskip_seed42": 78.6922869682312,
+  "unet_noskip_latent2_seed42": 82.74127769470215,
+  "unet_noskip_latent16_seed42": 80.23667550086975,
+  "unet_skip_seed43": 81.54165434837341,
+  "unet_noskip_seed43": 78.66652154922485,
+  "unet_noskip_latent2_seed43": 84.69809675216675,
+  "unet_noskip_latent16_seed43": 87.98783373832703,
+  "unet_skip_seed44": 92.62112760543823,
+  "unet_noskip_seed44": 89.4057457447052,
+  "unet_noskip_latent2_seed44": 97.78944611549377,
+  "unet_noskip_latent16_seed44": 96.19883298873901
+ },
+ "training_seconds": {
+  "unet_skip_seed42": 76.68028950691223,
+  "unet_noskip_seed42": 74.22216582298279,
+  "unet_noskip_latent2_seed42": 78.13032650947571,
+  "unet_noskip_latent16_seed42": 75.76802802085876,
+  "unet_skip_seed43": 77.11062049865723,
+  "unet_noskip_seed43": 74.26565051078796,
+  "unet_noskip_latent2_seed43": 78.2113425731659,
+  "unet_noskip_latent16_seed43": 81.38778495788574,
+  "unet_skip_seed44": 85.24117183685303,
+  "unet_noskip_seed44": 82.21347737312317,
+  "unet_noskip_latent2_seed44": 90.17432856559753,
+  "unet_noskip_latent16_seed44": 88.62465739250183
+ },
+ "starts": 1,
+ "versions": {
+  "torch": "2.9.1+cu128",
+  "torchvision": "0.24.1+cu128",
+  "numpy": "1.26.4",
+  "pillow": "10.0.1",
+  "pyarrow": "22.0.0",
+  "huggingface_hub": "1.7.1"
+ },
+ "torch_cuda": "12.8",
+ "gpu": "NVIDIA A10",
+ "smoke": false
+}

@@ -1,0 +1,25 @@
+\begin{tabular}{@{}l p{2.55cm} l l r@{}}
+\toprule
+Exp & What varies & Values & Seeds & Runs \\
+\midrule
+1 & Defaults (GA18B, GA18C, GA19C) & -- & 42 & 2 + 1 \\
+2A & Uniform scale, photo & 0.0, 0.1, \ldots, 1.0 & 42, 123, 456 & 33 \\
+2B & Uniform scale, painting & 0.0, 0.2, \ldots, 1.0 & 42, 123 & 12 \\
+2C & Steps (scale 0.8, photo) & 10, 25, 50 & 42, 123 & 6 \\
+3A & Active layers of up block 0 & 6 patterns & 42, 123, 456 & 18 \\
+3B & Block (middle layer) & up 0, 1, 2 & 42, 123 & 6 \\
+3C & Scale on the middle layer & 0.25, 0.5, 0.75, 1.0, 1.5 & 42, 123 & 10 \\
+3D & Prompt (GA18C setting) & 4 prompts & 42, 123 & 8 \\
+3E & Reference (GA18C setting) & painting, photo & 42, 123 & 4 \\
+4A & Uniform scale with a prompt & 0.0, 0.2, \ldots, 1.0 & 42, 123 & 12 \\
+4B & Prompt detail (scale 0.5) & 3 prompts & 42, 123 & 6 \\
+4C & Prompt subject (scale 0.5) & 3 prompts & 42, 123 & 6 \\
+4D & Prompt (GA18C setting) & 2 prompts & 42, 123 & 4 \\
+4E & Uniform 0.5 against GA18C & 2 settings & 42, 123, 456 & 6 \\
+6A & Bark seed, one text & 5 seeds & 42--1024 & 5 \\
+6B & Bark text length & 4, 17, 30 words & 42, 123 & 6 \\
+6C & Bark text kind & 3 texts & 42, 123 & 6 \\
+6D & Bark, then Whisper-medium & 3 texts & 42 & 3 \\
+7 & Seed (GA18B, GA18C, Bark) & 8 seeds & 8 seeds & 16 + 8 \\
+\bottomrule
+\end{tabular}

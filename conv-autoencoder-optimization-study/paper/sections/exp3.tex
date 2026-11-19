@@ -1,0 +1,32 @@
+\section{Experiment 3: design choices in one epoch}
+\begin{table*}[t]
+\caption{Experiment 3: sixteen one-epoch runs at batch size 64 on an A100 GPU. $^{\dagger}$One of the seven replicates (mean \N{rep_mean}). $^{\mathrm{a}}$Mean of the last 100 batch losses. ``vs.\ mean'' is the test MSE against the replicate mean. Holm $p$ is for the \N{holm_family} changed runs, $t$ test on \N{df} degrees of freedom. Times include the periodic test passes.}
+\label{tab:exp3}
+\centering\small
+\input{table_exp3.tex}
+\end{table*}
+Table~\ref{tab:exp3} and Fig.~\ref{fig:exp3} list every run. Of the \N{holm_family} changed runs, \N{outside_n} fall outside the replicate range; only the linear schedule is inside it.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{../results/figures/exp3_runs.png}
+\caption{Experiment 3: test MSE and run time for all sixteen runs. Replicates are gray, the shaded band is their range, and the line is their mean.}
+\label{fig:exp3}
+\end{figure*}
+
+\subsection{Output activation}
+The sigmoid output reached a test MSE of \N{x3_activation_sigmoid_mse}, \N{sig_vs_none}\% lower than the \N{x3_activation_none_mse} of the same model with a linear output, the largest improvement and the lowest of the sixteen runs. The difference of \N{sig_gap} is \N{sig_gap_x_range} times the replicate range ($t = \N{t_activation_sigmoid}$, Holm $p<0.0001$). A likely reason, which was not tested, is that MNIST pixels lie in $[0,1]$ and most are background, a sigmoid output cannot leave that range, and a linear output has to learn it. The comparison is a sigmoid against a linear output, not against a ReLU output.
+
+\subsection{Latent size}
+The test MSE was \N{x3_latent_2_mse} at 2 dimensions, \N{x3_latent_8_mse} at 8, and \N{x3_latent_16_mse} at 16. The 2-dimensional run's error is \N{lat2_over_16} times that of the 16-dimensional run (\N{lat2_over_mean} times the replicate mean), and the 8-dimensional run's is \N{lat8_over_16} times (\N{lat8_over_mean} times the mean). These codes compress the 784 pixels by \N{compress_2}:1, \N{compress_8}:1, and \N{compress_16}:1. The 2-dimensional codes of the test images, plotted in the run's own figure, form mostly separate clusters for the digits 0, 1, and 7 and a tight cluster for 6 whose edges mix with 0 and 2, and overlap for 4 and 9 and for 3, 5, and 8 (read from the figure, not measured).
+
+\subsection{Learning-rate schedules}
+No schedule lowered the test MSE below the replicate range in one epoch. The linear schedule ended at \N{x3_lr_linear_mse}, inside the range and level with the constant rate (\N{x3_lr_none_mse}). Step and cosine decay reached \N{x3_lr_step_mse} and \N{x3_lr_cosine_mse}, \N{x3_lr_step_vs}\% and \N{x3_lr_cosine_vs}\% higher than the mean and outside the range ($t = \N{t_lr_step}$ and $\N{t_lr_cosine}$; Holm $p = \N{ph_lr_step}$ for each). Exponential decay reached \N{x3_lr_exponential_mse}, \N{x3_lr_exponential_vs}\% higher. These are end-of-epoch values: at batch~900, step and cosine lay among the three constant-rate runs whose training-curve figures show a test pass there, and the linear schedule lay below all three (read from the figures, not measured), so the order of these three schedules against the constant rate depends on when the runs are scored.
+
+The exponential schedule multiplies the rate by \N{gamma} after every batch, so the sum of its rates over the epoch equals about \N{exp_sum_batches} batches at the constant rate, about a tenth (\N{share_exp}\%) of the constant run's \N{batches}, and 90\% of that sum is spent by batch \N{exp_90_batch}. Every schedule starts at the constant rate and only decays, so each trains with a smaller sum of learning rates than the constant run: the sum is \N{share_step}\% of the constant run's for step, \N{share_cos}\% for cosine, and \N{share_lin}\% for linear. In a one-epoch run that has not converged, equal or worse results are what a smaller sum would predict; this is a likely reading, not a tested cause. The experiment cannot test whether a schedule helps convergence over longer training.
+
+\subsection{Shallow model and wide decoder}
+The shallow model reached \N{x3_depth_shallow_mse} (\N{x3_depth_shallow_vs}\% higher than the replicate mean) and the wide-decoder model \N{x3_depth_deep_mse} (\N{x3_depth_deep_vs}\% higher). Both are outside the replicate range, from one run each. The standard model's own run scored \N{std_run_mse}, the highest of the seven replicates, so against that single run, the differences look smaller (\N{std_run_vs_shallow}\% and \N{std_run_vs_wide}\%); the replicate mean is the baseline used throughout. These runs show nothing about network depth: the wide-decoder model is not deeper, and the shallow model also changes the decoder and its widths. The wide decoder is also the only run whose test loss exceeded its training loss (\N{wide_test} against \N{wide_train}); in every other run, the test loss was lower than the training loss by \N{gap_lo} to \N{gap_hi}. The cause was not examined. The wide decoder's penalty did not appear in the wider model of the second implementation, which widens the encoder too (Section~\ref{sec:second}), so it is this run's result and may not be a general one.
+
+\subsection{Evaluation interval}
+Evaluating every 50, 100, and 200 batches gave test MSE \N{x3_eval_interval_50_mse}, \N{x3_eval_interval_100_mse}, and \N{x3_eval_interval_200_mse}, all replicates, and run times of \N{x3_eval_interval_50_time}, \N{x3_eval_interval_100_time}, and \N{x3_eval_interval_200_time}~s. Because a test pass does not change training, these runs count as replicates, so their test MSEs cannot test the interval; its measured effect is on the time. A line fitted to the three times gives \N{pass_s}~s per test pass on top of \N{base_s}~s, so evaluating every 50 batches took \N{eval50_over_200}\% longer than every 200. The other runs took \N{others_lo} to \N{others_hi}~s each; if a test pass costs about the same in every model, about \N{nine_pass_s}~s of each is its nine test passes. The times in this experiment therefore mix training and evaluation, and the run times do not compare architectures.

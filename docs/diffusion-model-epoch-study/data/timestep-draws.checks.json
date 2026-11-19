@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-19",
+ "passed": 335,
+ "failed": 0,
+ "line": "Checked November 19, 2026: 335 checks hold this plate's draws, counts, labels, axis, and sentences to the six recorded evaluations, the study's summary and code, and the paper, and 0 failed.",
+ "groups": [
+  {
+   "name": "every draw in the plate's data is its seed's recorded timestep and image loss, in order, from seed1.npz to seed6.npz",
+   "passed": 22,
+   "failed": 0
+  },
+  {
+   "name": "every number summary.md and numbers.tex print about the draws matches a recomputation here, and the estimated spread is the paper's: ten from each 10-step bin",
+   "passed": 33,
+   "failed": 0
+  },
+  {
+   "name": "every count, label, and sentence at every row and cutoff matches one built here from the draws",
+   "passed": 106,
+   "failed": 0
+  },
+  {
+   "name": "the broken timestep axis keeps every timestep in order without overlap, and the tour visits every row",
+   "passed": 126,
+   "failed": 0
+  },
+  {
+   "name": "the view renders the model's labels and is wired as the review asked, and the title, tag, and caption say what the plate shows",
+   "passed": 48,
+   "failed": 0
+  }
+ ]
+}

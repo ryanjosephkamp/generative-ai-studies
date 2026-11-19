@@ -1,0 +1,16 @@
+Assignment 9 reruns: summary
+
+controls: 10 of 10 units done
+assignment: 4 of 4 units done
+fill: 175 of 175 units done
+
+Controls byte for byte identical to February: 10 of 10
+Controls pixel identical to February: 10 of 10
+controls: metrics identical to February's metrics.csv for 10 of 10
+assignment: metrics identical to February's metrics.csv for 2 of 2
+fill: metrics identical to February's metrics.csv for 159 of 175
+All controls reproduce, so the fill images can count as February originals.
+
+GPUs used: Tesla T4
+Sessions: 1
+Versions (latest session): torch 2.10.0+cu128, torchvision 0.25.0+cu128, torchaudio 2.10.0+cu128, diffusers 0.36.0, transformers 5.0.0, accelerate 1.12.0, huggingface_hub 1.4.1, tokenizers 0.22.2, safetensors 0.7.0, pillow 11.3.0, matplotlib 3.10.0, numpy 2.4.6, pandas 2.2.3, nvidia-cudnn-cu12 9.10.2.21, nvidia-cublas-cu12 12.8.4.1

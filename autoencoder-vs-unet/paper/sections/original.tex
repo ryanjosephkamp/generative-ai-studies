@@ -1,0 +1,22 @@
+\section{The original comparison on the same inputs}
+As originally reported, the UNet scored a test MSE of \N{orig_un_mse_6} on images with 30\% noise, against \N{orig_ae_mse} for the autoencoder and \N{orig_vae_mse} for the VAE on clean images, a ratio of \N{orig_ratio}. Those scores are on different inputs. Table~\ref{tab:same} scores every saved model on the same inputs.
+
+\begin{table}[t]
+\caption{The three saved models on the same inputs, all 10,000 test images. $^{\mathrm{a}}$PSNR of the mean MSE.}
+\label{tab:same}
+\centering\small
+\resizebox{\columnwidth}{!}{\input{table_same.tex}}
+\end{table}
+
+On clean input, the UNet's error is \N{ae_over_un} times lower than the autoencoder's and \N{vae_over_un} times lower than the VAE's. The UNet does slightly better on clean input than on the study's fixed 30\%-noise input (\N{un_noisy_6}), so the original noisy evaluation did not favor it. Scoring the autoencoder and the VAE on the 30\%-noise input is not a matched task, since they were never trained to denoise: their MSE rises by \N{ae_noisy_rise}\% and \N{vae_noisy_rise}\%, and the autoencoder's ratio to the UNet becomes \N{ae_over_un_noisy}. Only the clean row gives every model the kind of input it was trained on.
+
+Digit identity shows the same pattern. A nearest-neighbor classifier fitted on raw pixels of the training digits labels \N{id_orig}\% of the real test digits correctly, \N{id_ae}\% of the autoencoder's outputs, \N{id_vae_mean}\% of the VAE's (\N{id_vae}\% with a sampled latent, as the original run decoded it), and \N{id_unet}\% of the UNet's, all on clean input. The autoencoder's worst case is the digit 4: \N{ae4_to_9}\% of its outputs for true 4s are labeled 9. The classifier was not fitted on blurred digits, so blur alone may account for part of the drop to \N{id_ae}\%; the 4-to-9 confusion looks too large for that, though no blur-only control was run. These classifier numbers come from a separate re-evaluation of the saved models, not from a file in the repository, and were not computed for the retrained models.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../hw8_experiments/unet_skip_study_20261111/figures/reconstructions_saved_models.png}
+\caption{Original test digits, the autoencoder, the VAE from its mean, the saved skip-free UNet on clean input, the 30\%-noise input, and the UNet on that input.}
+\label{fig:saved}
+\end{figure}
+
+All three losses were still falling at epoch \N{epochs}: the autoencoder's mean loss fell \N{ae_last10}\% over the last ten epochs, the UNet's \N{un_last10}\%, and the VAE's total \N{vae_last10}\%. Training had not converged.

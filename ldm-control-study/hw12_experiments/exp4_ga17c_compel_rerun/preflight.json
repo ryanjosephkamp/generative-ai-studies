@@ -1,0 +1,3451 @@
+{
+ "passed": true,
+ "failures": [],
+ "dtype": "float16",
+ "device": "cuda:0",
+ "checks": {
+  "logged_bracket_strings_are_one_literal_prompt": {
+   "passed": true,
+   "count": 15,
+   "example": {
+    "prompt_raw": "[\"a humanoid robot eating pasta\", \"a pencil sketch\"].and(0.2, 0.8)",
+    "parsed_as": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a pencil sketch ].and(0.2, 0.8)",
+       1.0
+      ]
+     ]
+    ]
+   }
+  },
+  "operators_parse_to_unit_weights": {
+   "passed": true,
+   "units": 72,
+   "bad": []
+  },
+  "blend_1_0_equals_plain_prompt": {
+   "passed": true,
+   "cond": {
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rel_l2": 0.0,
+    "cosine": 1.000040054321289
+   },
+   "pooled": {
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rel_l2": 0.0,
+    "cosine": 0.9999998807907104
+   }
+  },
+  "blend_is_weighted_sum_of_its_prompts": {
+   "passed": true,
+   "tolerance_rel_l2": 0.002,
+   "cond_rel_l2": 0.00042130409792805163,
+   "pooled_rel_l2": 0.0003850856629783232
+  },
+  "blend_moves_away_from_plain_as_style_weight_grows": {
+   "passed": true,
+   "style_weights": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+   ],
+   "cond_rel_l2": [
+    0.0,
+    0.017087628520921452,
+    0.034174759674698116,
+    0.051231912727644005,
+    0.068309041796858,
+    0.08540467042138196,
+    0.10250223220877058,
+    0.11957972413703359,
+    0.13663522555568736
+   ],
+   "pooled_rel_l2": [
+    0.0,
+    0.1253854026612174,
+    0.25074501911617425,
+    0.37598773810275005,
+    0.5012921417395961,
+    0.6267517429452985,
+    0.7522213552663726,
+    0.8775729577729131,
+    1.0026777205559951
+   ],
+   "cond_rel_l2_per_unit_style_weight": {
+    "min": 0.17077260449214499,
+    "max": 0.17087628520921452
+   }
+  },
+  "and_moves_away_from_1_0_as_style_weight_grows": {
+   "passed": true,
+   "style_weights": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+   ],
+   "cond_rel_l2": [
+    0.0,
+    0.017667384336935658,
+    0.035334850643199585,
+    0.053002337995642385,
+    0.07066950190154662,
+    0.08833700697708743,
+    0.10600429494467771,
+    0.12367082968060283,
+    0.1413381619559381
+   ],
+   "content_half_1_0_equals_plain": true,
+   "style_half_1_0_equals_empty_prompt": true,
+   "pooled_rel_l2_vs_1_0": [
+    0.0,
+    0.1101984364619572,
+    0.12421056946444493,
+    0.12832535677092616,
+    0.13390620439352013,
+    0.14605881626335998,
+    0.14147942015943338,
+    0.13262210815911066,
+    0.12411402040613964
+   ]
+  }
+ },
+ "informational": {
+  "logged_bracket_vs_its_1_0_string": [
+   {
+    "w": [
+     1.0,
+     0.0
+    ],
+    "cond": {
+     "max_abs": 0.0,
+     "mean_abs": 0.0,
+     "rel_l2": 0.0,
+     "cosine": 1.000038504600525
+    },
+    "pooled": {
+     "max_abs": 0.0,
+     "mean_abs": 0.0,
+     "rel_l2": 0.0,
+     "cosine": 0.9999996423721313
+    }
+   },
+   {
+    "w": [
+     0.9,
+     0.1
+    ],
+    "cond": {
+     "max_abs": 2.90234375,
+     "mean_abs": 0.09349766373634338,
+     "rel_l2": 0.05260009789214002,
+     "cosine": 0.9986505508422852
+    },
+    "pooled": {
+     "max_abs": 0.369140625,
+     "mean_abs": 0.08257903158664703,
+     "rel_l2": 0.09976476950565569,
+     "cosine": 0.9950787425041199
+    }
+   },
+   {
+    "w": [
+     0.8,
+     0.2
+    ],
+    "cond": {
+     "max_abs": 3.80859375,
+     "mean_abs": 0.10267450660467148,
+     "rel_l2": 0.05646524543673141,
+     "cosine": 0.9984418153762817
+    },
+    "pooled": {
+     "max_abs": 0.414306640625,
+     "mean_abs": 0.10197892040014267,
+     "rel_l2": 0.12158852318277488,
+     "cosine": 0.9926838874816895
+    }
+   },
+   {
+    "w": [
+     0.7,
+     0.3
+    ],
+    "cond": {
+     "max_abs": 2.90234375,
+     "mean_abs": 0.10246563702821732,
+     "rel_l2": 0.05696681499506935,
+     "cosine": 0.9984158873558044
+    },
+    "pooled": {
+     "max_abs": 0.407470703125,
+     "mean_abs": 0.09963065385818481,
+     "rel_l2": 0.11913863611187468,
+     "cosine": 0.9929989576339722
+    }
+   },
+   {
+    "w": [
+     0.6,
+     0.4
+    ],
+    "cond": {
+     "max_abs": 2.90234375,
+     "mean_abs": 0.10298587381839752,
+     "rel_l2": 0.05720757163713165,
+     "cosine": 0.9984046220779419
+    },
+    "pooled": {
+     "max_abs": 0.53369140625,
+     "mean_abs": 0.10260522365570068,
+     "rel_l2": 0.12397252212425688,
+     "cosine": 0.9923784732818604
+    }
+   },
+   {
+    "w": [
+     0.5,
+     0.5
+    ],
+    "cond": {
+     "max_abs": 2.90234375,
+     "mean_abs": 0.09790850430727005,
+     "rel_l2": 0.05560686818943997,
+     "cosine": 0.9984902143478394
+    },
+    "pooled": {
+     "max_abs": 0.4423828125,
+     "mean_abs": 0.11006514728069305,
+     "rel_l2": 0.13256896778084576,
+     "cosine": 0.9912446737289429
+    }
+   },
+   {
+    "w": [
+     0.4,
+     0.6
+    ],
+    "cond": {
+     "max_abs": 2.90234375,
+     "mean_abs": 0.10449980199337006,
+     "rel_l2": 0.05826556043976069,
+     "cosine": 0.9983416199684143
+    },
+    "pooled": {
+     "max_abs": 0.52294921875,
+     "mean_abs": 0.10828042030334473,
+     "rel_l2": 0.13142484265827512,
+     "cosine": 0.9914435148239136
+    }
+   },
+   {
+    "w": [
+     0.3,
+     0.7
+    ],
+    "cond": {
+     "max_abs": 2.90234375,
+     "mean_abs": 0.10219910740852356,
+     "rel_l2": 0.0565237371668631,
+     "cosine": 0.9984419941902161
+    },
+    "pooled": {
+     "max_abs": 0.436279296875,
+     "mean_abs": 0.1034274473786354,
+     "rel_l2": 0.1245123586078437,
+     "cosine": 0.992368757724762
+    }
+   },
+   {
+    "w": [
+     0.2,
+     0.8
+    ],
+    "cond": {
+     "max_abs": 3.19921875,
+     "mean_abs": 0.10319206863641739,
+     "rel_l2": 0.05738252117166589,
+     "cosine": 0.998391330242157
+    },
+    "pooled": {
+     "max_abs": 0.42333984375,
+     "mean_abs": 0.09993966668844223,
+     "rel_l2": 0.12024104106065144,
+     "cosine": 0.9928252696990967
+    }
+   }
+  ],
+  "logged_bracket_1_0_vs_plain": {
+   "cond": {
+    "max_abs": 11.796875,
+    "mean_abs": 0.4214671850204468,
+    "rel_l2": 0.19176080982131818,
+    "cosine": 0.9816483855247498
+   },
+   "pooled": {
+    "max_abs": 3.741455078125,
+    "mean_abs": 0.5740227103233337,
+    "rel_l2": 0.7001425218788376,
+    "cosine": 0.7514932751655579
+   }
+  },
+  "blend_series_vs_plain": [
+   {
+    "w": [
+     1.0,
+     0.0
+    ],
+    "cond_vs_plain": {
+     "max_abs": 0.0,
+     "mean_abs": 0.0,
+     "rel_l2": 0.0,
+     "cosine": 1.000040054321289
+    },
+    "pooled_vs_plain": {
+     "max_abs": 0.0,
+     "mean_abs": 0.0,
+     "rel_l2": 0.0,
+     "cosine": 0.9999998807907104
+    }
+   },
+   {
+    "w": [
+     0.9,
+     0.1
+    ],
+    "cond_vs_plain": {
+     "max_abs": 0.96484375,
+     "mean_abs": 0.03616166114807129,
+     "rel_l2": 0.017087628520921452,
+     "cosine": 0.9998947381973267
+    },
+    "pooled_vs_plain": {
+     "max_abs": 0.49609375,
+     "mean_abs": 0.10211169719696045,
+     "rel_l2": 0.1253854026612174,
+     "cosine": 0.9932765960693359
+    }
+   },
+   {
+    "w": [
+     0.8,
+     0.2
+    ],
+    "cond_vs_plain": {
+     "max_abs": 1.9296875,
+     "mean_abs": 0.07232576608657837,
+     "rel_l2": 0.034174759674698116,
+     "cosine": 0.9994582533836365
+    },
+    "pooled_vs_plain": {
+     "max_abs": 0.9921875,
+     "mean_abs": 0.2042236030101776,
+     "rel_l2": 0.25074501911617425,
+     "cosine": 0.9702911972999573
+    }
+   },
+   {
+    "w": [
+     0.7,
+     0.3
+    ],
+    "cond_vs_plain": {
+     "max_abs": 2.890625,
+     "mean_abs": 0.10841668397188187,
+     "rel_l2": 0.051231912727644005,
+     "cosine": 0.9987303018569946
+    },
+    "pooled_vs_plain": {
+     "max_abs": 1.48828125,
+     "mean_abs": 0.306253582239151,
+     "rel_l2": 0.37598773810275005,
+     "cosine": 0.9278395175933838
+    }
+   },
+   {
+    "w": [
+     0.6,
+     0.4
+    ],
+    "cond_vs_plain": {
+     "max_abs": 3.85546875,
+     "mean_abs": 0.14455506205558777,
+     "rel_l2": 0.068309041796858,
+     "cosine": 0.9977096915245056
+    },
+    "pooled_vs_plain": {
+     "max_abs": 1.9833984375,
+     "mean_abs": 0.40829458832740784,
+     "rel_l2": 0.5012921417395961,
+     "cosine": 0.8653137683868408
+    }
+   },
+   {
+    "w": [
+     0.5,
+     0.5
+    ],
+    "cond_vs_plain": {
+     "max_abs": 4.8203125,
+     "mean_abs": 0.18073131144046783,
+     "rel_l2": 0.08540467042138196,
+     "cosine": 0.9963909387588501
+    },
+    "pooled_vs_plain": {
+     "max_abs": 2.48046875,
+     "mean_abs": 0.5104824304580688,
+     "rel_l2": 0.6267517429452985,
+     "cosine": 0.7854357957839966
+    }
+   },
+   {
+    "w": [
+     0.4,
+     0.6
+    ],
+    "cond_vs_plain": {
+     "max_abs": 5.78515625,
+     "mean_abs": 0.21691475808620453,
+     "rel_l2": 0.10250223220877058,
+     "cosine": 0.9947788715362549
+    },
+    "pooled_vs_plain": {
+     "max_abs": 2.9775390625,
+     "mean_abs": 0.6126911640167236,
+     "rel_l2": 0.7522213552663726,
+     "cosine": 0.694100022315979
+    }
+   },
+   {
+    "w": [
+     0.3,
+     0.7
+    ],
+    "cond_vs_plain": {
+     "max_abs": 6.7490234375,
+     "mean_abs": 0.2530547082424164,
+     "rel_l2": 0.11957972413703359,
+     "cosine": 0.9928781390190125
+    },
+    "pooled_vs_plain": {
+     "max_abs": 3.47265625,
+     "mean_abs": 0.7147904634475708,
+     "rel_l2": 0.8775729577729131,
+     "cosine": 0.5983689427375793
+    }
+   },
+   {
+    "w": [
+     0.2,
+     0.8
+    ],
+    "cond_vs_plain": {
+     "max_abs": 7.7119140625,
+     "mean_abs": 0.2891496419906616,
+     "rel_l2": 0.13663522555568736,
+     "cosine": 0.9906871914863586
+    },
+    "pooled_vs_plain": {
+     "max_abs": 3.966796875,
+     "mean_abs": 0.8166736364364624,
+     "rel_l2": 1.0026777205559951,
+     "cosine": 0.5041040182113647
+    }
+   }
+  ],
+  "and_series": [
+   {
+    "w": [
+     1.0,
+     0.0
+    ],
+    "tokens": 154,
+    "cond_vs_and_1_0": {
+     "max_abs": 0.0,
+     "mean_abs": 0.0,
+     "rel_l2": 0.0,
+     "cosine": 1.0000803470611572
+    },
+    "content_half_vs_plain": {
+     "max_abs": 0.0,
+     "mean_abs": 0.0,
+     "rel_l2": 0.0,
+     "cosine": 1.000040054321289
+    },
+    "style_half_vs_empty": {
+     "max_abs": 0.0,
+     "mean_abs": 0.0,
+     "rel_l2": 0.0,
+     "cosine": 1.000042200088501
+    },
+    "pooled_vs_and_1_0": {
+     "max_abs": 0.0,
+     "mean_abs": 0.0,
+     "rel_l2": 0.0,
+     "cosine": 0.9999999403953552
+    }
+   },
+   {
+    "w": [
+     0.9,
+     0.1
+    ],
+    "tokens": 154,
+    "cond_vs_and_1_0": {
+     "max_abs": 1.96875,
+     "mean_abs": 0.037256091833114624,
+     "rel_l2": 0.017667384336935658,
+     "cosine": 0.9999264478683472
+    },
+    "content_half_vs_plain": {
+     "max_abs": 1.96875,
+     "mean_abs": 0.039703045040369034,
+     "rel_l2": 0.018636836462179326,
+     "cosine": 0.999868631362915
+    },
+    "style_half_vs_empty": {
+     "max_abs": 1.96484375,
+     "mean_abs": 0.034809138625860214,
+     "rel_l2": 0.016634076680520807,
+     "cosine": 0.999903678894043
+    },
+    "pooled_vs_and_1_0": {
+     "max_abs": 0.40721893310546875,
+     "mean_abs": 0.09399908035993576,
+     "rel_l2": 0.1101984364619572,
+     "cosine": 0.9939520359039307
+    }
+   },
+   {
+    "w": [
+     0.8,
+     0.2
+    ],
+    "tokens": 154,
+    "cond_vs_and_1_0": {
+     "max_abs": 3.9296875,
+     "mean_abs": 0.07451310008764267,
+     "rel_l2": 0.035334850643199585,
+     "cosine": 0.9994586706161499
+    },
+    "content_half_vs_plain": {
+     "max_abs": 3.9296875,
+     "mean_abs": 0.07940691709518433,
+     "rel_l2": 0.03727368543673965,
+     "cosine": 0.9993497729301453
+    },
+    "style_half_vs_empty": {
+     "max_abs": 3.9296875,
+     "mean_abs": 0.06961926072835922,
+     "rel_l2": 0.033268401252495736,
+     "cosine": 0.9994916915893555
+    },
+    "pooled_vs_and_1_0": {
+     "max_abs": 0.42357635498046875,
+     "mean_abs": 0.1069682389497757,
+     "rel_l2": 0.12421056946444493,
+     "cosine": 0.9923273324966431
+    }
+   },
+   {
+    "w": [
+     0.7,
+     0.3
+    ],
+    "tokens": 154,
+    "cond_vs_and_1_0": {
+     "max_abs": 5.8984375,
+     "mean_abs": 0.11176900565624237,
+     "rel_l2": 0.053002337995642385,
+     "cosine": 0.998678982257843
+    },
+    "content_half_vs_plain": {
+     "max_abs": 5.8984375,
+     "mean_abs": 0.119110107421875,
+     "rel_l2": 0.0559105172067761,
+     "cosine": 0.9984802603721619
+    },
+    "style_half_vs_empty": {
+     "max_abs": 5.8984375,
+     "mean_abs": 0.10442790389060974,
+     "rel_l2": 0.049902623843809155,
+     "cosine": 0.9987989068031311
+    },
+    "pooled_vs_and_1_0": {
+     "max_abs": 0.4912109375,
+     "mean_abs": 0.10926884412765503,
+     "rel_l2": 0.12832535677092616,
+     "cosine": 0.9918266534805298
+    }
+   },
+   {
+    "w": [
+     0.6,
+     0.4
+    ],
+    "tokens": 154,
+    "cond_vs_and_1_0": {
+     "max_abs": 7.86328125,
+     "mean_abs": 0.14902570843696594,
+     "rel_l2": 0.07066950190154662,
+     "cosine": 0.9975820183753967
+    },
+    "content_half_vs_plain": {
+     "max_abs": 7.859375,
+     "mean_abs": 0.15881317853927612,
+     "rel_l2": 0.07454723323728829,
+     "cosine": 0.9972647428512573
+    },
+    "style_half_vs_empty": {
+     "max_abs": 7.86328125,
+     "mean_abs": 0.13923823833465576,
+     "rel_l2": 0.06653691546818574,
+     "cosine": 0.9978288412094116
+    },
+    "pooled_vs_and_1_0": {
+     "max_abs": 0.4814453125,
+     "mean_abs": 0.1143030971288681,
+     "rel_l2": 0.13390620439352013,
+     "cosine": 0.9910726547241211
+    }
+   },
+   {
+    "w": [
+     0.5,
+     0.5
+    ],
+    "tokens": 154,
+    "cond_vs_and_1_0": {
+     "max_abs": 9.828125,
+     "mean_abs": 0.18628160655498505,
+     "rel_l2": 0.08833700697708743,
+     "cosine": 0.9961745738983154
+    },
+    "content_half_vs_plain": {
+     "max_abs": 9.828125,
+     "mean_abs": 0.1985156089067459,
+     "rel_l2": 0.093184055623039,
+     "cosine": 0.995694100856781
+    },
+    "style_half_vs_empty": {
+     "max_abs": 9.828125,
+     "mean_abs": 0.17404761910438538,
+     "rel_l2": 0.0831711537488317,
+     "cosine": 0.9965850710868835
+    },
+    "pooled_vs_and_1_0": {
+     "max_abs": 0.599609375,
+     "mean_abs": 0.12449842691421509,
+     "rel_l2": 0.14605881626335998,
+     "cosine": 0.9893839359283447
+    }
+   },
+   {
+    "w": [
+     0.4,
+     0.6
+    ],
+    "tokens": 154,
+    "cond_vs_and_1_0": {
+     "max_abs": 11.796875,
+     "mean_abs": 0.22353804111480713,
+     "rel_l2": 0.10600429494467771,
+     "cosine": 0.9944523572921753
+    },
+    "content_half_vs_plain": {
+     "max_abs": 11.79296875,
+     "mean_abs": 0.2382190078496933,
+     "rel_l2": 0.11182054643069317,
+     "cosine": 0.9937712550163269
+    },
+    "style_half_vs_empty": {
+     "max_abs": 11.796875,
+     "mean_abs": 0.20885710418224335,
+     "rel_l2": 0.09980543595960878,
+     "cosine": 0.9950587749481201
+    },
+    "pooled_vs_and_1_0": {
+     "max_abs": 0.5205078125,
+     "mean_abs": 0.11996899545192719,
+     "rel_l2": 0.14147942015943338,
+     "cosine": 0.9900408387184143
+    }
+   },
+   {
+    "w": [
+     0.3,
+     0.7
+    ],
+    "tokens": 154,
+    "cond_vs_and_1_0": {
+     "max_abs": 13.7578125,
+     "mean_abs": 0.26079443097114563,
+     "rel_l2": 0.12367082968060283,
+     "cosine": 0.9924183487892151
+    },
+    "content_half_vs_plain": {
+     "max_abs": 13.7578125,
+     "mean_abs": 0.2779223322868347,
+     "rel_l2": 0.13045704975072833,
+     "cosine": 0.9915019869804382
+    },
+    "style_half_vs_empty": {
+     "max_abs": 13.7578125,
+     "mean_abs": 0.24366651475429535,
+     "rel_l2": 0.11643878308616652,
+     "cosine": 0.9932566285133362
+    },
+    "pooled_vs_and_1_0": {
+     "max_abs": 0.5205078125,
+     "mean_abs": 0.11120504140853882,
+     "rel_l2": 0.13262210815911066,
+     "cosine": 0.9912525415420532
+    }
+   },
+   {
+    "w": [
+     0.2,
+     0.8
+    ],
+    "tokens": 154,
+    "cond_vs_and_1_0": {
+     "max_abs": 15.7265625,
+     "mean_abs": 0.29805028438568115,
+     "rel_l2": 0.1413381619559381,
+     "cosine": 0.9900728464126587
+    },
+    "content_half_vs_plain": {
+     "max_abs": 15.7265625,
+     "mean_abs": 0.3176255226135254,
+     "rel_l2": 0.14909430381362357,
+     "cosine": 0.9888858795166016
+    },
+    "style_half_vs_empty": {
+     "max_abs": 15.7265625,
+     "mean_abs": 0.2784750759601593,
+     "rel_l2": 0.1330724628265741,
+     "cosine": 0.9911923408508301
+    },
+    "pooled_vs_and_1_0": {
+     "max_abs": 0.4501953125,
+     "mean_abs": 0.10537166893482208,
+     "rel_l2": 0.12411402040613964,
+     "cosine": 0.9923186302185059
+    }
+   }
+  ],
+  "emphasis_4a_vs_plain": [
+   {
+    "prompt_raw": "a humanoid--- robot eating pasta",
+    "parsed": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       0.7290000000000001
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ],
+    "cond": {
+     "max_abs": 23.34912109375,
+     "mean_abs": 0.05277564376592636,
+     "rel_l2": 0.0403583439563448,
+     "cosine": 0.9992238879203796
+    },
+    "pooled": {
+     "max_abs": 1.314453125,
+     "mean_abs": 0.19490239024162292,
+     "rel_l2": 0.2431266614406622,
+     "cosine": 0.9700528383255005
+    }
+   },
+   {
+    "prompt_raw": "a humanoid-- robot eating pasta",
+    "parsed": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       0.81
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ],
+    "cond": {
+     "max_abs": 19.39599609375,
+     "mean_abs": 0.039956096559762955,
+     "rel_l2": 0.03215475775780134,
+     "cosine": 0.9995219111442566
+    },
+    "pooled": {
+     "max_abs": 0.923828125,
+     "mean_abs": 0.16099153459072113,
+     "rel_l2": 0.19926852117017196,
+     "cosine": 0.9799494743347168
+    }
+   },
+   {
+    "prompt_raw": "a humanoid- robot eating pasta",
+    "parsed": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       0.9
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ],
+    "cond": {
+     "max_abs": 12.42724609375,
+     "mean_abs": 0.023312361910939217,
+     "rel_l2": 0.019827832139902433,
+     "cosine": 0.999843955039978
+    },
+    "pooled": {
+     "max_abs": 0.5302734375,
+     "mean_abs": 0.09579314291477203,
+     "rel_l2": 0.11647722906079154,
+     "cosine": 0.9931938052177429
+    }
+   },
+   {
+    "prompt_raw": "a humanoid robot eating pasta",
+    "parsed": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ]
+    ],
+    "cond": {
+     "max_abs": 0.0,
+     "mean_abs": 0.0,
+     "rel_l2": 0.0,
+     "cosine": 1.000040054321289
+    },
+    "pooled": {
+     "max_abs": 0.0,
+     "mean_abs": 0.0,
+     "rel_l2": 0.0,
+     "cosine": 0.9999998807907104
+    }
+   },
+   {
+    "prompt_raw": "a humanoid+ robot eating pasta",
+    "parsed": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       1.1
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ],
+    "cond": {
+     "max_abs": 1.1171875,
+     "mean_abs": 0.0015191847924143076,
+     "rel_l2": 0.004227028347675024,
+     "cosine": 1.0000311136245728
+    },
+    "pooled": {
+     "max_abs": 1.443359375,
+     "mean_abs": 0.21198678016662598,
+     "rel_l2": 0.26093815476739424,
+     "cosine": 0.9654812812805176
+    }
+   },
+   {
+    "prompt_raw": "a humanoid++ robot eating pasta",
+    "parsed": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       1.2100000000000002
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ],
+    "cond": {
+     "max_abs": 2.34375,
+     "mean_abs": 0.003190253861248493,
+     "rel_l2": 0.00887598434901335,
+     "cosine": 1.0000007152557373
+    },
+    "pooled": {
+     "max_abs": 1.005126953125,
+     "mean_abs": 0.17905119061470032,
+     "rel_l2": 0.2210998565275708,
+     "cosine": 0.9753957390785217
+    }
+   },
+   {
+    "prompt_raw": "a humanoid+++ robot eating pasta",
+    "parsed": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       1.3310000000000004
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ],
+    "cond": {
+     "max_abs": 3.6953125,
+     "mean_abs": 0.005028342828154564,
+     "rel_l2": 0.013990180783885656,
+     "cosine": 0.9999423623085022
+    },
+    "pooled": {
+     "max_abs": 1.29443359375,
+     "mean_abs": 0.19952258467674255,
+     "rel_l2": 0.24815375819293503,
+     "cosine": 0.9688237905502319
+    }
+   },
+   {
+    "prompt_raw": "a humanoid++++ robot eating pasta",
+    "parsed": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       1.4641000000000004
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ],
+    "cond": {
+     "max_abs": 5.171875,
+     "mean_abs": 0.007050409913063049,
+     "rel_l2": 0.019614233283834354,
+     "cosine": 0.9998477697372437
+    },
+    "pooled": {
+     "max_abs": 1.401611328125,
+     "mean_abs": 0.20974178612232208,
+     "rel_l2": 0.259736947325758,
+     "cosine": 0.9657558798789978
+    }
+   },
+   {
+    "prompt_raw": "a humanoid+++++ robot eating pasta",
+    "parsed": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       1.6105100000000006
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ],
+    "cond": {
+     "max_abs": 6.8125,
+     "mean_abs": 0.009274560026824474,
+     "rel_l2": 0.025803567004551005,
+     "cosine": 0.9997076392173767
+    },
+    "pooled": {
+     "max_abs": 0.969451904296875,
+     "mean_abs": 0.1936601847410202,
+     "rel_l2": 0.23430861315917634,
+     "cosine": 0.9721692800521851
+    }
+   }
+  ]
+ },
+ "prompts": {
+  "a humanoid robot eating pasta": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "8409351d82e1989e3e56830bbdec3b71280a0db7a1df7f9337ca8d260b2e88ed",
+   "pooled_sha256": "27c5a55943f3c7c2b8474668bdd7d488fd8d2a0ebff25c976ea63b20970e968c",
+   "encode_seconds": 0.3889
+  },
+  "": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     ""
+    ],
+    "fragments": [
+     [
+      [
+       "",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "66b849977425db5023eb16371cd565d1843eda9e15f2d73cd7dabc2184ce0824",
+   "pooled_sha256": "e9c8b4231a38f590338d5ce58eb778524a3bc9a6c1159f1e014e34646fc4f8da",
+   "encode_seconds": 0.0402
+  },
+  "a van gogh painting": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "d6282582ae7091cf33dbf0bde2111f3e8bc0d9cf37a30660c24367c98040e7ba",
+   "pooled_sha256": "51b73d80692556911a577c0cfee0a919a80b3b46a09db1f539cf90e8d988e454",
+   "encode_seconds": 0.0508
+  },
+  "a pencil sketch": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "a pencil sketch"
+    ],
+    "fragments": [
+     [
+      [
+       "a pencil sketch",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "965f13314adb0311c35611ce6a85e380eaf8598eeaf8ca9e34d0092972b08017",
+   "pooled_sha256": "a955de4ab3ae2200651fcc3e80d5970dfd95caa097f92fd6ea34726da1e3eea7",
+   "encode_seconds": 0.0559
+  },
+  "a watercolor painting": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "a watercolor painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a watercolor painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "fcb96f89b2b70ff9366551b20481e34a58300000b1ea8d766dde1a2af6eed857",
+   "pooled_sha256": "33ee505c895ff63e9fa80551ac7bfb8657d7ef17e4dbff049d50df1b04ce103d",
+   "encode_seconds": 0.0545
+  },
+  "[\"a humanoid robot eating pasta\", \"a van gogh painting\"].and(0.8, 0.2)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.8, 0.2)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.8, 0.2)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "36e73e8c58d953bbfcf28490ff3d054cc56319760d0c9fdede7cce6d26ba9d40",
+   "pooled_sha256": "73d8f805e5af6741886c71f48d86bba0d48b4b7ec6b5693741da6d64fedb8b69",
+   "encode_seconds": 0.0983
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").blend(1.0, 0.0)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     1.0,
+     0.0
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "8409351d82e1989e3e56830bbdec3b71280a0db7a1df7f9337ca8d260b2e88ed",
+   "pooled_sha256": "27c5a55943f3c7c2b8474668bdd7d488fd8d2a0ebff25c976ea63b20970e968c",
+   "encode_seconds": 0.0892
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").blend(0.9, 0.1)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.9,
+     0.1
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "a8d72f2fccb929952262b307df0857f483c79fc60507703cd42aed5c945badae",
+   "pooled_sha256": "450a8ee1103c6d2bd3d9d4489712a561fabdc6c5b5955d6a8631f8e1af062570",
+   "encode_seconds": 0.084
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").blend(0.8, 0.2)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.8,
+     0.2
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "0e13cf7f62b641905fa0e95933b65ef54485f1d120b69efa78e8d4b087890667",
+   "pooled_sha256": "dce349b255ad738b0fcbcf5fc5e84123c3149eb07bbbc5581eeac7dd5117859a",
+   "encode_seconds": 0.0833
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").blend(0.7, 0.3)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.7,
+     0.3
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "e583466199b8d6762ddd7733570a84580c0edae52775f21c752aaa4f9fb3fba7",
+   "pooled_sha256": "3db8ad153bbb142f629ef779a766104c4aeb15f18a975507e8ecb9eb66117b21",
+   "encode_seconds": 0.0847
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").blend(0.6, 0.4)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.6,
+     0.4
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "e4cf3a6e46b5bd0f318ae77dfa9da8a75765316d5a9cfe20ae1f10b8b2e932a7",
+   "pooled_sha256": "c051916fc4bb9a5e3cdd4a12a88ddb35ee0a61e8279d0cc1c511650538d2a38f",
+   "encode_seconds": 0.084
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").blend(0.5, 0.5)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "e3d3a9a1d943ba6e311efca2fa7ab126edeec8fc14c5b4c36d6ce163a5805e15",
+   "pooled_sha256": "02c22a34ae157ebfefcda4974b7f7a3aea1e2479f9e74f0c62b7c3b8634b663c",
+   "encode_seconds": 0.0982
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").blend(0.4, 0.6)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.4,
+     0.6
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "64bd09fceea75e5f70e9f214e59f82e6545509c32435847cce978397d6fe5347",
+   "pooled_sha256": "b834d2ea9516a508c1a023dea19c820690d3a7b48f8935c1bea63dcb63fa3c1a",
+   "encode_seconds": 0.0884
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").blend(0.3, 0.7)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.3,
+     0.7
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "690259cb908f96a2bd57a4fda1bfeccce786e2e86d09a7810139546081409642",
+   "pooled_sha256": "71322b6de332a2a1d60cd540d80e673db76fb91361e24fac32ee0c5730774bd5",
+   "encode_seconds": 0.1009
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").blend(0.2, 0.8)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.2,
+     0.8
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "8094c0c7db1e237b7621681aa0667f5030856a0092cb64769953dcaa691ca83e",
+   "pooled_sha256": "6929147c63cc9046d5ade4ee830d732e9adb1e7eb831e17f447e4edd11c1ba2d",
+   "encode_seconds": 0.0941
+  },
+  "(\"a humanoid robot eating pasta\", \"a pencil sketch\").blend(0.8, 0.2)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.8,
+     0.2
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a pencil sketch"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a pencil sketch",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "b8ec25115709619169eebce147afba17f1577510ac5eefc87e446945399005c9",
+   "pooled_sha256": "3bc1e7e6e470d199bebebad6ccae43803c72c1bee0387b4744322884c5fcb615",
+   "encode_seconds": 0.0824
+  },
+  "(\"a humanoid robot eating pasta\", \"a pencil sketch\").blend(0.5, 0.5)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a pencil sketch"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a pencil sketch",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "923ffd1ebe3e71464ed8e3b40ed606238909f30cd4ddb3153a6a95439006aa47",
+   "pooled_sha256": "de753c64e3f351854ab72c34c452c356d03429e54a5809f148baba1181793b7f",
+   "encode_seconds": 0.0822
+  },
+  "(\"a humanoid robot eating pasta\", \"a pencil sketch\").blend(0.2, 0.8)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.2,
+     0.8
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a pencil sketch"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a pencil sketch",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "38a6b1ba1f4bf434c5d2658d794fbbb7354e6c7f5e31954dbd55133e6589e67f",
+   "pooled_sha256": "d1ae794a6f7509d56b9246d56458c4ececf16554bc68da882fd55978ba55de5d",
+   "encode_seconds": 0.0821
+  },
+  "(\"a humanoid robot eating pasta\", \"a watercolor painting\").blend(0.8, 0.2)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.8,
+     0.2
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a watercolor painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a watercolor painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "2e98412961d09dbd2a7435ef341d1a7ba7a3e795e308568a8da89f54c87f1784",
+   "pooled_sha256": "8a24416641ee2ae9c20fe99807e8d037385bfda4da30bbbe3985cda468f41262",
+   "encode_seconds": 0.0836
+  },
+  "(\"a humanoid robot eating pasta\", \"a watercolor painting\").blend(0.5, 0.5)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a watercolor painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a watercolor painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "b50a2c30b28e6af2211572bd2974defc5c47dd96b422e4b5a1648d35fc7531b7",
+   "pooled_sha256": "8e2ef106cb1d33abb95af9c34a54b2cf8c2703010b4b258e9e2da7c67166897b",
+   "encode_seconds": 0.0877
+  },
+  "(\"a humanoid robot eating pasta\", \"a watercolor painting\").blend(0.2, 0.8)": {
+   "parsed": {
+    "kind": "blend",
+    "weights": [
+     0.2,
+     0.8
+    ],
+    "normalize_weights": true,
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a watercolor painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a watercolor painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "224924203370e4c2171f0900302efdfd6047ff86e19ecb671b7095fd5951ba21",
+   "pooled_sha256": "11bb48bdbed5c2236def80494443973eb78aff5561d946311afa7131b817fbaf",
+   "encode_seconds": 0.0878
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").and(1.0, 0.0)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     1.0,
+     0.0
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "6320e951062685f27a8220e97c49d6599462cfc17b6b4fc82b5922709ced1aeb",
+   "pooled_sha256": "d5baa64b37b5349f52d275f94fc74c4a09adcb6e4c90321206a0333066894040",
+   "encode_seconds": 0.0898
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").and(0.9, 0.1)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.9,
+     0.1
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "776b4aec2c0af5bb8c7f5926526178c75d52bdbeebd27d12702330c43bc65179",
+   "pooled_sha256": "5fa504121c62d3cfaa3b47342b1acc56ad7120544eee07780d273fd9a421ac15",
+   "encode_seconds": 0.0888
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").and(0.8, 0.2)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.8,
+     0.2
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "673e15f90c3490b8d9b002ad0d6fd7fa05dcbb90b4884cee0af8b62ece4fd12e",
+   "pooled_sha256": "d3fe6afd78d485805f3cfdd54024a6a2e39ec6892571ea750b2e90ea9eec50b5",
+   "encode_seconds": 0.0895
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").and(0.7, 0.3)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.7,
+     0.3
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "c09d6764f6a83484f50111b56f2d1e5d4910416afff80b79f748e10371f02fd4",
+   "pooled_sha256": "b687b661084b376744514c71492872ad1db4ab45d65c90c62f81cd8639e0c3bc",
+   "encode_seconds": 0.0914
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").and(0.6, 0.4)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.6,
+     0.4
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "f1807c0b0a7212a9344f5f4a85b9341995668649fed68b4f9f31183f6f3d3016",
+   "pooled_sha256": "558e6e305ed827cd7cd8da89c520efc92b207137e9c8c197893dba793cba21ce",
+   "encode_seconds": 0.0969
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").and(0.5, 0.5)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "02859af21004d46a5a650c53d17c934336f0e9ce9c8cd0b1efeef4c36c5f3247",
+   "pooled_sha256": "dee86d519c58f9e4cabe7b8473fbf275d451f69b89340a2cb7cdcfaf5ea9d96b",
+   "encode_seconds": 0.0934
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").and(0.4, 0.6)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.4,
+     0.6
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "cb00cbed85d49cf24a4bbf02199b91db739b9daa5b73a4b6338d2d24a32f5a85",
+   "pooled_sha256": "fc33ee3a7903c4d64f847da59263fb693202695beb2f4c018420dad8e6347b00",
+   "encode_seconds": 0.0942
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").and(0.3, 0.7)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.3,
+     0.7
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "e108afc37a837a5e6bac376aae5fc71417ac435622aeae76c11a006c01abb846",
+   "pooled_sha256": "f6dfd93ab3ffb5639955df1ed95235eba0eedd32e5bbf4a4c3259d367eb70f8a",
+   "encode_seconds": 0.0866
+  },
+  "(\"a humanoid robot eating pasta\", \"a van gogh painting\").and(0.2, 0.8)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.2,
+     0.8
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a van gogh painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a van gogh painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "e8ea022e3414beb6081062bc29841c4c66d1ce6d5f63e9189a2461c60d7f1a29",
+   "pooled_sha256": "0728c7126a9d823301ff753160e3bb600d68196cdc8212b6d0f6c5dd3f150e00",
+   "encode_seconds": 0.0912
+  },
+  "(\"a humanoid robot eating pasta\", \"a pencil sketch\").and(0.8, 0.2)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.8,
+     0.2
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a pencil sketch"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a pencil sketch",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "ae7b1ca11b965d2fb1540af9c1856fe7bd0caee97fad4cd53e31c873a86764e1",
+   "pooled_sha256": "74c672af5d9ad66ab66c6fe84261c04c68d7d4707cca7017cd82f201f1934a53",
+   "encode_seconds": 0.1034
+  },
+  "(\"a humanoid robot eating pasta\", \"a pencil sketch\").and(0.5, 0.5)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a pencil sketch"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a pencil sketch",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "8e3db889258c1f9bc7fcc69499516431b36f726d4bb1115bffb9b60d444834d9",
+   "pooled_sha256": "d181f90ca12dd612cb06d7c12465b29e60420954491171060be235bbb587a3ef",
+   "encode_seconds": 0.1003
+  },
+  "(\"a humanoid robot eating pasta\", \"a pencil sketch\").and(0.2, 0.8)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.2,
+     0.8
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a pencil sketch"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a pencil sketch",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "fc2f1c728bd955670d5a2e2ed43cae19cccdcdaa9a05aceb39d9a9ad982e72c8",
+   "pooled_sha256": "d5d4d220adfae01600c9b0155d709f5b6e41f06504ca65cf4277697b39d1d5b3",
+   "encode_seconds": 0.093
+  },
+  "(\"a humanoid robot eating pasta\", \"a watercolor painting\").and(0.8, 0.2)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.8,
+     0.2
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a watercolor painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a watercolor painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "72c4d8835e62d39a2d46241e39b02377cfdc9e17a3ec9215fd29128fe30f9378",
+   "pooled_sha256": "4e1adf3de45e27efe137b61fad79df871248ceefab529939f91c230445ea55a2",
+   "encode_seconds": 0.0868
+  },
+  "(\"a humanoid robot eating pasta\", \"a watercolor painting\").and(0.5, 0.5)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a watercolor painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a watercolor painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "d70540f869c8dc672a014c4f27f070ea127f43b60965039e86ff5b69afc0f216",
+   "pooled_sha256": "e42f68d792f6f1d25dadb924f0c8e9398e8832a72aa28ae43ed7c358485a414b",
+   "encode_seconds": 0.0891
+  },
+  "(\"a humanoid robot eating pasta\", \"a watercolor painting\").and(0.2, 0.8)": {
+   "parsed": {
+    "kind": "and",
+    "weights": [
+     0.2,
+     0.8
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta",
+     "a watercolor painting"
+    ],
+    "fragments": [
+     [
+      [
+       "a humanoid robot eating pasta",
+       1.0
+      ]
+     ],
+     [
+      [
+       "a watercolor painting",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    154,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "363ba3b24e97b97a5260d5e85f57a8ed37a3769fb10808b2657afd1e2d89b81e",
+   "pooled_sha256": "6422359bdd79483b99d728c82045830684c6463c4dcda47c269a0bfa06734af0",
+   "encode_seconds": 0.0981
+  },
+  "[\"a humanoid robot eating pasta\", \"a pencil sketch\"].and(0.2, 0.8)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a pencil sketch ].and(0.2, 0.8)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a pencil sketch ].and(0.2, 0.8)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "ee831c4cf525628419e5e4b68dc772dc61b5dc3b7e01e724f278220ea272f230",
+   "pooled_sha256": "64e6bb22bc38ef91cca14d4736279d38195e400eefeae0e23e05599f3eb07077",
+   "encode_seconds": 0.0876
+  },
+  "[\"a humanoid robot eating pasta\", \"a pencil sketch\"].and(0.5, 0.5)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a pencil sketch ].and(0.5, 0.5)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a pencil sketch ].and(0.5, 0.5)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "a5cae820b343f1fcf814794fb65574a0f06773a1cb3a03efb7e969df4c87e02c",
+   "pooled_sha256": "e80dc98586c874f8c96fd79d6d3b6ac06f84237f08cfdbc1bd68c65e1f32060c",
+   "encode_seconds": 0.0842
+  },
+  "[\"a humanoid robot eating pasta\", \"a pencil sketch\"].and(0.8, 0.2)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a pencil sketch ].and(0.8, 0.2)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a pencil sketch ].and(0.8, 0.2)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "49e04a9d7b5391ca5fd15119027339764f6aac6027fbb934833ccc0ef6b1b9cd",
+   "pooled_sha256": "d189c2feb32d976bd46f78dcbe575a8aed957fae619f960f12439f8a8f63e5a4",
+   "encode_seconds": 0.076
+  },
+  "[\"a humanoid robot eating pasta\", \"a van gogh painting\"].and(0.2, 0.8)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.2, 0.8)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.2, 0.8)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "9319870cfe2a70148bccbea6539b86cdf902ddd8ecdc0a20f245c9e02a236502",
+   "pooled_sha256": "6493adfef092bad30b7565ff13ea01db00cdb67708c376f25cc9615484349562",
+   "encode_seconds": 0.0814
+  },
+  "[\"a humanoid robot eating pasta\", \"a van gogh painting\"].and(0.3, 0.7)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.3, 0.7)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.3, 0.7)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "bd00bcf848770fe99786ae907f6629758ab9ee2541775257135890e6b83ba79e",
+   "pooled_sha256": "80f846b553a074886be4d6fbe9c9589bd9285703465d650973dfcb012bebe6d0",
+   "encode_seconds": 0.0902
+  },
+  "[\"a humanoid robot eating pasta\", \"a van gogh painting\"].and(0.4, 0.6)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.4, 0.6)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.4, 0.6)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "c151be950f2d1c24db27f92046627678a28152fdb06e6da051933894ac4fdef2",
+   "pooled_sha256": "31d5b8db19f7e70da5a43c6a4259cfc3a51cf5fc9acc010199103c8943a12c1a",
+   "encode_seconds": 0.0981
+  },
+  "[\"a humanoid robot eating pasta\", \"a van gogh painting\"].and(0.5, 0.5)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.5, 0.5)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.5, 0.5)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "022ea34a1f6d041f435f92cc7b03c8ea9638ca9954d8996da81d30debe94a6e9",
+   "pooled_sha256": "386b7b5d47121d1752f2b50ca4ac7ffecb54d0d531a02f195540ab0b21acce78",
+   "encode_seconds": 0.0985
+  },
+  "[\"a humanoid robot eating pasta\", \"a van gogh painting\"].and(0.6, 0.4)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.6, 0.4)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.6, 0.4)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "88e80905bc551239d5dd003f462a6e98061e669253f14fbba8dbccc8578aa831",
+   "pooled_sha256": "303389986a5cf9f93952c70e720cab03e8959fc0d11fd6becf2d9d70d0e2106c",
+   "encode_seconds": 0.0958
+  },
+  "[\"a humanoid robot eating pasta\", \"a van gogh painting\"].and(0.7, 0.3)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.7, 0.3)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.7, 0.3)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "26fd3e5a199b40af659da16292b764be25c85f01813c2fcfdbf3c330185b3885",
+   "pooled_sha256": "abc5644efed5f0195c9b2204e6f334ca9bc1aa9adca4203d3dcca20956e1f269",
+   "encode_seconds": 0.0921
+  },
+  "[\"a humanoid robot eating pasta\", \"a van gogh painting\"].and(0.9, 0.1)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.9, 0.1)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a van gogh painting ].and(0.9, 0.1)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "ef39679206056d68169372899f6d6933bb6ee8fe4cfa1c608bc158ec0624b0b9",
+   "pooled_sha256": "f8b5fa096429c85a30969e32bfa4fee83dec59ccfd127fc920240f8d12ebf8d4",
+   "encode_seconds": 0.0917
+  },
+  "[\"a humanoid robot eating pasta\", \"a van gogh painting\"].and(1.0, 0.0)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a van gogh painting ].and(1.0, 0.0)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a van gogh painting ].and(1.0, 0.0)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "ae9d4022fb78b9f0d8c1a3c1522a1976adbc91a8f77b0d21f32ecae9df66e686",
+   "pooled_sha256": "d2da0eb78c268aa9d6353edb3b653da70ecabc109123ac12da61d8b23a1b7a97",
+   "encode_seconds": 0.0945
+  },
+  "[\"a humanoid robot eating pasta\", \"a watercolor painting\"].and(0.2, 0.8)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a watercolor painting ].and(0.2, 0.8)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a watercolor painting ].and(0.2, 0.8)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "875db57a1affacd428ee37ac1a796b94d83a3a30bd527c2d8a5245af46fb31c1",
+   "pooled_sha256": "c066294b833005c246bec02aa53e7db0af80199994e99e934e155087793bd4f3",
+   "encode_seconds": 0.0967
+  },
+  "[\"a humanoid robot eating pasta\", \"a watercolor painting\"].and(0.5, 0.5)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a watercolor painting ].and(0.5, 0.5)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a watercolor painting ].and(0.5, 0.5)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "6b73a3f95705d10c8280c5fb3151fdd589a5584a97fb47c8b7a9877a9670cf70",
+   "pooled_sha256": "55aa1554937d109d56a6e697e79a826d43e335cd302aa1f547b5436a30b236f6",
+   "encode_seconds": 0.0995
+  },
+  "[\"a humanoid robot eating pasta\", \"a watercolor painting\"].and(0.8, 0.2)": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "[\"a humanoid robot eating pasta\", a watercolor painting ].and(0.8, 0.2)"
+    ],
+    "fragments": [
+     [
+      [
+       "[\"a humanoid robot eating pasta\", a watercolor painting ].and(0.8, 0.2)",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "19c9667a158036dac7c53997f0d78d6320f3039aaaea8a3287af33bd4223fb9f",
+   "pooled_sha256": "b7a14a379e7829687d9dbc76309ea5e833b25275f1da9831a5db6cfbf2c1a060",
+   "encode_seconds": 0.1028
+  },
+  "a humanoid--- robot eating pasta": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta"
+    ],
+    "fragments": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       0.7290000000000001
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "b520d23e2de9a491dd27805f88e11f960ed777403471688af2ff31541194c8b8",
+   "pooled_sha256": "72a24de4037bf9ce67599d17c1cb194156365f2e8d147a68646b9bdd7ca13b50",
+   "encode_seconds": 0.1195
+  },
+  "a humanoid-- robot eating pasta": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta"
+    ],
+    "fragments": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       0.81
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "2c5c0b1cc35ecdb31d2bbf1586d893a9fca5a4adc736391c7791ae3f43ca0f23",
+   "pooled_sha256": "9dac391bf67337733eda39522d1570b691ced1dda883207665c2696519a16ee7",
+   "encode_seconds": 0.0795
+  },
+  "a humanoid- robot eating pasta": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta"
+    ],
+    "fragments": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       0.9
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "bb5c747ad91dc0c3f950d74cc61d61ba9233e67906949503bb44f2c27da90d5a",
+   "pooled_sha256": "5417aa226c1177d4e413f85fe684d3b7778a654771dedfa7e51f17adfc0281f0",
+   "encode_seconds": 0.0729
+  },
+  "a humanoid+ robot eating pasta": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta"
+    ],
+    "fragments": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       1.1
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "53b29590880e630c986982a9a89d07fc76883a81a3eac615f52f15919eabee4f",
+   "pooled_sha256": "6c53e4c515368e45f2b510aaf6241cb9e77dc8ec0961627b7fe90ad9c662ccb7",
+   "encode_seconds": 0.0581
+  },
+  "a humanoid++ robot eating pasta": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta"
+    ],
+    "fragments": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       1.2100000000000002
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "8dd6e15a8b6a5e38bcd48f7f24308b0b1075638ec9cb9521304a06c01ccdd529",
+   "pooled_sha256": "135cbc3e94dd33befa7a2ea78d174f7a4a151a057c32c49e5f273d1d4ae43808",
+   "encode_seconds": 0.0554
+  },
+  "a humanoid+++ robot eating pasta": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta"
+    ],
+    "fragments": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       1.3310000000000004
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "31330a437c7b8c5332607da1d495587dc649a9045bdaa50a273f81b0f5d51e5d",
+   "pooled_sha256": "690695117fe0195ddbd367ac38989ca1570cf36108cf198bfa29c831aafab0e5",
+   "encode_seconds": 0.0544
+  },
+  "a humanoid++++ robot eating pasta": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta"
+    ],
+    "fragments": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       1.4641000000000004
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "34223639a39dbed53ccd7dc447c00b2180eae146a3cb138e4ec4fa605bca7f1b",
+   "pooled_sha256": "8e45de3617ee7b358e66bc800379917c9fdab6279c91b4a94fb4df07cbb07939",
+   "encode_seconds": 0.0535
+  },
+  "a humanoid+++++ robot eating pasta": {
+   "parsed": {
+    "kind": "plain",
+    "weights": [
+     1.0
+    ],
+    "prompts": [
+     "a humanoid robot eating pasta"
+    ],
+    "fragments": [
+     [
+      [
+       "a",
+       1.0
+      ],
+      [
+       "humanoid",
+       1.6105100000000006
+      ],
+      [
+       "robot eating pasta",
+       1.0
+      ]
+     ]
+    ]
+   },
+   "cond_shape": [
+    1,
+    77,
+    2048
+   ],
+   "pooled_shape": [
+    1,
+    1280
+   ],
+   "cond_sha256": "de53bf867ab385eb4c3d5d736a160167e7ea698abc4bc81636784defeebc5d7c",
+   "pooled_sha256": "98ea19c43fc6a9b8381a6573e12c5191dc31ac1173c2cf47cc8219e9f77ea3f6",
+   "encode_seconds": 0.0529
+  }
+ },
+ "unit_distances": {
+  "ga17c_check_plain_seed42": {
+   "pooled_rel_l2_vs_plain": 0.0,
+   "cond_rel_l2_vs_plain": 0.0
+  },
+  "ga17c_check_bracket_w0.8_seed42": {
+   "pooled_rel_l2_vs_plain": 0.716753,
+   "cond_rel_l2_vs_plain": 0.19464
+  },
+  "ga17c_check_plain_seed123": {
+   "pooled_rel_l2_vs_plain": 0.0,
+   "cond_rel_l2_vs_plain": 0.0
+  },
+  "ga17c_check_bracket_w0.8_seed123": {
+   "pooled_rel_l2_vs_plain": 0.716753,
+   "cond_rel_l2_vs_plain": 0.19464
+  },
+  "ga17c_4b_blend_w1.0_seed42": {
+   "pooled_rel_l2_vs_plain": 0.0,
+   "cond_rel_l2_vs_plain": 0.0
+  },
+  "ga17c_4b_blend_w1.0_seed123": {
+   "pooled_rel_l2_vs_plain": 0.0,
+   "cond_rel_l2_vs_plain": 0.0
+  },
+  "ga17c_4b_blend_w0.9_seed42": {
+   "pooled_rel_l2_vs_plain": 0.125385,
+   "cond_rel_l2_vs_plain": 0.017088
+  },
+  "ga17c_4b_blend_w0.9_seed123": {
+   "pooled_rel_l2_vs_plain": 0.125385,
+   "cond_rel_l2_vs_plain": 0.017088
+  },
+  "ga17c_4b_blend_w0.8_seed42": {
+   "pooled_rel_l2_vs_plain": 0.250745,
+   "cond_rel_l2_vs_plain": 0.034175
+  },
+  "ga17c_4b_blend_w0.8_seed123": {
+   "pooled_rel_l2_vs_plain": 0.250745,
+   "cond_rel_l2_vs_plain": 0.034175
+  },
+  "ga17c_4b_blend_w0.7_seed42": {
+   "pooled_rel_l2_vs_plain": 0.375988,
+   "cond_rel_l2_vs_plain": 0.051232
+  },
+  "ga17c_4b_blend_w0.7_seed123": {
+   "pooled_rel_l2_vs_plain": 0.375988,
+   "cond_rel_l2_vs_plain": 0.051232
+  },
+  "ga17c_4b_blend_w0.6_seed42": {
+   "pooled_rel_l2_vs_plain": 0.501292,
+   "cond_rel_l2_vs_plain": 0.068309
+  },
+  "ga17c_4b_blend_w0.6_seed123": {
+   "pooled_rel_l2_vs_plain": 0.501292,
+   "cond_rel_l2_vs_plain": 0.068309
+  },
+  "ga17c_4b_blend_w0.5_seed42": {
+   "pooled_rel_l2_vs_plain": 0.626752,
+   "cond_rel_l2_vs_plain": 0.085405
+  },
+  "ga17c_4b_blend_w0.5_seed123": {
+   "pooled_rel_l2_vs_plain": 0.626752,
+   "cond_rel_l2_vs_plain": 0.085405
+  },
+  "ga17c_4b_blend_w0.4_seed42": {
+   "pooled_rel_l2_vs_plain": 0.752221,
+   "cond_rel_l2_vs_plain": 0.102502
+  },
+  "ga17c_4b_blend_w0.4_seed123": {
+   "pooled_rel_l2_vs_plain": 0.752221,
+   "cond_rel_l2_vs_plain": 0.102502
+  },
+  "ga17c_4b_blend_w0.3_seed42": {
+   "pooled_rel_l2_vs_plain": 0.877573,
+   "cond_rel_l2_vs_plain": 0.11958
+  },
+  "ga17c_4b_blend_w0.3_seed123": {
+   "pooled_rel_l2_vs_plain": 0.877573,
+   "cond_rel_l2_vs_plain": 0.11958
+  },
+  "ga17c_4b_blend_w0.2_seed42": {
+   "pooled_rel_l2_vs_plain": 1.002678,
+   "cond_rel_l2_vs_plain": 0.136635
+  },
+  "ga17c_4b_blend_w0.2_seed123": {
+   "pooled_rel_l2_vs_plain": 1.002678,
+   "cond_rel_l2_vs_plain": 0.136635
+  },
+  "ga17c_4c_blend_vangogh_0.8_seed42": {
+   "pooled_rel_l2_vs_plain": 0.250745,
+   "cond_rel_l2_vs_plain": 0.034175
+  },
+  "ga17c_4c_blend_vangogh_0.8_seed123": {
+   "pooled_rel_l2_vs_plain": 0.250745,
+   "cond_rel_l2_vs_plain": 0.034175
+  },
+  "ga17c_4c_blend_vangogh_0.5_seed42": {
+   "pooled_rel_l2_vs_plain": 0.626752,
+   "cond_rel_l2_vs_plain": 0.085405
+  },
+  "ga17c_4c_blend_vangogh_0.5_seed123": {
+   "pooled_rel_l2_vs_plain": 0.626752,
+   "cond_rel_l2_vs_plain": 0.085405
+  },
+  "ga17c_4c_blend_vangogh_0.2_seed42": {
+   "pooled_rel_l2_vs_plain": 1.002678,
+   "cond_rel_l2_vs_plain": 0.136635
+  },
+  "ga17c_4c_blend_vangogh_0.2_seed123": {
+   "pooled_rel_l2_vs_plain": 1.002678,
+   "cond_rel_l2_vs_plain": 0.136635
+  },
+  "ga17c_4c_blend_pencil_0.8_seed42": {
+   "pooled_rel_l2_vs_plain": 0.242947,
+   "cond_rel_l2_vs_plain": 0.037184
+  },
+  "ga17c_4c_blend_pencil_0.8_seed123": {
+   "pooled_rel_l2_vs_plain": 0.242947,
+   "cond_rel_l2_vs_plain": 0.037184
+  },
+  "ga17c_4c_blend_pencil_0.5_seed42": {
+   "pooled_rel_l2_vs_plain": 0.607107,
+   "cond_rel_l2_vs_plain": 0.09293
+  },
+  "ga17c_4c_blend_pencil_0.5_seed123": {
+   "pooled_rel_l2_vs_plain": 0.607107,
+   "cond_rel_l2_vs_plain": 0.09293
+  },
+  "ga17c_4c_blend_pencil_0.2_seed42": {
+   "pooled_rel_l2_vs_plain": 0.971298,
+   "cond_rel_l2_vs_plain": 0.148673
+  },
+  "ga17c_4c_blend_pencil_0.2_seed123": {
+   "pooled_rel_l2_vs_plain": 0.971298,
+   "cond_rel_l2_vs_plain": 0.148673
+  },
+  "ga17c_4c_blend_watercolor_0.8_seed42": {
+   "pooled_rel_l2_vs_plain": 0.243459,
+   "cond_rel_l2_vs_plain": 0.037727
+  },
+  "ga17c_4c_blend_watercolor_0.8_seed123": {
+   "pooled_rel_l2_vs_plain": 0.243459,
+   "cond_rel_l2_vs_plain": 0.037727
+  },
+  "ga17c_4c_blend_watercolor_0.5_seed42": {
+   "pooled_rel_l2_vs_plain": 0.608359,
+   "cond_rel_l2_vs_plain": 0.094288
+  },
+  "ga17c_4c_blend_watercolor_0.5_seed123": {
+   "pooled_rel_l2_vs_plain": 0.608359,
+   "cond_rel_l2_vs_plain": 0.094288
+  },
+  "ga17c_4c_blend_watercolor_0.2_seed42": {
+   "pooled_rel_l2_vs_plain": 0.973315,
+   "cond_rel_l2_vs_plain": 0.150846
+  },
+  "ga17c_4c_blend_watercolor_0.2_seed123": {
+   "pooled_rel_l2_vs_plain": 0.973315,
+   "cond_rel_l2_vs_plain": 0.150846
+  },
+  "ga17c_4b_and_w1.0_seed42": {
+   "pooled_rel_l2_vs_plain": 0.730772
+  },
+  "ga17c_4b_and_w1.0_seed123": {
+   "pooled_rel_l2_vs_plain": 0.730772
+  },
+  "ga17c_4b_and_w0.9_seed42": {
+   "pooled_rel_l2_vs_plain": 0.759782
+  },
+  "ga17c_4b_and_w0.9_seed123": {
+   "pooled_rel_l2_vs_plain": 0.759782
+  },
+  "ga17c_4b_and_w0.8_seed42": {
+   "pooled_rel_l2_vs_plain": 0.756963
+  },
+  "ga17c_4b_and_w0.8_seed123": {
+   "pooled_rel_l2_vs_plain": 0.756963
+  },
+  "ga17c_4b_and_w0.7_seed42": {
+   "pooled_rel_l2_vs_plain": 0.760264
+  },
+  "ga17c_4b_and_w0.7_seed123": {
+   "pooled_rel_l2_vs_plain": 0.760264
+  },
+  "ga17c_4b_and_w0.6_seed42": {
+   "pooled_rel_l2_vs_plain": 0.761473
+  },
+  "ga17c_4b_and_w0.6_seed123": {
+   "pooled_rel_l2_vs_plain": 0.761473
+  },
+  "ga17c_4b_and_w0.5_seed42": {
+   "pooled_rel_l2_vs_plain": 0.758911
+  },
+  "ga17c_4b_and_w0.5_seed123": {
+   "pooled_rel_l2_vs_plain": 0.758911
+  },
+  "ga17c_4b_and_w0.4_seed42": {
+   "pooled_rel_l2_vs_plain": 0.764582
+  },
+  "ga17c_4b_and_w0.4_seed123": {
+   "pooled_rel_l2_vs_plain": 0.764582
+  },
+  "ga17c_4b_and_w0.3_seed42": {
+   "pooled_rel_l2_vs_plain": 0.758601
+  },
+  "ga17c_4b_and_w0.3_seed123": {
+   "pooled_rel_l2_vs_plain": 0.758601
+  },
+  "ga17c_4b_and_w0.2_seed42": {
+   "pooled_rel_l2_vs_plain": 0.751316
+  },
+  "ga17c_4b_and_w0.2_seed123": {
+   "pooled_rel_l2_vs_plain": 0.751316
+  },
+  "ga17c_4c_and_vangogh_0.8_seed42": {
+   "pooled_rel_l2_vs_plain": 0.756963
+  },
+  "ga17c_4c_and_vangogh_0.8_seed123": {
+   "pooled_rel_l2_vs_plain": 0.756963
+  },
+  "ga17c_4c_and_vangogh_0.5_seed42": {
+   "pooled_rel_l2_vs_plain": 0.758911
+  },
+  "ga17c_4c_and_vangogh_0.5_seed123": {
+   "pooled_rel_l2_vs_plain": 0.758911
+  },
+  "ga17c_4c_and_vangogh_0.2_seed42": {
+   "pooled_rel_l2_vs_plain": 0.751316
+  },
+  "ga17c_4c_and_vangogh_0.2_seed123": {
+   "pooled_rel_l2_vs_plain": 0.751316
+  },
+  "ga17c_4c_and_pencil_0.8_seed42": {
+   "pooled_rel_l2_vs_plain": 0.65001
+  },
+  "ga17c_4c_and_pencil_0.8_seed123": {
+   "pooled_rel_l2_vs_plain": 0.65001
+  },
+  "ga17c_4c_and_pencil_0.5_seed42": {
+   "pooled_rel_l2_vs_plain": 0.661329
+  },
+  "ga17c_4c_and_pencil_0.5_seed123": {
+   "pooled_rel_l2_vs_plain": 0.661329
+  },
+  "ga17c_4c_and_pencil_0.2_seed42": {
+   "pooled_rel_l2_vs_plain": 0.653642
+  },
+  "ga17c_4c_and_pencil_0.2_seed123": {
+   "pooled_rel_l2_vs_plain": 0.653642
+  },
+  "ga17c_4c_and_watercolor_0.8_seed42": {
+   "pooled_rel_l2_vs_plain": 0.679076
+  },
+  "ga17c_4c_and_watercolor_0.8_seed123": {
+   "pooled_rel_l2_vs_plain": 0.679076
+  },
+  "ga17c_4c_and_watercolor_0.5_seed42": {
+   "pooled_rel_l2_vs_plain": 0.688852
+  },
+  "ga17c_4c_and_watercolor_0.5_seed123": {
+   "pooled_rel_l2_vs_plain": 0.688852
+  },
+  "ga17c_4c_and_watercolor_0.2_seed42": {
+   "pooled_rel_l2_vs_plain": 0.679329
+  },
+  "ga17c_4c_and_watercolor_0.2_seed123": {
+   "pooled_rel_l2_vs_plain": 0.679329
+  }
+ },
+ "parts": {
+  "sources": {
+   "pipeline": "/home/ubuntu/hf/hub/models--stabilityai--stable-diffusion-xl-base-1.0/snapshots/462165984030d82259a11f4367a4eed129e94a7b"
+  },
+  "tokenizers": [
+   {
+    "class": "CLIPTokenizer",
+    "vocab_size": 49408,
+    "pad_token": "<|endoftext|>",
+    "pad_token_id": 49407,
+    "model_max_length": 77
+   },
+   {
+    "class": "CLIPTokenizer",
+    "vocab_size": 49408,
+    "pad_token": "!",
+    "pad_token_id": 0,
+    "model_max_length": 77
+   }
+  ],
+  "text_encoders": [
+   {
+    "class": "CLIPTextModel",
+    "hidden_size": 768,
+    "layers": 12,
+    "hidden_act": "quick_gelu",
+    "dtype": "float16"
+   },
+   {
+    "class": "CLIPTextModelWithProjection",
+    "hidden_size": 1280,
+    "layers": 32,
+    "hidden_act": "gelu",
+    "dtype": "float16"
+   }
+  ]
+ }
+}

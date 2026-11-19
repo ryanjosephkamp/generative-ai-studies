@@ -1,0 +1,35 @@
+/* The error-strips plate (chapter II): every test image's error, one strip per filter, in rank order. */
+[data-demo="error-strips"] .es { font: 400 0.95rem/1.5 var(--serif); color: var(--ink); }
+[data-demo="error-strips"] .es p { hyphens: manual; -webkit-hyphens: manual; }
+[data-demo="error-strips"] .es-fail { font: 400 0.9rem/1.4 var(--serif); color: var(--ink-2); padding: 24px 0; }
+
+/* the measure, the tour, and the digit */
+[data-demo="error-strips"] .es-measures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+[data-demo="error-strips"] .es-measures button, [data-demo="error-strips"] .es-play, [data-demo="error-strips"] .es-digits button { min-height: 40px; padding: 0 12px; border: 1px solid var(--ink); border-radius: 0; background: transparent; color: var(--ink); font: 500 0.8rem/1 var(--type); cursor: pointer; }
+[data-demo="error-strips"] .es-measures button + button { border-left: 0; }
+[data-demo="error-strips"] .es-measures button { line-height: 1.15; padding: 4px 8px; }
+[data-demo="error-strips"] .es-measures button[aria-checked="true"], [data-demo="error-strips"] .es-play[aria-pressed="true"], [data-demo="error-strips"] .es-digits button[aria-checked="true"] { background: var(--ink); color: var(--paper-2); }
+[data-demo="error-strips"] .es-play { min-width: 76px; }
+[data-demo="error-strips"] .es-still { margin: 8px 0 0; font: italic 400 0.88rem/1.45 var(--serif); color: var(--ink-2); }
+[data-demo="error-strips"] .es-digits { display: grid; grid-template-columns: 1.6fr repeat(10, 1fr); margin: 10px 0 12px; }
+[data-demo="error-strips"] .es-digits button { padding: 0; min-width: 0; font-variant-numeric: tabular-nums; }
+[data-demo="error-strips"] .es-digits button + button { border-left: 0; }
+[data-demo="error-strips"] button:focus-visible, [data-demo="error-strips"] .es-cv:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; position: relative; z-index: 1; }
+
+/* the strips */
+[data-demo="error-strips"] .es-plate { border-top: 2px solid var(--ink); padding-top: 6px; }
+[data-demo="error-strips"] .es-cv { display: block; width: 100%; touch-action: pan-y; cursor: crosshair; }
+[data-demo="error-strips"] .es-keys { margin: 4px 0 0; font: 400 0.8rem/1.4 var(--serif); color: var(--ink-2); }
+[data-demo="error-strips"] .es-image { margin: 6px 0 0; min-height: 2.9em; font: 400 0.84rem/1.4 var(--serif); color: var(--ink-2); }
+[data-demo="error-strips"] .es-bar { display: flex; gap: 14px; align-items: flex-start; justify-content: space-between; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--rule-2); }
+[data-demo="error-strips"] .es-say { margin: 0; min-height: 6em; font: 400 0.95rem/1.5 var(--serif); }
+[data-demo="error-strips"] .es-play { flex: none; }
+[data-demo="error-strips"] .es-note { margin: 8px 0 0; font: 400 0.8rem/1.45 var(--serif); color: var(--ink-2); }
+[data-demo="error-strips"] .es-limits { margin: 8px 0 0; font: italic 400 0.86rem/1.45 var(--serif); color: var(--ink-2); }
+[data-demo="error-strips"] .es-checked { margin: 12px 0 0; font: 400 0.76rem/1.4 var(--serif); color: var(--ink-3); }
+
+@media (max-width: 520px) {
+  [data-demo="error-strips"] .es-measures button { padding: 4px 6px; font-size: 0.74rem; }
+  [data-demo="error-strips"] .es-bar { flex-direction: column-reverse; align-items: stretch; }
+  [data-demo="error-strips"] .es-play { align-self: flex-end; }
+}

@@ -1,0 +1,33 @@
+{
+ "units": 189,
+ "computed_this_session": 189,
+ "skipped_this_session": 0,
+ "session_wall_seconds": 6749.415020942688,
+ "unit_seconds_total": 6724.72477889061,
+ "finished_utc": "2026-11-11T22:53:22+00:00",
+ "device": "cuda",
+ "gpu": {
+  "name": "NVIDIA A10",
+  "capability": [
+   8,
+   6
+  ],
+  "memory_gb": 23.7,
+  "nvidia_smi": "NVIDIA A10, 580.105.08, 23028 MiB",
+  "driver_cuda_version": "13.0",
+  "torch_cuda_version": "12.8",
+  "cudnn_version": 91002
+ },
+ "libraries": {
+  "torch": "2.9.1+cu128",
+  "numpy": "2.2.6",
+  "tiktoken": "0.9.0",
+  "tqdm": "4.70.1",
+  "regex": "2026.9.29"
+ },
+ "git": {
+  "commit": "8e2dbf00080ce3a3b29f5154f95fae05e8edc031",
+  "dirty": false
+ },
+ "warnings": []
+}

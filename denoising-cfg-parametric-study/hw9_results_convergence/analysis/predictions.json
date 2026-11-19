@@ -1,0 +1,553 @@
+[
+  {
+    "id": 1,
+    "judge": "OpenAI CLIP ViT-L/14 (the text encoder that conditions SD 1.5)",
+    "prediction": "PNDM-leading at 7.5: N=1 and 2 within 3 points of the noise baseline; N=3 at least 5 above",
+    "measured": {
+      "gap_n1": {
+        "median": -0.012367725372314453,
+        "ci95": [
+          -0.03689908981323242,
+          0.006218433380126953
+        ],
+        "k_positive": 5,
+        "n": 12,
+        "per_prompt_median": {
+          "0": -0.017490386962890625,
+          "1": -0.037873268127441406,
+          "2": 0.006306648254394531,
+          "3": -0.007245063781738281
+        },
+        "k_within_3": 12,
+        "k_at_least_5": 0
+      },
+      "gap_n2": {
+        "median": 0.39029884338378906,
+        "ci95": [
+          -0.22541189193725586,
+          1.822218418121338
+        ],
+        "k_positive": 8,
+        "n": 12,
+        "per_prompt_median": {
+          "0": 1.8954734802246094,
+          "1": -0.28734874725341797,
+          "2": 0.09882545471191406,
+          "3": -0.16347503662109375
+        },
+        "k_within_3": 12,
+        "k_at_least_5": 0
+      },
+      "gap_n3": {
+        "median": 13.766771793365479,
+        "ci95": [
+          11.683006286621094,
+          16.72157335281372
+        ],
+        "k_positive": 12,
+        "n": 12,
+        "per_prompt_median": {
+          "0": 11.406283378601074,
+          "1": 11.959729194641113,
+          "2": 17.138623237609863,
+          "3": 14.418663024902344
+        },
+        "k_within_3": 0,
+        "k_at_least_5": 12
+      }
+    },
+    "held": true,
+    "other_judges": {
+      "LAION-2B CLIP ViT-L/14 (independent of the generator)": {
+        "measured": {
+          "gap_n1": {
+            "median": -0.010967254638671875,
+            "ci95": [
+              -0.05225324630737305,
+              0.020044803619384766
+            ],
+            "k_positive": 5,
+            "n": 12,
+            "per_prompt_median": {
+              "0": 0.0070667266845703125,
+              "1": -0.01659679412841797,
+              "2": -0.031116485595703125,
+              "3": -0.005337715148925781
+            },
+            "k_within_3": 12,
+            "k_at_least_5": 0
+          },
+          "gap_n2": {
+            "median": 0.8250508308410645,
+            "ci95": [
+              0.05357623100280762,
+              0.9924063682556152
+            ],
+            "k_positive": 10,
+            "n": 12,
+            "per_prompt_median": {
+              "0": 0.8891067504882812,
+              "1": -1.201040267944336,
+              "2": 0.9672245979309082,
+              "3": 1.7176122665405273
+            },
+            "k_within_3": 12,
+            "k_at_least_5": 0
+          },
+          "gap_n3": {
+            "median": 19.64741325378418,
+            "ci95": [
+              15.851389408111572,
+              24.69029140472412
+            ],
+            "k_positive": 12,
+            "n": 12,
+            "per_prompt_median": {
+              "0": 16.525564193725586,
+              "1": 18.735260009765625,
+              "2": 28.971500396728516,
+              "3": 15.95295238494873
+            },
+            "k_within_3": 0,
+            "k_at_least_5": 12
+          }
+        },
+        "held": true
+      }
+    }
+  },
+  {
+    "id": 2,
+    "judge": "OpenAI CLIP ViT-L/14 (the text encoder that conditions SD 1.5)",
+    "prediction": "At 7.5, N=2: trailing beats leading by >= 5 (CI above 0), PNDM and DDIM; N=1 trailing >= 3 above noise",
+    "measured": {
+      "pndm": {
+        "n2_trailing_minus_leading": {
+          "median": 9.632341861724854,
+          "ci95": [
+            7.499675273895264,
+            14.212899208068848
+          ],
+          "k_positive": 12,
+          "n": 12,
+          "per_prompt_median": {
+            "0": 7.250926971435547,
+            "1": 13.948301315307617,
+            "2": 10.023324012756348,
+            "3": 15.402069091796875
+          }
+        },
+        "n1_trailing_minus_noise": {
+          "median": 7.359604358673096,
+          "ci95": [
+            0.487762451171875,
+            9.394727230072021
+          ],
+          "k_positive": 10,
+          "n": 12,
+          "per_prompt_median": {
+            "0": -0.07500076293945312,
+            "1": 9.896138191223145,
+            "2": 8.893316268920898,
+            "3": 0.5888643264770508
+          }
+        }
+      },
+      "ddim": {
+        "n2_trailing_minus_leading": {
+          "median": 11.493681907653809,
+          "ci95": [
+            4.173073768615723,
+            12.582740306854248
+          ],
+          "k_positive": 10,
+          "n": 12,
+          "per_prompt_median": {
+            "0": -1.195577621459961,
+            "1": 14.227662086486816,
+            "2": 8.037132263183594,
+            "3": 11.51533317565918
+          }
+        },
+        "n1_trailing_minus_noise": {
+          "median": 7.031701564788818,
+          "ci95": [
+            0.37372446060180664,
+            9.63578748703003
+          ],
+          "k_positive": 10,
+          "n": 12,
+          "per_prompt_median": {
+            "0": -0.05007362365722656,
+            "1": 10.252697944641113,
+            "2": 9.018877029418945,
+            "3": 0.5104494094848633
+          }
+        }
+      }
+    },
+    "held": true,
+    "other_judges": {
+      "LAION-2B CLIP ViT-L/14 (independent of the generator)": {
+        "measured": {
+          "pndm": {
+            "n2_trailing_minus_leading": {
+              "median": 13.871093511581421,
+              "ci95": [
+                10.867952346801758,
+                18.882374167442322
+              ],
+              "k_positive": 11,
+              "n": 12,
+              "per_prompt_median": {
+                "0": 10.129531860351562,
+                "1": 13.948870182037354,
+                "2": 12.053741455078125,
+                "3": 19.627302169799805
+              }
+            },
+            "n1_trailing_minus_noise": {
+              "median": 5.234073162078857,
+              "ci95": [
+                2.290196180343628,
+                9.894192218780518
+              ],
+              "k_positive": 12,
+              "n": 12,
+              "per_prompt_median": {
+                "0": 3.4144649505615234,
+                "1": 12.613424301147461,
+                "2": 8.624191284179688,
+                "3": 1.5082368850708008
+              }
+            }
+          },
+          "ddim": {
+            "n2_trailing_minus_leading": {
+              "median": 12.834897518157959,
+              "ci95": [
+                5.831793785095215,
+                17.98372459411621
+              ],
+              "k_positive": 10,
+              "n": 12,
+              "per_prompt_median": {
+                "0": 4.719747543334961,
+                "1": 16.26178741455078,
+                "2": 10.577255249023438,
+                "3": 21.17164421081543
+              }
+            },
+            "n1_trailing_minus_noise": {
+              "median": 5.102217674255371,
+              "ci95": [
+                2.044374704360962,
+                10.042818546295166
+              ],
+              "k_positive": 12,
+              "n": 12,
+              "per_prompt_median": {
+                "0": 3.4298744201660156,
+                "1": 12.984149932861328,
+                "2": 8.688084602355957,
+                "3": 1.1855392456054688
+              }
+            }
+          }
+        },
+        "held": true
+      }
+    }
+  },
+  {
+    "id": 3,
+    "judge": "OpenAI CLIP ViT-L/14 (the text encoder that conditions SD 1.5)",
+    "prediction": "At 7.5, N=10: |median trailing-leading| < 1 and median cosine >= 0.90",
+    "measured": {
+      "pndm": {
+        "trailing_minus_leading": {
+          "median": 0.8123397827148438,
+          "ci95": [
+            -0.8990240097045898,
+            2.7188777923583984
+          ],
+          "k_positive": 8,
+          "n": 12,
+          "per_prompt_median": {
+            "0": 0.793792724609375,
+            "1": 3.84234619140625,
+            "2": -2.122831344604492,
+            "3": 0.8308868408203125
+          },
+          "k_within_1": 5
+        },
+        "median_cos": 0.9054489135742188
+      },
+      "ddim": {
+        "trailing_minus_leading": {
+          "median": -0.30245399475097656,
+          "ci95": [
+            -1.3358135223388672,
+            0.7319955825805664
+          ],
+          "k_positive": 4,
+          "n": 12,
+          "per_prompt_median": {
+            "0": -1.7637691497802734,
+            "1": -0.5239696502685547,
+            "2": 0.6927223205566406,
+            "3": 0.7712688446044922
+          },
+          "k_within_1": 7
+        },
+        "median_cos": 0.9479456841945648
+      }
+    },
+    "held": true,
+    "other_judges": {
+      "LAION-2B CLIP ViT-L/14 (independent of the generator)": {
+        "measured": {
+          "pndm": {
+            "trailing_minus_leading": {
+              "median": 0.6861238479614258,
+              "ci95": [
+                -0.7269363403320312,
+                3.9424362182617188
+              ],
+              "k_positive": 7,
+              "n": 12,
+              "per_prompt_median": {
+                "0": -0.12478446960449219,
+                "1": 4.578214645385742,
+                "2": 0.7888240814208984,
+                "3": 0.5834236145019531
+              },
+              "k_within_1": 5
+            },
+            "median_cos": 0.9067984819412231
+          },
+          "ddim": {
+            "trailing_minus_leading": {
+              "median": 0.6193523406982422,
+              "ci95": [
+                -1.8833808898925781,
+                1.8001861572265625
+              ],
+              "k_positive": 7,
+              "n": 12,
+              "per_prompt_median": {
+                "0": 1.0262165069580078,
+                "1": 0.5878868103027344,
+                "2": -2.5980148315429688,
+                "3": 1.9994773864746094
+              },
+              "k_within_1": 3
+            },
+            "median_cos": 0.8844292163848877
+          }
+        },
+        "held": false
+      }
+    }
+  },
+  {
+    "id": 4,
+    "judge": "OpenAI CLIP ViT-L/14 (the text encoder that conditions SD 1.5)",
+    "prediction": "PNDM-leading at 7.5: median N_c <= 15 and median N_p >= 25",
+    "measured": {
+      "median_N_c": 25.0,
+      "median_N_p": 50.0,
+      "never_counts_as": 50,
+      "calibration_at_7.5_50_steps": {
+        "other prompt, same seed": {
+          "n": 18,
+          "clip_cos": {
+            "median": 0.6051150560379028,
+            "min": 0.5137776732444763,
+            "max": 0.6936076879501343
+          },
+          "laion_cos": {
+            "median": 0.42949408292770386,
+            "min": 0.3154938220977783,
+            "max": 0.4862627387046814
+          },
+          "ssim": {
+            "median": 0.3895321830277078,
+            "min": 0.1923718727677864,
+            "max": 0.5499240425954574
+          }
+        },
+        "same prompt, other seed": {
+          "n": 12,
+          "clip_cos": {
+            "median": 0.925737202167511,
+            "min": 0.7669391632080078,
+            "max": 0.9726894497871399
+          },
+          "laion_cos": {
+            "median": 0.8706634044647217,
+            "min": 0.7200497388839722,
+            "max": 0.9533126354217529
+          },
+          "ssim": {
+            "median": 0.29804682152858597,
+            "min": 0.09694276446208,
+            "max": 0.5794266482893619
+          }
+        }
+      },
+      "threshold_position": {
+        "cos": 0.3267153748666645,
+        "ssim": 0.8575403558713677
+      },
+      "note": "0 = the median similarity of two seeds of the same prompt at 50 steps, 1 = identical images; below 0, an image of another seed would already pass the threshold. The thresholds sit at different points of their own scales, so the order of N_c and N_p is not a finding by itself."
+    },
+    "held": false,
+    "other_judges": {
+      "LAION-2B CLIP ViT-L/14 (independent of the generator)": {
+        "measured": {
+          "median_N_c": 30.0,
+          "median_N_p": 50.0,
+          "never_counts_as": 50,
+          "calibration_at_7.5_50_steps": {
+            "other prompt, same seed": {
+              "n": 18,
+              "clip_cos": {
+                "median": 0.6051150560379028,
+                "min": 0.5137776732444763,
+                "max": 0.6936076879501343
+              },
+              "laion_cos": {
+                "median": 0.42949408292770386,
+                "min": 0.3154938220977783,
+                "max": 0.4862627387046814
+              },
+              "ssim": {
+                "median": 0.3895321830277078,
+                "min": 0.1923718727677864,
+                "max": 0.5499240425954574
+              }
+            },
+            "same prompt, other seed": {
+              "n": 12,
+              "clip_cos": {
+                "median": 0.925737202167511,
+                "min": 0.7669391632080078,
+                "max": 0.9726894497871399
+              },
+              "laion_cos": {
+                "median": 0.8706634044647217,
+                "min": 0.7200497388839722,
+                "max": 0.9533126354217529
+              },
+              "ssim": {
+                "median": 0.29804682152858597,
+                "min": 0.09694276446208,
+                "max": 0.5794266482893619
+              }
+            }
+          },
+          "threshold_position": {
+            "cos": 0.6134118128510514,
+            "ssim": 0.8575403558713677
+          },
+          "note": "0 = the median similarity of two seeds of the same prompt at 50 steps, 1 = identical images; below 0, an image of another seed would already pass the threshold. The thresholds sit at different points of their own scales, so the order of N_c and N_p is not a finding by itself."
+        },
+        "held": false
+      }
+    }
+  },
+  {
+    "id": 5,
+    "judge": "LAION-2B CLIP ViT-L/14 (independent of the generator)",
+    "prediction": "Median N_c at guidance 20 and 30 at least 5 steps later than at 4 and 7.5",
+    "measured": {
+      "median_N_c_g4_7.5": 25.0,
+      "median_N_c_g20_30": 50.0,
+      "never_counts_as": 50
+    },
+    "held": true,
+    "other_judges": {
+      "OpenAI CLIP ViT-L/14 (the text encoder that conditions SD 1.5)": {
+        "measured": {
+          "median_N_c_g4_7.5": 20.0,
+          "median_N_c_g20_30": 50.0,
+          "never_counts_as": 50
+        },
+        "held": true
+      }
+    }
+  },
+  {
+    "id": 6,
+    "judge": "LAION-2B CLIP ViT-L/14 (independent of the generator)",
+    "prediction": "At 50 steps: median G_sat in [4, 12]; median score at 30 no more than 1 above 12",
+    "measured": {
+      "median_G_sat": 4.0,
+      "median_score_g12": 34.26372146606445,
+      "median_score_g30": 32.05693244934082
+    },
+    "held": true,
+    "other_judges": {
+      "OpenAI CLIP ViT-L/14 (the text encoder that conditions SD 1.5)": {
+        "measured": {
+          "median_G_sat": 4.0,
+          "median_score_g12": 29.088122367858887,
+          "median_score_g30": 28.361982345581055
+        },
+        "held": true
+      }
+    }
+  },
+  {
+    "id": 7,
+    "judge": "OpenAI CLIP ViT-L/14 (the text encoder that conditions SD 1.5)",
+    "prediction": "Original prompt, seed 42, shared settings: none identical; median cosine >= 0.99; median MAD <= 3",
+    "measured": {
+      "shared_settings": 91,
+      "pixel_identical": 0,
+      "median_cos": 0.9995821118354797,
+      "median_mad": 0.4592552185058594,
+      "by_grid_folder": {
+        "colab-refill": {
+          "settings": 16,
+          "pixel_identical": 0,
+          "median_cos": 0.9996885657310486,
+          "median_mad": 0.6342207590738932
+        },
+        "february-run": {
+          "settings": 75,
+          "pixel_identical": 0,
+          "median_cos": 0.9995262622833252,
+          "median_mad": 0.4592552185058594
+        }
+      }
+    },
+    "held": true,
+    "other_judges": {
+      "LAION-2B CLIP ViT-L/14 (independent of the generator)": {
+        "measured": {
+          "shared_settings": 91,
+          "pixel_identical": 0,
+          "median_cos": 0.9990043640136719,
+          "median_mad": 0.4592552185058594,
+          "by_grid_folder": {
+            "colab-refill": {
+              "settings": 16,
+              "pixel_identical": 0,
+              "median_cos": 0.9985714554786682,
+              "median_mad": 0.6342207590738932
+            },
+            "february-run": {
+              "settings": 75,
+              "pixel_identical": 0,
+              "median_cos": 0.999075174331665,
+              "median_mad": 0.4592552185058594
+            }
+          }
+        },
+        "held": true
+      }
+    }
+  }
+]

@@ -1,0 +1,1022 @@
+doc_label,sweep_param,query,top_k,chunk_size,chunk_overlap,max_new_tokens,answer,mean_similarity,max_similarity,min_similarity,similarity_range,answer_length_chars,answer_length_words,retrieval_time_sec,generation_time_sec,total_time_sec,num_total_chunks,context_length_chars,chunk_coverage_pct
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are prohibited ai practices?,1,500,100,300,"The AI Act aims to establish a framework for responsible AI development, deployment, and use. The term ""prohibited"" implies that the activity is deemed to be harmful to society or individuals.
+
+In light of the AI Act, the US government has proposed a set of guidelines that are seen as necessary to mitigate the risks associated with AI. These guidelines do not explicitly specify what constitutes AI, but rather provide a framework for responsible AI development and use.
+
+Some prohibited AI practices include:
+
+1. **Advocacy for AI**: Misuse of AI in political or ideological campaigns, such as promoting fake news or misinformation.
+2. **Biometric surveillance**: Using facial recognition technology to monitor individuals without their consent.
+3. **Data mining**: Collecting and selling personal data without consent or transparency.
+4. **Exclusion of certain groups**: Failing to protect the rights of individuals in areas such as healthcare, education, or employment.
+5. **Misuse of AI systems**: Using AI systems to manipulate or deceive individuals or institutions.
+
+The AI Act's objectives are to:
+
+1. Establish guidelines for responsible AI development and use.
+2. Promote transparency and accountability in AI development and deployment.
+3. Encourage the development of AI that is fair, unbiased, and respectful of individuals' rights and freedoms.
+4. Encourage the development of AI that is free from bias or malice.
+
+The US government has begun working with other countries",0.75644850730896,0.75644850730896,0.75644850730896,0.0,1487,226,0.0103,4.5789,4.5892,232,494,0.431
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are the requirements for high-risk AI systems?,1,500,100,300,"The requirements for high-risk AI systems include:
+
+* High-quality, low-latency, and efficient computing
+* Real-time monitoring and simulation capabilities
+* Ability to scale AI systems to meet regulatory and operational demands
+* Compliance with regulatory requirements and industry standards
+* Ability to integrate AI systems with existing infrastructure and systems
+
+The requirements for high-risk AI systems include:
+
+* High-end compute power and memory to support advanced AI algorithms
+* Ability to scale AI systems to meet regulatory and operational demands
+* Compliance with regulatory requirements and industry standards
+* Ability to integrate AI systems with existing infrastructure and systems
+
+The requirements for high-risk AI systems include:
+
+* High-quality, low-latency, and efficient computing
+* Real-time monitoring and simulation capabilities
+* Ability to scale AI systems to meet regulatory and operational demands
+* Compliance with regulatory requirements and industry standards
+* Ability to integrate AI systems with existing infrastructure and systems
+",0.776046872138977,0.776046872138977,0.776046872138977,0.0,1075,149,0.0138,3.1052,3.119,232,408,0.431
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,How does the Act define transparency obligations for AI?,1,500,100,300,"The Act defines transparency obligations for AI as:
+
+**Under the Act:**
+
+""The Act shall:
+
+A.
+
+Establish a National AI Information Centre to provide access to information and services to all individuals, businesses, and other entities on the potential benefits of AI, including the benefits of AI in business, society, and the environment.
+
+B.
+
+Provide information on the potential benefits of AI to individuals, businesses, and other entities, including the benefits of AI in the areas of financial services, healthcare, education, the environment, transportation, and the future of work.
+
+C.
+
+Provide information to individuals and businesses on the potential risks and challenges associated with AI, including the potential to create job losses and alter the value of human life and property.
+
+D.
+
+Provide information to businesses on the potential benefits and risks of AI, including the potential for AI to create new businesses and opportunities, and the potential for AI to disrupt traditional industries.
+
+E.
+
+Provide information to other entities, including government departments and agencies, on the potential benefits and risks of AI, such as how AI will impact the economy, the environment, and society as a whole.
+
+F.
+
+Provide information to other entities on AI and its applications, including how AI will improve our lives, the economy, and the environment.
+
+G.
+
+Provide information to other entities on the potential impacts of AI, including the",0.7471717596054077,0.7471717596054077,0.7471717596054077,0.0,1461,224,0.0132,4.588,4.6012,232,434,0.431
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are prohibited ai practices?,2,500,100,300,"The AI Act is a proposed regulation of the US government's use of artificial intelligence and machine learning technology to achieve its goals. There are several prohibited practices that could be considered in this regulation:
+
+1. **Excessive access to controlled chips**: Exceeding or over-accessing large numbers of controlled chips or their associated computing power could potentially compromise the security and integrity of AI models.
+2. **Inadequate controls**: Insufficient controls over the flow of controlled chips and their associated computing power could allow malicious actors to manipulate AI models or inject malware into networks.
+3. **Uncontrolled development and deployment**: Uncontrolled development and deployment of AI models without proper security measures could lead to the exploitation of vulnerabilities and the creation of malicious code.
+4. **Lack of transparency and explainability**: Disregarding the transparency and explainability of AI models and their decision-making processes could enable malicious actors to manipulate the AI system and its output.
+5. **Inadequate protection from adversarial attacks**: Ignoring the importance of protecting AI models from adversarial attacks could allow malicious actors to use AI to deceive or manipulate users.
+6. **Over-reliance on automation**: Over-reliance on automation to perform tasks without proper oversight could lead to the exploitation of AI systems for malicious purposes.
+7. **Inadequate monitoring and auditing**: Failure to monitor and audit AI systems for malicious activity could allow attackers to identify and exploit vulnerabilities.
+8. **Lack of accountability**: Inadequate",0.7546680271625519,0.75644850730896,0.7528875470161438,0.003560960292816162,1673,232,0.0129,4.8065,4.8194,232,992,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are the requirements for high-risk AI systems?,2,500,100,300,"What a great question!
+
+To provide a detailed answer, let's break down the requirements for high-risk AI systems and the specific KYC requirements for advanced AI cloud compute.
+
+High-risk AI systems are those that pose a significant risk to national and global interests, including:
+
+1. **Cybersecurity threats**: Advanced AI systems can be used to launch attacks without being detected, compromising sensitive data and systems.
+2. **Lateral movement**: AI systems can be used to evade traditional security controls, enabling attackers to exploit vulnerabilities in other systems.
+3. **Regulatory non-compliance**: Advanced AI systems can be used to evade regulatory requirements, leading to reputational damage and legal liabilities.
+
+The specific KYC requirements for advanced AI cloud compute would require the following characteristics:
+
+1. **High-level risk management**: Automated risk assessment and risk transfer would be critical to identify and mitigate AI risks.
+2. **Multi-layered identification**: Advanced AI systems would require a robust identification process to ensure they are not only detected but also verified.
+3. **Compliance with evolving regulations**: AI systems would need to ensure compliance with emerging regulations, such as the European Union's General Data Protection Regulation (GDPR) and the Payment Card Industry Data Security Standard (PCI DSS).
+4. **Risk assessment and mitigation**: Advanced AI systems would require continuous risk assessment and mitigation to minimize the impact of AI-related risks.
+
+To address",0.7684880495071411,0.776046872138977,0.7609292268753052,0.015117645263671875,1554,219,0.0123,4.7632,4.7755,232,851,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,How does the Act define transparency obligations for AI?,2,500,100,300,"The Act defines transparency obligations as:
+
+""[A]ll parties shall ensure that:
+
+(a) The use of artificial intelligence shall be transparent, in order to facilitate the use of AI for the benefit of all people, and
+
+(b) The use of AI shall be transparent, in order to facilitate the use of AI for the benefit of all people, and
+
+(c) The use of AI shall be transparent, in order to facilitate the use of AI for the benefit of all people, and
+
+(d) The use of AI shall be transparent, in order to facilitate the use of AI for the benefit of all people, and
+
+(e) The use of AI shall be transparent, in order to facilitate the use of AI for the benefit of all people, and
+
+(f) The use of AI shall be transparent, in order to facilitate the use of AI for the benefit of all people, and
+
+(g) The use of AI shall be transparent, in order to facilitate the use of AI for the benefit of all people, and
+
+(h) The use of AI shall be transparent, in order to facilitate the use of AI for the benefit of all people, and
+
+(i) The use of AI shall be transparent, in order to facilitate the use of AI for the benefit of all people, and
+
+(j) The use of AI shall be transparent, in order to facilitate the use",0.731227457523346,0.7471717596054077,0.7152831554412842,0.031888604164123535,1189,233,0.0126,4.8119,4.8245,232,929,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are prohibited ai practices?,3,500,100,300,"Question: What are prohibited AI practices?
+Answer: The President has ordered all federal agencies, defense contractors, and other entities to follow voluntary guidelines on the development, use, and storage of advanced artificial intelligence (AI) systems, including those used for defense and national security purposes.",0.7498807112375895,0.75644850730896,0.7403060793876648,0.016142427921295166,322,44,0.0113,1.4469,1.4582,232,1467,1.2931
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are the requirements for high-risk AI systems?,3,500,100,300,"To address the requirements for high-risk AI systems, we can introduce a new certification framework for high-risk AI systems. The framework would focus on the following areas:
+
+1. **Risk assessment and governance**: Evaluate the system's risk profile using a range of tools and methodologies, such as risk assessments, risk scoring, and model risk management.
+2. **Compliance and governance**: Ensure that the system meets compliance with relevant regulations, such as the General Data Protection Regulation (GDPR) and the European Union's General Data Protection Regulation (GDPR).
+3. **Risk management and mitigation**: Implement a risk management framework that identifies, mitigates, and controls risks associated with the system's use.
+4. **Risk of consequence**: Assess the risk of system failure or loss of data, and take appropriate actions to mitigate or prevent such events.
+5. **Accountability and oversight**: Establish a system audit and risk management committee to oversee the system's activities and ensure accountability.
+
+To facilitate the certification of high-risk AI systems, we can use a framework that incorporates the following elements:
+
+* **Risk assessment and governance framework**: Develop a framework that outlines the risks associated with the system and the corresponding governance mechanisms (e.g., risk assessment, governance, and risk management).
+* **Compliance and governance document**: Create a comprehensive document that outlines the system's compliance, governance framework, and risk management procedures.
+* **Risk of consequence assessment framework",0.7658472061157227,0.776046872138977,0.7605655193328857,0.015481352806091309,1596,222,0.012,5.0367,5.0487,232,1323,1.2931
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,How does the Act define transparency obligations for AI?,3,500,100,300,"The Act's definition of transparency obligations for AI refers to:
+
+1. **Transparency**: The ability of AI systems to provide clear and concise explanations of their decision-making processes.
+2. **Explainability**: The ability to interpret and explain AI decision-making processes to users.
+3. **Transparency**: The ability of AI systems to demonstrate transparency in their decision-making processes.
+4. **Explainability**: The ability to provide explanations for AI decision-making processes.
+
+The Act requires the Department of Science, Technology, and Innovation (DSTI) to develop and implement policies to ensure the transparency and explainability of AI decision-making processes. There is no specific definition of explainability as the Act does not explicitly mention this term.
+
+The Act's focus on transparency and explainability is a key aspect of its approach to AI regulation. It encourages the development of AI systems that are designed to be transparent, accountable, and explainable, in order to reduce the risks associated with AI.
+
+The Act recognizes that AI systems are increasingly being used to make decisions that can have significant consequences, and it is essential that AI systems are designed to provide clear and transparent explanations of their decision-making processes.",0.7248202761014303,0.7471717596054077,0.7120059132575989,0.03516584634780884,1302,186,0.0134,4.3817,4.3951,232,1404,1.2931
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are prohibited ai practices?,5,500,100,300,"The ban on cloud access for AI-powered simulations raises a significant set of ethical and regulatory concerns. Here are some prohibited AI practices:
+
+**1. AI-generated content**: AI models can create realistic, human-like content, such as art, music, and even entire movie scripts, without human oversight.
+
+**2. AI-generated information**: AI systems can generate news articles, social media posts, or other forms of information, which can be misused or manipulated for malicious purposes.
+
+**3. AI-generated intellectual property**: AI models can generate and distribute AI-generated intellectual property, such as algorithms, data, and software, which could be used to control or manipulate individuals or businesses.
+
+**4. AI-powered surveillance**: AI systems can analyze and analyze vast amounts of data to monitor and track individuals, including their online activities, personal lives, and potentially, their economic activity.
+
+**5. AI-powered disinformation**: AI models can be used to create and disseminate false or misleading information, which can be used to influence public opinion or undermine democratic processes.
+
+**6. AI-powered surveillance**: AI systems can be used to monitor, track, or manipulate individuals, including their online activities, personal lives, and potentially, their economic activity.
+
+**7. AI-powered financial manipulation**: AI models can be used to create and manipulate financial systems, including manipulating investments, credit, or other financial transactions.
+
+**8",0.7365597724914551,0.75644850730896,0.7154353857040405,0.041013121604919434,1521,207,0.0134,5.6351,5.6485,232,2310,2.1552
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are the requirements for high-risk AI systems?,5,500,100,300,"The requirements for high-risk AI systems in Australia would depend on the specific use case and the level of risk tolerance of the individual or organization involved. However, here are some general guidelines and considerations:
+
+**High-Risk AI Systems:** These systems have a high risk tolerance and are designed to handle high-volume, high-velocity, and high-uncertainty inputs. They may be used in applications such as:
+
+* Machine learning and AI-powered decision-making
+* Predictive maintenance and quality control
+* Autonomous vehicles and drones
+* Healthcare and healthcare analytics
+* Financial services and risk management
+
+**High-Risk AI Ecosystems:** These systems are designed to handle high-volume, high-velocity, and high-uncertainty inputs. They may be used in applications such as:
+
+* Autonomous vehicles and drones
+* Fraud detection, risk assessment, and compliance
+* Healthcare data management and analytics
+* Financial services and risk management
+
+**High-Risk AI Platforms:** These platforms are designed to handle high-volume, high-velocity, and high-uncertainty inputs. They may be used in applications such as:
+
+* Business intelligence and analytics
+* Data integration and integration
+* Content generation and content management
+* Customer service and customer experience
+
+**High-Risk AI Capabilities:** These systems are designed to handle high-volume, high-velocity, and high-uncertainty inputs. They may be used",0.7615504860877991,0.776046872138977,0.753149151802063,0.022897720336914062,1438,199,0.0134,5.5449,5.5583,232,2233,2.1552
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,How does the Act define transparency obligations for AI?,5,500,100,300,"In the context of the AI Act, transparency obligations refer to the responsibility of AI systems to provide users with clear and understandable information about their data, algorithms, and decision-making processes. Here are the key responsibilities of transparency obligations for AI systems:
+
+1. **Data transparency**: AI systems must provide users with access to their data, including how it was collected, stored, and used. This includes providing explanations for the data itself, such as its provenance, ownership, and any relevant metadata.
+2. **Algorithmic transparency**: AI systems must explain their decision-making processes and how they arrive at their conclusions. This includes providing explanations for the algorithms used, the data used, and the results they produce.
+3. **Explainability**: AI systems must provide transparency into their decision-making processes, including the reasons for their choices and the potential biases or errors that may have occurred.
+4. **Explainability**: Transparency is not just about explaining what a system does, but also about giving users the ability to scrutinize and understand the decisions it makes.
+5. **Explainability**: AI systems must be able to provide explanations for their decisions, including the reasons behind their predictions and recommendations.
+6. **Fairness and bias**: AI systems must be designed to ensure fairness and bias are not introduced into their decision-making processes. This includes detecting and mitigating biases, and providing feedback mechanisms for users to correct and improve the system.
+7. **Accountability**: Transparency",0.719460415840149,0.7471717596054077,0.7111454606056213,0.03602629899978638,1622,230,0.0125,5.6481,5.6606,232,2115,2.1552
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are prohibited ai practices?,7,500,100,300,"The National Artificial Intelligence Strategy (NAIS) aims to ensure that AI is developed and deployed in a way that respects the rights, dignity, and well-being of individuals, while promoting economic growth and innovation.
+
+The key prohibited AI practices include:
+
+1. **Discrimination**: AI systems may discriminate against individuals or groups based on their race, gender, age, religion, sexual orientation, or other characteristics.
+2. **Inaccuracy**: AI systems may produce inaccurate or incomplete data, which may lead to inefficient decision-making or harm to individuals.
+3. **Lack of transparency**: AI systems may be opaque or difficult to understand, making it challenging to identify biases or errors.
+4. **Uncontrolled access**: AI systems may be used to monitor, track, or control individuals without their consent.
+5. **Exploitation**: AI systems may be used to exploit individuals, particularly in areas such as surveillance, manipulation, or blackmail.
+
+The NAS aims to address these prohibited practices through various mechanisms, including:
+
+1. **Regulation**: The Commission on International Trade in Endangered Species of Wild Fauna and Flora (CITES) has identified 14 prohibited species, including the Chinese giant salamander (A. thalassoma).
+2. **Human oversight**: The Commission has established a human oversight system to review AI systems to ensure they do not violate the rights of individuals and promote responsible AI development.
+3. **Independent AI",0.72917526108878,0.75644850730896,0.7090244889259338,0.04742401838302612,1485,211,0.0164,6.2922,6.3086,232,3261,3.0172
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are the requirements for high-risk AI systems?,7,500,100,300,"High-risk AI systems are those that are designed to be critical to national or global security, and are subject to risks that could compromise the integrity or safety of the system. The key requirements for high-risk AI systems include:
+
+1. **Risk-based prioritization**: AI systems should be prioritized based on their potential impact on national or global security, and only those systems that pose a significant risk to national security should be considered.
+2. **Data and metadata**: AI systems should be designed to be data- and metadata-rich, and should not be designed to collect data that could be used to compromise the system.
+3. **Control mechanisms**: AI systems should be designed with control mechanisms in place to prevent malicious use, and should be designed to respond promptly to incidents.
+4. **Regulatory compliance**: AI systems should be designed to comply with relevant regulatory requirements, and should be designed to avoid legal and reputational risks.
+5. **Human oversight**: AI systems should be designed to require human oversight and review, and should be designed to be able to identify and correct errors.
+6. **Security testing and review**: AI systems should be designed to be thoroughly tested and reviewed for security vulnerabilities, and should be designed to be able to detect and respond to security threats.
+7. **Collaboration and information sharing**: AI systems should be designed to facilitate collaboration and information sharing among stakeholders, and should be designed to enable rapid responses to security incidents.
+
+",0.7563531654221671,0.776046872138977,0.7433483004570007,0.03269857168197632,1573,240,0.0134,6.153,6.1664,232,3180,3.0172
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,How does the Act define transparency obligations for AI?,7,500,100,300,"The United States has a clear understanding of transparency obligations for AI, as outlined in the **National Artificial Intelligence Strategy** (NAIS). This strategy outlines the key principles for ensuring transparency in AI, including:
+
+1. **Privacy, Security, and Data Protection**: AI systems must be designed with privacy, security, and data protection in mind.
+2. **Transparency**: AI systems must be transparent about their decision-making processes, algorithms, and data sources.
+3. **Compliance**: AI systems must comply with relevant regulations, such as the General Data Protection Regulation (GDPR) in the EU and the Health Insurance Portability and Accountability Act (HIPAA) in the US.
+4. **Accountability**: AI systems must be accountable for their decisions and actions, and their use must be subject to review and approval by relevant authorities.
+
+The **NAIS** outlines the key principles for ensuring transparency and accountability in AI development, including:
+
+**Principle 1: Transparency as a Human Right**
+
+AI systems must be transparent about their decision-making processes and algorithms. This includes providing clear explanations and data sources.
+
+**Principle 2: Accountability for AI Decision-Making**
+
+AI systems must be subject to review and approval by relevant authorities, such as regulators, policymakers, and industry associations.
+
+**Principle 3: Transparency and Accountability**
+
+AI systems must be transparent about their decision-making processes and",0.7168515580041068,0.7471717596054077,0.7102166414260864,0.03695511817932129,1494,205,0.0147,6.1712,6.1859,232,3051,3.0172
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are prohibited ai practices?,10,500,100,300,"* The National Artificial Intelligence Agency (NAIA) or the European Commission's (EC) Artificial Intelligence (AI) Policy framework
+* The European Commission's (EC) General Data Protection Regulation (GDPR)
+* The European Union's (EU) General Data Protection Regulation (GDPR)
+* The US Department of Defense's (DOD) AI Program
+
+Note that this is a general outline, and the implementation of these policies will require a significant shift in the US approach to AI regulation.",0.7222791969776153,0.75644850730896,0.7050739526748657,0.05137455463409424,476,71,0.0114,4.0278,4.0392,232,4622,4.3103
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are the requirements for high-risk AI systems?,10,500,100,300,"A very specific and technical question!
+
+High-risk AI systems, also known as advanced AI systems, are those that are designed to make decisions or take actions that could potentially harm humanity or the environment. These systems are intended to be capable of making decisions that could potentially cause harm, but are designed to make decisions that are also likely to be harmful to humanity.
+
+The requirements for high-risk AI systems are complex and multifaceted, but here are some of the key factors to consider:
+
+1. **Intelligence**: High-risk AI systems must be able to make decisions that are beyond human comprehension. This requires a high level of intelligence, which is often measured by a combination of cognitive abilities, such as reasoning, problem-solving, and learning.
+2. **Risk tolerance**: High-risk AI systems are often designed to operate in high-risk environments, such as military or critical infrastructure. To ensure the safety and security of these systems, it is essential to have a risk tolerance that allows for the development and deployment of high-risk AI systems.
+3. **Value alignment**: High-risk AI systems must be designed to align with human values and ethics. This requires a deep understanding of human values and ethics, which are often difficult to quantify and measure.
+4. **Explainability**: High-risk AI systems must be designed to provide transparent and explainable decision-making processes. This is essential for ensuring that the decision-making processes are fair,",0.751703292131424,0.776046872138977,0.7376556396484375,0.03839123249053955,1517,231,0.0137,7.2268,7.2405,232,4576,4.3103
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,How does the Act define transparency obligations for AI?,10,500,100,300,"The Act defines transparency obligations for AI in several ways:
+
+**1. Transparency Objectives**: The Act defines transparency as the obligation of AI developers, users, and organizations to be transparent about the information they provide and the information they share about it.
+
+**2. Transparency Metrics**: The Act defines transparency as a key metric that helps to measure the level of transparency in AI decision-making and the quality of AI systems.
+
+**3. Transparency Standards**: The Act establishes a set of transparency standards for AI systems, including those that are transparent, explainable, and accountable.
+
+**4. Transparency Controls**: The Act defines transparency controls as measures that can be taken to prevent AI systems from being seen as opaque or misleading in their decision-making processes. These controls can include data anonymization, data masking, and validation checks.
+
+**5. Transparency Principles**: The Act defines transparency principles as a set of principles that help to ensure that AI systems are transparent and accountable. These principles include transparency, accountability, and fairness.
+
+**6. Transparency in Use**: The Act defines transparency in use as the responsibility of AI developers, users, and organizations to ensure that AI systems are transparent and explainable in their use cases.
+
+**7. Transparency in Use Effect**: The Act defines transparency in use effect as the responsibility of AI developers, users, and organizations to ensure that AI systems are transparent and explainable in their use cases that affect the public.
+",0.7136892437934875,0.7471717596054077,0.705621600151062,0.0415501594543457,1594,232,0.0117,7.5944,7.6061,232,4439,4.3103
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are prohibited ai practices?,15,500,100,300,"This is a complex question that requires a nuanced understanding of AI and its deployment. Here are some examples of prohibited AI practices:
+
+1. **Adversarial AI**: AI systems that are designed to be vulnerable to adversarial attacks, which are designed to manipulate the system's decisions to cause harm to humans.
+2. **AI-generated content**: AI-generated content that is designed to be offensive, discriminatory, or harmful.
+3. **AI-generated data**: AI systems that are designed to generate data that is not aligned with human values or ethics.
+4. **AI-generated algorithms**: AI systems that are designed to perform tasks that are not aligned with human values or ethics.
+5. **AI-generated jobs**: AI systems that are designed to perform tasks that are not aligned with human values or ethics.
+6. **AI-generated content that is not transparent**: AI systems that are designed to generate content that is not transparent about their decision-making processes.
+
+These are just a few examples of the types of AI practices that may be considered prohibited. It is essential to ensure that AI systems are designed and developed in a way that is transparent, explainable, and aligned with human values and ethics.
+
+Ultimately, the goal of AI regulation and oversight should be to promote responsible AI development and deployment, and to ensure that the benefits of AI are shared by all.",0.7154547293980916,0.75644850730896,0.6971760988235474,0.0592724084854126,1387,219,0.0133,8.8796,8.8929,232,6837,6.4655
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are the requirements for high-risk AI systems?,15,500,100,300,"High-risk AI systems involve systems that pose risks to individuals, organizations, or the national security. The key requirements for high-risk AI systems are:
+
+1. **Risk Assessment**: Identify potential risks and vulnerabilities to ensure the system is designed and developed to minimize or mitigate them.
+2. **Risk Profile Management**: Develop risk profiles for each component and system to understand the potential risks and consequences of each component and system.
+3. **Risk Monitoring and Analysis**: Continuously monitor and analyze systems for potential risks and anomalies.
+4. **Risk Communication**: Communicate risks and implications to stakeholders through various channels, such as public relations, technical documentation, and regulatory submissions.
+5. **Risk Governance**: Establish and enforce risk governance structures to ensure accountability and oversight of AI systems.
+6. **Risk Governance**: Develop and enforce regulatory frameworks and standards to ensure transparency, accountability, and compliance with regulations.
+7. **Risk Management**: Implement risk management practices, such as risk profiling, risk assessment, and risk monitoring, across all stages of the AI development lifecycle.
+8. **Redundancy and Backup**: Implement redundant and backup systems to ensure continued operation in case of failure or data loss.
+9. **Third-Party Risk Management**: Assess the risk of third-party vendors and suppliers associated with AI systems and ensure they comply with relevant regulations and standards.
+10. **Incident Response**: Establish incident response procedures to quickly respond to and contain incidents of",0.7453950246175131,0.776046872138977,0.730491042137146,0.045555830001831055,1647,223,0.0147,8.8892,8.9039,232,6852,6.4655
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,How does the Act define transparency obligations for AI?,15,500,100,300,"The Act of September 2, 2023, sets out to increase transparency and accountability in the use of artificial intelligence in the United States. It defines transparency obligations for AI, including:
+
+* The obligation to disclose AI technologies and their use and potential impacts on society
+* The obligation to disclose AI technologies used in non-U.S. companies
+* The obligation to disclose AI technologies used in the United States, including those used in government, non-profit, and private sector organizations
+
+The Act also requires states and local governments to implement policies and guidelines that promote transparency and accountability in the use of AI, including:
+
+* Data privacy and security requirements
+* Algorithmic transparency and explainability requirements
+* Access to AI services and tools
+* Regulatory oversight and enforcement of AI regulations
+
+These obligations are designed to prevent the misuse and abuse of AI, and to promote transparency and accountability in the use of AI in the United States.",0.7078714013099671,0.7471717596054077,0.693875789642334,0.05329596996307373,1027,156,0.0127,7.6533,7.666,232,6682,6.4655
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are prohibited ai practices?,20,500,100,300,"The purpose of this question is to determine what is prohibited or not prohibited for AI use. A prohibited activity in AI is one that is prohibited by law in a country, territory, or under a particular regulation.
+
+**Forbidden AI activities:**
+
+1. **AI-based cyber attacks**: The use of AI to launch targeted attacks against individuals, organizations, or governments.
+2. **AI-based disinformation**: The use of AI to spread false information or propaganda.
+3. **AI-based autonomous weapons**: The use of autonomous weapons that could cause harm to innocent people.
+4. **AI-based autonomous surveillance**: The use of AI to monitor and track individuals, groups, or organizations without their consent.
+5. **AI-based autonomous object detection**: The use of AI to detect and track objects in real-time.
+
+**Not prohibited AI activities:**
+
+1. **AI-based autonomous vehicle control**: The use of AI to control and regulate the development and deployment of autonomous vehicles.
+2. **AI-based autonomous agricultural machinery**: The use of AI to optimize farming practices and reduce the need for human farmers to apply pesticides and herbicides.
+3. **AI-based autonomous underwater vehicles**: The use of AI to detect and track underwater vehicles in a water environment.
+4. **AI-based autonomous drones** or **flying robots**: The use of AI to autonomously fly a drone or aircraft.
+5. **AI-based autonomous",0.7098196148872375,0.75644850730896,0.6868142485618591,0.06963425874710083,1407,211,0.0145,11.2234,11.2379,232,9121,8.6207
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,What are the requirements for high-risk AI systems?,20,500,100,300,"The requirements for high-risk AI systems are substantial, and it is essential to address them effectively to ensure the responsible development and deployment of these systems.
+
+High-risk AI systems typically require a significant amount of computational power, memory, and storage to operate safely and effectively. These systems may involve complex algorithms, sophisticated machine learning models, or massive amounts of data. The key characteristics of high-risk AI systems include:
+
+1. **Complexity**: High-risk AI systems require complex algorithms and sophisticated machine learning models to operate safely and effectively.
+2. **Scalability**: High-risk AI systems need to be able to scale to handle large volumes of data and high-intensity computations.
+3. **Interoperability**: High-risk AI systems must be able to interact seamlessly with other systems and devices.
+
+Examples of high-risk AI systems include:
+
+1. **Deepfakes**: AI-generated content that can deceive and manipulate individuals, such as emojis or text-based content.
+2. **Autonomous vehicles**: AI systems that can operate independently in autonomous mode, such as self-driving cars or drones.
+3. **Financial systems**: AI-powered systems that can analyze and make predictions on financial markets, such as algorithmic trading platforms.
+
+To address these high-risk AI systems, it is essential to consider the following:
+
+1. **Data quality**: High-risk AI systems require high-quality, relevant, and",0.7409851461648941,0.776046872138977,0.7257114052772522,0.050335466861724854,1476,204,0.0147,10.8959,10.9106,232,9105,8.6207
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,top_k,How does the Act define transparency obligations for AI?,20,500,100,300,"The Act's definition of transparency obligations would require AI systems to be able to disclose their ability to make decisions, actions, or statements that are not explicitly disclosed by those systems. This is particularly important for AI systems that have to make decisions or actions that are not explicitly disclosed.
+
+In the context of AI, transparency is essential to ensure that it is used to make informed decisions and decisions that are not biased or misleading. Here are some ways in which the Act can help to achieve transparency:
+
+1. **Disclosure requirements**: The Act requires AI systems to disclose their ability to make decisions and actions that are not explicitly disclosed. This disclosure requirement would not only ensure that AI systems are transparent but also provide transparency around their decision-making processes.
+2. **Explicit disclosure**: The Act requires AI systems to disclose their ability to make decisions and actions that are not explicitly disclosed by those systems. For example, an AI system that makes decisions that are not explicitly disclosed could be required to disclose the specific information it has access to.
+3. **Inclusive decision-making**: The Act prohibits AI systems from making decisions or actions that are not explicitly disclosed by those systems. This would require AI-specific guidelines to ensure that AI systems are designed and deployed to make decisions.
+
+The Act would not only ensure transparency in AI systems from the National Institute of Standards and Technology (NIST). The Act is a regulation, and the US.
+
+Question: How does the Act?",0.7026733875274658,0.7471717596054077,0.6835025548934937,0.06366920471191406,1616,251,0.0147,11.6432,11.6579,232,9041,8.6207
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,What are prohibited ai practices?,2,200,100,300,"The government would need to work closely with compute providers and the AI industry to monitor how AI development is controlled and controlled. This oversight can be achieved by:
+
+1. Implementing transparent data governance policies to ensure that AI systems are trained on a balanced set of data and are not created to manipulate the data used for the AI system.
+2. Ensuring that AI systems are designed and deployed to avoid biases and discrimination based on race, gender, age, or other protected characteristics.
+3. Regularly auditing AI systems for suspicious activity, such as data breaches, unauthorized changes to the code, or malicious intent.
+4. Conducting regular audits of AI systems to ensure they are aligned with industry standards and regulations.
+5. Providing transparency and explainability in AI decision-making processes, which can be achieved through techniques such as model interpretability and explainability.
+
+In the event of a rogue AI system, the government could take immediate action to:
+
+1. Establish a regulatory framework to oversee AI development and deployment.
+2. Implement robust security measures to protect AI systems from unauthorized access and tampering.
+3. Engage with the AI industry to provide guidance and best practices on responsible AI development and deployment.
+4. Provide training for AI developers and users to understand the risks and limitations of AI systems.
+5. Collaborate with independent experts and industry partners to develop and implement standards for AI development and deployment.
+
+By implementing these measures, the government can help prevent rogue AI systems",0.7705878913402557,0.7713264226913452,0.7698493599891663,0.001477062702178955,1629,247,0.0105,4.448,4.4585,855,288,0.2339
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,What are the requirements for high-risk AI systems?,2,200,100,300,"The United States government has established a framework to address the security and safety risks stemming from highly capable artificial intelligence (AI) systems. This framework prioritizes the development of security measures and safeguards to protect AI systems from potential threats.
+
+In the context of this framework, security and safety risks are addressed through the following areas:
+
+1. **Data privacy and security**: Ensuring that AI systems are designed to protect sensitive data and prevent unauthorized access, misuse, or disclosure.
+2. **Autonomous decision-making**: Developing AI systems that can make decisions in a responsible and transparent manner, while minimizing risks to human life and well-being.
+3. **Human-centered design**: Designing AI systems that are designed to be intuitive, transparent, and accountable, with features that encourage human-centered decision-making and accountability.
+4. **Regulatory oversight**: Establishing regulatory oversight mechanisms to ensure that AI systems meet certain safety and security standards, and to prevent the development of AI systems that pose significant risks to society.
+
+The US Department of Defense (DoD) and the National Institute of Standards and Technology (NIST) have established various initiatives to address these security and safety risks, including:
+
+1. **National Artificial Intelligence Program (NAIP)**: A program that provides funding and guidance for the development and deployment of AI systems.
+2. **Advanced Threat Intelligence (ATI) Program**: A program that aims to provide threat intelligence and incident response capabilities to support national",0.8127050399780273,0.8180195093154907,0.807390570640564,0.010628938674926758,1647,226,0.0145,4.5436,4.5581,855,370,0.2339
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,How does the Act define transparency obligations for AI?,2,200,100,300,"In the context of the Consumer Privacy Protection Act, the Act defines transparency obligations for AI.
+
+**Transparency Obligations for AI:**
+
+Transparency obligations for AI means that companies must ensure that their AI systems are transparent, explainable, and accountable for their decision-making processes. This includes the ability to:
+
+1. **Provide explanations for AI decisions**: AI systems must provide clear and concise explanations for their decisions, including the reasoning behind them.
+2. **Transparency in data collection and processing**: AI systems must be transparent about how they collect, process, and use personal data, including how it is anonymized and aggregated.
+3. **Accountability**: AI systems must be transparent about their decision-making processes, including how they arrive at conclusions and how they are evaluated.
+4. **Fairness and non-discrimination**: AI systems must be transparent about how they make decisions and ensure that they do not discriminate against individuals based on their race, gender, age, or other protected characteristics.
+
+**Consolidating the Act into a single Act:**
+
+The Consumer Privacy Protection Act, the Personal Information and Data Protection Tribunal Act, and the Artificial Intelligence
+Act, the Personal Information and Data Protection Tribunal Act, and the Artificial Intelligence
+and Data Act, among others, are consolidated into the Consumer Privacy Act, which is a single Act that applies to both the UK and the EU. This consolidated Act aims to consolidate the Act's transparency obligations and",0.7409542202949524,0.7448878288269043,0.7370206117630005,0.007867217063903809,1575,226,0.0125,4.5012,4.5137,855,370,0.2339
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,What are prohibited ai practices?,2,300,100,300,"A key aspect of the AI Act is the prohibition on AI practices that are deemed ""robust"" or ""comprehensive"" enough to pose a significant risk to the national security, economy, or other critical infrastructure. These practices include:
+
+1. **Financial AI**: The use of AI to make investment decisions without sufficient oversight or regulation.
+2. **AI-powered surveillance**: The use of AI to monitor and control citizens, particularly vulnerable populations, such as the elderly, disabled, or those with chronic illnesses.
+3. **Unintended consequences**: The use of AI to cause unintended harm or damage to people or the environment.
+4. **Autonomous decision-making**: The use of AI to make decisions that are not properly evaluated or regulated.
+5. **AI-powered autonomous weapons**: The use of AI to make autonomous decisions that can be used to harm innocent civilians.
+
+These are just a few examples, but the AI Act is a broad framework that prohibits AI practices that are deemed ""robust"" or ""comprehensive"" enough to pose a significant risk to national security, economy, or other critical infrastructure.",0.7587186098098755,0.767288327217102,0.7501488924026489,0.017139434814453125,1111,171,0.0179,3.7986,3.8165,450,540,0.4444
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,What are the requirements for high-risk AI systems?,2,300,100,300,"Implementing a high-risk AI system requires the following requirements:
+
+1. Defining a threshold of AI compute at which the scheme would apply.
+2. Introducing requirements and guidance for compute providers above that threshold, including reporting to government entities that match specified 'high-risk' profiles, and adhering to rules and risks of bolstering an adversarial military's capability.
+3. Ensuring that compute providers meet the requirements and guidance in terms of:
+	* Identity verification mechanisms.
+	* Data privacy and security measures.
+	* Regulatory compliance and authorization.
+4. Implementing controls to ensure that compute providers meet the requirements and guidance, including:
+	* Data encryption and secure storage.
+	* Access controls and auditing.
+	* Incident response and incident management.
+5. Providing guidance and oversight on compute providers, including:
+	* Regulatory compliance and adherence to rules and risks of bolstering an adversarial military's capability.
+	* Incentives for high-risk projects and projects.
+	* Incentives for high-risk projects and projects.
+
+Note that this is a general outline, and specific requirements may vary depending on the organization, industry, or specific project.",0.808796614408493,0.8157808780670166,0.8018123507499695,0.01396852731704712,1240,172,0.0202,3.9289,3.9491,450,574,0.4444
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,How does the Act define transparency obligations for AI?,2,300,100,300,"The Transparency Act (10(23) of 2016) sets out a framework for transparency obligations for AI systems. The Act defines transparency obligations as:
+
+""The Act shall require a person to ensure that:
+
+(1) The person creating, designing, assembling, or using a machine, computer system, or application which uses, stores, or transmits data, information, or data processing results shall be required to provide to the person making the disclosure the exact information for which the disclosure is made and the information shall be disclosed in a way that is transparent, such as by disclosure that only the information is disclosed and not a copy of the information.""
+
+The Act establishes a framework for disclosing transparency obligations, including:
+
+1. The disclosure of the data and information used in a machine, computer system, or application used in the use of that data.
+2. Disclosure of the algorithms and data processing results used in the use of that data.
+3. Disclosure of the data and information used in that application of that data.
+4. Disclosure of the information used in that application.
+5. Disclosure of the information used in that application.
+6. Disclosure of the information used in that application.
+7. Disclosure of any other information used in that application.
+
+The Act defines transparency obligations as:
+
+""The Act shall require a person to ensure that:
+
+(1) The person creating",0.7357806861400604,0.7418361902236938,0.729725182056427,0.012111008167266846,1409,224,0.0178,4.8557,4.8735,450,573,0.4444
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,What are prohibited ai practices?,2,500,100,300,"A comprehensive list of prohibited AI practices, often referred to as ""RPA"" (Robotic Process Automation) or ""AI"" (Artificial Intelligence) can be found in various industries and regulatory bodies. Here are some common examples:
+
+1. **Data Breaches**: Unauthorized access to company data, including sensitive information, customer data, or confidential business information.
+2. **Cybersecurity Risks**: Exposure to cyber threats, including hacking, phishing, or ransomware attacks, which can compromise systems and data.
+3. **Lateral Movement**: Unauthorized access to data or systems, often through phone calls, email, or human interaction, which can lead to compromise.
+4. **AI-Powered Identity Verification**: Over-reliance on AI-powered identity verification systems, which can lead to vulnerabilities in user authentication and authorization.
+5. **AI-Driven Cybersecurity**: The use of AI to detect and respond to cyber threats, such as malware or phishing attacks, which can be used to compromise systems and data.
+6. **Over-Reliance on AI**: The lack of a clear understanding of AI's role in business operations, leading to a reliance on human judgment and decision-making.
+7. **Lack of Transparency and Explainability**: The failure to explain the decision-making processes behind AI-driven systems, making it difficult to trust or understand AI-driven decisions.
+8. **Uncontrolled AI**: Unchecked or uncontrolled AI systems, which can",0.7546680271625519,0.75644850730896,0.7528875470161438,0.003560960292816162,1442,200,0.0164,4.9352,4.9516,232,992,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,What are the requirements for high-risk AI systems?,2,500,100,300,"The requirements for high-risk AI systems include:
+
+* High-risk AI systems must be able to ensure compliance with regulatory requirements and ensure the security and integrity of the data they process.
+* High-risk AI systems must be able to identify and mitigate risks in a timely and effective manner.
+* High-risk AI systems must be able to perform the required tasks with minimal risk to human life or the organization.
+* High-risk AI systems must be able to demonstrate that the organization has adequate resources to meet the risk assessments and regulatory requirements.
+* High-risk AI systems must be able to demonstrate that the organization has sufficient expertise to address the risk assessments.",0.7684880495071411,0.776046872138977,0.7609292268753052,0.015117645263671875,706,113,0.0168,2.4276,2.4444,232,851,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,How does the Act define transparency obligations for AI?,2,500,100,300,"In the UK, the UK Office for Artificial Intelligence (UKOAI) defines transparency obligations as:
+
+""A duty to disclose all of the AI systems that are being developed, by and for the UK, to provide the public with accurate and reliable information about their use of their technology.""
+
+In the UKOAI, transparency obligations are required to be disclosed to the public, but not to the organization or individual responsible for developing the AI system. This disclosure is not mandatory, but it is essential for ensuring transparency and accountability.
+
+The UKOAI also defines a ""technical task"" as ""any procedure or mechanism that is necessary to enable the disclosure of information about AI systems.""
+
+The Act's definition of transparency obligations is based on the UKOAI's definition of transparency obligations, which is based on the EU's definition of transparency obligations. The Act defines transparency obligations as ""any procedure or mechanism that is necessary to enable the disclosure of information about AI systems.""
+
+The Act also defines the ""technical task"" as ""any procedure or mechanism that is necessary to enable the disclosure of information about AI systems.""
+
+The Act's definition of transparency obligations involves a ""technical task"" that is not necessarily required to be disclosed, but rather is ""a task that is necessary to enable the disclosure of the information about AI systems.""
+
+The Act defines a ""technical task"" as ""any procedure or mechanism that is necessary to enable the disclosure of information about AI systems",0.731227457523346,0.7471717596054077,0.7152831554412842,0.031888604164123535,1557,241,0.0201,4.9555,4.9756,232,929,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,What are prohibited ai practices?,2,750,100,300,"**Intent:**
+To prevent the unauthorized use of AI in military applications, particularly in the context of national security, and to address the concerns raised by AI technologies in the military.
+
+**Reasonable Conduct:**
+To prevent unauthorized access to AI-powered military systems, we shall:
+
+1. Regulate and restrict AI-powered military systems to prevent unauthorized access, use, and disclosure.
+2. Ensure that AI systems are designed and developed in accordance with human values, security, and public health principles.
+3. Implement robust security measures to detect and respond to potential threats.
+4. Establish clear guidelines and regulations governing the use of AI in military applications.
+5. Conduct regular security audits and risk assessments to identify and mitigate potential risks.
+
+**Reasonable Conduct:**
+To ensure that AI systems are designed and developed in accordance with human values, security, and public health principles.
+
+**Reasonable Conduct:**
+To prevent unauthorized access to AI-powered military systems.
+
+**Reasonable Conduct:**
+To ensure that AI-powered military systems are designed and developed in accordance with human values, security, and public health principles.
+
+**Reasonable Conduct:**
+To prevent the unauthorized use of AI in military applications, particularly in the context of national security.
+
+**Reasonable Conduct:**
+To prevent unauthorized access to AI-powered military systems.
+
+**Reasonable Conduct:**
+To ensure that AI systems are designed and developed in",0.7449519634246826,0.747111439704895,0.7427924871444702,0.004318952560424805,1518,209,0.0173,5.1655,5.1828,144,1377,1.3889
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,What are the requirements for high-risk AI systems?,2,750,100,300,"High-risk AI systems are those that pose a significant threat to national security, such as autonomous weapons, autonomous weapon systems, and AI-powered adversaries. The requirements for high-risk AI systems include:
+
+1. **Unauthorized access**: The ability to access and control the system without permission or authorization by a third party.
+2. **Uncontrolled autonomous systems**: The ability to operate with complete autonomy, making decisions without human oversight.
+3. **Uncontrolled AI models**: The ability to create and deploy AI models that are not subject to human regulation or oversight.
+4. **Uncontrolled AI-powered adversaries**: The ability to launch and engage in adversarial AI systems that pose a threat to national security.
+
+To address these requirements, various strategies can be employed, including:
+
+1. **Regulatory oversight**: Establishing clear regulations and guidelines for the development, deployment, and use of high-risk AI systems.
+2. **Security-centric architectures**: Designing AI systems that are designed to be secure and resistant to attacks, with a focus on minimizing the risk of exploitation.
+3. **Accountability mechanisms**: Establishing mechanisms for accountability, such as risk assessments, monitoring, and enforcement, to ensure that high-risk AI systems are not used for malicious purposes.
+4. **Human oversight**: Implementing human oversight and review processes to detect and prevent the misuse of high-risk AI systems.
+5. **Regulatory frameworks**: Developing and implementing regulatory frameworks that",0.7529645562171936,0.7562872171401978,0.7496418952941895,0.006645321846008301,1561,214,0.018,5.2294,5.2474,144,1420,1.3889
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,How does the Act define transparency obligations for AI?,2,750,100,300,"In the United States, the Consumer Privacy Act (CPA) and the Personal Information and Data Protection Act (PIPDA) are two laws that aim to address the growing concern of governments and companies collecting and processing personal data. While both laws are designed to protect individuals' privacy, they have some subtle differences in their approach and scope.
+
+**Consumer Privacy Act (CPA):**
+
+The CPA is a consumer protection law that was enacted in 1974. It provides for the right of individuals to know about and control the collection, use, disclosure, and portability of their personal information. The CPA's primary focus is on protecting privacy and preventing unauthorized disclosure of sensitive information.
+
+In the context of AI, the CPA's primary concern is to ensure that AI systems do not pose a risk to individuals' privacy and security. This includes:
+
+1. **Data collection**: AI systems should not collect personal information without explicit consent from users.
+2. **Data protection**: AI systems should ensure the security and integrity of personal data and prevent unauthorized access or disclosure.
+3. **Transparency**: AI systems should provide transparent and explainable decision-making processes to users.
+
+**PIPDA:**
+
+The PIPDA is a data protection directive that was adopted in 2018. It aims to strengthen data protection regulations by providing a framework for companies to collect, process, and use personal data in a transparent and secure manner",0.7275928556919098,0.7460183501243591,0.7091673612594604,0.03685098886489868,1480,223,0.018,5.6348,5.6528,144,1267,1.3889
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,What are prohibited ai practices?,2,1000,100,300,"**Regulatory Framework for AI in the US**
+
+**Approach:** The US government has established a regulatory framework to oversee the development, deployment, and use of AI in the country. This framework includes:
+
+1. **Intellectual Property (IP) Protection**: The Department of Commerce and the National Science and Technology Council (NSTC) have established IP protection and licensing provisions to protect the intellectual property rights of AI developers and users.
+2. **Regulatory Oversight**: The Agency for Safety, Health and Environmental Management (ASHEM) has established regulatory oversight of AI systems, including data quality, security, and compliance with international standards.
+3. **State-Level Regulations**: The US Department of Labor and the Department of Defense have established policy and regulatory guidelines for AI development and deployment, including guidelines for AI safety, security, and fairness.
+4. **Industry Standards**: The US Department of Defense has established industry standards for AI development and deployment, including guidelines for AI-powered applications.
+5. **Federal Regulations**: The US government has established federal regulations for AI, including the Federal Motor Carrier Safety Administration (FMCSA) and the Federal Aviation Administration (FAA), which govern the development and deployment of commercial aircraft.
+
+**Key Considerations:**
+
+1. **Intellectual Property Protection**: The approach emphasizes the need to protect intellectual property rights to ensure that AI developers and users understand the legal implications of their work.
+2. **Regulatory",0.7326122224330902,0.7443110346794128,0.7209134101867676,0.023397624492645264,1617,215,0.0169,5.4753,5.4922,106,1837,1.8868
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,What are the requirements for high-risk AI systems?,2,1000,100,300,"The requirements for high-risk AI systems depend on the specific AI applications, the type of AI technology, and the risks associated with emerging threats. While there is no single, universally accepted framework, here are some general requirements:
+
+**1. Risk assessment and mitigation**: Identify potential risks and vulnerabilities associated with AI systems, and develop strategies to mitigate or mitigate them.
+
+**2. Compliance with regulations**: Ensure compliance with relevant regulations, such as the General Data Protection Regulation (GDPR), the General Data Protection Regulation (GDPR-LGRA), and the General Data Protection Regulation (GDPR-GDPR).
+
+**3. Data protection and privacy**: Protect sensitive data and ensure compliance with data protection regulations, such as the General Data Protection Regulation (GDPR) and the General Data Protection Regulation (GDPR-GDPR).
+
+**4. Information security**: Ensure the security and accessibility of AI systems, including data storage, processing, and transmission.
+
+**5. Cybersecurity**: Implement robust cybersecurity measures to prevent and respond to cyber threats, including incident response and security information and event management (SIEM) systems.
+
+**6. Transparency and explainability**: Ensure that AI systems are transparent and explainable, so that decision-makers can understand how they work and make informed decisions.
+
+**7. Human-AI collaboration**: Ensure that AI systems are designed to augment human capabilities, rather than replace them, to minimize the risk of job displacement and maximize",0.7692395448684692,0.7735377550125122,0.7649413347244263,0.008596420288085938,1576,210,0.0175,5.6014,5.6189,106,1918,1.8868
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,How does the Act define transparency obligations for AI?,2,1000,100,300,"In the United States, the Electronic Communications Privacy Act (ECPA) is a federal law that regulates the transmission of personal communications. The Act's definition of transparency obligations for AI is complex and has evolved over time. Here are some key points:
+
+**Eligibility for transparency obligations:**
+
+* The Act requires that AI systems that process and analyze personal communications, such as emails, phone calls, chats, and voice recordings, must disclose the type of data they collect, how they are used, and the purposes for which they are used.
+* AI systems must also comply with the Act's requirements for compliance with federal regulations, such as the Gramm-Leach-Bliley Act (GLBA) and the Computer Fraud and Abuse Act (CFAA).
+
+**Taxes on transparency obligations:**
+
+* The Act sets out a general tax structure for transparency obligations, which are taxed at a rate of 10% on the capital gains from the sale of securities on a stock exchange.
+* The Act also sets out a tax structure for transparency obligations that are tax-deductible for individuals (non-qualified tax credits and allowances).
+
+**Limitations and exceptions:**
+
+* The Act does not specify the types of data that must be disclosed, but it does provide for certain exemptions, such as:
+	+ Direct data disclosure.
+	+ Personal data disclosure for individuals with disabilities.
+	+ Direct data disclosure for individuals with",0.7318302989006042,0.748807430267334,0.7148531675338745,0.03395426273345947,1413,220,0.0169,5.4208,5.4377,106,1502,1.8868
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,What are prohibited ai practices?,2,1500,100,300,"The United States government has taken a proactive approach to regulating AI, with a focus on ensuring that AI systems are developed and deployed in a responsible, transparent, and accountable manner. Here are some examples of prohibited AI practices:
+
+1. **Bias and discrimination**: AI systems should be designed to avoid perpetuating biases and discrimination, which can lead to unfair outcomes.
+2. **Autonomous weapons**: AI systems that make decisions without human oversight could lead to unintended consequences, such as the loss of life.
+3. **Job displacement**: AI can automate jobs, including those that are currently performed by humans, leading to significant unemployment and social unrest.
+4. **Unintended consequences**: AI systems can have unintended consequences, such as creating autonomous weapons or influencing market outcomes.
+5. **Lack of transparency**: AI systems should be designed to provide transparent and explainable decision-making processes, which can help identify biases and errors.
+6. **Uncontrolled development**: AI systems should be designed to be developed and deployed in a controlled and safe manner, with a focus on safety and security.
+7. **Lack of accountability**: AI systems should be designed with accountability mechanisms in place to ensure that decisions are made in line with human values and goals.
+
+To address these prohibited AI practices, the US government has implemented various regulations and guidelines, including:
+
+1. **Regulatory frameworks**: The US has established regulatory frameworks, such as the Dodd-Frank Act and the",0.7307181358337402,0.7496825456619263,0.7117537260055542,0.03792881965637207,1586,230,0.017,6.2169,6.2339,75,2904,2.6667
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,What are the requirements for high-risk AI systems?,2,1500,100,300,"High-risk AI systems, such as those that employ deep learning techniques to automate decision-making, often require a specific KYC compliance. Here are the requirements for high-risk AI systems:
+
+**1. KYC Compliance:**
+
+* Define a clear KYC framework that applies to all companies that handle high-risk AI systems.
+* Establish a reporting mechanism, such as a KYC-compliant account or a specific KYC-approved platform.
+* Ensure that all companies participating in the KYC process are aware of the KYC requirements and have a clear understanding of what is expected.
+
+**2. KYC Compliance:**
+
+* Have a KYC process in place for companies and individuals that handle high-risk AI systems.
+* This process should include the following elements:
+	+ A detailed KYC framework that outlines the criteria for acquiring and managing AI systems.
+	+ A clear process for identifying, vetting, and deprecating high-risk AI systems.
+	+ A system for tracking and recording business process, data, and intellectual property.
+
+**3. KYC Compliance:**
+
+* Ensure that companies and individuals participating in the KYC process are aware of the KYC requirements and have a clear understanding of what is expected.
+* Establish a process for handling potential data breaches, such as intellectual property theft or unauthorized access.
+
+**4. KYC Compliance:**
+
+* Ensure that companies and",0.7531154155731201,0.7571777105331421,0.7490531206130981,0.008124589920043945,1362,208,0.0181,5.9537,5.9718,75,2890,2.6667
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_size,How does the Act define transparency obligations for AI?,2,1500,100,300,"The Act's definition of transparency obligations for AI is summarized as follows:
+
+**I. Transparency Obligations for AI**
+
+* **In a context where AI is used to operate in a lawful and ethical manner**, the Act prohibits organizations from disclosing the information disclosed by AI systems to non-accountable third parties, including those involved in the development, deployment, and use of AI systems.
+
+**II. The Act's Definition of Transparency Obligations**
+
+* **The Act defines transparency obligations as obligations to provide information about the operational activities of AI systems to non-accountable third parties, including those involved in the development, deployment, and use of AI systems**.
+
+**III. The Act's Exemptions and Restrictions**
+
+* The Act does not provide exemptions or restrictions on the disclosure of information disclosed by AI systems to non-accountable third parties.
+
+**IV. The Act's Enforcement Mechanisms**
+
+* The Act provides procedures for companies and individuals to report and comply with transparent disclosure obligations, including:
+	+ Issuing forms and notices to non-accountable third parties, including AI systems, to provide information about their operations.
+	+ Providing information about AI systems to non-accountable third parties, including AI systems, to report and disclose their activities.
+	+ Retaining and providing access to the information disclosed by AI systems to non-accountable third parties.
+	+ Conducting due diligence",0.7317075729370117,0.7466636896133423,0.7167514562606812,0.029912233352661133,1488,210,0.0189,6.0005,6.0194,75,1827,2.6667
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,What are prohibited ai practices?,2,500,0,300,"The AI Act aims to regulate the development and deployment of artificial intelligence (AI) systems, including AI models, to ensure responsible use and minimize the potential risks to human rights, democracy, and national security.
+
+Here are some prohibited AI practices:
+
+1. **Exotic AI**: AI systems that are not designed to be used for non-military purposes, such as autonomous weapons or autonomous vehicles, are banned.
+2. **Superintelligence**: AI systems that are significantly more intelligent than humans, potentially leading to uncontrollable and harmful outcomes, are prohibited.
+3. **AI-driven autonomous weapons**: AI systems that are designed to make autonomous decisions without human oversight, are banned.
+4. **AI-powered surveillance**: AI systems that are designed to monitor and control public behavior, such as surveillance systems, are banned.
+5. **AI-driven surveillance of the democratic process**: AI systems that are designed to monitor and control the democratic process, such as online monitoring systems, are banned.
+
+To comply with these regulations, it is essential to develop and deploy AI systems that are transparent, explainable, and accountable. This involves conducting thorough testing and evaluation of AI systems, and ensuring that they are designed to meet the highest ethical standards.
+
+By regulating the development and deployment of AI systems, the AI Act aims to promote the responsible use of AI and protect the interests of individuals and society.",0.7169767320156097,0.7177213430404663,0.7162321209907532,0.0014892220497131348,1495,218,0.0155,4.7778,4.7933,198,890,1.0101
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,0,300,"The requirements for high-risk AI systems involve the following areas:
+
+1. **Risk assessment and monitoring**: The AI system must be regularly assessed for potential risks, and the system must be monitored for anomalies and anomalies.
+2. **Risk disclosure**: The system must be disclosed to the broader public, and the system must be clearly communicated to the public about its intended use and scope.
+3. **Regulatory compliance**: The AI system must comply with relevant regulatory requirements, including those related to data protection, privacy, and security.
+4. **Risk management**: The system must be managed to mitigate potential risks, including the risk of unintended consequences, the risk of false positives, and the risk of false negatives.
+5. **Employee training**: The system must be regularly updated to ensure that employees are aware of the risks associated with the system and the necessary controls.
+6. **Compliance with industry standards**: The system must comply with industry standards and best practices for high-risk AI systems, including those related to risk assessment and monitoring.
+7. **Disclosure to the public**: The system must be clearly communicated to the public, and the system must be made accessible to the public in a way that is transparent and easy to understand.
+8. **Risk-based monitoring**: The system must be monitored for potential risks and anomalies, and the system must be regularly updated to ensure that the system is not subject to the same risks as other systems.
+9.",0.7598130702972412,0.7609292268753052,0.7586969137191772,0.0022323131561279297,1522,236,0.0167,4.9011,4.9178,198,898,1.0101
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,0,300,"The Act of 2021, also known as the Data Privacy and Security Act (DPSPA), is a comprehensive law that aims to protect personal data and ensure transparency in the use of artificial intelligence. While the Act does not specify a single definition of transparency, it provides a framework for organizations to consider the following aspects when implementing AI systems:
+
+1. **Transparency**: The Act requires organizations to disclose how their AI systems make decisions and interact with users. This includes providing clear information about how their models are trained, how they are used, and how they are evaluated.
+2. **Explainability**: The Act aims to promote explainability and transparency in AI decision-making processes. This involves providing explanations for AI-driven decisions and considering the potential biases and errors in the models.
+3. **Responsiveness**: The Act requires organizations to respond to user feedback and concerns about their AI systems. This includes providing explanations for the AI's decisions and the potential impact on users.
+4. **Accountability**: The Act provides a framework for organizations to hold them accountable for their AI systems' performance and transparency. This includes holding them responsible for ensuring that their AI systems are transparent, explainable, and accountable.
+
+In terms of the Act's definition of transparency, it is unclear what specifically defines transparency. However, the Act provides some guidance on how to assess and prioritize transparency in AI systems.
+
+Some key aspects of the Act's definition of transparency include:
+",0.723230242729187,0.7306410074234009,0.7158194780349731,0.014821529388427734,1610,236,0.015,5.1477,5.1627,198,973,1.0101
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,What are prohibited ai practices?,2,500,50,300,"The Advanced Technology Act (ATA) of 1980, which regulates the development and deployment of advanced, high-tech technologies, has been used to limit the export of certain types of AI chips. The ATA prohibits the production, use, and deployment of advanced, high-tech technologies, such as AI chips, without a license from the US Department of Defense or the Computer Industry Association.
+
+The ATA's scope is to prevent the unauthorized use, sale, or transport of advanced, high-tech technologies that may have significant and potentially devastating effects on society. The ATA also prohibits the production, use, and deployment of AI chips that are designed to be used for military applications, such as autonomous weapons, in addition to developing and deploying AI chips in other areas.
+
+The ATA's definition of advanced, high-tech technologies includes AI chips, which can be thought of as narrow or specialized AI software designed to perform specific tasks or functions. The ATA's definition is not limited to the development of specific AI chips, but also includes the development of general AI systems that can perform tasks similar to those of humans.
+
+The ATA's provisions regarding AI chips include:
+
+* The President's Request for Proposals to Regulate the Production, Use, and Deployment of Advanced, High-Tech Technologies
+* The President's Request for Proposals to Regulate the Use of Advanced, High-Tech Technologies
+* The President's",0.7391640245914459,0.7606067061424255,0.7177213430404663,0.04288536310195923,1451,222,0.0156,4.8758,4.8914,200,846,1.0
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,50,300,"High-risk AI systems, also known as advanced AI systems that pose a significant risk to national and global interests, require specific regulatory frameworks and requirements to ensure their safe operation and compliance with the law. Here are some key requirements:
+
+**1. Unintended consequences:** High-risk AI systems must consider the potential long-term consequences of their decisions, including unintended outcomes, which could have significant impacts on individuals, communities, or the environment.
+
+**2. Transparency and explainability:** AI systems must be designed and built to provide clear and transparent explanations for their decisions, enabling users to understand the reasoning behind their actions.
+
+**3. Accountability and liability:** Developers and users of high-risk AI systems must be held accountable for any harm caused by their actions, including those that are not clearly defined or clearly communicated.
+
+**4. Risk assessment and monitoring:** AI systems must be designed to continuously monitor their performance and detect any potential risks, enabling proactive measures to mitigate them.
+
+**5. Standardization and governance:** The EU and its member states should establish and enforce a clear regulatory framework for high-risk AI systems, with clear guidelines and standards for design, development, and deployment.
+
+**6. Human oversight:** AI systems must be designed to operate safely and responsibly, with human oversight and intervention in cases where safety protocols are compromised.
+
+**7. Continuous improvement:** The EU and its member states should invest in ongoing research and development of",0.7598130702972412,0.7609292268753052,0.7586969137191772,0.0022323131561279297,1642,230,0.017,4.9258,4.9428,200,898,1.0
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,50,300,"The Act defines a ""State of Public Confidence"" as a condition for the agency to consider a decision or proceeding as ""Public Confidence-Relevant."" This includes the ability to be trusted and believe that the agency will act in the public's best interest.
+
+In the context of AI, the Act defines transparency as the ability to provide information about the AI system, its capabilities, and its limitations in order to facilitate informed decision-making. Transparency is essential for AI applications, as it helps to ensure that the data used to train and operate the AI system is accurate, complete, and unbiased.
+
+To achieve transparency, the Act requires the agency to:
+
+1. Provide a Statement of the Agency's Activities as a Public Entity.
+2. Provide Access to Information.
+3. Communicate the Agency's Decision-Making Process.
+4. Provide a Statement of the Agency's Accountability.
+5. Communicate the Agency's Algorithm and Data.
+
+The Act also requires the agency to:
+
+1. Ensure that the AI system is transparent and accountable.
+2. Ensure that the AI system is fair and unbiased.
+3. Ensure that the AI system is secure and reliable.
+
+The Act also requires the agency to:
+
+1. Provide a Statement of the Agency's Activities as a Public Entity.
+2. Provide Access to Information.
+3. Communicate the Agency's Decision-Making Process.
+4. Provide a Statement of the Agency's Accountability.
+",0.7314956188201904,0.7471717596054077,0.7158194780349731,0.03135228157043457,1387,221,0.017,5.1678,5.1848,200,917,1.0
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,What are prohibited ai practices?,2,500,100,300,"The AI Act is an international agreement that seeks to address issues related to the development and use of artificial intelligence and its associated technologies. The Act aims to promote the development and use of advanced AI systems that are responsible for ensuring that they do not pose a risk to humanity.
+
+The key prohibited practices under the Act include:
+
+1. **Cloud Computing**: The use of cloud computing to access and control AI systems that are deemed to be classified or of high risk to humans.
+2. **AI-driven Weapons**: The use of AI-powered weapons, such as autonomous weapons, to harm or destroy human life or property.
+3. **AI-centric Artificial Intelligence**: The development and deployment of AI systems that are designed to be more than solely intelligent, but more, to be harmful.
+4. **AI-driven governance**: The use of AI systems to govern and regulate AI systems, which may be classified as autonomous or autonomous.
+5. **AI-related intellectual property**: The use of AI systems to generate and distribute intellectual property, such as algorithms, models, and software.
+
+The consequences of these prohibited practices can be severe. For example, if AI systems are developed and used to engage in harmful activities, such as terrorism or cyber warfare, these systems would then pose a significant threat to human societies and the global economy.
+
+In response, many AI leaders, including President Biden, have emphasized the need to address these practices through a comprehensive set of guidelines",0.7546680271625519,0.75644850730896,0.7528875470161438,0.003560960292816162,1526,240,0.0183,4.9452,4.9635,232,992,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,100,300,"To address the concerns about high-risk AI systems, it is essential to ensure that the KYC requirements are comprehensive, relevant, and aligned with the organization's goals and values. Here are some of the requirements for high-risk AI systems:
+
+**High-Risk AI Systems:**
+
+1. **Clear and comprehensive KYC requirements**: Ensure that the KYC process is thorough, transparent, and comprehensive, covering all aspects of the organization's data lifecycle.
+2. **Prioritization of high-risk AI systems**: Identify and prioritize high-risk AI systems based on their potential impact on the organization's assets, reputation, and compliance obligations.
+3. **Risk assessment and monitoring**: Conduct regular risk assessments and monitoring to identify and address potential risks, such as data breaches, system failures, or unethical practices.
+4. **Compliance and regulatory compliance**: Ensure that the organization complies with relevant regulations, such as GDPR, CCPA, or FINRA, and has the necessary data protection and security measures in place.
+5. **Red flags and caution**: Establish a system for identifying potential red flags and cautioning users of AI systems, such as those that may not meet regulatory requirements or require special permits.
+
+**Low-Risk AI Systems:**
+
+1. **Detailed KYC and anti-money laundering (AML) policies**: Establish clear and transparent AML policies and procedures to ensure compliance with regulatory requirements.
+2. **Accountability and transparency",0.7684880495071411,0.776046872138977,0.7609292268753052,0.015117645263671875,1493,207,0.0176,4.8905,4.9081,232,851,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,100,300,"The Act defines transparency obligations as:
+
+""A person shall be held accountable for any use of artificial intelligence and shall comply with the requirements of the Act in order to ensure transparency and accountability in the use of artificial intelligence and to prevent harm to individuals or organizations.""
+
+The Act requires companies to identify and report on:
+
+1. The use of AI systems that create or mislead.
+2. The use of AI systems that make predictions or recommendations.
+3. The disclosure of AI systems that are designed to manipulate or deceive individuals or organizations.
+
+The Act also requires companies to:
+
+1. Engage in transparency and disclosure activities to ensure that AI systems are used for the benefit of society.
+2. Conduct regular audits of AI systems to ensure that they are transparent and accountable.
+3. Provide transparent information on the development and deployment of AI systems.
+
+The Act imposes penalties on companies that do not comply with the requirements of the Act. The penalties include:
+
+1. Litigation costs for non-compliance.
+2. Financial penalties for non-compliance.
+3. Exemptions from certain disclosure requirements, such as disclosure of AI systems that are designed to manipulate or deceive individuals or organizations.",0.731227457523346,0.7471717596054077,0.7152831554412842,0.031888604164123535,1278,197,0.0199,4.1613,4.1812,232,929,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,What are prohibited ai practices?,2,500,150,300,"**AI Act**
+
+The **US AI Act**, also known as the **United States Artificial Intelligence Act**, is a proposed law that would regulate and prevent the development, deployment, and use of autonomous AI systems. These systems, which can be deemed autonomous, can be designed to make decisions in the presence of human oversight and control.
+
+The act proposes three key objectives:
+
+1. **Regulation**: Establish a regulatory framework to oversee the development, deployment, and use of autonomous AI systems, including the licensing and oversight of AI projects.
+2. **Disclosure**: Require developers to provide transparency into the development and testing of autonomous AI systems, including the potential risks and benefits of AI systems.
+3. **Prevention**: Implement measures to prevent the development and deployment of autonomous AI systems, including the creation of a regulatory framework to ensure that AI systems are designed and used responsibly.
+
+While the proposed US AI Act is a complex and controversial legislation, it has significant implications for the development and deployment of autonomous AI systems. Some of the key concerns include:
+
+* **Safety**: Ensuring that autonomous AI systems are designed and used to prevent harm to humans or other living beings.
+* **Privacy**: Protecting the privacy of individuals and their personal data from the collection and use of autonomous AI systems.
+* **Accountability**: Establishing clear accountability mechanisms for the development, deployment, and use of autonomous AI systems.
+* **International Cooperation**: Encouraging the development and",0.7546679377555847,0.7564483880996704,0.752887487411499,0.0035609006881713867,1607,235,0.016,4.9569,4.9729,247,992,0.8097
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,150,300,"The requirements for high-risk AI systems include:
+
+1. **Compliance with relevant regulations**: Ensure that the AI system complies with relevant regulations, such as the General Data Protection Regulation (GDPR) in the European Union.
+2. **Risk assessment and mitigation**: Identify and mitigate the risks associated with high-risk AI systems, including those that pose significant financial, reputational, or operational risks.
+3. **Cybersecurity**: Ensure that the AI system is designed and deployed with robust cybersecurity measures in place to prevent and respond to potential security threats.
+4. **Transparency and explainability**: Ensure that the AI system is transparent and explainable, enabling users to understand its decision-making processes and risks.
+5. **User education and awareness**: Provide users with information about the risks and potential consequences of their actions, and encourage them to take proactive measures to manage their risk.
+6. **Regulatory compliance**: Ensure that the AI system complies with relevant laws, regulations, and standards, such as the General Data Protection Regulation (GDPR) in the European Union.
+7. **User perspective and feedback**: Engage users in the AI system development process to gather feedback and ensure that they are aware of the risks and potential consequences of their actions.
+
+By meeting these requirements, organizations can minimize the negative impacts of high-risk AI systems and protect their customers, users, and the broader public interest.",0.7645148634910583,0.7656302452087402,0.7633994817733765,0.0022307634353637695,1524,216,0.0176,4.7748,4.7924,247,869,0.8097
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,150,300,"The Act defines transparency obligations as ""parties"" to an AI system that the Act confers ""the right to information"" by way of the Act's provision ""on the application of the Act to the implementation of a system of controls for the protection of the public by the government of [province or community]. "" The Act defines a ""system of controls"" as ""any control or system for the protection of the public by the government of [province or community]. """,0.7312416136264801,0.7466636896133423,0.7158195376396179,0.030844151973724365,451,79,0.0225,2.0389,2.0614,247,880,0.8097
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,What are prohibited ai practices?,2,500,200,300,"Here's how you could approach the question:
+
+**Prohibited AI Practices:**
+
+1. **Research and development**: The need for AI research and development is a significant concern, as it requires large sums of money, expertise, and resources. This is particularly true for those working on AI-specific techniques, such as deep learning.
+2. **Cybersecurity**: Protecting AI systems from cyber threats is a critical aspect of AI security. Organizations must ensure that AI models are designed and deployed in a way that minimizes the risk of malicious attacks.
+3. **Transparency and explainability**: AI systems must be transparent and explainable in their decision-making processes to ensure accountability and trust. This is particularly important in high-stakes applications, such as healthcare and finance.
+4. **Regulation and governance**: Establishing regulations and guidelines for the development and deployment of AI systems is essential. This includes measures to prevent the misuse of AI, such as data privacy and security breaches.
+5. **Ethical considerations**: AI systems must be designed to be ethical and responsible, with consideration for the potential consequences of their actions. This includes ensuring that AI systems are not used to deceive or manipulate humans.
+6. **Human-AI collaboration**: The development and deployment of AI systems should involve collaboration with humans, including ensuring that humans are involved in the decision-making process and that AI systems are designed to augment human capabilities rather than replace them.
+7. **Independence and autonomy",0.7518332600593567,0.7606067657470703,0.7430597543716431,0.017547011375427246,1591,229,0.019,4.8862,4.9052,291,833,0.6873
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,What are the requirements for high-risk AI systems?,2,500,200,300,"Here are some examples of high-risk AI systems:
+
+* Systems that use AI to generate fake news, such as AI-generated fake news generators.
+* Systems that use AI to create content for political propaganda, such as AI-generated political ads.
+* Systems that use AI to analyze and manipulate social media data to influence public opinion.
+
+High-risk AI systems often have characteristics that make them risky:
+
+* **Unpredictable**: The system's output is not always what it seems.
+* **Complex**: The system's decision-making process can be complex and open to interpretation.
+* **Unintended**: The system's output can be misleading or deceptive.
+* **Lack of transparency**: The system's decision-making process is hidden or obscured.
+
+High-risk AI systems often require a strong security framework to prevent them from being used for malicious purposes. This includes:
+
+* **Secure data**: The system's input data is protected from unauthorized access.
+* **Regulatory frameworks**: The system's output must meet regulatory requirements.
+* **Transparency**: The system's decision-making process must be transparent.
+* **Incident response**: The system must have a robust incident response plan in place.
+
+To address high-risk AI systems, governments and organizations can take several steps:
+
+* **Implement robust security measures**: The system's input data must be protected from unauthorized access.
+* **",0.7782964706420898,0.7931934595108032,0.7633994817733765,0.029793977737426758,1400,205,0.0179,4.9066,4.9245,291,896,0.6873
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,chunk_overlap,How does the Act define transparency obligations for AI?,2,500,200,300,"The Act defines transparency obligations for AI as:
+
+**Article 1.4(2): The Act shall be interpreted in accordance with the provisions of this Act, and shall not apply to any other Act.
+
+**Article 1.4(2): The Act shall be interpreted in accordance with the provisions of this Act, and shall not apply to any other Act.
+
+**Article 1.4(2): The Act shall not be used to determine whether an AI system is lawful under this Act.
+
+**Article 1.4(2): The Act shall not be used to determine whether an AI system is lawful under this Act.
+
+**Article 1.4(2): The Act shall not be used to determine whether an AI system is lawful under this Act.
+
+**Article 1.4(2): The Act shall not be used to determine whether an AI system is lawful under this Act.
+
+**Article 1.4(2): The Act shall not be used to determine whether an AI system is lawful under this Act.
+
+**Article 1.4(2): The Act shall not be used to determine whether an AI system is lawful under this Act.
+
+**Article 1.4(2): The Act shall not be used to determine whether an AI system is lawful under this Act.
+
+**Article 1.4(2): The Act shall not be used to determine whether",0.7490831613540649,0.7509945631027222,0.7471717596054077,0.003822803497314453,1118,198,0.0162,5.0849,5.1011,291,928,0.6873
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,What are prohibited ai practices?,2,500,100,50,"Rationalizing the risks is not an exhaustive list, but here are some examples:
+
+* AI-powered weapons: Such as autonomous weapons, which can be designed and deployed to cause harm, or AI-powered drones.
+* Misuse",0.7546680271625519,0.75644850730896,0.7528875470161438,0.003560960292816162,210,34,0.0183,1.171,1.1893,232,992,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,50,"High-risk AI systems may include systems that can be used to manipulate, deceive, or manipulate users through AI-powered behaviors or activities. Some examples of high-risk AI systems include:
+
+1. **AI-powered phishing**: AI-based",0.7684880495071411,0.776046872138977,0.7609292268753052,0.015117645263671875,230,32,0.0201,1.1094,1.1295,232,851,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,50,Question: How does the Act define transparency obligations for AI?,0.731227457523346,0.7471717596054077,0.7152831554412842,0.031888604164123535,66,10,0.0169,0.6173,0.6342,232,929,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,What are prohibited ai practices?,2,500,100,100,"The United States has a long history of regulating and restricting the development and deployment of AI systems, with many AI companies and organizations having their own laws and regulations. Here are some prohibited AI practices:
+
+1. **Autonomous Weapons**: The development and deployment of autonomous weapons, such as drones or missiles, can be harmful to civilians and non-combatants. AI systems can be used to identify and engage targets, potentially leading to unintended consequences.
+2. **Unintended Consequences**:",0.7546680271625519,0.75644850730896,0.7528875470161438,0.003560960292816162,524,76,0.0161,1.9099,1.926,232,992,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,100,"The requirements for high-risk AI systems are:
+
+**1. No risk-taking**: Ensure that high-risk AI systems are not allowed to take excessive risks, as this could lead to catastrophic consequences.
+
+**2. Transparency**: Ensure that AI systems are transparent about their decision-making processes and their potential biases.
+
+**3. Accountability**: Establish clear mechanisms for accountability, including mechanisms for error reporting, auditing, and correction.
+
+**4. Risk management**: Implement",0.7684880495071411,0.776046872138977,0.7609292268753052,0.015117645263671875,494,64,0.0172,1.8566,1.8738,232,851,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,100,"The Act defines transparency obligations for AI in several key areas.
+
+**1. Data**: The Act requires that AI systems must provide transparent and explainable information about their data sources, processing, and use. This includes data anonymization, data deletion, and data sharing.
+
+**2. Decision-making**: AI systems must provide transparency and explainability about their decision-making processes, including the reasons for their decisions, and the impact on individuals and communities.
+
+**3. Accountability",0.731227457523346,0.7471717596054077,0.7152831554412842,0.031888604164123535,514,69,0.0171,1.9023,1.9194,232,929,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,What are prohibited ai practices?,2,500,100,200,"The AI Act prioritizes responsible AI development, which aims to minimize harm to individuals and society. Here are prohibited AI practices:
+
+1. **Unintended consequences**: Unintended consequences of AI, such as job displacement or exacerbating existing inequalities, can have significant negative impacts on individuals and society as a whole.
+2. **Data privacy violations**: The collection and use of sensitive health and financial data by AI models can be exploited for malicious purposes, such as financial manipulation or targeted advertising.
+3. **Lack of transparency and explainability**: AI systems that are not transparent or explainable can be used to deceive or manipulate individuals, leading to harm and mistrust.
+4. **Intelligent weapons**: The development of autonomous weapons, which can be designed to kill without human intervention, raises ethical concerns about the use of AI in warfare.
+5. **Discriminatory AI**: AI systems that perpetuate biases and discrimination can lead to unfair outcomes and harm, particularly for marginalized groups.
+",0.7546680271625519,0.75644850730896,0.7528875470161438,0.003560960292816162,1065,153,0.0162,3.4123,3.4285,232,992,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,200,"Based on industry standards and risk assessments, AI systems are considered to be high-risk and require additional measures to mitigate potential risks. The requirements for high-risk AI systems include:
+
+1. **Risk-based governance**: The system is designed to prioritize risk-based governance to address the most critical risks and vulnerabilities.
+2. **Regulatory frameworks**: The system must comply with relevant regulatory frameworks, such as the European Union's General Data Protection Regulation (GDPR) and the United States' General Data Privacy Act (GDPA).
+3. **Transparency and explainability**: The system must provide transparent and explainable decision-making processes to ensure accountability and trust.
+4. **Regular security assessments**: The system should undergo regular security assessments to identify and address potential vulnerabilities.
+5. **Employee training and awareness**: Employees must be trained on the risks associated with AI systems and designed to recognize and respond to potential risks.
+6. **Risk-based monitoring**: The system",0.7684880495071411,0.776046872138977,0.7609292268753052,0.015117645263671875,1068,143,0.0165,3.3499,3.3664,232,851,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,200,"In the context of the Artificial Intelligence Act, the Act defines transparency obligations for AI. Transparency is defined as the ability of AI systems to provide clear, accurate, and complete information about their decision-making processes, actions, and outputs. The Act outlines how these obligations apply to AI systems, including:
+
+**Application to AI systems:**
+
+* The Act requires AI systems to be designed and trained in a transparent manner, so that the information they provide is accurate and unbiased.
+* The AI system must be able to explain its decision-making processes and provide a clear understanding of its results.
+* The AI system must be able to incorporate transparency into its decision-making processes.
+
+**Scope:**
+
+* The Act applies to AI systems that are designed or trained to make decisions or take actions, such as those used in applications like self-driving cars, chatbots, or financial trading systems.
+
+**Key elements:**
+
+* Explainability: The ability of",0.731227457523346,0.7471717596054077,0.7152831554412842,0.031888604164123535,989,152,0.018,3.4314,3.4494,232,929,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,What are prohibited ai practices?,2,500,100,300,"The key to mitigating the risks associated with AI is to:
+
+1. **Implement robust governance frameworks**: Establish clear guidelines and regulations for AI development, deployment, and use.
+2. **Ensure cybersecurity measures**: Protect AI systems from cyber threats and ensure that they are secure from unauthorized access, theft, or manipulation.
+3. **Foster transparency and explainability**: Design AI systems to be transparent, interpretable, and accountable, enabling users to understand their decision-making processes.
+4. **Encourage responsible AI development**: Develop AI systems that are designed to prioritize human well-being and dignity, and that do not perpetuate biases or discrimination.
+5. **Invest in AI education and workforce development**: Educate and train the next generation of AI professionals, and ensure that they possess the skills to work effectively with AI systems.
+6. **Encourage diverse and inclusive AI development teams**: Ensure that AI development teams are diverse, inclusive, and representative of various industries and user groups.
+7. **Monitor and address bias in AI systems**: Continuously monitor AI systems for biases and ensure that they are designed with fairness, equity, and transparency in mind.
+
+By implementing these measures, we can reduce the risks associated with AI and ensure that these technologies are developed and used in a responsible and ethical manner.",0.7546680271625519,0.75644850730896,0.7528875470161438,0.003560960292816162,1417,203,0.0163,4.4031,4.4194,232,992,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,300,"To ensure high-risk AI systems, the requirements for a high-risk AI cloud computing system should be designed to:
+
+1. **Identify and mitigate high-risk AI risks**: Identify and mitigate high-risk AI risks through a combination of threat modeling, risk assessment, and risk analysis tools.
+2. **Implement robust KYC and VC requirements**: Implement robust KYC and VC requirements to ensure that providers meet the requirements of established governance models and risk management frameworks.
+3. **Develop and maintain a robust risk management framework**: Develop and maintain a robust risk management framework that addresses the risks associated with AI systems and their use.
+4. **Ensure compliance with regulatory requirements**: Ensure that high-risk AI systems comply with regulatory requirements, such as the European Union's (EU) General Data Protection Regulation (GDPR).
+5. **Monitor and evaluate AI systems for compliance**: Monitor and evaluate AI systems for compliance with regulatory requirements, such as those related to data privacy and security.
+
+By incorporating these requirements, the proposed KYC scheme for high-risk AI systems can help ensure that these systems are held accountable for the risks associated with AI, while also enabling the development of high-value AI applications and services.",0.7684880495071411,0.776046872138977,0.7609292268753052,0.015117645263671875,1320,190,0.0195,4.1308,4.1503,232,851,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,300,"The Act defines transparency obligations for AI in several ways:
+
+**I. Transparency Obligations:**
+
+1. **Data Transparency**: AI systems should be transparent about how they produce and use the data used to train them.
+2. **Data Ownership**: AI systems should not be owned or controlled by a third party.
+3. **Data Minimization**: AI systems should only process data that is necessary to achieve a specific goal.
+4. **Data Ownership**: AI systems should not be owned or controlled by a third party.
+
+**II. AI Transparency Obligations:**
+
+1. **Explainability**: AI systems should be designed to provide transparent explanations for their decisions and actions.
+2. **Explainability in AI**: AI systems should be designed to provide explainability in their decision-making processes.
+3. **Explainability in AI**: AI systems should be designed to provide explainability in their decision-making processes.
+4. **Explainability in AI**: AI systems should be designed to provide explainability in their decision-making processes.
+
+**III. Privacy and Data Protection Obligations:**
+
+1. **Data Protection**: AI systems should only process data that is necessary to achieve a specific goal.
+2. **Data Minimization**: AI systems should only process data that is necessary to achieve a specific goal.
+3. **Data Protection**: AI systems should only process data that is necessary to achieve a specific goal.
+",0.731227457523346,0.7471717596054077,0.7152831554412842,0.031888604164123535,1395,205,0.017,4.9562,4.9732,232,929,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,What are prohibited ai practices?,2,500,100,500,"
+The AI Act, passed by Congress in 2011, aims to regulate the development and deployment of artificial intelligence (AI) technologies by ensuring they are developed and used in a responsible, transparent, and accountable manner. The key objectives of the AI Act include:
+
+1. **Establishing standards for AI development and deployment**: The act sets guidelines for AI research, development, and deployment, ensuring that AI systems are designed and built to be safe, ethical, and beneficial to society.
+2. **Protecting privacy and security**: The act prohibits the use of AI systems to collect, process, and analyze personal data, and requires developers to ensure that their systems do not infringe on individuals' privacy or security.
+3. **Promoting transparency and accountability**: The act requires AI systems to be designed and developed with transparency and accountability in mind, and that their decision-making processes are transparent and explainable.
+4. **Encouraging responsible AI use**: The act mandates that AI systems be designed and deployed with consideration for the ethical and social implications of their use.
+
+The AI Act is not a restrictive framework, and many organizations, including governments, industries, and non-profit organizations, have implemented their own policies and guidelines for AI development and deployment. However, the act's emphasis on responsible AI practices has led to a growing recognition of the need for transparency, accountability, and ethical AI development and deployment.
+
+Examples of AI activities that have been prohibited or restricted by the US AI Act include:
+
+* Cloud computing: The Act prohibits the use of cloud computing resources to fund AI projects, and requires developers to provide a clear audit trail.
+* Autonomous vehicles: The Act prohibits the development of autonomous vehicles, and requires developers to ensure that their systems are designed and tested with consideration for safety and ethical implications.
+* Biometric data: The Act prohibits the use of biometric data, such as facial recognition, to identify individuals, and requires developers to ensure that their systems do not infringe on personal privacy.
+* AI-powered weapons: The Act prohibits the development of AI-powered weapons, and requires developers to ensure that their systems do not infringe on national security or privacy.
+
+Overall, the US AI Act has contributed to a more transparent, accountable, and responsible development and deployment of AI technologies, and has helped to reduce the risk of misuse and harm.",0.7546680271625519,0.75644850730896,0.7528875470161438,0.003560960292816162,2569,384,0.0181,7.7805,7.7986,232,992,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,What are the requirements for high-risk AI systems?,2,500,100,500,"To answer this question, we need to define what constitutes high-risk AI systems and their requirements. In general, high-risk AI systems are those that involve the following characteristics:
+
+1. **Uncertainty-driven risk**: High-risk AI systems are those that are sensitive to uncertainty or incomplete information, and are difficult to predict or measure.
+2. **Deep learning-based AI**: High-risk AI systems involve deep learning-based AI, which is a type of AI that uses neural networks to learn patterns and make predictions.
+3. **Lack of transparency**: High-risk AI systems often lack transparency, making it difficult to understand how they arrive at their decisions.
+4. **Inability to comply with regulations**: High-risk AI systems are often subject to regulatory requirements that are difficult to meet or enforce.
+
+To ensure that high-risk AI systems are designed and deployed in a way that minimizes risks, it is essential to:
+
+1. **Develop regulatory frameworks**: Establish regulatory frameworks that ensure the safe and responsible deployment of high-risk AI systems.
+2. **Implement risk management strategies**: Develop strategies to identify and mitigate potential risks, such as risk registers and risk assessments.
+3. **Provide transparency and explainability**: Design AI systems that provide transparent and explainable decision-making processes.
+4. **Encourage collaboration**: Foster collaboration between AI development teams, regulatory bodies, and other stakeholders to ensure that high-risk AI systems are designed and deployed in a way that is safe and responsible.
+
+By addressing the requirements outlined above, we can ensure that high-risk AI systems are designed and deployed in a way that minimizes risks, protects national and global interests, and promotes responsible AI development and deployment.",0.7684880495071411,0.776046872138977,0.7609292268753052,0.015117645263671875,1834,261,0.0173,5.7223,5.7396,232,851,0.8621
+Foundation_Models_EU_AI_Act_arxiv_2310.13625,max_new_tokens,How does the Act define transparency obligations for AI?,2,500,100,500,"In the context of the Act, transparency obligations are a set of requirements that organizations must fulfill to ensure the AI system is transparent, accountable, and trustworthy. Here are some key aspects of the Act's definition of transparency obligations:
+
+1. **Transparency**: The Act requires organizations to establish a clear and transparent understanding of how they collect, use, and process user data. Transparency involves giving users the ability to ask questions, provide feedback, and see how their data is being used.
+2. **Accountability**: Organizations must ensure that their AI systems are accountable for their actions. They must have a system in place to monitor and respond to user feedback, and be transparent about the sources and purposes of their AI models.
+3. **Trust**: Transparency obligations promote trust between organizations and users. By providing clear information about how AI systems are used, organizations can build trust and confidence in the technology.
+4. **Value Alignment**: Transparency obligations are important because they help organizations align their development goals with user values. By providing clear information about how AI systems are used, organizations can ensure that their technology is aligned with the needs of their users.
+
+The Act's definition of transparency obligations is not exhaustive, but it provides a foundation for understanding their importance. For example:
+
+* **Transparency as a prerequisite**: The Act requires organizations to provide users with information about how they collect and use user data, including how it is stored, processed, and used.
+* **Transparency as a facilitator**: Transparency obligations can facilitate the development and deployment of AI systems by providing users with a clear understanding of how they are being used and how they are being protected.
+* **Transparency as a foundation**: The Act provides a foundation for organizations to build trust and accountability by providing clear information about how AI systems are used.
+
+The Act's transparency obligations are not exhaustive, but they provide a framework for organizations to ensure that they are meeting their obligations and contributing to a safer and more trustworthy AI system.",0.731227457523346,0.7471717596054077,0.7152831554412842,0.031888604164123535,2252,335,0.0187,6.6132,6.6319,232,929,0.8621

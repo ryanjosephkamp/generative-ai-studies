@@ -1,0 +1,36 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{url}
+\input{numbers.tex}
+\graphicspath{{../hw15_reports/figures/}{../hw15_experiments/musicldm_rerun/analysis/}}
+
+% the PDF's own title and author, as a viewer's tab and file details show them
+\pdfinfo{/Title (Inference settings and seeds in three text-to-audio latent diffusion pipelines, and a correction to MusicLDM's conditioning) /Author (Ryan Kamp)}
+\begin{document}
+
+\title{Inference settings and seeds in three text-to-audio latent diffusion pipelines, and a correction to MusicLDM's conditioning}
+
+\author{\IEEEauthorblockN{Ryan Kamp}
+\IEEEauthorblockA{CS 6078 Generative AI, University of Cincinnati\\
+Coursework, Spring 2026; Revised November 2026}}
+
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/revision}
+\input{sections/introduction}
+\input{sections/setup}
+\input{sections/correction}
+\input{sections/results}
+\input{sections/limitations}
+\input{sections/conclusion}
+{\raggedright\input{sections/reproducibility}\par}
+\input{sections/references}
+
+\end{document}

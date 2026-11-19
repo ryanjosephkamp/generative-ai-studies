@@ -1,0 +1,2 @@
+timestamp,model_path,filter,mse_loss,mae_loss,min_sample_mse,max_sample_mse,std_sample_mse
+20260129_184632,hw5_results/exp_20260129_183512/models/model_find_edges_20260129_183512.pt,FIND_EDGES,0.025721833109855652,0.061461109668016434,0.005775705445557833,0.08211495727300644,0.015256188754540198

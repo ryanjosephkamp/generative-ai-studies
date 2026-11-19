@@ -1,0 +1,15 @@
+\section{Model, texts, and split}
+\label{sec:texts}
+
+\textbf{Model.} The model (\texttt{hw10\_scripts/\allowbreak gpt\_model.py}, the model code the March runs used; this copy lacks one header comment line, so its hash differs from the one in the run's session record) is a GPT decoder with learned token and position embeddings, causal multi-head self-attention, a feed-forward layer four times as wide with a ReLU, and layer normalization~\cite{ba2016} without learned weights before each sublayer and at the end. It has no bias terms, and its input and output embeddings share one matrix~\cite{press2017}. The output layer has \N{vocab} entries (GPT-2's vocabulary, padded). The baseline has \N{p_base} parameters, and the shared embedding alone is \N{p_tied} of them (\N{p_tied_pct}\%), so most of the model is the embedding even before the embedding sweep widens it. The file parameterizes the course's reference model, which is not in this repository.
+
+\textbf{Texts.} Table~\ref{tab:texts} lists the three texts in \texttt{hw10\_training\_texts/}, tokenized with tiktoken's GPT-2 encoding~\cite{tiktoken}. Tiny Shakespeare is the excerpt of Shakespeare's plays from the char-rnn repository~\cite{charrnn}. The War of the Worlds is Project Gutenberg's eBook \#36~\cite{gutenberg36} with the Project Gutenberg header and footer removed; it was published as a book in 1898, and its author died in 1946. The King James Bible file is plain ASCII text without book titles, chapter numbers, or verse numbers, and where it came from is not recorded. The King James Version is in the public domain in the United States; in England, Wales, and Northern Ireland, Cambridge University Press administers the Crown's rights in it under royal letters patent~\cite{cambridge2022}.
+
+\begin{table*}[t]
+\caption{The three texts, their GPT-2 token counts, and the split. The training part is the first \N{tr_pct}\% of the tokens and the held-out part the last \N{ho_pct}\%. ``Unseen'' counts the held-out part's distinct tokens that never occur in the training part.}
+\label{tab:texts}
+\centering\small
+\input{table_texts.tex}
+\end{table*}
+
+\textbf{Split.} The last \N{ho_pct}\% of each text's tokens is held out (\texttt{design.py}), and training batches are drawn only from the first \N{tr_pct}\%, from start offsets that keep every window inside the training part. One contiguous block is held out, so it differs in content from the training part: the Bible's held-out part runs from Acts~22 to the end of Revelation, and Tiny Shakespeare's begins mid-scene in \emph{The Taming of the Shrew}. Between \N{unseen_s} and \N{unseen_b} distinct held-out tokens per text never occur in training (Table~\ref{tab:texts}). Held-out loss therefore includes a shift in content (the same held-out text for every configuration of a text), which is one reason absolute losses are not compared across texts in this paper.

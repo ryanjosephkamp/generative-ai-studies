@@ -1,0 +1,16 @@
+\section{Long-form Whisper on one passage}\label{sec:longform}
+
+Table~\ref{tab:longform} gives the six long-form runs on the 60~s passage. Batch size never changed the text: each pair of runs with the same chunk length gave character-identical transcripts. The 5- and 10-second transcripts agree closely (similarity \N{lf_sim10}; \N{lf_words5} and \N{lf_words10} words), and the 10-second runs were the fastest (\N{lf_t10_lo} to \N{lf_t10_hi}~s on the GPU, against \N{lf_tother_lo} to \N{lf_tother_hi}~s for the others).
+
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{4pt}
+\caption{Whisper-small's long-form pipeline on one 60~s LibriSpeech passage: segments, words, similarity to the 5~s, batch-8 transcript, count of ``the president of the United States'', and time on the GPU. One run per setting.}
+\label{tab:longform}
+\footnotesize
+\input{table_longform.tex}
+\end{table}
+
+With 15-second chunks, Whisper fell into a loop: the transcript repeats ``the president of the United States'' \N{lf_loop} times in a row (\N{lf_president} times in all; Table~\ref{tab:longform} gives each run's count) and runs to \N{lf_words15} words, with timestamps up to \N{lf_ts_max}~s on 60~s of audio (the 5-second runs' also end past the audio, at \N{lf_ts_max5}~s). The printout carries, for every chunked run, the library's warning that this chunking is experimental for sequence-to-sequence models, with a pointer to Whisper's own long-form decoding in \texttt{generate()}, which was not tried.
+
+Agreement is not accuracy. The 5- and 10-second transcripts both go from ``He is moreover'' straight to ``the executor of the laws'', where the 15-second transcript has a longer clause before its loop (``He is moreover the executor of all they ordain. president is also the executor of the laws''). Which is right was not checked against the LibriSpeech text. One passage and one run per setting cannot support a recommended chunk length; they show that a setting can fail badly without any error being raised, so a long transcript needs a look before it is trusted.

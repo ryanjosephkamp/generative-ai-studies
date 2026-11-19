@@ -1,0 +1,2 @@
+avg_chars_per_page,avg_chunk_length_chars,avg_sentence_length,avg_words_per_chunk,avg_words_per_page,doc_label,max_chunk_length_chars,median_chunk_length_chars,min_chunk_length_chars,std_chunk_length_chars,total_characters,total_chunks,total_pages,total_sentences,total_words,type_token_ratio,unique_words
+2313.9,436.0,28.1,65.0,343.7,AIA-Trilogue-Coreper,500,456.0,85,75.3,629375,1687,272,3324,93496,0.0536,5014

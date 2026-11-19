@@ -1,0 +1,16 @@
+\section{Run-to-run variation and time}\label{sec:seed}
+
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{3pt}
+\caption{Ten runs of each method at its defaults (Experiment~7). Pixel statistics across the ten images (0 to 255 scale, except the ratio CV; variance divides by $n$), measured on the saved images, which are not in the repository, and typed. Time: mean (sample SD) per image on the H100; First: the first call in each group's full run. $^*$LEDITS++ runs were not seeded: repeat runs, not seeds.}
+\label{tab:seed}
+\footnotesize
+\input{table_seed.tex}
+\end{table}
+
+In these five setups at their defaults, the methods that start from an image varied less across ten runs than those that start from text, by a factor of \N{ratio_c_b} or more (Table~\ref{tab:seed}). By RMS standard deviation, LEDITS++ varied least (\N{seed_rms_e}), then img2img (\N{seed_rms_a}) and inpainting (\N{seed_rms_b}), and the two text-only setups most: Compel \N{seed_rms_c} and SEGA \N{seed_rms_d}. SEGA varied \N{ratio_d_e} times as much as LEDITS++, and each text-only setup varied \N{ratio_c_b} to \N{ratio_d_e} times as much as each image-anchored one (\N{ratio_mad_lo} to \N{ratio_mad_hi} times by MAD). With the sample variance ($n-1$), every RMS value is \N{rms_n1_pct}\% higher, and the ratios are unchanged.
+
+Three things limit this result. First, each setup has its own combination of model, prompt, and image size, and the image-anchored values depend on the setting chosen: at strength 1.0, img2img is nearly text-to-image. Second, the order of img2img and inpainting depends on the measure. By RMS standard deviation, inpainting varies more, but by mean per-pixel standard deviation, MAD, and CV, it varies less, because its variation sits in the \N{mask_pct}\% of pixels under the mask. Third, the LEDITS++ runs were not seeded. Their \N{seed_rms_e} is a fair estimate of variation across fresh noise draws (the method's only randomness), and two repeat runs differ by \N{ledits_pair_lo} to \N{ledits_pair_hi} on average (every pair of the six default-setting runs logged as seed 42), but the runs cannot be reproduced and their seed labels mean nothing.
+
+At the defaults, and with Compel's time excluding its prompt encoding, SEGA took \N{dft2_d}~s per image, img2img \N{dft2_a}~s, Compel \N{dft2_c}~s, inpainting \N{dft2_b}~s, and LEDITS++ \N{dft2_e}~s (inversion about \N{le_inv_time}~s plus editing about \N{le_edit_time}~s). The first call in each group's full run took \N{first_lo} to \N{first_hi}~s. These times compare setups, not methods: SEGA is Stable Diffusion 1.4 at 512 pixels, img2img and Compel are SDXL at 1024 pixels, and the step counts differ. Per scheduled step, the time per image comes to \N{per_step_c}~s for Compel (SDXL at 1024 pixels, fixed costs included) and \N{per_step_d} and \N{per_step_e}~s for SEGA and LEDITS++ (Stable Diffusion 1.4 and 1.5 at 512 pixels; LEDITS++ counted as 50 inversion plus 50 edit steps, and each SEGA step also evaluates the edit concept, in the same batch); the fitted per-step slope for img2img at 1024 pixels is \N{i2i_slope}~s.

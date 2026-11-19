@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-19",
+ "passed": 18710,
+ "failed": 0,
+ "line": "Checked November 19, 2026: 18,710 checks hold every logged loss, placement, readout, and sentence on this plate to Experiment 1's and 2's logs and results and the paper, and 0 failed.",
+ "groups": [
+  {
+   "name": "every logged loss is the plate's, in order, with the run's updates and test MSE",
+   "passed": 26,
+   "failed": 0
+  },
+  {
+   "name": "every loss sits at the updates and images before it, and every readout cell, at every finger position in both counts, is the last point the log recorded at or before it",
+   "passed": 13882,
+   "failed": 0
+  },
+  {
+   "name": "the sentence and the short announcement at every finger position say the log's numbers, name the window and the metric, and keep test MSEs apart",
+   "passed": 4707,
+   "failed": 0
+  },
+  {
+   "name": "the plate stands after the Experiment 1 figure, names its sources and marks, mounts its labels, and its inks read in both printings",
+   "passed": 53,
+   "failed": 0
+  },
+  {
+   "name": "each run's end label sits in the margin or beside its square, inside the plot and off every running-mean line, in both counts at a phone's and a desktop's width",
+   "passed": 42,
+   "failed": 0
+  }
+ ]
+}

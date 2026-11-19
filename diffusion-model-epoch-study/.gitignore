@@ -1,0 +1,55 @@
+# Hidden folders and files
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Large files (PyTorch checkpoints, images)
+*.pt
+*.pdf
+
+hw7_output/colab_results/**/*.png
+hw7_output/colab_results/**/*.jpg
+
+# Figures the summaries use: the loss figure, the sample grid, and each model's final samples
+!hw7_output/colab_results/hw7_results_20260208_185411/loss_by_run.png
+!hw7_output/colab_results/hw7_results_20260208_185411/samples_grid.png
+!hw7_output/colab_results/**/GA7E_results/GA7E_*.png
+!hw7_output/colab_results/**/GA7G_results/GA7G_final.png
+!hw7_output/colab_results/**/GA7H_results/GA7H_final.png
+
+# Output folders written by kamp_hw7.py
+hw7_output/output_*/
+
+# Editor workspaces
+*.code-workspace

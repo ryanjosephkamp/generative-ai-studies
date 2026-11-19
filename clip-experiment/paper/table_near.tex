@@ -1,0 +1,26 @@
+\begin{tabular}{@{}l l r r r@{}}
+\toprule
+Model & Measure & L2 & L3 & L4 \\
+\midrule
+L/14 & top-1 & 1.000 & 0.932 & 0.884 \\
+ & sets lost & 0 & 4 & 11 \\
+ & true logit & 29.59 & 30.71 & 33.22 \\
+ & best near miss & 21.91 & 25.29 & 31.16 \\
+ & margin & 7.68 & 5.41 & 2.06 \\
+ & near$-$far5 margin & $-$8.27 & $-$13.32 & $-$23.44 \\
+\addlinespace
+B/32 & top-1 & 0.979 & 0.983 & 0.884 \\
+ & sets lost & 2 & 1 & 11 \\
+ & true logit & 30.18 & 31.47 & 33.84 \\
+ & best near miss & 22.91 & 26.54 & 31.90 \\
+ & margin & 7.27 & 4.93 & 1.94 \\
+ & near$-$far5 margin & $-$8.27 & $-$13.23 & $-$22.74 \\
+\addlinespace
+OpenAI & top-1 & 0.968 & 0.949 & 0.705 \\
+ & sets lost & 3 & 3 & 28 \\
+ & true logit & 23.50 & 24.71 & 26.11 \\
+ & best near miss & 19.13 & 21.51 & 25.30 \\
+ & margin & 4.37 & 3.20 & 0.81 \\
+ & near$-$far5 margin & $-$4.63 & $-$6.99 & $-$13.05 \\
+\bottomrule
+\end{tabular}

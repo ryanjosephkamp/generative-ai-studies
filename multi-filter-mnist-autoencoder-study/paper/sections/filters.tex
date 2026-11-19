@@ -1,0 +1,25 @@
+\section{Filters and data}
+MNIST has 60,000 training and \N{n_test} test images of 28$\times$28 pixels, scaled to $[0,1]$. The input is a digit, and the target is the same digit after one of seven Pillow \texttt{ImageFilter} filters~\cite{pillowdocs}. Each interior output pixel is the filter's kernel applied to a 3$\times$3 or 5$\times$5 neighborhood, divided by a scale, plus an offset, and clipped to the valid range. Table~\ref{tab:filters} describes the seven kernels, as defined in Pillow~10.0.1~\cite{pillowsrc}, in plain words. Pillow copies the outer border from the input unfiltered (one pixel wide for the 3$\times$3 filters and two for BLUR's 5$\times$5), so the CONTOUR and EMBOSS targets, whose interior is shifted to a white or gray background, have a dark frame of \N{border_px} pixels around it.
+
+\begin{table}[t]
+\caption{The seven filters. The offset is added to every interior pixel on the 0 to 255 scale before clipping.}
+\label{tab:filters}
+\centering\small
+\input{table_filters.tex}
+\end{table}
+
+Raw MSE depends on a target's own scale, so Table~\ref{tab:targets} gives each target's mean and two variances over the test pixels. The global variance is the error of predicting the mean gray level everywhere, and the per-pixel variance is about the error of predicting the average image. The difference is structure that every target shares (the frame, the background, and the average digit shape), which a model can reproduce from its biases without looking at the input. That shared part is \N{contour_shared}\% of CONTOUR's global variance and \N{emboss_shared}\% of EMBOSS's, but only \N{find_edges_shared}\% of FIND\_EDGES's. Fig.~\ref{fig:filters} shows three test digits and their targets.
+
+\begin{table}[t]
+\caption{Target statistics over the \N{n_test} test images (pixels in $[0,1]$). ``Shared'' is the share of the global variance that the per-pixel variance does not account for.}
+\label{tab:targets}
+\centering\small
+\resizebox{\columnwidth}{!}{\input{table_targets.tex}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/figures/filter_examples.png}
+\caption{Three test digits (rows) and their seven filtered targets.}
+\label{fig:filters}
+\end{figure}

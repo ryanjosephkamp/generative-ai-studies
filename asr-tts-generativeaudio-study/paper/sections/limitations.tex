@@ -1,0 +1,12 @@
+\section{Limitations}
+
+\begin{itemize}
+\item \textbf{Small samples.} \N{n_clips20} clips for the model comparison and \N{n_clips9} per speed; one 60~s passage for long-form recognition; one clip per TTS setting and two seeds per Bark style. Most speed and TTS differences rest on counts, not tests.
+\item \textbf{Two runs combined.} The recognition rows come from two assignments run in separate sessions on different devices. The same models gave the same or nearly the same text in both, but the speed curves mix runs and, for Whisper, interfaces.
+\item \textbf{The MINDS-14 references} are machine-made. Several read as faulty, and they carry most of Whisper's errors; which ones was judged from the text, not the audio.
+\item \textbf{SpeechT5's recognition was capped} at about \N{t5_cap_max} characters by the course script, so its WER is not the model's.
+\item \textbf{Devices and timers differ.} Assignment~14 ran most models on the CPU, and its timer wrapped different work per call; times compare like with like only within one device and one kind of call.
+\item \textbf{No listening, no quality score.} Every TTS statement rests on transcripts, WAV files, and signal measures. Round-trip WER depends on Whisper, which may leave out fillers that were spoken. No one listened to any clip, and no naturalness or audio-quality score was computed.
+\item \textbf{Two tests that measure little.} The token-cleanup test decoded Whisper with and without its special tokens, but the decoded text held no such tokens, so it compared identical texts and is left out. The long-form test had no reference text, so it measures agreement only.
+\item \textbf{Library versions} were not logged, and the GPU type is unknown.
+\end{itemize}

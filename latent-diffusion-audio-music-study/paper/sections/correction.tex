@@ -1,0 +1,33 @@
+\section{The MusicLDM correction}\label{sec:fix}
+
+\subsection{What the April patch did}
+
+Under Transformers~5, \texttt{ClapModel.\allowbreak get\_text\_\allowbreak features} returns an output object (\texttt{BaseModel\allowbreak Output\allowbreak WithPooling}) instead of a tensor, and the prompt encoder of Diffusers' MusicLDM pipeline fails on it. The April notebooks replaced the encoder with one that took the CLAP text model's pooled output through the text projection and passed it on without the L2 normalization that \texttt{get\_text\_features} applies. MusicLDM feeds this vector to the UNet as its class embedding, for the prompt and for the empty-string unconditional branch. Every MusicLDM call in April, guided or not, was therefore conditioned on a vector of the wrong length. On the pinned checkpoint, the unnormalized vector has a norm of \N{norm_techno} for the techno prompt and \N{norm_empty} for the empty string. The fixed encoder in the study's runner gives norms of \N{normfix_techno} and \N{normfix_empty}, the same direction (cosine \N{norm_cos}), and the same vector as the library's own normalized text features (largest difference \N{norm_maxdiff}). AudioLDM's pipeline normalizes its CLAP embedding itself and is not patched. The runner's AudioLDM~2 patch adds generation helpers that its GPT-2 model lacks under Transformers~5 and does not touch the text embeddings. Under the versions pinned in \texttt{requirements.txt}, AudioLDM~2's own CLAP step fails on the same output object.
+
+\subsection{Reproduction check}
+
+The rerun made two extra clips at the defaults with seed 42: one without the fix (float16) and one with it in float32. Without the fix, the A10 clip matches the April clip at a correlation of \N{c_ua_corr}, and their difference has an RMS of \N{c_ua_pct}\% of the April clip's RMS. That is within the bounds the analysis script set for the check (correlation at least \N{c_min_corr}, difference at most \N{c_max_pct}\%), and on the scale of float32 against float16 on the same GPU (\N{c_32_corr} and \N{c_32_pct}\%). With and without the fix, the same seed on the same GPU gives clips with a correlation of \N{c_uf_corr}, whose difference has \N{c_uf_ratio} times the fixed clip's RMS. At this one setting, then, the new GPU and library versions changed the clip by about as much as the change of precision does, and the fix changed it far more. The check covers one clip; it does not show that every April clip would reproduce.
+
+\subsection{What changed}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.78\textwidth]{musicldm_fix_check.png}
+\caption{MusicLDM clips with seed 42, without (left) and with (right) the L2 normalization of the CLAP text embedding: spectrograms (linear frequency) and waveforms. Top: default settings, both made in the November rerun. Bottom: guidance 7.5, from April (left) and from the rerun (right). Each title gives the clip's RMS in dBFS and its share of samples at $|x| \geq 0.99$.}
+\label{fig:fix}
+\end{figure*}
+
+\begin{table}[t]
+\caption{Level and structure of the distinct clips: median loudness (LUFS), the mean of the clips' RMS levels, each in dBFS, the largest share of samples at $|x| \geq 0.99$ in any clip, median pulse, and median frame-RMS CV. MusicLDM appears twice: April (unnormalized) and the November rerun.}
+\label{tab:level}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{table_level.tex}
+\end{table}
+
+At the defaults with seed 42, the fix lowers the clip's RMS from \N{k_uf_rms} to \N{k_fx_rms} (\N{k_uf_dbfs} to \N{k_fx_dbfs}~dBFS) and its centroid from \N{k_uf_cent} to \N{k_fx_cent}~Hz; the April clip has an RMS of \N{k_ap_rms} and a centroid of \N{k_ap_cent}~Hz. In April, the three Exp~3 MusicLDM clips at guidance 7.5 had \N{ap_g75_099_lo}\% to \N{ap_g75_099_hi}\% of their samples at $|x| \geq 0.99$, \N{ap_g75_09_lo}\% to \N{ap_g75_09_hi}\% at $|x| \geq 0.9$, and peaks of full scale; at guidance 5.0, the share at $|x| \geq 0.99$ was \N{ap_g50_099_lo}\% to \N{ap_g50_099_hi}\%, and the Exp~7 techno and jazz clips (also at 7.5, with 200 steps) reached \N{ap_e7_techno_099}\% and \N{ap_e7_jazz_099}\%. In the rerun, no sample in any of the \N{rr_distinct} distinct clips reaches $|x| \geq 0.9$, including those at guidance 7.5 and in Exp~7, and the highest peak is \N{rr_max_peak}. In April, only \N{ap_n099} of the \N{n_distinct_m} MusicLDM clips had any sample at $|x| \geq 0.99$, all at guidance 5.0 or 7.5; none at 3.5 or below did. In April, then, clipping at $|x| \geq 0.99$ appeared only where the unnormalized vector was used with guidance of 5.0 or more, and the rerun's normalized clips did not clip even at 7.5, on a GPU and library stack that, at the one setting checked, moved the clip far less than the fix did. The check at the defaults does not isolate the cause of the clipping at high guidance.
+
+Every April MusicLDM clip changed: each of the \N{rr_n_changed} differs from its rerun clip in its file hash and by at least \N{rr_min_rms_change}\% in RMS, where the change of GPU and library versions moved the RMS of the one clip checked by \N{c_ua_rmschg}\%. Table~\ref{tab:level} shows the change across all \N{rr_distinct} clips: median loudness from \N{lv_lufs_map} to \N{lv_lufs_m}~LUFS, median pulse from \N{lv_pulse_map} to \N{lv_pulse_m} (the April maximum was \N{lv_pulse_hi_map}; the rerun's is \N{lv_pulse_hi_m}), and median frame-RMS CV from \N{lv_cv_map} to \N{lv_cv_m}. The fixed clips' pulse stays below AudioLDM~2's median (\N{lv_pulse_a2}). By eye, in Fig.~\ref{fig:fix}, the two clips made without the normalization fill the spectrogram with dense energy across the band, and the waveform of the April clip at guidance 7.5 swings to full scale throughout; the two clips made with it show separate horizontal lines and an envelope that rises and falls. That describes the pictures only: no clip was listened to.
+
+The April MusicLDM effects also changed. The prompt's share of the centroid's variance in Exp~4 ($\eta^2$) fell from \N{ap_pr_eta} to \N{pr_m_c_eta}, and guidance's in Exp~3 from \N{ap_gd_eta} to \N{gd_m_c_eta}; the range of the guidance means shrank from \N{ap_gd_range} to \N{gd_m_c_range0}~Hz, with the centroid lower at 7.5 than at 1.0 in every seed in both runs. A conditioning vector of the wrong length may have amplified the April effects; nothing here isolates that. AudioLDM~2 and AudioLDM were not rerun.

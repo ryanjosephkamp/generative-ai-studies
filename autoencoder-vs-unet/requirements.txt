@@ -1,0 +1,20 @@
+# Versions that produced the kept outputs.
+
+# unet_skip_study.py, run of November 11, 2026 (Python 3.10.12; torch built for CUDA 12.8)
+torch==2.9.1
+torchvision==0.24.1
+numpy==1.26.4
+Pillow==10.0.1
+pyarrow==22.0.0
+huggingface_hub==1.7.1
+
+# unet_study_figures.py, figures drawn on a CPU (Python 3.11.5)
+matplotlib==3.10.7
+
+# kamp_hw8_colab.ipynb, run of February 10, 2026, used Google Colab's preinstalled packages
+# plus `pip install datasets tqdm`; those versions were not recorded.
+datasets
+tqdm
+# figures/site/make_site_figures.py only (fontTools reads the site's WOFF2 font):
+fonttools==4.25.0
+brotlipy==0.7.0

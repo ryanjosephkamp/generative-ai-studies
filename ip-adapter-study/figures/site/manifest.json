@@ -1,0 +1,257 @@
+{
+  "project": "ip-adapter-study",
+  "chapter": "X",
+  "renderer": "ip-adapter-study/figures/site/make_site_figures.py",
+  "style": "site_style.py",
+  "style_sha256": "1cdf15e4deffe8437b177e5099ea5cd2b7411ea19bf6794ca2c55a17968950d9",
+  "fonts": {
+    "docs/assets/themes/specimen/fonts/bricolage-grotesque.woff2": "a79fdb52d4a5c76552452f69202add96e287401fff03d3e8c0e38b4dcb5a99cd"
+  },
+  "versions": {
+    "python": "3.11.5",
+    "numpy": "1.26.4",
+    "matplotlib": "3.10.7",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "PIL": "10.0.1",
+    "fontTools": "4.25.0",
+    "librosa": "0.11.0",
+    "soundfile": "0.13.1",
+    "libwebp": "1.3.2"
+  },
+  "background": {
+    "light": "#fcfcfa",
+    "dark": "#121211",
+    "note": "Charts have transparent backgrounds and are drawn for these papers; pictures carry their own mat."
+  },
+  "themes": {
+    "light": {
+      "paper": "#fcfcfa",
+      "ink": "#121211",
+      "ink2": "#50504b",
+      "ink3": "#66665f",
+      "axis": "#96968f",
+      "grid": "#dcdcd6",
+      "accent": "#ad2751",
+      "s1": "#121211",
+      "s2": "#96968f",
+      "s3": "#50504b",
+      "s4": "#bdbdb6"
+    },
+    "dark": {
+      "paper": "#121211",
+      "ink": "#f6f6f2",
+      "ink2": "#bdbdb6",
+      "ink3": "#96968f",
+      "axis": "#66665f",
+      "grid": "#363632",
+      "accent": "#ff9daf",
+      "s1": "#f6f6f2",
+      "s2": "#96968f",
+      "s3": "#dcdcd6",
+      "s4": "#50504b"
+    }
+  },
+  "figures": [
+    {
+      "name": "paper-fig1",
+      "shown_as": "paper-fig1.png",
+      "kind": "picture",
+      "source": "../docs/ip-adapter-study/figures/paper-fig1.png",
+      "committed": {
+        "path": "../docs/ip-adapter-study/figures/paper-fig1.png",
+        "sha256": "b961caad6a74ab044ccd81d98676933fc50b1675104cd8ec731340e66ff5d9a6"
+      },
+      "outputs": {
+        "light": {
+          "path": "paper-fig1.light.webp",
+          "format": "webp",
+          "bytes": 639402,
+          "sha256": "a8f5a985300e46ac01d14ceda8e5f95194415f2b45ed89a4e8fbbaf811918a08",
+          "px": [
+            1175,
+            630
+          ],
+          "pixels_kept": true
+        },
+        "dark": {
+          "path": "paper-fig1.dark.webp",
+          "format": "webp",
+          "bytes": 639500,
+          "sha256": "a0c8edb4d2a2a7aa2e6e847cab3e7f26534a2b72dbccda287983315ea252ba63",
+          "px": [
+            1175,
+            630
+          ],
+          "pixels_kept": true
+        }
+      },
+      "check": {
+        "source_pixels_sha256": "a99c3152f33fa649ed7b97d339f36c3def033669b9219b1a12f48ae715417d1a",
+        "mat_px": 28,
+        "pixels_kept": true
+      },
+      "note": "The paper's Fig. 1 (paper/sections/scale.tex, figure fig:defaults): two crops of hw13_reports/figures/exp1_baseline_gallery.png, the two default images at seed 42. Generated images, kept as they are on a mat."
+    },
+    {
+      "name": "paper-fig2",
+      "shown_as": "paper-fig2.jpg",
+      "kind": "picture",
+      "source": "../docs/ip-adapter-study/figures/paper-fig2.jpg",
+      "committed": {
+        "path": "../docs/ip-adapter-study/figures/paper-fig2.jpg",
+        "sha256": "db2e2778810bd4d5e72d85965424d7d499800f5d2285ff6f6fcda7bba4aecad8"
+      },
+      "outputs": {
+        "light": {
+          "path": "paper-fig2.light.webp",
+          "format": "webp",
+          "bytes": 1832698,
+          "sha256": "d77ff8a8df4aa85a8dc9f4a2eb532fd88ed3df4e7219aa4c4dcf09bb9d684c93",
+          "px": [
+            2262,
+            1058
+          ],
+          "pixels_kept": true
+        },
+        "dark": {
+          "path": "paper-fig2.dark.webp",
+          "format": "webp",
+          "bytes": 1833304,
+          "sha256": "e7b78bb04e94191c3cdb0c8d47be617da0141b416261648bd96c10890d5dc8f9",
+          "px": [
+            2262,
+            1058
+          ],
+          "pixels_kept": true
+        }
+      },
+      "check": {
+        "source_pixels_sha256": "e9f3f5c7e78f38100d433c73a7c3d6af2023ff5b0044310df8349c06d521cd7a",
+        "mat_px": 54,
+        "pixels_kept": true
+      },
+      "note": "The paper's Fig. 2 (paper/sections/scale.tex, figure fig:grid): the rows of hw13_reports/figures/ga18b_scale_sweep_grid.png, rearranged into three columns with the scale beside each row. Generated images, kept as they are on a mat."
+    },
+    {
+      "name": "paper-fig4",
+      "shown_as": "paper-fig4.png",
+      "kind": "pgfplots chart",
+      "source": "paper/sections/bark.tex (figure fig:bark, pgfplots), redrawn in make_site_figures.py",
+      "data": [
+        {
+          "path": "paper/plot_bark.tex",
+          "sha256": "2cf401bdae76ef2a30c115204872af584ac6dd30943e209c010c19fa40174370"
+        },
+        {
+          "path": "hw13_experiments/measures/bark_clips.csv",
+          "sha256": "1d6fc7f1d5e492e6926521db4dbb3629f678c22d2cd421a6f1348ba17084fadc"
+        }
+      ],
+      "committed": {
+        "path": "../docs/ip-adapter-study/figures/paper-fig4.png",
+        "sha256": "6f5abfaed5b35c592067feae6f88e7c2dfebd03cc5fa5192bb4c60ee575953b0"
+      },
+      "outputs": {
+        "light": {
+          "path": "paper-fig4.light.svg",
+          "format": "svg",
+          "bytes": 43043,
+          "sha256": "9b2a1846d7d67a737dd9d0b1f480c943ff88f8a0198f25dc7f1d82c454aa0441",
+          "css_px": [
+            614,
+            307
+          ]
+        },
+        "dark": {
+          "path": "paper-fig4.dark.svg",
+          "format": "svg",
+          "bytes": 43043,
+          "sha256": "ff9b1e09383fa91a6858ec2e6d11db5a524f13ab5763e2ef43086d40f47a95e8",
+          "css_px": [
+            614,
+            307
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 4,
+        "arrays_sha256": "c779a4232dc830db3adfad1d8b4067004be4cdbb03fef4ec51e13833e0f887bd",
+        "series_sha256": [
+          "7285758da10b1b03",
+          "bec919a155377a5c",
+          "2223241b934b6d07",
+          "24137fcc3bbf8492"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "applies": false,
+          "why": "the shown figure is the paper's pgfplots drawing; this is a matplotlib redraw",
+          "sizes": {
+            "committed": [
+              1046,
+              520
+            ],
+            "redraw": [
+              1279,
+              639
+            ]
+          }
+        },
+        "against_paper": {
+          "paper_source": "paper/sections/bark.tex (figure fig:bark) and paper/plot_bark.tex",
+          "series": [
+            {
+              "label": "first copy of a file",
+              "points": 17,
+              "hash": "536f974bd8f08de3fdfd893f03d0da7a5c88abe51e72f914824c181d157bc8d0",
+              "same_as_paper": true
+            },
+            {
+              "label": "repeated file",
+              "points": 11,
+              "hash": "885ed202869251962f7af7c5e9c138996959d11dd2bed3688daa65e43f0a4474",
+              "same_as_paper": true
+            },
+            {
+              "label": "first call of the run",
+              "points": 1,
+              "hash": "9d529bd973f9eaa9de097a58ba365dbabd4980f3db702589921083cd025b3393",
+              "same_as_paper": true
+            },
+            {
+              "label": "line fit (later calls)",
+              "points": 2,
+              "hash": "4d4b5f2d498c1abe53527a2e19aa3c700e2e95a138858484642eee1f47e52554",
+              "same_as_paper": true
+            }
+          ],
+          "series_count_same": true,
+          "axis_same": true,
+          "legend_same": true,
+          "paper_coordinates_same_as_csv": true,
+          "csv_rows": 29,
+          "figure_env_sha256": "5bc8fe650336ff5626da3aa9b38ac8416d6e4ed8da04c7c2aec0fc6cbea14843",
+          "addplots_read": true,
+          "unmodeled_axis_options": [],
+          "marks_and_line_styles_same": true,
+          "arrays_same_as_paper": true
+        }
+      },
+      "roles": {
+        "#000000": "ink",
+        "#808080": "s2",
+        "series 'first copy of a file'": "accent"
+      },
+      "note": "The paper's Fig. 4, redrawn from the coordinates its pgfplots figure plots: the same points, fit line (pgfplots samples it at x = 0 and 16), axis ranges, ticks, marks (filled dots, open circles, a cross, a dashed line), and legend. The paper's main marks, the 17 clips made for the first time, take the chapter's ink: they are most of the 28 calls after the first that the chapter's fit describes (2.31 s per second of audio). Repeated files and the line keep the paper's gray, and the first call, black in the paper, takes the book's ink. The box's top and right sides are left off, as in the book's other charts. The shown figure is a pgfplots render, so a pixel comparison with this redraw does not apply."
+    }
+  ]
+}

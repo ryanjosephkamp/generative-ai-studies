@@ -1,0 +1,11 @@
+\section{Limitations}
+
+\begin{itemize}
+\item \textbf{Small samples.} Two reference images, one prompt per sweep, and two or three seeds per setting outside Experiment~7; in places, the seed changes an image as much as the setting does (by eye, some of the photo's objects appear at 0.1 for one seed and by 0.3 or 0.4 for the others). Bark has two seeds per text except the five and eight seeds of one text, and one clip per round trip.
+\item \textbf{Judged by eye.} What an image shows was judged by eye on 300-pixel contact sheets labeled with their settings, not blinded. The images are not in the repository; only the two committed figures show any of them. No perceptual or semantic score (such as LPIPS or a CLIP similarity) was computed, and the pixel and color measures cannot say what an image depicts.
+\item \textbf{Stored precision.} The committed measures keep two decimal places for change and four for SSIM and overlap; values whose rounding those places cannot settle are printed as stored.
+\item \textbf{Two comparisons are confounded.} The uniform against one-layer comparison (4E) changes strength as well as layers, and the two Experiment~7 settings differ in prompt and reference as well as in how the adapter is applied.
+\item \textbf{The adapter-off control rests on the code.} That 3B's \texttt{block\_2} images have the adapter off follows from Diffusers' code and SDXL's block layout, and the images are consistent with it; the Colab Diffusers version was not logged.
+\item \textbf{Not measured.} Whether 10 steps lose fine detail, which image setting varies more with the seed, whether Bark says the same words across seeds, and how its audio sounds.
+\item \textbf{Hardware and versions.} The GPU type and the library versions were not logged; all times are for the Colab GPUs used, one session for the images and one for Bark.
+\end{itemize}

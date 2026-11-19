@@ -1,0 +1,35 @@
+\section{The seven sweeps}
+\label{sec:sweeps}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_sweeps.png}
+\caption{Native held-out loss against each parameter's values, baseline included (dotted line), seed means with bars over the seed range; the value axes are on a log scale except for layers and heads. The iteration panel is the learning curve of Fig.~\ref{fig:curves} at five steps; every other panel is at 1,000 steps. Absolute losses differ across texts with their content and are compared only within a text.}
+\label{fig:sweeps}
+\end{figure*}
+
+\begin{table*}[t]
+\caption{The seven named contrasts: the mean of the seed-by-seed differences in held-out loss, first configuration minus second (positive: the first is worse), with its 95\% $t$ interval (2 degrees of freedom, not adjusted for the \N{n_intervals} intervals). Bold intervals exclude zero. Within a seed, the two runs share initial weights and batches for learning rate and iterations, batches only for embedding size, initial weights only for batch size, and neither for context length.}
+\label{tab:contrasts}
+\centering\footnotesize
+\input{table_contrasts.tex}
+\end{table*}
+
+Fig.~\ref{fig:sweeps} shows every sweep and Table~\ref{tab:contrasts} the named contrasts. Of the \N{n_contrast_cells} native contrasts, \N{n_excl_h} have intervals that exclude zero, and so do \N{n_excl_f} of the fixed-context ones.
+
+\textbf{Learning rate.} The baseline's 0.001 has the lowest seed-mean held-out loss on all three texts. The seed means at 0.003 and 0.001 are \N{h_s_24} and \N{h_s_2} on Shakespeare, \N{h_b_24} and \N{h_b_2} on the Bible, and \N{h_w_24} and \N{h_w_2} on The War of the Worlds. None of the three native intervals for the difference excludes zero; under the fixed-context score, The War of the Worlds' does. Seed by seed, 0.001 is lowest in \N{lr001_seedwins} of the 9 text-seed pairs; in the other (Shakespeare, seed \N{lr_exc_seed}), 0.003 is lower, \N{lr_exc_003} against \N{lr_exc_001}. So in seed means, 0.003 was not better than 0.001 on any text, and the runs do not show 0.001 to be better than 0.003 either, except on one text under one score. The extremes are clearly worse: 0.0001 trains slowly in 1,000 steps (held-out \N{h_s_22}, \N{h_b_22}, and \N{h_w_22}), and 0.01 is the noisiest configuration on Shakespeare and the Bible (seed SD \N{sdh_s_25} and \N{sdh_b_25}).
+
+\textbf{Embedding size.} Embeddings wider than the baseline's 128 are worse on every text at 1,000 steps. The 512-dimensional model (\N{p_em512} parameters, \N{p_ratio512} times the baseline) is worse than 128 by \N{k_h_s_em512_abs}, \N{k_h_b_em512_abs}, and \N{k_h_w_em512_abs}, and 256 by \N{k_h_s_em256_abs}, \N{k_h_b_em256_abs}, and \N{k_h_w_em256_abs}; all six native intervals exclude zero, and only The War of the Worlds' 256 interval includes zero under the fixed-context score. The 512-dimensional model is also poor on its own training text (training loss \N{tr_s_15}, \N{tr_b_15}, and \N{tr_w_15}), and its held-out-minus-training gap (\N{gap_s_15}, \N{gap_b_15}, \N{gap_w_15}) is smaller than the baseline's (\N{gap_s_2}, \N{gap_b_2}, \N{gap_w_2}). It underfits after 1,000 steps of this recipe rather than overfitting; why was not tested. At the other end, a contrast chosen after the results were seen puts 64 below 128 on The War of the Worlds by \N{k_h_w_em64_abs} (interval \N{k_h_w_em64_lo} to \N{k_h_w_em64_hi}; under the fixed-context score, the interval, \N{k_f_w_em64_lo} to \N{k_f_w_em64_hi}, includes zero) and above it on Shakespeare by \N{k_h_s_em64_abs}.
+
+\textbf{Batch size and tokens seen.} At 1,000 steps, batch 64 has the lowest seed-mean loss on all three texts, but none of its intervals against batch 32 excludes zero, and it has also seen twice the baseline's tokens. Table~\ref{tab:tokens} compares each batch and context run with the 10,000-step baseline-shape run at the step where both have seen the same number of tokens. At equal tokens, the run that took more optimizer steps had the lower held-out loss in \N{mt_more_h} of the \N{mt_n} native comparisons and \N{mt_more_f} of the fixed-context ones. The native exceptions are on The War of the Worlds, where the baseline-shape run at 2,000 and 4,000 steps is already past its lowest point. Batch 8, for example, is lower than the baseline shape at the same \N{mttok_bt8} million tokens by \N{mta_h_s_bt8}, \N{mta_h_b_bt8}, and \N{mta_h_w_bt8}, after four times as many steps. These comparisons cannot separate batch size or context length from the number of steps, and they are seed means without intervals.
+
+\begin{table}[t]
+\caption{Each batch and context run (1,000 steps) minus the 10,000-step baseline-shape run at the step where both have seen the same tokens (Step), in native and fixed-context held-out loss; seed means, no intervals. S, B, W: Shakespeare, Bible, The War of the Worlds. Negative: the sweep run is lower.}
+\label{tab:tokens}
+\centering\footnotesize
+\input{table_tokens.tex}
+\end{table}
+
+\textbf{Context length.} The baseline's 64 has the lowest seed-mean loss on all three texts, but seed by seed, it is lowest in only \N{cx64_seedwins} of the 9 text-seed pairs, and the sweep is near flat on the Bible and The War of the Worlds (Table~\ref{tab:sens}). Context 256 is worse than 32 on Shakespeare and The War of the Worlds under both scores, with intervals that exclude zero (native \N{k_h_s_cx256} and \N{k_h_w_cx256}; fixed-context \N{k_f_s_cx256} and \N{k_f_w_cx256}); the Bible's intervals include zero. The native score gives the long-context models easier positions; the fixed-context score, which takes that advantage away, makes context 256 look worse still on Shakespeare and keeps the same best and worst value on every text, so the native result does not come from those easier positions. At 1,000 steps, context 256 has also seen four times the baseline's tokens (\N{mtpass_w_cx256} passes over The War of the Worlds).
+
+\textbf{Layers and heads.} One layer has the highest held-out loss in every text and seed (\N{ly1_seedworst} of 9), and one head in \N{hd1_seedworst} of 9. Beyond that, little changes from 4 layers and 4 heads up: on each text, the seed means of 4, 6, and 8 layers are within \N{ly468_bound} of each other and of 4 and 8 heads within \N{hd48_bound}. Both sweeps are near flat on the Bible, and heads are also near flat on The War of the Worlds. The best layer count differs by text (\N{bv_h_s_ly}, \N{bv_h_b_ly}, and \N{bv_h_w_ly}), within noise of the runner-up each time.

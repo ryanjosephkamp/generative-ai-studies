@@ -1,0 +1,37 @@
+{
+  "unit": "fill/steps_001_guidance_020.0",
+  "part": "fill",
+  "setting": "steps_001_guidance_020.0",
+  "num_inference_steps": 1,
+  "guidance_scale": 20.0,
+  "metrics": {
+    "num_inference_steps": 1,
+    "guidance_scale": 20.0,
+    "mean_pixel": 0.460185,
+    "std_pixel": 0.350196,
+    "saturation_pct": 28.1649,
+    "dynamic_range": 1.0,
+    "colorfulness": 0.026908,
+    "entropy": 7.0045,
+    "generation_time_sec": 0.89
+  },
+  "files": {
+    "final.png": {
+      "bytes": 816129,
+      "sha256": "dd6a6a74ef2c9e5e3f4cecdd167fb5d1cb78684b7507e18615052b662a009b09"
+    },
+    "final_hq.png": {
+      "bytes": 574576,
+      "sha256": "256bf6361d0c4150e6c7656374b84cedd21011afbafbc69730af47d62d141a6f",
+      "pixel_sha256": "c69c3178848d9e53684c49ad5645c1bdb119ebd6b937db0418fa5bd93d1a1069"
+    },
+    "step_last.png": {
+      "bytes": 574576,
+      "sha256": "256bf6361d0c4150e6c7656374b84cedd21011afbafbc69730af47d62d141a6f",
+      "pixel_sha256": "c69c3178848d9e53684c49ad5645c1bdb119ebd6b937db0418fa5bd93d1a1069"
+    }
+  },
+  "session": "20261111_200000",
+  "gpu": "Tesla T4",
+  "finished": "2026-11-11T20:02:50"
+}

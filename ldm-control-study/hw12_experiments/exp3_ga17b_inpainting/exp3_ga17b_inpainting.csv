@@ -1,0 +1,55 @@
+experiment,sub_experiment,script,seed,prompt,prompt_type,strength,num_inference_steps,effective_steps,guidance_scale,image_path,generation_time_sec,timestamp
+exp3,3a,GA17B,42,A majestic tiger sitting on a bench,default,0.5,50,25,,exp3_ga17b_inpainting/ga17b_3a_s0.50_n50_seed42.png,1.161,2026-03-29 20:10:46
+exp3,3a,GA17B,123,A majestic tiger sitting on a bench,default,0.5,50,25,,exp3_ga17b_inpainting/ga17b_3a_s0.50_n50_seed123.png,1.157,2026-03-29 20:10:47
+exp3,3a,GA17B,456,A majestic tiger sitting on a bench,default,0.5,50,25,,exp3_ga17b_inpainting/ga17b_3a_s0.50_n50_seed456.png,1.174,2026-03-29 20:10:48
+exp3,3a,GA17B,42,A majestic tiger sitting on a bench,default,0.6,50,30,,exp3_ga17b_inpainting/ga17b_3a_s0.60_n50_seed42.png,1.375,2026-03-29 20:10:50
+exp3,3a,GA17B,123,A majestic tiger sitting on a bench,default,0.6,50,30,,exp3_ga17b_inpainting/ga17b_3a_s0.60_n50_seed123.png,1.386,2026-03-29 20:10:51
+exp3,3a,GA17B,456,A majestic tiger sitting on a bench,default,0.6,50,30,,exp3_ga17b_inpainting/ga17b_3a_s0.60_n50_seed456.png,1.365,2026-03-29 20:10:53
+exp3,3a,GA17B,42,A majestic tiger sitting on a bench,default,0.7,50,35,,exp3_ga17b_inpainting/ga17b_3a_s0.70_n50_seed42.png,1.579,2026-03-29 20:10:54
+exp3,3a,GA17B,123,A majestic tiger sitting on a bench,default,0.7,50,35,,exp3_ga17b_inpainting/ga17b_3a_s0.70_n50_seed123.png,1.584,2026-03-29 20:10:56
+exp3,3a,GA17B,456,A majestic tiger sitting on a bench,default,0.7,50,35,,exp3_ga17b_inpainting/ga17b_3a_s0.70_n50_seed456.png,1.562,2026-03-29 20:10:58
+exp3,3a,GA17B,42,A majestic tiger sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3a_s0.80_n50_seed42.png,1.795,2026-03-29 20:10:59
+exp3,3a,GA17B,123,A majestic tiger sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3a_s0.80_n50_seed123.png,1.859,2026-03-29 20:11:01
+exp3,3a,GA17B,456,A majestic tiger sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3a_s0.80_n50_seed456.png,1.779,2026-03-29 20:11:03
+exp3,3a,GA17B,42,A majestic tiger sitting on a bench,default,0.9,50,45,,exp3_ga17b_inpainting/ga17b_3a_s0.90_n50_seed42.png,1.971,2026-03-29 20:11:05
+exp3,3a,GA17B,123,A majestic tiger sitting on a bench,default,0.9,50,45,,exp3_ga17b_inpainting/ga17b_3a_s0.90_n50_seed123.png,1.978,2026-03-29 20:11:07
+exp3,3a,GA17B,456,A majestic tiger sitting on a bench,default,0.9,50,45,,exp3_ga17b_inpainting/ga17b_3a_s0.90_n50_seed456.png,2.022,2026-03-29 20:11:10
+exp3,3a,GA17B,42,A majestic tiger sitting on a bench,default,1.0,50,50,,exp3_ga17b_inpainting/ga17b_3a_s1.00_n50_seed42.png,2.206,2026-03-29 20:11:12
+exp3,3a,GA17B,123,A majestic tiger sitting on a bench,default,1.0,50,50,,exp3_ga17b_inpainting/ga17b_3a_s1.00_n50_seed123.png,2.259,2026-03-29 20:11:14
+exp3,3a,GA17B,456,A majestic tiger sitting on a bench,default,1.0,50,50,,exp3_ga17b_inpainting/ga17b_3a_s1.00_n50_seed456.png,2.197,2026-03-29 20:11:16
+exp3,3b,GA17B,42,A majestic tiger sitting on a bench,default,0.8,20,16,,exp3_ga17b_inpainting/ga17b_3b_s0.80_n20_seed42.png,0.783,2026-03-29 20:11:17
+exp3,3b,GA17B,123,A majestic tiger sitting on a bench,default,0.8,20,16,,exp3_ga17b_inpainting/ga17b_3b_s0.80_n20_seed123.png,0.796,2026-03-29 20:11:18
+exp3,3b,GA17B,42,A majestic tiger sitting on a bench,default,0.8,35,28,,exp3_ga17b_inpainting/ga17b_3b_s0.80_n35_seed42.png,1.303,2026-03-29 20:11:20
+exp3,3b,GA17B,123,A majestic tiger sitting on a bench,default,0.8,35,28,,exp3_ga17b_inpainting/ga17b_3b_s0.80_n35_seed123.png,1.309,2026-03-29 20:11:21
+exp3,3b,GA17B,42,A majestic tiger sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3b_s0.80_n50_seed42.png,1.799,2026-03-29 20:11:23
+exp3,3b,GA17B,123,A majestic tiger sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3b_s0.80_n50_seed123.png,1.825,2026-03-29 20:11:25
+exp3,3b,GA17B,42,A majestic tiger sitting on a bench,default,0.8,75,60,,exp3_ga17b_inpainting/ga17b_3b_s0.80_n75_seed42.png,2.597,2026-03-29 20:11:27
+exp3,3b,GA17B,123,A majestic tiger sitting on a bench,default,0.8,75,60,,exp3_ga17b_inpainting/ga17b_3b_s0.80_n75_seed123.png,2.629,2026-03-29 20:11:30
+exp3,3b,GA17B,42,A majestic tiger sitting on a bench,default,0.8,100,80,,exp3_ga17b_inpainting/ga17b_3b_s0.80_n100_seed42.png,3.482,2026-03-29 20:11:34
+exp3,3b,GA17B,123,A majestic tiger sitting on a bench,default,0.8,100,80,,exp3_ga17b_inpainting/ga17b_3b_s0.80_n100_seed123.png,3.533,2026-03-29 20:11:37
+exp3,3c_minimal,GA17B,42,A tiger,minimal,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3c_minimal_s0.80_n50_seed42.png,1.787,2026-03-29 20:11:39
+exp3,3c_minimal,GA17B,123,A tiger,minimal,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3c_minimal_s0.80_n50_seed123.png,1.781,2026-03-29 20:11:41
+exp3,3c_default,GA17B,42,A majestic tiger sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3c_default_s0.80_n50_seed42.png,1.8,2026-03-29 20:11:43
+exp3,3c_default,GA17B,123,A majestic tiger sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3c_default_s0.80_n50_seed123.png,1.779,2026-03-29 20:11:45
+exp3,3c_detailed,GA17B,42,"A majestic Bengal tiger with vivid orange fur and black stripes sitting regally on a wooden park bench, photorealistic, natural lighting",detailed,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3c_detailed_s0.80_n50_seed42.png,1.866,2026-03-29 20:11:47
+exp3,3c_detailed,GA17B,123,"A majestic Bengal tiger with vivid orange fur and black stripes sitting regally on a wooden park bench, photorealistic, natural lighting",detailed,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3c_detailed_s0.80_n50_seed123.png,1.806,2026-03-29 20:11:49
+exp3,3d,GA17B,42,A majestic tiger sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3d_s0.80_n50_seed42.png,1.8,2026-03-29 20:11:51
+exp3,3d,GA17B,123,A majestic tiger sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3d_s0.80_n50_seed123.png,1.815,2026-03-29 20:11:52
+exp3,3d,GA17B,42,A majestic tiger sitting on a bench,default,0.67,60,40,,exp3_ga17b_inpainting/ga17b_3d_s0.67_n60_seed42.png,1.801,2026-03-29 20:11:54
+exp3,3d,GA17B,123,A majestic tiger sitting on a bench,default,0.67,60,40,,exp3_ga17b_inpainting/ga17b_3d_s0.67_n60_seed123.png,1.767,2026-03-29 20:11:56
+exp3,3d,GA17B,42,A majestic tiger sitting on a bench,default,0.57,70,40,,exp3_ga17b_inpainting/ga17b_3d_s0.57_n70_seed42.png,1.808,2026-03-29 20:11:58
+exp3,3d,GA17B,123,A majestic tiger sitting on a bench,default,0.57,70,40,,exp3_ga17b_inpainting/ga17b_3d_s0.57_n70_seed123.png,1.733,2026-03-29 20:12:00
+exp3,3d,GA17B,42,A majestic tiger sitting on a bench,default,0.5,80,40,,exp3_ga17b_inpainting/ga17b_3d_s0.50_n80_seed42.png,1.758,2026-03-29 20:12:02
+exp3,3d,GA17B,123,A majestic tiger sitting on a bench,default,0.5,80,40,,exp3_ga17b_inpainting/ga17b_3d_s0.50_n80_seed123.png,1.783,2026-03-29 20:12:04
+exp3,3d,GA17B,42,A majestic tiger sitting on a bench,default,1.0,40,40,,exp3_ga17b_inpainting/ga17b_3d_s1.00_n40_seed42.png,1.786,2026-03-29 20:12:05
+exp3,3d,GA17B,123,A majestic tiger sitting on a bench,default,1.0,40,40,,exp3_ga17b_inpainting/ga17b_3d_s1.00_n40_seed123.png,1.799,2026-03-29 20:12:07
+exp3,3e,GA17B,42,A majestic tiger sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3e_s0.80_n50_seed42.png,1.866,2026-03-29 20:12:09
+exp3,3e,GA17B,123,A majestic tiger sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3e_s0.80_n50_seed123.png,1.764,2026-03-29 20:12:11
+exp3,3e,GA17B,42,A fluffy white cat sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3e_s0.80_n50_seed42.png,1.768,2026-03-29 20:12:13
+exp3,3e,GA17B,123,A fluffy white cat sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3e_s0.80_n50_seed123.png,1.797,2026-03-29 20:12:15
+exp3,3e,GA17B,42,A colorful parrot perched on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3e_s0.80_n50_seed42.png,1.803,2026-03-29 20:12:17
+exp3,3e,GA17B,123,A colorful parrot perched on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3e_s0.80_n50_seed123.png,1.792,2026-03-29 20:12:19
+exp3,3e,GA17B,42,An empty bench in a park,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3e_s0.80_n50_seed42.png,1.871,2026-03-29 20:12:21
+exp3,3e,GA17B,123,An empty bench in a park,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3e_s0.80_n50_seed123.png,1.786,2026-03-29 20:12:22
+exp3,3e,GA17B,42,A small child sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3e_s0.80_n50_seed42.png,1.777,2026-03-29 20:12:24
+exp3,3e,GA17B,123,A small child sitting on a bench,default,0.8,50,40,,exp3_ga17b_inpainting/ga17b_3e_s0.80_n50_seed123.png,1.821,2026-03-29 20:12:26

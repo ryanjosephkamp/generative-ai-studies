@@ -1,0 +1,83 @@
+\section{Results}\label{sec:results}
+
+\subsection{Top-1 is near the ceiling except against near misses}
+Against unrelated false captions, top-1 has little room to show a specificity effect (Fig.~\ref{fig:top1}). In the plain fixed, far, and far5 arms, it is \N{top1_l1_lo} to \N{top1_l1_hi} at L1 and at least \N{top1_upper_floor} at L2 to L4 for every model, and the fixed arm's paired level contrasts in top-1 run from \N{top1_c_lo} to \N{top1_c_hi}. Top-1 rises a little from L1 to L2 (fixed-arm intervals above zero) and then sits near the ceiling, so the evidence below is in the margin. The near arm moves most: at L4, ViT-B/32 and ViT-L/14 rank the true caption first in \N{near_won_b32_L4} and \N{near_won_l14_L4} of \N{n_study} photos, and OpenAI's ViT-L/14 in \N{near_won_oai_L4}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig2_top1_by_level.pdf}
+\caption{Top-1 rate by level for the three models in each of the four arms, plain captions, with 95\% bootstrap intervals; the dashed line is chance. L3 points are over \N{n_l3} photos.}
+\label{fig:top1}
+\end{figure}
+
+\begin{table*}[t]
+\caption{Paired level contrasts in the fixed arm's logit margin, mean [95\% bootstrap interval] over photos. The first four rows and the two size rows hold the \N{fam_n}-test family; every level contrast there has $p<$~\N{holm_bound} after Holm adjustment. $^{*}$OpenAI's ViT-L/14, reported, not tested. Padded L4$-$L3 compares an unpadded L4 caption with a padded L3 one (Section~\ref{sec:length}).}
+\label{tab:family}
+\centering
+\input{table_family.tex}
+\end{table*}
+
+\subsection{The true caption's mean score rises with specificity}
+In the fixed arm, the best false caption's logit does not change between levels for any photo, so every change in margin is a change in the true caption's logit. For ViT-L/14, the true caption's mean logit is \N{fx_true_l14_L1}, \N{fx_true_l14_L2}, \N{fx_true_l14_L3}, and \N{fx_true_l14_L4} from L1 to L4 (L3 over \N{n_l3} photos), against a best false caption at \N{fx_dist_l14_L1} at L1, L2, and L4 (\N{fx_dist_l14_L3} over the L3 photos). Table~\ref{tab:family} gives the paired contrasts. All \N{fam_levels} level contrasts of the two LAION models exclude zero ($p<$~\N{holm_bound} after Holm adjustment), plain and padded, and \N{fam_excl0} of the \N{fam_n} tests do. The largest step is from superordinate to basic (\N{c21_plain_l14} logits for ViT-L/14, over \N{n_41} photos); the subordinate step is the smallest (\N{c32_plain_l14}), and the attribute step is between them (\N{c43_plain_l14}), both over the \N{n_l3} photos with an L3, so the steps do not sum to the whole rise. Over L1 to L4, the margin rises by \N{fx_41_l14} (ViT-L/14) and \N{fx_41_b32} (ViT-B/32) on the \N{n_41} photos. OpenAI's ViT-L/14 moves in the same direction at every step (not tested).
+
+\subsection{Length does not explain the first two steps}\label{sec:length}
+With every candidate padded to the photo's L4 length, the first two contrasts keep their sign and similar size: L2$-$L1 is \N{c21_padded_l14} padded against \N{c21_plain_l14} plain for ViT-L/14 and \N{c21_padded_b32} against \N{c21_plain_b32} for ViT-B/32; L3$-$L2 is \N{c32_padded_l14} against \N{c32_plain_l14}, and \N{c32_padded_b32} against \N{c32_plain_b32}. The padded L4$-$L3 contrast is not a length check. The filler itself lowers a caption's logit on average (for ViT-L/14 by \N{pen_l14_lo} to \N{pen_l14_hi} logits at L1 to L3), and the L4 caption is never padded, so padded L4$-$L3 adds the L3 filler penalty to the attribute step (\N{c43_padded_l14} against \N{c43_plain_l14}).
+
+A measure without false captions agrees. The prior-corrected cosine's mean paired change is positive at every step for all three models; for ViT-L/14, it is \N{pc_d21_l14}, \N{pc_d32_l14}, and \N{pc_d43_l14}, and the cosine rises from L3 to L4 in \N{pc_up43_l14} of \N{pc_n43} photos.
+
+\subsection{Named subordinate captions}
+Without the \N{n_named} L3 captions that name a place, product, or object, ViT-L/14's L3$-$L2 contrast falls from \N{c32_plain_l14} to \N{c32_unnamed_l14} [\N{c32_unnamed_l14_lo}, \N{c32_unnamed_l14_hi}] on \N{n_unnamed_c} photos, and ViT-B/32's from \N{c32_plain_b32} to \N{c32_unnamed_b32}. Without them, the step is about half as large, and its interval still excludes zero. Most of the named captions are in three categories (space, architecture, and technology), so the drop is not shown to come from naming alone. L4$-$L3 without them is \N{c43_unnamed_l14} (ViT-L/14) and \N{c43_unnamed_b32} (ViT-B/32), against \N{c43_plain_l14} and \N{c43_plain_b32} with them.
+
+\subsection{Level-matched false captions overstate the effect}
+When each level's false captions are drawn from the same level (the far arm), they get easier from L1 to L4, and for the two LAION models, they do so on average at every step; OpenAI's rise slightly from L2 to L3 (Fig.~\ref{fig:decomp}). For ViT-L/14, the best false caption's mean logit is \N{far_dist_l14_L1}, \N{far_dist_l14_L2}, \N{far_dist_l14_L3}, and \N{far_dist_l14_L4} from L1 to L4, while the true caption's is the same as in the fixed arm. Table~\ref{tab:far} splits the L1-to-L4 change: \N{far41_share_l14}\% of ViT-L/14's margin increase, \N{far41_share_b32}\% of ViT-B/32's, and \N{far41_share_oai}\% of OpenAI's come from the false captions. For L4$-$L3 alone, the shares are \N{far43_share_l14}, \N{far43_share_b32}, and \N{far43_share_oai}\%. A design that matched false captions to each level would have counted that part as an effect of specificity; any comparison across levels with level-matched false captions needs this split.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{fig3_margin_decomposition.pdf}
+\caption{Mean logit of the true caption (colored) and of the best false caption in the fixed, far, and near arms (gray), plain captions, with 95\% bootstrap intervals. The margin is the gap between them. L3 points are over \N{n_l3} photos, so read level changes from the paired contrasts, not from these means.}
+\label{fig:decomp}
+\end{figure*}
+
+\begin{table}[t]
+\caption{Far arm, plain captions: mean logits at L1 and L4 and the paired change over the \N{n_41} photos. The distractor share is the best false caption's fall as a share of the margin increase. Each value is rounded on its own.}
+\label{tab:far}
+\centering
+\input{table_far.tex}
+\end{table}
+
+\subsection{Near misses}\label{sec:near}
+Against its four near misses ($K=$~\N{k_near}), the true caption's mean margin falls at each step, paired by photo (Table~\ref{tab:near}). For ViT-L/14, the true logit rises from L3 to L4 by \N{nrc43_t_l14}, but the best near miss rises by \N{nrc43_d_l14}. That is how the near misses were built: at L4, each differs from the true caption in an attribute, phrase, kind, or number, so they are closer at higher levels by construction, and the falling margin is not evidence that specificity hurts. What the arm does show is that CLIP can miss a single changed detail. ViT-L/14 ranked a near miss first in \N{near_lost_l14_L4} of \N{n_study} L4 sets, \N{nl_l14_attr} of them a changed attribute and \N{nl_l14_phrase} a changed phrase. The leading near miss was ahead by \N{lossgap_animals1} logits for ``a tuskless African elephant on dry grassland'' over ``a tusked African elephant on dry grassland'', \N{lossgap_technology0} for a black MacBook over a silver one, \N{lossgap_architecture6} for ``the Chicago skyline beside the Pacific Ocean'' over ``beside Lake Michigan'', and \N{lossgap_architecture5} for a clear Manhattan skyline over a hazy one. At L3, where every near miss names a sibling kind, ViT-L/14 lost \N{near_lost_l14_L3} sets (one to a hamburger without cheese for a cheeseburger). Against far5 sets of the same size, the near arm's margin minus far5's is \N{nf_l14_L2}, \N{nf_l14_L3}, and \N{nf_l14_L4} logits at L2 to L4 for ViT-L/14; the true logit is the same in both arms, so the whole difference comes from the false captions.
+
+\begin{table}[t]
+\caption{Near arm ($K=$~\N{k_near}), plain captions, one set per photo and level (\N{n_study}, \N{n_l3}, and \N{n_study} photos). The last row of each model is the near arm's margin minus the far5 arm's, paired by photo.}
+\label{tab:near}
+\centering
+\input{table_near.tex}
+\end{table}
+
+\subsection{Confidence: null sets and calibration}
+A softmax over a closed set has no ``none of these'' option. With no true caption among ten false ones, the top caption still gets a mean probability of \N{null_fx_p_b32} (ViT-B/32) and \N{null_fx_p_l14} (ViT-L/14) in the fixed arm, and \N{k5_p_lo} to \N{k5_p_hi} at $K=$~\N{k_near}. That is the softmax, not miscalibration. In logits, the gap between the top two false captions is \N{laion_gap_lo} to \N{laion_gap_hi} for the LAION models, against true-caption margins of \N{real_m_lo} to \N{real_m_hi} in the fixed, far, and far5 arms. The near arm is the exception: at L4, ViT-L/14's true margin over the best near miss, \N{nr_m_l14_L4}, is about the size of the gap between the top two captions of a null set of the same size, \N{near4_gap_l14} (descriptive; not tested). Because the null top probability depends on $K$, confidence is compared between arms only at equal $K$ (apart from one photo's near-arm null sets at L3, which hold four); there, the near and far5 arms' null top probabilities differ by \N{nf_null_lo} to \N{nf_null_hi} for the LAION models.
+
+By the study's rule, calibration is measured only where accuracy is at most \N{cal_max}: \N{cal_measured} of the \N{cal_cells} model, arm, and level cells; the other \N{cal_other} have accuracy \N{cal_other_lo} or higher. All \N{cal_measured} are near-arm cells at L3 or L4 (Table~\ref{tab:calib}). In each, mean confidence is below accuracy, and every fitted temperature is below~1, so scaling sharpens the probabilities; after it, ECE is \N{ece_ts_lo} to \N{ece_ts_hi} (for ViT-L/14 at L4, the Brier score goes from \N{cal_l14_brier} to \N{cal_l14_brier_ts}). The models are underconfident in the cells measured, not overconfident. With \N{n_l3} or \N{n_study} sets per cell in \N{ece_bins} bins, the ECE intervals are wide and skewed: every point estimate sits below the middle of its interval, and one sits just below its own low end (OpenAI L4 after scaling: \N{cal_oai_ets} against \N{cal_oai_ets_lo}).
+
+\begin{table*}[t]
+\caption{The \N{cal_measured} cells with accuracy at most \N{cal_max}, all in the near arm (one set per photo): top-1 accuracy, mean confidence (top probability), ECE at the model's own scale and after temperature scaling, with 95\% bootstrap intervals, and the mean fitted temperature $T$ over \N{folds} folds.}
+\label{tab:calib}
+\centering
+\input{table_calib.tex}
+\end{table*}
+
+\subsection{Model size}
+No size difference was detected in plain captions: ViT-L/14's contrasts minus ViT-B/32's are \N{s21_plain}, \N{s32_plain}, and \N{s43_plain}, with every interval inside $\pm$\N{s_plain_bound} (Table~\ref{tab:family}). Two padded interactions pass Holm adjustment (\N{s21_padded} for L2$-$L1 and \N{s43_padded} for L4$-$L3), but they come mostly from how the two models score the filler: each padded interaction equals the plain one plus the change in ViT-L/14's filler penalty minus ViT-B/32's (for L4$-$L3, to three decimals, \N{s43_plain_3} $+$ \N{penchg_l14_43_3} $-$ \N{penchg_b32_43_3} $=$ \N{s43_padded_3}), an identity that \texttt{make\_numbers.py} asserts. With the plain interactions near zero, they do not show a size effect of specificity. With \N{n_c32} photos for the L3 contrasts and two sizes from one family, ``not detected'' is not ``no difference''.
+
+Margins are not comparable between OpenAI's checkpoint and LAION's: with the same logit scale, OpenAI's ViT-L/14 margins in the fixed arm are \N{oai_ratio_lo} to \N{oai_ratio_hi}\% of LAION ViT-L/14's at each level. That means the embedding spaces differ. The size test compares only the two LAION models, which share their training data and logit scale.
+
+\subsection{The six-position design, redone}
+With the rewritten captions in the original six-position design (positions 1 to 3 the photo's L4, L2, and L1 captions, all true; 4 to 6 false), the most specific true caption wins \N{lad_win1_lo} to \N{lad_win1_hi} of \N{lad_n_l14} photos for the three models, against \N{o_win1} of \N{orig_n} originally (Fig.~\ref{fig:replication}). For OpenAI's ViT-L/14, its mean probability is \N{lad_p1_oai}, against \N{o_p1_mean}. This design still has no length control (L4 is the longest caption), and its photos and false captions differ from the original's, so it shows that the original reading of the \N{o_win1} of \N{orig_n} does not hold up, but it does not give a clean effect size.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\columnwidth]{fig6_replication.pdf}
+\caption{Wins and mean probability by position for OpenAI's ViT-L/14: the original captions (\N{orig_n} photos, logged run) and the rewritten ones (\N{lad_n_oai} photos; positions 1 to 3 true, 4 to 6 false).}
+\label{fig:replication}
+\end{figure}

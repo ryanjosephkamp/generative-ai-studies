@@ -1,0 +1,17 @@
+\begin{tabular}{lrrr}
+\toprule
+Run & Test MSE & vs.\ mean & Holm $p$ \\
+\midrule
+Batch size 128 & 0.0268 & +13.7\% & 0.315 \\
+Batch size 256 & 0.0294 & +24.6\% & 0.064 \\
+Sigmoid output & 0.0179 & $-$24.2\% & 0.064 \\
+Latent size 2 & 0.0471 & +99.8\% & 0.0004 \\
+Latent size 16 & 0.0167 & $-$29.0\% & 0.044 \\
+Step schedule & 0.0248 & +5.3\% & 1.000 \\
+Exponential schedule & 0.0297 & +25.9\% & 0.060 \\
+Cosine schedule & 0.0253 & +7.1\% & 0.911 \\
+Linear warmup & 0.0242 & +2.6\% & 1.000 \\
+Shallow model & 0.0258 & +9.5\% & 0.662 \\
+Wider ``deep'' model & 0.0245 & +3.7\% & 1.000 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,38 @@
+{
+ "date": "2026-11-19",
+ "passed": 1306,
+ "failed": 0,
+ "line": "Checked November 19, 2026: 1,306 checks hold this plate's values, widths, frames, labels, and sentences to the study's summary, its runs and code, and the paper, and 0 failed.",
+ "groups": [
+  {
+   "name": "every value in the plate's data is its row of the study's summary.csv, and each mean is its three seeds' mean",
+   "passed": 48,
+   "failed": 0
+  },
+  {
+   "name": "the widths, the image, and each copy test's input are what the study's runs and code make them",
+   "passed": 78,
+   "failed": 0
+  },
+  {
+   "name": "every value the paper prints matches the rows rounded here, and the copy bound is computed the paper's way",
+   "passed": 243,
+   "failed": 0
+  },
+  {
+   "name": "every frame shows one width: the drawing, its labels, the readout, the rungs, and the sentences, built here from the rows",
+   "passed": 774,
+   "failed": 0
+  },
+  {
+   "name": "the slider snaps to the widths the study ran, and the tour moves one whole width at a time, holding only there",
+   "passed": 115,
+   "failed": 0
+  },
+  {
+   "name": "the plate's labels, title, caption, and view say what the study did, and the view draws every frame from one width",
+   "passed": 48,
+   "failed": 0
+  }
+ ]
+}

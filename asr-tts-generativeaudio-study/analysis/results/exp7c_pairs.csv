@@ -1,0 +1,5 @@
+clip,duration_sec_16000hz,duration_sec_24000hz,wer_logged_16000hz,wer_logged_24000hz,wer_spoken_words_16000hz,wer_spoken_words_24000hz,heard_16000hz,heard_24000hz
+expr,20.16,13.44,0.125,0.125,0.08695652173913043,0.08695652173913043,"Hello! My name is Suno and I like pizza, but I also have other interests such as playing tic-tac-toe.","Hello, my name is Suno and I like pizza, but I also have other interests such as playing tic-tac-toe."
+no_preset,4.58,3.0533333333333332,0.6,0.0,0.6,0.0,"Hello, my darby's kids.","Hello, my dog is cute."
+plain,14.2,9.466666666666669,0.0,0.0476190476190476,0.0,0.047619047619047616,"Hello, my name is Suno and I like pizza, but I also have other interests such as playing Tic Tac Toe.","Hello, my name is Tuno and I like pizza, but I also have other interests such as playing tic-tac-toe."
+preset5,6.96,4.64,0.2,0.0,0.2,0.0,Hello? My darg is cute.,Hello. My dog is cute.

@@ -1,0 +1,39 @@
+\section{Recognition on \N{n_clips20} clips}\label{sec:recognition}
+
+Table~\ref{tab:models} and Fig.~\ref{fig:models} give the six systems on the \N{n_clips20} clips both assignments scored. wav2vec~2.0 and the three Whisper sizes come from assignment~13; the Whisper-small pipeline and SpeechT5 from assignment~14.
+
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{4pt}
+\caption{Recognition on \N{n_clips20} MINDS-14 clips at 16~kHz (\N{words20} reference words): mean WER (SD), its 95\% bootstrap interval, corpus WER, and mean CER. SpeechT5's output is capped at about \N{t5_cap_max} characters. Device as run (13's inferred); one run per row.}
+\label{tab:models}
+\footnotesize
+\input{table_models.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{asr_models_wer.png}
+\caption{Mean WER with 95\% bootstrap intervals (dots and bars) and corpus WER (crosses) on the \N{n_clips20} clips. Labels give each device (13's inferred).}
+\label{fig:models}
+\end{figure}
+
+\subsection{Whisper against wav2vec~2.0}
+
+Every Whisper size had a lower mean WER than wav2vec~2.0 (\N{wer_w2v}): Whisper-medium \N{wer_medium}, Whisper-small \N{wer_small}, and Whisper-tiny \N{wer_tiny}. Clip by clip, Whisper-small was lower than wav2vec~2.0 on \N{small_w2v_lower} clips, higher on \N{small_w2v_higher}, and tied on \N{small_w2v_tied} (Holm-adjusted p \N{small_w2v_holm}); Whisper-tiny was lower on \N{tiny_w2v_lower} and higher on \N{tiny_w2v_higher} (Holm p \N{tiny_w2v_holm}). These checkpoints cannot show whether Whisper's lead comes from its architecture or its training data.
+
+Among the Whisper sizes, medium and small cannot be separated on these clips: medium was lower on \N{med_small_lower} clips, higher on \N{med_small_higher}, and tied on \N{med_small_tied}. Small was lower than tiny on \N{small_tiny_lower} clips and higher on \N{small_tiny_higher} (exact p \N{small_tiny_p}, Holm \N{small_tiny_holm}), a tendency on \N{n_clips20} clips, not significant at 0.05 even before Holm's correction. The intervals are wide: Whisper-small's runs from \N{cilo_small} to \N{cihi_small}.
+
+\subsection{Two interfaces, two runs}
+
+Whisper-small through \texttt{pipeline()} (assignment~14, GPU) and through \texttt{generate()} (assignment~13, likely GPU) gave the same WER on \N{pipe_gen_tied} of the \N{n_clips20} clips (the same words on \N{pipe_gen_sametext}, after the text rule), with \N{pipe_gen_lower} clip better and \N{pipe_gen_higher} worse (exact p \N{pipe_gen_p}); corpus WER is \N{cw_pipe} against \N{cw_small}. The two interfaces run the same checkpoint, and no difference between them is detectable here. Assignment~14 also timed them on its \N{n_clips24} clips, at \N{time_pipe}~s per clip for the pipeline on the GPU and \N{time_gen}~s for \texttt{generate()} on the CPU; the two ran on different devices with different timer windows, so the gap does not measure the interface.
+
+The same model gives the same words in both assignments: Whisper-small \texttt{generate()} on \N{same_small} of \N{n_clips20} clips (assignment~13 likely on the GPU in float16 with English forced, assignment~14 on the CPU in float32 with the language detected), and wav2vec~2.0 on \N{same_w2v} of \N{n_clips20} (the other differs by \N{w2v_diff_chars} letter). That agreement is why the two assignments' rows can share one table. On assignment~14's own \N{n_clips24} clips, the study's rule gives \N{wer24_gen} for \texttt{generate()} and \N{wer24_pipe} for the pipeline, against the logged \N{wer24_gen_code} and \N{wer24_pipe_code} under assignment~14's rule.
+
+\subsection{SpeechT5 and its cap}
+
+SpeechT5 had the highest mean WER, \N{wer_t5}, and wav2vec~2.0 was lower on \N{w2v_t5_lower} clips and higher on \N{w2v_t5_higher} (Holm p \N{w2v_t5_holm}). Part of that is the course script's \texttt{max\_new\_tokens=70}: \N{t5_capped} of SpeechT5's \N{n_clips20} outputs stop at \N{t5_cap_lo} or \N{t5_cap_hi} characters, some mid-word (``show me my latest transacti''), and none is longer, while \N{refs_over_cap} of the \N{n_clips20} references are longer. Its tokens appear to be single characters. On the \N{t5_uncapped} clips where its output stayed under the cap, wav2vec~2.0 was lower on \N{w2v_t5free_lower}, higher on \N{w2v_t5free_higher}, and tied on \N{w2v_t5free_tied} (exact p \N{w2v_t5free_p}). Those clips are shorter on average (mean \N{dur_uncapped}~s against \N{dur_capped}~s), and every clip longer than \N{dur_uncapped_max}~s hit the cap, so the data show nothing about SpeechT5 without the cap on long clips.
+
+\subsection{The references}
+
+Of the \N{n_clips20} references, \N{n_seven} read as faulty transcripts (for example ``I'm on lock my cardos lost my card so I need the freezer''); this is a reading of the texts, not a check against the audio. They hold \N{words7} of the \N{words20} reference words (\N{words7_pct}\%) and \N{dur7} of the \N{dur20}~s, and \N{share7_pipe}\% to \N{share7_small}\% of the word errors of Whisper-small, Whisper-medium, and the pipeline (\N{share7_w2v}\% for wav2vec~2.0 and Whisper-tiny, \N{share7_t5}\% for SpeechT5). On the other \N{n_other} clips, the means are \N{other13_small} (Whisper-small), \N{other13_medium} (medium), \N{other13_pipe} (pipeline), \N{other13_tiny} (tiny), \N{other13_w2v} (wav2vec~2.0), and \N{other13_t5} (SpeechT5). This fits the faulty references holding the largest shares of Whisper-small's and Whisper-medium's word errors, but the comparison is post hoc: the \N{n_seven} were picked by reading, with the outputs in view.

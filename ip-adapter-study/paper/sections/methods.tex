@@ -1,0 +1,34 @@
+\section{Methods}\label{sec:methods}
+
+\subsection{IP-Adapter on SDXL}
+
+IP-Adapter~\cite{ye2023} adds an image branch to each cross-attention layer of a diffusion model's U-Net: features of a reference image, from a frozen image encoder, are attended to with their own key and value projections, and the result is multiplied by a scale and added to the text branch's output. The runs used SDXL Base~1.0~\cite{podell2024} (\texttt{stabilityai/\allowbreak stable-diffusion-xl-base-1.0}, half precision) with the adapter \texttt{h94/\allowbreak IP-Adapter}, file \texttt{sdxl\_models/\allowbreak ip-adapter\_sdxl.bin}, whose image encoder is OpenCLIP ViT-bigG/14 according to its model card~\cite{ipadaptercard}, through Diffusers~\cite{diffusers}; that encoder was trained on LAION-2B~\cite{biggcard}, the English subset of LAION-5B, which LAION took down in December 2023 after a report of links to child sexual abuse material in it~\cite{thiel2023, laion2024}. Every image is 1024 by 1024 pixels, made in 25 steps with classifier-free guidance~\cite{ho2022} at 5.0, the pipeline's default, except where Table~\ref{tab:runs} varies the steps.
+
+SDXL's U-Net has three upsampling blocks. The first two each hold three attention layers (each a stack of transformer blocks), and the third holds none~\cite{podell2024, sdxlcard}. Diffusers sets the adapter's scale either as one number for every layer (GA18B; default 0.8, with an empty prompt) or as a dictionary that names blocks and gives one scale per attention layer. GA18C's default, \texttt{\{"up": \{"block\_0": [0.0, 1.0, 0.0]\}\}}, turns the adapter on at the middle layer of the first upsampling block and off everywhere else, with the prompt ``a cat inside of a box''. InstantStyle~\cite{wang2024instantstyle} reported that this layer carries style (color, material, atmosphere), and Diffusers documents the setting as ``style block only''. In Diffusers~0.37.1, a dictionary entry for a block without attention layers is dropped without an error, and every adapter layer the dictionary does not name gets scale 0 (\texttt{loaders/\allowbreak ip\_adapter.py} and \texttt{unet\_loader\_utils.py}). Where a layer's scale is 0, the attention processor skips the image branch.
+
+The two reference images are the textbook's sample images~\cite{genaibookimages}; the data set's card gives no source for either, so their provenance is unknown. By eye, \texttt{ItemsVariation} is a flat-lay photo of a mug of hot chocolate, a vintage camera, and a pink flower on a beige blanket (``the photo''), and \texttt{Mamoeiro} is a flat, brightly colored modernist painting of a village with houses, a bridge over a river, figures, and trees (``the painting''). Both were resized to 1024 by 1024 pixels, uncropped, for the adapter.
+
+\subsection{Bark}
+
+Bark~\cite{bark} turns text into semantic tokens and then into EnCodec~\cite{defossez2023} audio tokens with three transformer models that sample at each step, and decodes them to 24~kHz audio. The runs used \texttt{suno/\allowbreak bark-small} through Transformers'~\cite{wolf2020} text-to-speech pipeline, with no voice preset, and set PyTorch's~\cite{paszke2019} random seed before each call. For the round trip, each clip was resampled to 16~kHz with SciPy's~\cite{virtanen2020} \texttt{resample\_poly} and transcribed by Whisper-medium~\cite{radford2023} (\texttt{generate()} with English forced). The code picks the round-trip recognizer as the one with the lowest mean word error rate (WER) in the assignment's four-model comparison at 16~kHz, reported in the companion study; the logged run picked Whisper-medium. WER is computed with \texttt{jiwer}~\cite{jiwer} after lowercasing and deleting punctuation.
+
+\subsection{Runs}
+
+Table~\ref{tab:runs} lists every sub-experiment. Each image call used a new seeded CUDA generator. The runs made \N{n_img} images, \N{n_img_distinct} of them distinct files: where a later sub-experiment repeats an earlier setting and seed, the image is byte-identical, \N{n_img_rep_set} times in \N{n_img_rep_set_groups} groups (the GA18C default at seed 42 is saved \N{n_default_copies} times), and the other \N{n_img_rep_zero} are the scale-0.0 images that 2A and 2B share (Section~\ref{sec:scale}). The Bark runs made \N{n_clips} clips (Section~\ref{sec:bark}).
+
+\begin{table}[t]
+\centering
+\caption{The runs. ``Runs'' counts images, or clips for Bark; Experiments~1 and~7 made both. Experiments 2 and 4A to 4C use GA18B's one-scale setting, Experiment 3 varies GA18C's per-layer setting, 4D uses it, and 4E compares the two. Experiment 5, speech recognition, is in the companion study.}
+\label{tab:runs}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{table_runs.tex}
+\end{table}
+
+\subsection{Measures and looking}
+
+The images and clips are not in the repository; their measures are. \texttt{hw13\_output\_measures.py} compares images resized to 256 by 256 pixels. \emph{Change} is the mean absolute difference of the RGB values on the 0 to 255 scale; \emph{SSIM} is the structural similarity~\cite{wang2004} of the grayscale images (scikit-image~\cite{vanderwalt2014}); \emph{histogram overlap} is the intersection~\cite{swain1991} of the two images' 8 by 8 by 8 RGB color histograms, 1 for the same color distribution. These say how much an image changed and how close its colors are, not what it depicts. Every image was also looked at on contact sheets of 300-pixel tiles; statements about what an image shows are marked ``by eye''. For Bark, duration and RMS level come from the WAV files, and generation time is the time logged around the pipeline call, without model loading. No one listened to the clips.
+
+\subsection{Setup}
+
+The runs used Google Colab GPUs in two sessions; the GPU type was not logged (the image notebook says it was written for an H100). By the Colab machine's clock, whose time zone was not logged, the image session ran from \N{ta_start} to \N{ta_end} on \N{date_a}, 2026, and the Bark session ran from \N{tc_start} to \N{tc_end} on \N{date_c}. Library versions were not logged; a deprecation warning in the image run's log points to the line that holds that call in Diffusers~0.36.0 to~0.37.1. Means of logged times use the values as logged, to the millisecond.

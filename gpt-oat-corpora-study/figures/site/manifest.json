@@ -1,0 +1,835 @@
+{
+  "project": "gpt-oat-corpora-study",
+  "chapter": "XI",
+  "renderer": "gpt-oat-corpora-study/figures/site/make_site_figures.py",
+  "style": "site_style.py",
+  "style_sha256": "1cdf15e4deffe8437b177e5099ea5cd2b7411ea19bf6794ca2c55a17968950d9",
+  "fonts": {
+    "docs/assets/themes/specimen/fonts/bricolage-grotesque.woff2": "a79fdb52d4a5c76552452f69202add96e287401fff03d3e8c0e38b4dcb5a99cd"
+  },
+  "versions": {
+    "python": "3.11.5",
+    "numpy": "1.26.4",
+    "matplotlib": "3.10.7",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "PIL": "10.0.1",
+    "fontTools": "4.25.0",
+    "librosa": "0.11.0",
+    "soundfile": "0.13.1",
+    "libwebp": "1.3.2"
+  },
+  "background": {
+    "light": "#fcfcfa",
+    "dark": "#121211",
+    "note": "Charts have transparent backgrounds and are drawn for these papers; pictures carry their own mat."
+  },
+  "themes": {
+    "light": {
+      "paper": "#fcfcfa",
+      "ink": "#121211",
+      "ink2": "#50504b",
+      "ink3": "#66665f",
+      "axis": "#96968f",
+      "grid": "#dcdcd6",
+      "accent": "#9e3081",
+      "s1": "#121211",
+      "s2": "#96968f",
+      "s3": "#50504b",
+      "s4": "#bdbdb6"
+    },
+    "dark": {
+      "paper": "#121211",
+      "ink": "#f6f6f2",
+      "ink2": "#bdbdb6",
+      "ink3": "#96968f",
+      "axis": "#66665f",
+      "grid": "#363632",
+      "accent": "#f59cd8",
+      "s1": "#f6f6f2",
+      "s2": "#96968f",
+      "s3": "#dcdcd6",
+      "s4": "#50504b"
+    }
+  },
+  "figures": [
+    {
+      "name": "fig1_learning_curves",
+      "shown_as": "fig1_learning_curves.png",
+      "kind": "chart",
+      "source": "hw10_rerun/analyze.py (make_figures)",
+      "data": [
+        {
+          "path": "hw10_rerun/results/units",
+          "sha256": "eb63111edf6e87639e8d6957e96cc2bf0bd7641c2a4e5dd8097bd2d2d0f81396"
+        },
+        {
+          "path": "hw10_rerun/march",
+          "sha256": "53897479bf7bf82e3fff258015b3818336fd62cd06fab6b1cf7f76ac92a5ff1b"
+        },
+        {
+          "path": "hw10_rerun/design.py",
+          "sha256": "7d2b041f18bf813f9fc4685dea9d94dc5afd4d6e50612c392176846ffc74e735"
+        }
+      ],
+      "committed": {
+        "path": "hw10_rerun/analysis/figures/fig1_learning_curves.png",
+        "sha256": "5c85f660aacdb6fb93de955990432c6942a4af0ef1972887396870b3dc765569"
+      },
+      "outputs": {
+        "light": {
+          "path": "fig1_learning_curves.light.svg",
+          "format": "svg",
+          "bytes": 119554,
+          "sha256": "7646a6525e2f1b7571e623e021c19b3e0d0bae7e9073be29e24d9a1f9e540023",
+          "css_px": [
+            957,
+            369
+          ]
+        },
+        "dark": {
+          "path": "fig1_learning_curves.dark.svg",
+          "format": "svg",
+          "bytes": 119554,
+          "sha256": "b683876ac666887d49816f206002e333e1f71c169a35d2b5f5663f86c6a15d20",
+          "css_px": [
+            957,
+            369
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 15,
+        "arrays_sha256": "0d7567f2cf1dc756a5b35fa9ff3d9bfe71c8beb776739ef3008d1024bfb10b3d",
+        "series_sha256": [
+          "ef1123e0c11750ef",
+          "25662a3a4e6f362d",
+          "56626516318d9615",
+          "4bcc4551476143a2",
+          "9400820c4faefcff",
+          "453822d3a006d540",
+          "a576276d492fa252",
+          "a933ae0d1390265b",
+          "d90a4645331d62bb",
+          "e3bcf4024fa57035",
+          "9ac4625ae08492c7",
+          "95e9d72b0caffc5c",
+          "989b0e6555b447d0",
+          "f5be3fa37ebc40a3",
+          "bca443e5318c0e98"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#1baf7a": "accent",
+        "#eb6834": "s1",
+        "#2a78d6": "s2",
+        "#0b0b0b": "ink",
+        "#52514e": "ink2",
+        "#e4e3df": "grid"
+      },
+      "note": null
+    },
+    {
+      "name": "fig2_sweeps",
+      "shown_as": "fig2_sweeps.png",
+      "kind": "chart",
+      "source": "hw10_rerun/analyze.py (make_figures)",
+      "data": [
+        {
+          "path": "hw10_rerun/results/units",
+          "sha256": "eb63111edf6e87639e8d6957e96cc2bf0bd7641c2a4e5dd8097bd2d2d0f81396"
+        },
+        {
+          "path": "hw10_rerun/march",
+          "sha256": "53897479bf7bf82e3fff258015b3818336fd62cd06fab6b1cf7f76ac92a5ff1b"
+        },
+        {
+          "path": "hw10_rerun/design.py",
+          "sha256": "7d2b041f18bf813f9fc4685dea9d94dc5afd4d6e50612c392176846ffc74e735"
+        }
+      ],
+      "committed": {
+        "path": "hw10_rerun/analysis/figures/fig2_sweeps.png",
+        "sha256": "ee35dbc879c7455dfc6d1bc0fe16e496035a3247fcc88998384fa6a873725734"
+      },
+      "outputs": {
+        "light": {
+          "path": "fig2_sweeps.light.svg",
+          "format": "svg",
+          "bytes": 193653,
+          "sha256": "a04d39ca803792f6f62f7f6e0fa328c63740a191e584d9f85b3219649d8e1178",
+          "css_px": [
+            1145,
+            530
+          ]
+        },
+        "dark": {
+          "path": "fig2_sweeps.dark.svg",
+          "format": "svg",
+          "bytes": 193653,
+          "sha256": "c6507000a3b737c388b27b713e4be28e47a413c0750bf6a00989d0941f6f3546",
+          "css_px": [
+            1145,
+            530
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 91,
+        "arrays_sha256": "d2ca18ff36d58d55d30f02199dd76d60221e5901f461bedba43e65c0696c4de9",
+        "series_sha256": [
+          "f68df668a3317511",
+          "3b2d4fe62356c6c8",
+          "8e6a757239f383b9",
+          "63b75f27ca21898e",
+          "12926da951c15dd7",
+          "1af8546957b20b0c",
+          "9ae0338d0a7b3ca3",
+          "345d43dbdb3d6766",
+          "ca01001fbf55cff6",
+          "c556be61f73c72cb",
+          "26db7f0c1b1bea88",
+          "5a9bf60716bc05a9",
+          "60e8d9017f406f3f",
+          "ffbf282047a847cb",
+          "b8806044a740d549",
+          "87114a851a11d2e6",
+          "af60da3346871831",
+          "7546ad04f9ed518f",
+          "e3c0cdaf2f4a0849",
+          "7d8977a01c988298",
+          "b9ab3ec196036f13",
+          "d2ecf26fc4bea2a4",
+          "89382ed1be0b1ca9",
+          "7cd8a7493c9b7dfa",
+          "8396d478b142d2e1",
+          "40300142fdf03d09",
+          "4bce57d7db712ec8",
+          "6d122bd5430ab2fa",
+          "63c94d55415bde07",
+          "d48dfd340c61b5ac",
+          "4c296e41f714d0be",
+          "79778e7041ce7962",
+          "7c1c7c273bee3161",
+          "87fa4c5673bda3e3",
+          "c432d370920faf11",
+          "89382ed1be0b1ca9",
+          "92a1124bef79d40d",
+          "4de969d6e670d2dc",
+          "37913d7043d0b667",
+          "aa1f4fbb22ade69f",
+          "1d9edae52a1ecdce",
+          "cba6ece7f9f17327",
+          "e0010fddcc21507d",
+          "87c11e33261f3245",
+          "b46e726169f9368a",
+          "ec8eb6361ca31553",
+          "8ce69612ce1c1798",
+          "c39cbf75ddd455d7",
+          "236d92dd804d0cd9",
+          "d8ad02f9efb1e77a",
+          "1f583112a011938e",
+          "43fdd5eecf82b535",
+          "b0e15a2331e460bb",
+          "ac84e1f58bef036e",
+          "765a557c435cb046",
+          "ec48ef8ea7ab3fd1",
+          "559db6a069684676",
+          "4a4bd02d7bb8346b",
+          "3928a7f27c9770b7",
+          "9e74450bdee32ba9",
+          "e271c03db8e6a506",
+          "d44dd58745f3999a",
+          "6d3f255539e8908c",
+          "9d68b34f43372e52",
+          "8fc6c460978d1a56",
+          "43aea583472c2061",
+          "0094bb7ddfb52382",
+          "06e4e897717296dc",
+          "75ea26f0982aa042",
+          "ca9b3f643dbf70f3",
+          "5e035347db8e970d",
+          "aa1fa0fc9db0cd41",
+          "3f7734b28c6f6ab2",
+          "56f5aed9ad0bd462",
+          "b624456eb3d08f45",
+          "8a6f6709f1642ab0",
+          "484bee2ff7f313a0",
+          "c0754e58b2243c17",
+          "a532b3b2c254d47b",
+          "485cbf11f04d6410",
+          "8fff48c2002cc514",
+          "661c90dfb9a23d6c",
+          "7b4cad54e1fbebd4",
+          "3a1ce9e9e2eb0ece",
+          "16cb2fb729f55c1f",
+          "799cf65263385877",
+          "5e49b35862d1c53f",
+          "cb66481f42f22801",
+          "2502cc6c0f34dbd7",
+          "a31b7afa215b13e6",
+          "1c7b6af08ea16198"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#1baf7a": "accent",
+        "#eb6834": "s1",
+        "#2a78d6": "s2",
+        "#0b0b0b": "ink",
+        "#52514e": "ink2",
+        "#e4e3df": "grid"
+      },
+      "note": null
+    },
+    {
+      "name": "fig3_sensitivity_native",
+      "shown_as": "fig3_sensitivity_native.png",
+      "kind": "chart",
+      "source": "hw10_rerun/analyze.py (make_figures)",
+      "data": [
+        {
+          "path": "hw10_rerun/results/units",
+          "sha256": "eb63111edf6e87639e8d6957e96cc2bf0bd7641c2a4e5dd8097bd2d2d0f81396"
+        },
+        {
+          "path": "hw10_rerun/march",
+          "sha256": "53897479bf7bf82e3fff258015b3818336fd62cd06fab6b1cf7f76ac92a5ff1b"
+        },
+        {
+          "path": "hw10_rerun/design.py",
+          "sha256": "7d2b041f18bf813f9fc4685dea9d94dc5afd4d6e50612c392176846ffc74e735"
+        }
+      ],
+      "committed": {
+        "path": "hw10_rerun/analysis/figures/fig3_sensitivity_native.png",
+        "sha256": "7b0d7f1e49788072a5fd9259a07cadcde5954960a9fbd168d5797da68392d0b0"
+      },
+      "outputs": {
+        "light": {
+          "path": "fig3_sensitivity_native.light.svg",
+          "format": "svg",
+          "bytes": 78892,
+          "sha256": "03bb548e6ef36333ef562f45e1f01f8e3ea8d41b0ec78b821b26c496c3eac8f8",
+          "css_px": [
+            677,
+            385
+          ]
+        },
+        "dark": {
+          "path": "fig3_sensitivity_native.dark.svg",
+          "format": "svg",
+          "bytes": 78892,
+          "sha256": "26809bf4a3f8ceeed5f46cefe74d1e6836b4fb64e9abcafcba2a97f1f2c3b10f",
+          "css_px": [
+            677,
+            385
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 9,
+        "arrays_sha256": "151ba9d091db8b62b1a6f3d81dabf424f3d3a68340f4fa733304729977d1038a",
+        "series_sha256": [
+          "65a102e8d0a6b079",
+          "7e5c3c2e5215f142",
+          "5b052b5c0a2d72de",
+          "4c12cdd389fb00e2",
+          "2a35abd9cde11c47",
+          "c6ffc8da22f60731",
+          "0c37e1d4dbfac0af",
+          "4dea6cb3b9f939c1",
+          "d9c693eda4ed2722"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#1baf7a": "accent",
+        "#eb6834": "s1",
+        "#2a78d6": "s2",
+        "#0b0b0b": "ink",
+        "#52514e": "ink2",
+        "#e4e3df": "grid"
+      },
+      "note": null
+    },
+    {
+      "name": "fig4_rank_agreement_native",
+      "shown_as": "fig4_rank_agreement_native.png",
+      "kind": "chart",
+      "source": "hw10_rerun/analyze.py (make_figures)",
+      "data": [
+        {
+          "path": "hw10_rerun/results/units",
+          "sha256": "eb63111edf6e87639e8d6957e96cc2bf0bd7641c2a4e5dd8097bd2d2d0f81396"
+        },
+        {
+          "path": "hw10_rerun/march",
+          "sha256": "53897479bf7bf82e3fff258015b3818336fd62cd06fab6b1cf7f76ac92a5ff1b"
+        },
+        {
+          "path": "hw10_rerun/design.py",
+          "sha256": "7d2b041f18bf813f9fc4685dea9d94dc5afd4d6e50612c392176846ffc74e735"
+        }
+      ],
+      "committed": {
+        "path": "hw10_rerun/analysis/figures/fig4_rank_agreement_native.png",
+        "sha256": "610193bd25a30c0fdd5d768f4b013e5418db80248d684a2dc8388c77235475db"
+      },
+      "outputs": {
+        "light": {
+          "path": "fig4_rank_agreement_native.light.svg",
+          "format": "svg",
+          "bytes": 126202,
+          "sha256": "ab4c4d02bbf1975256c972bdc32a3bc04f4fa824bbeba81d9494d59771602284",
+          "css_px": [
+            1056,
+            357
+          ]
+        },
+        "dark": {
+          "path": "fig4_rank_agreement_native.dark.svg",
+          "format": "svg",
+          "bytes": 126202,
+          "sha256": "50a427769819e370941875b44d511fc2f882dd888d4a55c817d247d56cdb70ee",
+          "css_px": [
+            1056,
+            357
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 39,
+        "arrays_sha256": "34b2e38eeef566b4371b94f784b277e2d35a9bac8bd7a59c4795a81317f5de24",
+        "series_sha256": [
+          "7bc18f55c69a1292",
+          "78fee94e366efbf1",
+          "1020e1f2f3f0ae19",
+          "fac9562d8ef7ca8c",
+          "7a9abb1ba7acf70d",
+          "e1cb3d492af68869",
+          "d266b2b44317f95c",
+          "a1111404d12364d8",
+          "aa8783ba5cb609f6",
+          "94c3126becb1d2c3",
+          "ad2b089c02e53d3a",
+          "47192f699f44aaed",
+          "400c68654d887b91",
+          "0b38ab0bc14cb0ce",
+          "9a28efecd678d30f",
+          "7bd9809178721f3e",
+          "f288875af83b4e26",
+          "fef4f03d4af65574",
+          "a100234d86254b30",
+          "310c65c6da305108",
+          "80f9fc996a39765a",
+          "417bc7384bb241b1",
+          "1cf8dd5d7e767101",
+          "fb8dba585b804dce",
+          "9d596da358caa7ab",
+          "7ca8872bb33f329a",
+          "adbf3b76ba471db9",
+          "56c8bcab190070e6",
+          "ace9d17eda7c8063",
+          "c171f2bd78ef2266",
+          "f82d682198601b75",
+          "75428b7459c2c5b4",
+          "96dacbf61a422a7d",
+          "f8a715290c4a5b1a",
+          "cea44256d4135f44",
+          "659ced708a0524be",
+          "2abc9b496c1105f4",
+          "357db75c77d455b5",
+          "0b0af3719e99c4db"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#1baf7a": "accent",
+        "#eb6834": "s1",
+        "#2a78d6": "accent",
+        "#0b0b0b": "ink",
+        "#52514e": "ink2",
+        "#e4e3df": "grid"
+      },
+      "note": "Kendall's tau-b takes the chapter's ink and Spearman's rho the book's ink."
+    },
+    {
+      "name": "fig5_gap_vs_passes",
+      "shown_as": "fig5_gap_vs_passes.png",
+      "kind": "chart",
+      "source": "hw10_rerun/analyze.py (make_figures)",
+      "data": [
+        {
+          "path": "hw10_rerun/results/units",
+          "sha256": "eb63111edf6e87639e8d6957e96cc2bf0bd7641c2a4e5dd8097bd2d2d0f81396"
+        },
+        {
+          "path": "hw10_rerun/march",
+          "sha256": "53897479bf7bf82e3fff258015b3818336fd62cd06fab6b1cf7f76ac92a5ff1b"
+        },
+        {
+          "path": "hw10_rerun/design.py",
+          "sha256": "7d2b041f18bf813f9fc4685dea9d94dc5afd4d6e50612c392176846ffc74e735"
+        }
+      ],
+      "committed": {
+        "path": "hw10_rerun/analysis/figures/fig5_gap_vs_passes.png",
+        "sha256": "8769b1e8ef03787b4d006f8dc5d59c55c0fa44c189e61cb28e6851b5cb21acdb"
+      },
+      "outputs": {
+        "light": {
+          "path": "fig5_gap_vs_passes.light.svg",
+          "format": "svg",
+          "bytes": 134548,
+          "sha256": "02631f1c211aa923d39e52ba1b0c1e1d299fb65475477072c69f07f067aa37f9",
+          "css_px": [
+            572,
+            349
+          ]
+        },
+        "dark": {
+          "path": "fig5_gap_vs_passes.dark.svg",
+          "format": "svg",
+          "bytes": 134548,
+          "sha256": "bfb152b8cf043a72998f9e664edac6f8a6cf7b7aebfd6844fde551331ee6fb14",
+          "css_px": [
+            572,
+            349
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 3,
+        "arrays_sha256": "97d9b443da2dfd7abf24e8034b4ec8602ee190077033356e91c1a5c877e3a29f",
+        "series_sha256": [
+          "a106080147c7aafa",
+          "9d8bbccd5228cebd",
+          "63ba52b0bdd9d95a"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#1baf7a": "accent",
+        "#eb6834": "s1",
+        "#2a78d6": "s2",
+        "#0b0b0b": "ink",
+        "#52514e": "ink2",
+        "#e4e3df": "grid"
+      },
+      "note": null
+    },
+    {
+      "name": "fig6_config_transfer",
+      "shown_as": "fig6_config_transfer.png",
+      "kind": "chart",
+      "source": "hw10_rerun/analyze.py (make_figures)",
+      "data": [
+        {
+          "path": "hw10_rerun/results/units",
+          "sha256": "eb63111edf6e87639e8d6957e96cc2bf0bd7641c2a4e5dd8097bd2d2d0f81396"
+        },
+        {
+          "path": "hw10_rerun/march",
+          "sha256": "53897479bf7bf82e3fff258015b3818336fd62cd06fab6b1cf7f76ac92a5ff1b"
+        },
+        {
+          "path": "hw10_rerun/design.py",
+          "sha256": "7d2b041f18bf813f9fc4685dea9d94dc5afd4d6e50612c392176846ffc74e735"
+        }
+      ],
+      "committed": {
+        "path": "hw10_rerun/analysis/figures/fig6_config_transfer.png",
+        "sha256": "d7509b58e43525e161526d3f7cdfd7c61c2db0c2a8e6cb9a94e7f857cf226315"
+      },
+      "outputs": {
+        "light": {
+          "path": "fig6_config_transfer.light.svg",
+          "format": "svg",
+          "bytes": 110084,
+          "sha256": "e92143a2fb21b0bb700b356ff47501515d5b0af701084fc1e1a4c3bac403303e",
+          "css_px": [
+            1145,
+            358
+          ]
+        },
+        "dark": {
+          "path": "fig6_config_transfer.dark.svg",
+          "format": "svg",
+          "bytes": 110084,
+          "sha256": "bbf52b9bfcc9c2b9bff4a204a305a93a61e7b8de813056359fd2fa61c7239174",
+          "css_px": [
+            1145,
+            358
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 3,
+        "arrays_sha256": "8605507efc2d552102eb42b2b9365843ef58c12a7f29d087f2cda9fc79078b21",
+        "series_sha256": [
+          "671afb6754ed6080",
+          "b37961be9546b067",
+          "9644643901f09895"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#1baf7a": "accent",
+        "#eb6834": "s1",
+        "#2a78d6": "s2",
+        "#0b0b0b": "ink",
+        "#52514e": "ink2",
+        "#e4e3df": "grid"
+      },
+      "note": null
+    },
+    {
+      "name": "fig7_old_vs_new",
+      "shown_as": "fig7_old_vs_new.png",
+      "kind": "chart",
+      "source": "hw10_rerun/analyze.py (make_figures)",
+      "data": [
+        {
+          "path": "hw10_rerun/results/units",
+          "sha256": "eb63111edf6e87639e8d6957e96cc2bf0bd7641c2a4e5dd8097bd2d2d0f81396"
+        },
+        {
+          "path": "hw10_rerun/march",
+          "sha256": "53897479bf7bf82e3fff258015b3818336fd62cd06fab6b1cf7f76ac92a5ff1b"
+        },
+        {
+          "path": "hw10_rerun/design.py",
+          "sha256": "7d2b041f18bf813f9fc4685dea9d94dc5afd4d6e50612c392176846ffc74e735"
+        }
+      ],
+      "committed": {
+        "path": "hw10_rerun/analysis/figures/fig7_old_vs_new.png",
+        "sha256": "e5f0e0af931b6646370aa9f8adb7cfb298f1fc1762ad70c93220ef44725bb5c6"
+      },
+      "outputs": {
+        "light": {
+          "path": "fig7_old_vs_new.light.svg",
+          "format": "svg",
+          "bytes": 52808,
+          "sha256": "c72219019de958480043377ba2ffee45a09ab6145bbca5df62d43a773c98e932",
+          "css_px": [
+            460,
+            423
+          ]
+        },
+        "dark": {
+          "path": "fig7_old_vs_new.dark.svg",
+          "format": "svg",
+          "bytes": 52808,
+          "sha256": "23e3ce97678a5d6c4a359ef32aab79b7c8771250268f1284690e77d8d3be6991",
+          "css_px": [
+            460,
+            423
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 4,
+        "arrays_sha256": "3b6f5636beb7a702366e0e92d39a754642359348dd1e2b9c34be546712cfa44c",
+        "series_sha256": [
+          "83c07bb9fab2106a",
+          "20e4ea3bd89c2f98",
+          "6eccfc5485f1962d",
+          "661eaf351597e464"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#1baf7a": "accent",
+        "#eb6834": "s1",
+        "#2a78d6": "s2",
+        "#0b0b0b": "ink",
+        "#52514e": "ink2",
+        "#e4e3df": "grid"
+      },
+      "note": null
+    },
+    {
+      "name": "fig8_context_both_scores",
+      "shown_as": "fig8_context_both_scores.png",
+      "kind": "chart",
+      "source": "hw10_rerun/analyze.py (make_figures)",
+      "data": [
+        {
+          "path": "hw10_rerun/results/units",
+          "sha256": "eb63111edf6e87639e8d6957e96cc2bf0bd7641c2a4e5dd8097bd2d2d0f81396"
+        },
+        {
+          "path": "hw10_rerun/march",
+          "sha256": "53897479bf7bf82e3fff258015b3818336fd62cd06fab6b1cf7f76ac92a5ff1b"
+        },
+        {
+          "path": "hw10_rerun/design.py",
+          "sha256": "7d2b041f18bf813f9fc4685dea9d94dc5afd4d6e50612c392176846ffc74e735"
+        }
+      ],
+      "committed": {
+        "path": "hw10_rerun/analysis/figures/fig8_context_both_scores.png",
+        "sha256": "9550e06aaf5fde04d8cd4179ff3022087ba95b8805da38caed3f97ed3982099e"
+      },
+      "outputs": {
+        "light": {
+          "path": "fig8_context_both_scores.light.svg",
+          "format": "svg",
+          "bytes": 66711,
+          "sha256": "4a96c7bdf57fd49c49e2905b102fe67e068409b1519176cbe0beeb2f089a22df",
+          "css_px": [
+            730,
+            349
+          ]
+        },
+        "dark": {
+          "path": "fig8_context_both_scores.dark.svg",
+          "format": "svg",
+          "bytes": 66711,
+          "sha256": "a828a5c13100671c2833fc1ec85b341f26a84ac21c30d93a51277fdc228b37c3",
+          "css_px": [
+            730,
+            349
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 6,
+        "arrays_sha256": "ea01eacd48d7895c9365292e354d6bd980ad44bbdef9ee32f0e4bf38bb3e0a26",
+        "series_sha256": [
+          "da139972238f6bda",
+          "2e9f66582d77a365",
+          "40735287257e0e47",
+          "0786ae9d51c618b3",
+          "a9dd7123022e21a8",
+          "7becbbd23e23963c"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#1baf7a": "accent",
+        "#eb6834": "s1",
+        "#2a78d6": "s2",
+        "#0b0b0b": "ink",
+        "#52514e": "ink2",
+        "#e4e3df": "grid"
+      },
+      "note": null
+    }
+  ]
+}

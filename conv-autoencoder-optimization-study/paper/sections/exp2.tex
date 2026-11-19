@@ -1,0 +1,17 @@
+\section{Experiment 2: three epochs}
+\begin{table}[t]
+\caption{Experiment 2: batch size 64, course model, CPU. $^{\mathrm{a}}$Mean of the last 100 batch losses in the epoch.}
+\label{tab:exp2}
+\centering\small
+\input{table_exp2.tex}
+\end{table}
+The test MSE fell with every epoch, from \N{e2_mse_1} to \N{e2_mse_2} to \N{e2_mse_3} (Table~\ref{tab:exp2} and Fig.~\ref{fig:exp2}). That is a fall of \N{e2_fall_12}\% and then \N{e2_fall_23}\%, \N{e2_fall_13}\% in all, so the gains shrank. Each epoch took about \N{e2_min_lo} to \N{e2_min_hi} minutes on the CPU, \N{e2_total_min} minutes in all.
+
+The test MSE falling at every epoch is the evidence in this run against overfitting. The training loss is not a good second source. It was measured in training mode on each batch before the update on that batch, and it stayed above the test MSE in every epoch: the last-100-batch training loss exceeded the test MSE by \N{e2_gap100_1}, \N{e2_gap100_2}, and \N{e2_gap100_3}, a gap with the sign opposite to an overfitting gap. The epoch-mean training loss exceeds the test MSE by \N{e2_gapmean_1}, \N{e2_gapmean_2}, and \N{e2_gapmean_3}, but that gap narrows mostly because the first epoch's mean includes the start of training (the first batch's loss was \N{e2_first_batch}, and the mean of the first 100 batches was \N{e2_first100}); the smaller narrowing after epoch~2 follows the slower fall of the loss within each epoch. The narrowing is not read here as a change in generalization. This is one run of three epochs.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../results/figures/exp2_epochs.png}
+\caption{Experiment 2: training loss per batch over three epochs (left, log scale) and the test MSE and last-100-batch training loss after each epoch (right).}
+\label{fig:exp2}
+\end{figure}

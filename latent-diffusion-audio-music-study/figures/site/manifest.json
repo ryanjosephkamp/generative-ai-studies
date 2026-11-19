@@ -1,0 +1,283 @@
+{
+  "project": "latent-diffusion-audio-music-study",
+  "chapter": "VII",
+  "renderer": "latent-diffusion-audio-music-study/figures/site/make_site_figures.py",
+  "style": "site_style.py",
+  "style_sha256": "1cdf15e4deffe8437b177e5099ea5cd2b7411ea19bf6794ca2c55a17968950d9",
+  "fonts": {
+    "docs/assets/themes/specimen/fonts/bricolage-grotesque.woff2": "a79fdb52d4a5c76552452f69202add96e287401fff03d3e8c0e38b4dcb5a99cd"
+  },
+  "versions": {
+    "python": "3.11.5",
+    "numpy": "1.26.4",
+    "matplotlib": "3.10.7",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "PIL": "10.0.1",
+    "fontTools": "4.25.0",
+    "librosa": "0.11.0",
+    "soundfile": "0.13.1",
+    "libwebp": "1.3.2"
+  },
+  "background": {
+    "light": "#fcfcfa",
+    "dark": "#121211",
+    "note": "Charts have transparent backgrounds and are drawn for these papers; pictures carry their own mat."
+  },
+  "themes": {
+    "light": {
+      "paper": "#fcfcfa",
+      "ink": "#121211",
+      "ink2": "#50504b",
+      "ink3": "#66665f",
+      "axis": "#96968f",
+      "grid": "#dcdcd6",
+      "accent": "#7e5e01",
+      "s1": "#121211",
+      "s2": "#96968f",
+      "s3": "#50504b",
+      "s4": "#bdbdb6"
+    },
+    "dark": {
+      "paper": "#121211",
+      "ink": "#f6f6f2",
+      "ink2": "#bdbdb6",
+      "ink3": "#96968f",
+      "axis": "#66665f",
+      "grid": "#363632",
+      "accent": "#e4b750",
+      "s1": "#f6f6f2",
+      "s2": "#96968f",
+      "s3": "#dcdcd6",
+      "s4": "#50504b"
+    }
+  },
+  "figures": [
+    {
+      "name": "musicldm_fix_check",
+      "shown_as": "musicldm_fix_check.png",
+      "kind": "picture",
+      "source": "hw15_experiments/musicldm_rerun/analysis/musicldm_fix_check.png",
+      "committed": {
+        "path": "hw15_experiments/musicldm_rerun/analysis/musicldm_fix_check.png",
+        "sha256": "1e9370e9cafdd45e70da1a3277d791743af107e329a0a7e6b134b0f54c21adaf"
+      },
+      "outputs": {
+        "light": {
+          "path": "musicldm_fix_check.light.webp",
+          "format": "webp",
+          "bytes": 769134,
+          "sha256": "cdef98f972b9282245ab5a1340f1f2555fb3df28f831428843e0a927005f9e35",
+          "px": [
+            1576,
+            1156
+          ],
+          "pixels_kept": true
+        },
+        "dark": {
+          "path": "musicldm_fix_check.dark.webp",
+          "format": "webp",
+          "bytes": 769218,
+          "sha256": "21445998be3c850d5e4ffde1e7e3ead0c6cb5a090c1b7db3dce8bcd0547bbc0d",
+          "px": [
+            1576,
+            1156
+          ],
+          "pixels_kept": true
+        }
+      },
+      "check": {
+        "source_pixels_sha256": "79c10bd8e2dbcb6c3f0a7afb590e7cd140648ab93a75d2a87edafe12a06e9e4d",
+        "mat_px": 38,
+        "pixels_kept": true
+      },
+      "note": "Kept as a picture: hw15_scripts/implementation_scripts/musicldm_rerun_analysis.py (draw_check_figure) draws it from the rerun's WAVs and the April 2026 run's WAVs, and neither set is in the repository."
+    },
+    {
+      "name": "exp4_prompt_spectral_centroid",
+      "shown_as": "exp4_prompt_spectral_centroid.png",
+      "kind": "chart",
+      "source": "hw15_scripts/implementation_scripts/hw15_figure_gen.py (gen_exp4_figures, create_grouped_bar_chart)",
+      "data": [
+        {
+          "path": "hw15_experiments/group_a_audio_diffusion/exp4_prompt_variation/exp4_prompt_variation.csv",
+          "sha256": "5e1bef0072cc46dfffacfc09dfd545f1af8c244ddba53c18bac7a93d646d9b39"
+        },
+        {
+          "path": "hw15_experiments/group_a_audio_diffusion",
+          "sha256": "8a19f71ada7cad59343cad6585d43daae3d62e869f5e998c69751e4c0d17eea1"
+        },
+        {
+          "path": "hw15_experiments/group_b_duration_seed_cross",
+          "sha256": "6373b8d353c47ec22f5c08c4d92d6e4c03af7cef6ec6d36be44dbdc6fd60b25b"
+        }
+      ],
+      "committed": {
+        "path": "hw15_reports/figures/exp4_prompt_spectral_centroid.png",
+        "sha256": "37e1246e619c38f6cc7a95086c5ee69457ea5b411bf9a5b7cb7a507f6666bc34"
+      },
+      "outputs": {
+        "light": {
+          "path": "exp4_prompt_spectral_centroid.light.svg",
+          "format": "svg",
+          "bytes": 82951,
+          "sha256": "486ff4ea6e9a88399a6510b46cab56fa552899b403a38e9ab038ccb09653e42e",
+          "css_px": [
+            855,
+            472
+          ]
+        },
+        "dark": {
+          "path": "exp4_prompt_spectral_centroid.dark.svg",
+          "format": "svg",
+          "bytes": 82951,
+          "sha256": "afd13f16bf006c9acb88b7803c7f25848a213e906e6542b2401d131225c27aea",
+          "css_px": [
+            855,
+            472
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 30,
+        "arrays_sha256": "4e980dafb656cfe99213be4abd7ca28e147dac2fd96ec052475f7af2c1a745d3",
+        "series_sha256": [
+          "98b5f2b6b064036b",
+          "240b7204374f5c6f",
+          "0e815462e52c3733",
+          "87b02b177dc8863a",
+          "4b59ec0d74755cdf",
+          "9d0b654396199e2b",
+          "8c85eb0a4a002916",
+          "1c91a06f5b7d882b",
+          "fcb641ce79a1ecfa",
+          "4eda5e80dc41c48c",
+          "290f9ff8811c7493",
+          "038041c37003b26f",
+          "7022dba1a9d36846",
+          "ce29ea8fb7b03ed5",
+          "6fbc659ac2410e41",
+          "58a654a3fcd30dc1",
+          "15d6c6b588ad990f",
+          "2946901a8c2266e8",
+          "19594dcdae5a0fca",
+          "b8bdd8b7e7dd2404",
+          "eaf16b106584793c",
+          "f807afcf672e36f6",
+          "d76a632e318303cb",
+          "4e59667409512961",
+          "89813e9b91ac92bf",
+          "bedef859061ce8b3",
+          "fdaa7d520486c2e9",
+          "a36fe6ca21dd1295",
+          "79b6af930c4d96ff",
+          "cfb69d6faedd7ddd"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#d62728": "accent",
+        "#ff7f0e": "s1",
+        "#1f77b4": "s2",
+        "#9467bd": "s3",
+        "#2ca02c": "s4"
+      },
+      "note": "Techno uses the chapter's ink, ambient synth uses the book's ink, and Music, jazz piano, and rock guitar each use a different gray; bar outlines and value labels take the book's ink, and the grid lines go behind the bars. The other experiment CSVs are read only for the run dates in the pipeline labels.",
+      "source_sha256": "5d92db4d47bb4d073bd28405c6ce52c2a350b4e66aa5e24d37199235441527d6"
+    },
+    {
+      "name": "exp3_guidance_spectral_centroid",
+      "shown_as": "exp3_guidance_spectral_centroid.png",
+      "kind": "chart",
+      "source": "hw15_scripts/implementation_scripts/hw15_figure_gen.py (gen_exp3_figures, create_sweep_line_plot)",
+      "data": [
+        {
+          "path": "hw15_experiments/group_a_audio_diffusion/exp3_guidance_scale/exp3_guidance_scale.csv",
+          "sha256": "1155d814d935d1ee3a2fdf153d3c413554914b7e1f808217b296a9f573e0c813"
+        },
+        {
+          "path": "hw15_experiments/group_a_audio_diffusion",
+          "sha256": "8a19f71ada7cad59343cad6585d43daae3d62e869f5e998c69751e4c0d17eea1"
+        },
+        {
+          "path": "hw15_experiments/group_b_duration_seed_cross",
+          "sha256": "6373b8d353c47ec22f5c08c4d92d6e4c03af7cef6ec6d36be44dbdc6fd60b25b"
+        }
+      ],
+      "committed": {
+        "path": "hw15_reports/figures/exp3_guidance_spectral_centroid.png",
+        "sha256": "6f332d8c44dbc4bacd10335ddf5aa04f845843a433f2da74a1d7821f779b9c97"
+      },
+      "outputs": {
+        "light": {
+          "path": "exp3_guidance_spectral_centroid.light.svg",
+          "format": "svg",
+          "bytes": 71491,
+          "sha256": "2fe26bf2dc44494ac4c63843ad4752def77ee8cef71e66285dea6bb1a78f42f3",
+          "css_px": [
+            853,
+            472
+          ]
+        },
+        "dark": {
+          "path": "exp3_guidance_spectral_centroid.dark.svg",
+          "format": "svg",
+          "bytes": 71491,
+          "sha256": "1f716117d3e8907382eab3c8cc32b86ce0cf1782200ddcab073da716a6f1023c",
+          "css_px": [
+            853,
+            472
+          ]
+        }
+      },
+      "check": {
+        "arrays_same_as_plain_run": true,
+        "series": 6,
+        "arrays_sha256": "47cd505ec36eb7e168c6f6e3bd0c7ad50487a5650e7b073577b77a05e074a243",
+        "series_sha256": [
+          "f09e3a6dcefabe28",
+          "6b11d14679f6d2a0",
+          "7ff8c7a00accd4f4",
+          "f0bb9d42514e905a",
+          "79de9713066d0c63",
+          "300eee776ef01853"
+        ],
+        "details": {
+          "light": "same",
+          "dark": "same",
+          "light_before_restyle": "same",
+          "dark_before_restyle": "same",
+          "light_legend_entries_match_series": "same as plain",
+          "dark_legend_entries_match_series": "same as plain"
+        },
+        "plain_rerun_vs_committed": {
+          "same_size": true,
+          "identical": true,
+          "pixels_differing_pct": 0.0,
+          "pixels_differing_over_8_levels_pct": 0.0
+        }
+      },
+      "roles": {
+        "#2f6fed": "accent",
+        "#e74c3c": "s1",
+        "#2ecc71": "s2"
+      },
+      "note": "AudioLDM 2 takes the chapter's ink, AudioLDM the book's ink, and MusicLDM gray; each band keeps its line's color at the original 15% opacity. The other experiment CSVs are read only for the run dates in the pipeline labels.",
+      "source_sha256": "5d92db4d47bb4d073bd28405c6ce52c2a350b4e66aa5e24d37199235441527d6"
+    }
+  ]
+}

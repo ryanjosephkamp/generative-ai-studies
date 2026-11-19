@@ -1,0 +1,16 @@
+\section{Img2img}\label{sec:img2img}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\caption{Img2img with the toy-astronaut photo (sweep 2A), means of seeds 42, 123, and 456, measured on the March images (not in the repository): change from the input photo, SSIM with it, and change from the same seed's output at strength 1.0. Change is the mean absolute pixel difference (0 to 255) at 1024 pixels.}
+\label{tab:img2img}
+\input{table_img2img.tex}
+\end{table}
+
+Strength moves the output away from the input photo gradually (Table~\ref{tab:img2img}). The change from the photo grows from \N{i2i_d01} at strength 0.1 to \N{i2i_d10} at 1.0. SSIM falls fastest between 0.4 and 0.7, from \N{i2i_s04} to \N{i2i_s07}; by eye, that is where the photo's texture gives way to the prompt's stylized look, with a jungle background by 0.6 or 0.7; the colder palette is there from the lowest strengths. The layout lasts longer than the look. By eye, for seeds 42 and 123, the three toy figures stay where they are through strength 0.6; at 0.7, seed 42 keeps all three and seed 123 loses one, and a new composition appears at 0.8 (seed 42) or 0.9 (seed 123). At 1.0, by eye, the output is a teal astronaut scene unrelated to the photo's layout. The distance to the 1.0 output shows the same: outputs at 0.7 are still far from it (\N{i2i_to1_07}), and those at 0.9 are close to it (\N{i2i_to1_09}). At 0.1, the output is nearly the photo (SSIM \N{i2i_s01}).
+
+Where img2img gives way depends on the input and the prompt; the dog photo also ran at 512 pixels, so for it, the input and the size changed together. By eye, at seed 42, the dog is already an astronaut at strength 0.5 (sweep 2C), and with the prompt ``jungle scene'' in place of the default (sweep 2B), the toys become bird-like creatures by 0.7, while the longest prompt keeps the astronauts. At 0.9, the dog-photo and toy-photo outputs are still far apart: a change of \N{i2i_dog_vs_toy_09} between them at 512 pixels, against \N{i2i_photos} between the two photos.
+
+Time is linear in the steps that run: \N{i2i_icpt}~s plus \N{i2i_slope}~s per step, where the steps are int(50 $\times$ strength), from \N{i2i_t01}~s at strength 0.1 to \N{i2i_t10}~s at 1.0 ($R^2$ = \N{i2i_r2}, fitted on the 30 runs of sweep 2A at 1024 pixels). The 512-pixel dog-photo runs are \N{i2i_dog_faster_lo} to \N{i2i_dog_faster_hi}~s faster than that line predicts.

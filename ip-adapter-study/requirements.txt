@@ -1,0 +1,31 @@
+# Python 3.12. The runs used Google Colab GPUs, where library versions were not logged.
+# These pins are the environment installed for this project on April 1, 2026, the day of the runs;
+# it also produced the tables in hw13_experiments/measures/.
+
+# --- Deep learning framework ---
+torch==2.11.0
+
+# --- Hugging Face ecosystem ---
+diffusers==0.37.1
+transformers==4.57.6
+accelerate==1.13.0
+safetensors==0.7.0
+datasets==4.8.4
+torchcodec==0.11.0
+sentencepiece==0.2.1
+
+# --- Audio ---
+soundfile==0.13.1
+librosa==0.11.0
+
+# --- ASR evaluation ---
+jiwer==4.0.0
+
+# --- Images, analysis, and figures ---
+Pillow==12.2.0
+numpy==2.4.4
+scipy==1.17.1
+pandas==3.0.2
+scikit-image==0.26.0
+matplotlib==3.10.8
+

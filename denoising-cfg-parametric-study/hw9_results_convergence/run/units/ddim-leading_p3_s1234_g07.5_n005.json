@@ -1,0 +1,38 @@
+{
+  "id": "ddim-leading_p3_s1234_g07.5_n005",
+  "arm": "ddim-leading",
+  "scheduler": "ddim",
+  "spacing": "leading",
+  "prompt_index": 3,
+  "prompt": "A close-up photo of a ceramic teapot on a wooden table",
+  "seed": 1234,
+  "guidance": 7.5,
+  "steps": 5,
+  "timesteps": [
+    801,
+    601,
+    401,
+    201,
+    1
+  ],
+  "unet_passes": 5,
+  "unet_seconds": 0.2768,
+  "seconds": 0.4637,
+  "metrics": {
+    "num_inference_steps": 5,
+    "guidance_scale": 7.5,
+    "mean_pixel": 0.412779,
+    "std_pixel": 0.196513,
+    "saturation_pct": 0.0038,
+    "dynamic_range": 0.969971,
+    "colorfulness": 0.036097,
+    "entropy": 7.4129,
+    "generation_time_sec": 0.355
+  },
+  "files": {
+    "images/ddim-leading_p3_s1234_g07.5_n005.png": 465513,
+    "latents/ddim-leading_p3_s1234_g07.5_n005.npy": 32896
+  },
+  "session": "20261111_200927",
+  "finished": "2026-11-11T20:39:48"
+}

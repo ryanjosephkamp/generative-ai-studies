@@ -1,0 +1,11 @@
+\section{Limitations}
+
+\begin{itemize}
+\item Three seeds per setting and one setting varied at a time, so no interaction was measured, and only large or very consistent effects can stand out from seed variation.
+\item No measure of quality, musical structure as heard, or fit to the prompt. A CLAP score between each clip and its prompt would give an embedding similarity, a proxy for prompt fit (not quality), without reference audio; it was not computed, and it could favor pipelines that condition on a CLAP model like the scorer.
+\item The pipelines ran at their own defaults, so comparisons across pipelines mix the model with steps, length, and guidance. The two runs used different GPUs, and the April run logged neither the GPU type nor the library versions.
+\item AudioLDM~2 and AudioLDM were not rerun, so nothing checks them under the pinned versions in \texttt{requirements.txt} or in float32. Under those versions, the runner cannot run AudioLDM~2, whose CLAP step it does not patch (Section~\ref{sec:fix}). April's AudioLDM~2 clips rest on unlogged library versions, and whether their CLAP embedding was normalized is not known.
+\item The reproduction check covers one MusicLDM clip, and the April patch's own code is not in the repository; the runner reproduces it with its normalization turned off.
+\item The centroid averages frames without weighting them by energy, which matters for AudioLDM's clips with quiet stretches. The pulse indicator was checked only on a click train and noise.
+\item The only by-eye statements are about the spectrograms and waveforms in Fig.~\ref{fig:fix}, which show four clips with one seed.
+\end{itemize}

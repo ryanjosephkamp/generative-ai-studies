@@ -1,0 +1,263 @@
+
+============================================================
+[SESSION START] 2026-03-29T23:05:49.904034
+============================================================
+[GROUP E] Started: 2026-03-29 23:05:49
+[GROUP E] CUDA available: True
+[GROUP E] GPU: NVIDIA H100 80GB HBM3
+[GROUP E] VRAM: 85.0 GB
+[GROUP E] Experiments dir: /content/drive/MyDrive/kamp_hw12/hw12_experiments
+
+✅ Modules imported, console capture started.
+
+============================================================
+[GROUP E] Loading SD v1.5 (LEDITS++)...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:94: UserWarning: 
+The secret `HF_TOKEN` does not exist in your Colab secrets.
+To authenticate with the Hugging Face Hub, create a token in your settings tab (https://huggingface.co/settings/tokens), set it as secret in your Google Colab and restart your session.
+You will be able to reuse this secret in all of your notebooks.
+Please note that authentication is recommended but still optional to access public models or datasets.
+  warnings.warn(
+[GROUP E] Model loaded.
+
+[GROUP E] Exp 1: GA17E Baseline
+[TIMER] GA17E inversion skip=0.2 steps=50: 3.233s
+[TIMER] GA17E editing prompt='['glasses']': 2.532s
+[IMG] ga17e_baseline_skip0.20_seed42.png: ga17e_baseline_skip0.20_seed42.png (369.3 KB)
+
+[GROUP E] Exp 6: LEDITS++ parameter sweeps
+[CSV] Initialized: /content/drive/MyDrive/kamp_hw12/hw12_experiments/exp6_ga17e_ledits/exp6_ga17e_ledits.csv
+  [6A] Skip sweep: 7 values x 3 seeds
+[TIMER] GA17E inversion skip=0.0 steps=50: 1.325s
+[TIMER] GA17E editing prompt='['glasses']': 1.520s
+[IMG] ga17e_6a_skip0.0_skip0.00_seed42.png: ga17e_6a_skip0.0_skip0.00_seed42.png (369.8 KB)
+[TIMER] GA17E inversion skip=0.0 steps=50: 1.364s
+[TIMER] GA17E editing prompt='['glasses']': 1.540s
+[IMG] ga17e_6a_skip0.0_skip0.00_seed123.png: ga17e_6a_skip0.0_skip0.00_seed123.png (369.3 KB)
+[TIMER] GA17E inversion skip=0.0 steps=50: 1.308s
+[TIMER] GA17E editing prompt='['glasses']': 1.505s
+[IMG] ga17e_6a_skip0.0_skip0.00_seed456.png: ga17e_6a_skip0.0_skip0.00_seed456.png (367.7 KB)
+[TIMER] GA17E inversion skip=0.1 steps=50: 1.323s
+[TIMER] GA17E editing prompt='['glasses']': 1.512s
+[IMG] ga17e_6a_skip0.1_skip0.10_seed42.png: ga17e_6a_skip0.1_skip0.10_seed42.png (369.8 KB)
+[TIMER] GA17E inversion skip=0.1 steps=50: 1.343s
+[TIMER] GA17E editing prompt='['glasses']': 1.469s
+[IMG] ga17e_6a_skip0.1_skip0.10_seed123.png: ga17e_6a_skip0.1_skip0.10_seed123.png (368.7 KB)
+[TIMER] GA17E inversion skip=0.1 steps=50: 1.347s
+[TIMER] GA17E editing prompt='['glasses']': 1.511s
+[IMG] ga17e_6a_skip0.1_skip0.10_seed456.png: ga17e_6a_skip0.1_skip0.10_seed456.png (370.6 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.314s
+[TIMER] GA17E editing prompt='['glasses']': 1.478s
+[IMG] ga17e_6a_skip0.2_skip0.20_seed42.png: ga17e_6a_skip0.2_skip0.20_seed42.png (368.6 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.334s
+[TIMER] GA17E editing prompt='['glasses']': 1.500s
+[IMG] ga17e_6a_skip0.2_skip0.20_seed123.png: ga17e_6a_skip0.2_skip0.20_seed123.png (369.0 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.329s
+[TIMER] GA17E editing prompt='['glasses']': 1.514s
+[IMG] ga17e_6a_skip0.2_skip0.20_seed456.png: ga17e_6a_skip0.2_skip0.20_seed456.png (369.1 KB)
+[TIMER] GA17E inversion skip=0.3 steps=50: 1.378s
+[TIMER] GA17E editing prompt='['glasses']': 1.530s
+[IMG] ga17e_6a_skip0.3_skip0.30_seed42.png: ga17e_6a_skip0.3_skip0.30_seed42.png (370.3 KB)
+[TIMER] GA17E inversion skip=0.3 steps=50: 1.326s
+[TIMER] GA17E editing prompt='['glasses']': 1.511s
+[IMG] ga17e_6a_skip0.3_skip0.30_seed123.png: ga17e_6a_skip0.3_skip0.30_seed123.png (368.6 KB)
+[TIMER] GA17E inversion skip=0.3 steps=50: 1.275s
+[TIMER] GA17E editing prompt='['glasses']': 1.501s
+[IMG] ga17e_6a_skip0.3_skip0.30_seed456.png: ga17e_6a_skip0.3_skip0.30_seed456.png (369.7 KB)
+[TIMER] GA17E inversion skip=0.4 steps=50: 1.302s
+[TIMER] GA17E editing prompt='['glasses']': 1.482s
+[IMG] ga17e_6a_skip0.4_skip0.40_seed42.png: ga17e_6a_skip0.4_skip0.40_seed42.png (369.4 KB)
+[TIMER] GA17E inversion skip=0.4 steps=50: 1.388s
+[TIMER] GA17E editing prompt='['glasses']': 1.522s
+[IMG] ga17e_6a_skip0.4_skip0.40_seed123.png: ga17e_6a_skip0.4_skip0.40_seed123.png (369.7 KB)
+[TIMER] GA17E inversion skip=0.4 steps=50: 1.335s
+[TIMER] GA17E editing prompt='['glasses']': 1.484s
+[IMG] ga17e_6a_skip0.4_skip0.40_seed456.png: ga17e_6a_skip0.4_skip0.40_seed456.png (369.0 KB)
+[TIMER] GA17E inversion skip=0.5 steps=50: 1.294s
+[TIMER] GA17E editing prompt='['glasses']': 1.503s
+[IMG] ga17e_6a_skip0.5_skip0.50_seed42.png: ga17e_6a_skip0.5_skip0.50_seed42.png (370.3 KB)
+[TIMER] GA17E inversion skip=0.5 steps=50: 1.300s
+[TIMER] GA17E editing prompt='['glasses']': 1.496s
+[IMG] ga17e_6a_skip0.5_skip0.50_seed123.png: ga17e_6a_skip0.5_skip0.50_seed123.png (368.6 KB)
+[TIMER] GA17E inversion skip=0.5 steps=50: 1.440s
+[TIMER] GA17E editing prompt='['glasses']': 1.529s
+[IMG] ga17e_6a_skip0.5_skip0.50_seed456.png: ga17e_6a_skip0.5_skip0.50_seed456.png (369.6 KB)
+[TIMER] GA17E inversion skip=0.6 steps=50: 1.398s
+[TIMER] GA17E editing prompt='['glasses']': 1.535s
+[IMG] ga17e_6a_skip0.6_skip0.60_seed42.png: ga17e_6a_skip0.6_skip0.60_seed42.png (369.8 KB)
+[TIMER] GA17E inversion skip=0.6 steps=50: 1.393s
+[TIMER] GA17E editing prompt='['glasses']': 1.568s
+[IMG] ga17e_6a_skip0.6_skip0.60_seed123.png: ga17e_6a_skip0.6_skip0.60_seed123.png (369.4 KB)
+[TIMER] GA17E inversion skip=0.6 steps=50: 1.393s
+[TIMER] GA17E editing prompt='['glasses']': 1.573s
+[IMG] ga17e_6a_skip0.6_skip0.60_seed456.png: ga17e_6a_skip0.6_skip0.60_seed456.png (370.1 KB)
+  [6B] Inversion steps sweep: 6 values x 2 seeds
+[TIMER] GA17E inversion skip=0.2 steps=10: 0.339s
+[TIMER] GA17E editing prompt='['glasses']': 0.372s
+[IMG] ga17e_6b_inv10_skip0.20_seed42.png: ga17e_6b_inv10_skip0.20_seed42.png (363.8 KB)
+[TIMER] GA17E inversion skip=0.2 steps=10: 0.334s
+[TIMER] GA17E editing prompt='['glasses']': 0.362s
+[IMG] ga17e_6b_inv10_skip0.20_seed123.png: ga17e_6b_inv10_skip0.20_seed123.png (363.3 KB)
+[TIMER] GA17E inversion skip=0.2 steps=20: 0.593s
+[TIMER] GA17E editing prompt='['glasses']': 0.651s
+[IMG] ga17e_6b_inv20_skip0.20_seed42.png: ga17e_6b_inv20_skip0.20_seed42.png (366.1 KB)
+[TIMER] GA17E inversion skip=0.2 steps=20: 0.571s
+[TIMER] GA17E editing prompt='['glasses']': 0.644s
+[IMG] ga17e_6b_inv20_skip0.20_seed123.png: ga17e_6b_inv20_skip0.20_seed123.png (366.6 KB)
+[TIMER] GA17E inversion skip=0.2 steps=30: 0.829s
+[TIMER] GA17E editing prompt='['glasses']': 0.950s
+[IMG] ga17e_6b_inv30_skip0.20_seed42.png: ga17e_6b_inv30_skip0.20_seed42.png (368.7 KB)
+[TIMER] GA17E inversion skip=0.2 steps=30: 0.831s
+[TIMER] GA17E editing prompt='['glasses']': 0.942s
+[IMG] ga17e_6b_inv30_skip0.20_seed123.png: ga17e_6b_inv30_skip0.20_seed123.png (368.3 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.372s
+[TIMER] GA17E editing prompt='['glasses']': 1.545s
+[IMG] ga17e_6b_inv50_skip0.20_seed42.png: ga17e_6b_inv50_skip0.20_seed42.png (369.2 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.411s
+[TIMER] GA17E editing prompt='['glasses']': 1.530s
+[IMG] ga17e_6b_inv50_skip0.20_seed123.png: ga17e_6b_inv50_skip0.20_seed123.png (370.0 KB)
+[TIMER] GA17E inversion skip=0.2 steps=75: 1.967s
+[TIMER] GA17E editing prompt='['glasses']': 2.260s
+[IMG] ga17e_6b_inv75_skip0.20_seed42.png: ga17e_6b_inv75_skip0.20_seed42.png (370.6 KB)
+[TIMER] GA17E inversion skip=0.2 steps=75: 2.006s
+[TIMER] GA17E editing prompt='['glasses']': 2.280s
+[IMG] ga17e_6b_inv75_skip0.20_seed123.png: ga17e_6b_inv75_skip0.20_seed123.png (369.8 KB)
+[TIMER] GA17E inversion skip=0.2 steps=100: 2.718s
+[TIMER] GA17E editing prompt='['glasses']': 2.972s
+[IMG] ga17e_6b_inv100_skip0.20_seed42.png: ga17e_6b_inv100_skip0.20_seed42.png (370.9 KB)
+[TIMER] GA17E inversion skip=0.2 steps=100: 2.697s
+[TIMER] GA17E editing prompt='['glasses']': 3.002s
+[IMG] ga17e_6b_inv100_skip0.20_seed123.png: ga17e_6b_inv100_skip0.20_seed123.png (370.3 KB)
+  [6C] Edit guidance scale: 7 values x 2 seeds
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.358s
+[TIMER] GA17E editing prompt='['glasses']': 1.527s
+[IMG] ga17e_6c_egs0.5_skip0.20_seed42.png: ga17e_6c_egs0.5_skip0.20_seed42.png (370.0 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.362s
+[TIMER] GA17E editing prompt='['glasses']': 1.503s
+[IMG] ga17e_6c_egs0.5_skip0.20_seed123.png: ga17e_6c_egs0.5_skip0.20_seed123.png (370.2 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.317s
+[TIMER] GA17E editing prompt='['glasses']': 1.513s
+[IMG] ga17e_6c_egs1.0_skip0.20_seed42.png: ga17e_6c_egs1.0_skip0.20_seed42.png (370.6 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.284s
+[TIMER] GA17E editing prompt='['glasses']': 1.457s
+[IMG] ga17e_6c_egs1.0_skip0.20_seed123.png: ga17e_6c_egs1.0_skip0.20_seed123.png (369.0 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.377s
+[TIMER] GA17E editing prompt='['glasses']': 1.517s
+[IMG] ga17e_6c_egs1.5_skip0.20_seed42.png: ga17e_6c_egs1.5_skip0.20_seed42.png (369.0 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.328s
+[TIMER] GA17E editing prompt='['glasses']': 1.494s
+[IMG] ga17e_6c_egs1.5_skip0.20_seed123.png: ga17e_6c_egs1.5_skip0.20_seed123.png (369.9 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.337s
+[TIMER] GA17E editing prompt='['glasses']': 1.523s
+[IMG] ga17e_6c_egs2.0_skip0.20_seed42.png: ga17e_6c_egs2.0_skip0.20_seed42.png (368.7 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.359s
+[TIMER] GA17E editing prompt='['glasses']': 1.539s
+[IMG] ga17e_6c_egs2.0_skip0.20_seed123.png: ga17e_6c_egs2.0_skip0.20_seed123.png (368.5 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.394s
+[TIMER] GA17E editing prompt='['glasses']': 1.545s
+[IMG] ga17e_6c_egs3.0_skip0.20_seed42.png: ga17e_6c_egs3.0_skip0.20_seed42.png (368.9 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.371s
+[TIMER] GA17E editing prompt='['glasses']': 1.521s
+[IMG] ga17e_6c_egs3.0_skip0.20_seed123.png: ga17e_6c_egs3.0_skip0.20_seed123.png (368.4 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.347s
+[TIMER] GA17E editing prompt='['glasses']': 1.512s
+[IMG] ga17e_6c_egs5.0_skip0.20_seed42.png: ga17e_6c_egs5.0_skip0.20_seed42.png (370.1 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.343s
+[TIMER] GA17E editing prompt='['glasses']': 1.539s
+[IMG] ga17e_6c_egs5.0_skip0.20_seed123.png: ga17e_6c_egs5.0_skip0.20_seed123.png (369.0 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.354s
+[TIMER] GA17E editing prompt='['glasses']': 1.499s
+[IMG] ga17e_6c_egs8.0_skip0.20_seed42.png: ga17e_6c_egs8.0_skip0.20_seed42.png (368.2 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.299s
+[TIMER] GA17E editing prompt='['glasses']': 1.481s
+[IMG] ga17e_6c_egs8.0_skip0.20_seed123.png: ga17e_6c_egs8.0_skip0.20_seed123.png (370.7 KB)
+  [6D] Edit threshold sweep: 5 values x 2 seeds
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.319s
+[TIMER] GA17E editing prompt='['glasses']': 1.498s
+[IMG] ga17e_6d_t0.75_skip0.20_seed42.png: ga17e_6d_t0.75_skip0.20_seed42.png (370.2 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.357s
+[TIMER] GA17E editing prompt='['glasses']': 1.538s
+[IMG] ga17e_6d_t0.75_skip0.20_seed123.png: ga17e_6d_t0.75_skip0.20_seed123.png (368.5 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.406s
+[TIMER] GA17E editing prompt='['glasses']': 1.528s
+[IMG] ga17e_6d_t0.85_skip0.20_seed42.png: ga17e_6d_t0.85_skip0.20_seed42.png (369.7 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.350s
+[TIMER] GA17E editing prompt='['glasses']': 1.518s
+[IMG] ga17e_6d_t0.85_skip0.20_seed123.png: ga17e_6d_t0.85_skip0.20_seed123.png (369.6 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.322s
+[TIMER] GA17E editing prompt='['glasses']': 1.496s
+[IMG] ga17e_6d_t0.9_skip0.20_seed42.png: ga17e_6d_t0.9_skip0.20_seed42.png (369.2 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.346s
+[TIMER] GA17E editing prompt='['glasses']': 1.531s
+[IMG] ga17e_6d_t0.9_skip0.20_seed123.png: ga17e_6d_t0.9_skip0.20_seed123.png (368.6 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.347s
+[TIMER] GA17E editing prompt='['glasses']': 1.494s
+[IMG] ga17e_6d_t0.95_skip0.20_seed42.png: ga17e_6d_t0.95_skip0.20_seed42.png (369.7 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.324s
+[TIMER] GA17E editing prompt='['glasses']': 1.499s
+[IMG] ga17e_6d_t0.95_skip0.20_seed123.png: ga17e_6d_t0.95_skip0.20_seed123.png (369.6 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.303s
+[TIMER] GA17E editing prompt='['glasses']': 1.481s
+[IMG] ga17e_6d_t0.99_skip0.20_seed42.png: ga17e_6d_t0.99_skip0.20_seed42.png (370.3 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.352s
+[TIMER] GA17E editing prompt='['glasses']': 1.506s
+[IMG] ga17e_6d_t0.99_skip0.20_seed123.png: ga17e_6d_t0.99_skip0.20_seed123.png (371.6 KB)
+  [6E] Reconstruction fidelity: 6 skip values
+[TIMER] GA17E inversion skip=0.0 steps=50: 1.351s
+[TIMER] GA17E editing prompt='[]': 1.330s
+[IMG] ga17e_6e_recon_skip0.0_skip0.00_seed42.png: ga17e_6e_recon_skip0.0_skip0.00_seed42.png (371.7 KB)
+[TIMER] GA17E inversion skip=0.1 steps=50: 1.306s
+[TIMER] GA17E editing prompt='[]': 1.343s
+[IMG] ga17e_6e_recon_skip0.1_skip0.10_seed42.png: ga17e_6e_recon_skip0.1_skip0.10_seed42.png (370.7 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.299s
+[TIMER] GA17E editing prompt='[]': 1.353s
+[IMG] ga17e_6e_recon_skip0.2_skip0.20_seed42.png: ga17e_6e_recon_skip0.2_skip0.20_seed42.png (370.2 KB)
+[TIMER] GA17E inversion skip=0.3 steps=50: 1.373s
+[TIMER] GA17E editing prompt='[]': 1.326s
+[IMG] ga17e_6e_recon_skip0.3_skip0.30_seed42.png: ga17e_6e_recon_skip0.3_skip0.30_seed42.png (371.7 KB)
+[TIMER] GA17E inversion skip=0.4 steps=50: 1.354s
+[TIMER] GA17E editing prompt='[]': 1.363s
+[IMG] ga17e_6e_recon_skip0.4_skip0.40_seed42.png: ga17e_6e_recon_skip0.4_skip0.40_seed42.png (371.3 KB)
+[TIMER] GA17E inversion skip=0.5 steps=50: 1.312s
+[TIMER] GA17E editing prompt='[]': 1.345s
+[IMG] ga17e_6e_recon_skip0.5_skip0.50_seed42.png: ga17e_6e_recon_skip0.5_skip0.50_seed42.png (371.6 KB)
+
+[GROUP E] Exp 7: Seed sensitivity (GA17E)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.334s
+[TIMER] GA17E editing prompt='['glasses']': 1.497s
+[IMG] ga17e_seed_skip0.20_seed42.png: ga17e_seed_skip0.20_seed42.png (368.9 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.340s
+[TIMER] GA17E editing prompt='['glasses']': 1.529s
+[IMG] ga17e_seed_skip0.20_seed123.png: ga17e_seed_skip0.20_seed123.png (368.9 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.364s
+[TIMER] GA17E editing prompt='['glasses']': 1.469s
+[IMG] ga17e_seed_skip0.20_seed456.png: ga17e_seed_skip0.20_seed456.png (368.9 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.288s
+[TIMER] GA17E editing prompt='['glasses']': 1.510s
+[IMG] ga17e_seed_skip0.20_seed789.png: ga17e_seed_skip0.20_seed789.png (369.3 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.348s
+[TIMER] GA17E editing prompt='['glasses']': 1.525s
+[IMG] ga17e_seed_skip0.20_seed1024.png: ga17e_seed_skip0.20_seed1024.png (369.3 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.330s
+[TIMER] GA17E editing prompt='['glasses']': 1.509s
+[IMG] ga17e_seed_skip0.20_seed2048.png: ga17e_seed_skip0.20_seed2048.png (368.2 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.380s
+[TIMER] GA17E editing prompt='['glasses']': 1.515s
+[IMG] ga17e_seed_skip0.20_seed3000.png: ga17e_seed_skip0.20_seed3000.png (369.5 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.327s
+[TIMER] GA17E editing prompt='['glasses']': 1.502s
+[IMG] ga17e_seed_skip0.20_seed4096.png: ga17e_seed_skip0.20_seed4096.png (368.5 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.363s
+[TIMER] GA17E editing prompt='['glasses']': 1.524s
+[IMG] ga17e_seed_skip0.20_seed5555.png: ga17e_seed_skip0.20_seed5555.png (369.1 KB)
+[TIMER] GA17E inversion skip=0.2 steps=50: 1.304s
+[TIMER] GA17E editing prompt='['glasses']': 1.525s
+[IMG] ga17e_seed_skip0.20_seed9999.png: ga17e_seed_skip0.20_seed9999.png (369.2 KB)
+[VRAM] Unloaded: SD v1.5 (LEDITS++)
+[GROUP E] Complete.
+
+✅ Group E execution complete: 2026-03-29 23:09:56
+
+============================================================
+[SESSION END] 2026-03-29T23:09:56.895981
+============================================================

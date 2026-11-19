@@ -1,0 +1,52 @@
+/* The batch-gauge plate (chapter I): Experiment 1's logged losses over a printer's line gauge. */
+[data-demo="batch-gauge"] .bg { font: 400 0.95rem/1.5 var(--serif); color: var(--ink); }
+[data-demo="batch-gauge"] .bg p { hyphens: manual; -webkit-hyphens: manual; }
+[data-demo="batch-gauge"] .bg-fail { font: 400 0.9rem/1.4 var(--serif); color: var(--ink-2); padding: 24px 0; }
+
+/* the count, as a two-way switch, and the sweep */
+[data-demo="batch-gauge"] .bg-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; }
+[data-demo="batch-gauge"] .bg-modes { display: flex; }
+[data-demo="batch-gauge"] .bg-modes button, [data-demo="batch-gauge"] .bg-play { min-height: 40px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 0; background: transparent; color: var(--ink); font: 500 0.8rem/1 var(--type); cursor: pointer; }
+[data-demo="batch-gauge"] .bg-modes button + button { border-left: 0; }
+[data-demo="batch-gauge"] .bg-modes button[aria-checked="true"], [data-demo="batch-gauge"] .bg-play[aria-pressed="true"] { background: var(--ink); color: var(--paper-2); }
+[data-demo="batch-gauge"] .bg-play { min-width: 76px; }
+[data-demo="batch-gauge"] .bg-modes button:focus-visible, [data-demo="batch-gauge"] .bg-play:focus-visible, [data-demo="batch-gauge"] .bg-cv:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+[data-demo="batch-gauge"] .bg-axis { margin: 0 0 10px; font: italic 400 0.9rem/1.45 var(--serif); color: var(--ink-2); }
+
+/* the curves and the gauge */
+[data-demo="batch-gauge"] .bg-yl { margin: 0; padding-top: 6px; border-top: 2px solid var(--ink); font: 700 0.74rem/1.2 var(--fat); font-variation-settings: "opsz" 14; color: var(--ink-2); }
+[data-demo="batch-gauge"] .bg-gauge, [data-demo="batch-gauge"] .bg-key { margin: 4px 0 0; font: 400 0.8rem/1.4 var(--serif); color: var(--ink-2); }
+[data-demo="batch-gauge"] .bg-still { margin: 0 0 8px; font: italic 400 0.88rem/1.45 var(--serif); color: var(--ink-2); }
+[data-demo="batch-gauge"] .bg-cv { display: block; width: 100%; touch-action: pan-y; cursor: ew-resize; }
+
+/* the readout: one row per run, numbers in tabular figures */
+[data-demo="batch-gauge"] .bg-read { width: 100%; margin-top: 12px; border-collapse: collapse; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+[data-demo="batch-gauge"] .bg-read th, [data-demo="batch-gauge"] .bg-read td { padding: 5px 6px; text-align: right; white-space: nowrap; }
+[data-demo="batch-gauge"] .bg-read thead th { font: 700 0.74rem/1.2 var(--fat); font-variation-settings: "opsz" 14; vertical-align: bottom; border-bottom: 1px solid var(--rule-2); white-space: normal; }
+[data-demo="batch-gauge"] .bg-read tbody th { font: 800 1rem/1 var(--fat); text-align: left; }
+[data-demo="batch-gauge"] .bg-read tbody th small { display: block; font: 400 0.7rem/1.2 var(--serif); color: var(--ink-2); }
+[data-demo="batch-gauge"] .bg-read td { font: 500 0.8rem/1.2 var(--type); font-variant-numeric: tabular-nums lining-nums; }
+[data-demo="batch-gauge"] .bg-read tbody tr + tr th, [data-demo="batch-gauge"] .bg-read tbody tr + tr td { border-top: 1px solid var(--rule); }
+[data-demo="batch-gauge"] .bg-read tbody tr:last-child th, [data-demo="batch-gauge"] .bg-read tbody tr:last-child td { color: var(--ink-2); }
+[data-demo="batch-gauge"] .bg-read tr[data-kind="over"] td { color: var(--ink-3); }
+[data-demo="batch-gauge"] .bg-sm { display: none; }
+[data-demo="batch-gauge"] .bg-read tbody th small.bg-st { display: none; }
+
+[data-demo="batch-gauge"] .bg-say { margin: 12px 0 0; min-height: 4.6em; font: 400 0.95rem/1.5 var(--serif); }
+[data-demo="batch-gauge"] .bg-ends { margin: 8px 0 0; font: 400 0.84rem/1.45 var(--serif); color: var(--ink-2); }
+[data-demo="batch-gauge"] .bg-checked { margin: 12px 0 0; font: 400 0.76rem/1.4 var(--serif); color: var(--ink-3); }
+
+@media (max-width: 560px) {
+  [data-demo="batch-gauge"] .bg-modes button { padding: 0 10px; }
+  [data-demo="batch-gauge"] .bg-read th, [data-demo="batch-gauge"] .bg-read td { padding: 5px 3px; }
+  [data-demo="batch-gauge"] .bg-read td { font-size: 0.72rem; }
+  [data-demo="batch-gauge"] .bg-read thead th { font-size: 0.66rem; }
+  [data-demo="batch-gauge"] .bg-read .k, [data-demo="batch-gauge"] .bg-read thead th:nth-child(2) { display: none; }
+  [data-demo="batch-gauge"] .bg-read td { font-size: 0.68rem; }
+  /* each header reads in its phone wording here, since the Batch column it refers to is hidden */
+  [data-demo="batch-gauge"] .bg-lg { display: none; }
+  [data-demo="batch-gauge"] .bg-sm { display: inline; }
+  [data-demo="batch-gauge"] .bg-read tbody th small.bg-st:not(:empty) { display: block; }
+  /* the notes under a batch size wrap, so the table's longest readouts fit the plot's width */
+  [data-demo="batch-gauge"] .bg-read tbody th small { white-space: normal; }
+}

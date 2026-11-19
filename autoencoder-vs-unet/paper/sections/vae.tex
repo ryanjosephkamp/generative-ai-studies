@@ -1,0 +1,11 @@
+\section{The VAE and the latent space}
+Decoded from its mean latent, the VAE's clean MSE is \N{vae_mean_rise}\% above the autoencoder's (\N{vae_clean_6} against \N{ae_clean_6}), from one run each, so whether the difference exceeds run-to-run variation is not known. The \N{orig_vae_rise}\% that was originally reported (\N{orig_vae_mse}) comes \N{vae_sampling_share}\% from sampling the latent at test time. Over training, the VAE's Kullback--Leibler term rose from \N{vae_kl1} to \N{vae_kl20} per image while its reconstruction term, summed over pixels, fell from \N{vae_rec1} to \N{vae_rec20}.
+
+In the 2-value latent space (Fig.~\ref{fig:latent}), the VAE's codes are more compact than the autoencoder's: its means span \N{rng_vae1} and \N{rng_vae2} on the two dimensions, and the autoencoder's codes span \N{rng_ae1} and \N{rng_ae2}. Digit separation is similar: a 10-nearest-neighbor classifier reaches \N{knn_vae}\% on the VAE's means and \N{knn_ae}\% on the autoencoder's codes, with silhouette scores~\cite{rousseeuw1987} of \N{sil_vae} and \N{sil_ae}. By eye, the digits 4 and 9 overlap in both. These latent measures come from a re-evaluation not stored in the repository. Nothing here concerns sampling from the prior or interpolation, which were not run.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../hw8_experiments/hw8_results_20260210_202355/figures/latent_space_comparison.png}
+\caption{The 2-value codes of the test images for the autoencoder and the VAE (means), colored by digit.}
+\label{fig:latent}
+\end{figure}

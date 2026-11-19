@@ -1,0 +1,64 @@
+experiment,sub_experiment,script,seed,prompt_raw,content_prompt,style_prompt,weight_content,weight_style,token_emphasis,approximate_scale_factor,num_inference_steps,image_path,generation_time_sec,timestamp
+exp4,4a_---,GA17C,42,a humanoid--- robot eating pasta,,,,,---,0.455,30,exp4_ga17c_compel/ga17c_4a_---_seed42.png,1.621,2026-03-29 21:09:02
+exp4,4a_---,GA17C,123,a humanoid--- robot eating pasta,,,,,---,0.455,30,exp4_ga17c_compel/ga17c_4a_---_seed123.png,1.627,2026-03-29 21:09:04
+exp4,4a_---,GA17C,456,a humanoid--- robot eating pasta,,,,,---,0.455,30,exp4_ga17c_compel/ga17c_4a_---_seed456.png,1.62,2026-03-29 21:09:06
+exp4,4a_--,GA17C,42,a humanoid-- robot eating pasta,,,,,--,0.592,30,exp4_ga17c_compel/ga17c_4a_--_seed42.png,1.622,2026-03-29 21:09:08
+exp4,4a_--,GA17C,123,a humanoid-- robot eating pasta,,,,,--,0.592,30,exp4_ga17c_compel/ga17c_4a_--_seed123.png,1.624,2026-03-29 21:09:10
+exp4,4a_--,GA17C,456,a humanoid-- robot eating pasta,,,,,--,0.592,30,exp4_ga17c_compel/ga17c_4a_--_seed456.png,1.627,2026-03-29 21:09:12
+exp4,4a_-,GA17C,42,a humanoid- robot eating pasta,,,,,-,0.769,30,exp4_ga17c_compel/ga17c_4a_-_seed42.png,1.623,2026-03-29 21:09:14
+exp4,4a_-,GA17C,123,a humanoid- robot eating pasta,,,,,-,0.769,30,exp4_ga17c_compel/ga17c_4a_-_seed123.png,1.629,2026-03-29 21:09:16
+exp4,4a_-,GA17C,456,a humanoid- robot eating pasta,,,,,-,0.769,30,exp4_ga17c_compel/ga17c_4a_-_seed456.png,1.62,2026-03-29 21:09:19
+exp4,4a_baseline,GA17C,42,a humanoid robot eating pasta,,,,,baseline,1.0,30,exp4_ga17c_compel/ga17c_4a_baseline_seed42.png,1.623,2026-03-29 21:09:21
+exp4,4a_baseline,GA17C,123,a humanoid robot eating pasta,,,,,baseline,1.0,30,exp4_ga17c_compel/ga17c_4a_baseline_seed123.png,1.618,2026-03-29 21:09:23
+exp4,4a_baseline,GA17C,456,a humanoid robot eating pasta,,,,,baseline,1.0,30,exp4_ga17c_compel/ga17c_4a_baseline_seed456.png,1.623,2026-03-29 21:09:25
+exp4,4a_+,GA17C,42,a humanoid+ robot eating pasta,,,,,+,1.3,30,exp4_ga17c_compel/ga17c_4a_+_seed42.png,1.619,2026-03-29 21:09:27
+exp4,4a_+,GA17C,123,a humanoid+ robot eating pasta,,,,,+,1.3,30,exp4_ga17c_compel/ga17c_4a_+_seed123.png,1.621,2026-03-29 21:09:29
+exp4,4a_+,GA17C,456,a humanoid+ robot eating pasta,,,,,+,1.3,30,exp4_ga17c_compel/ga17c_4a_+_seed456.png,1.62,2026-03-29 21:09:31
+exp4,4a_++,GA17C,42,a humanoid++ robot eating pasta,,,,,++,1.69,30,exp4_ga17c_compel/ga17c_4a_++_seed42.png,1.624,2026-03-29 21:09:33
+exp4,4a_++,GA17C,123,a humanoid++ robot eating pasta,,,,,++,1.69,30,exp4_ga17c_compel/ga17c_4a_++_seed123.png,1.622,2026-03-29 21:09:35
+exp4,4a_++,GA17C,456,a humanoid++ robot eating pasta,,,,,++,1.69,30,exp4_ga17c_compel/ga17c_4a_++_seed456.png,1.622,2026-03-29 21:09:37
+exp4,4a_+++,GA17C,42,a humanoid+++ robot eating pasta,,,,,+++,2.197,30,exp4_ga17c_compel/ga17c_4a_+++_seed42.png,1.622,2026-03-29 21:09:39
+exp4,4a_+++,GA17C,123,a humanoid+++ robot eating pasta,,,,,+++,2.197,30,exp4_ga17c_compel/ga17c_4a_+++_seed123.png,1.615,2026-03-29 21:09:41
+exp4,4a_+++,GA17C,456,a humanoid+++ robot eating pasta,,,,,+++,2.197,30,exp4_ga17c_compel/ga17c_4a_+++_seed456.png,1.621,2026-03-29 21:09:43
+exp4,4a_++++,GA17C,42,a humanoid++++ robot eating pasta,,,,,++++,2.856,30,exp4_ga17c_compel/ga17c_4a_++++_seed42.png,1.62,2026-03-29 21:09:45
+exp4,4a_++++,GA17C,123,a humanoid++++ robot eating pasta,,,,,++++,2.856,30,exp4_ga17c_compel/ga17c_4a_++++_seed123.png,1.623,2026-03-29 21:09:47
+exp4,4a_++++,GA17C,456,a humanoid++++ robot eating pasta,,,,,++++,2.856,30,exp4_ga17c_compel/ga17c_4a_++++_seed456.png,1.627,2026-03-29 21:09:49
+exp4,4a_+++++,GA17C,42,a humanoid+++++ robot eating pasta,,,,,+++++,3.713,30,exp4_ga17c_compel/ga17c_4a_+++++_seed42.png,1.623,2026-03-29 21:09:51
+exp4,4a_+++++,GA17C,123,a humanoid+++++ robot eating pasta,,,,,+++++,3.713,30,exp4_ga17c_compel/ga17c_4a_+++++_seed123.png,1.62,2026-03-29 21:09:53
+exp4,4a_+++++,GA17C,456,a humanoid+++++ robot eating pasta,,,,,+++++,3.713,30,exp4_ga17c_compel/ga17c_4a_+++++_seed456.png,1.622,2026-03-29 21:09:55
+exp4,4b_w1.0,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(1.0, 0.0)",a humanoid robot eating pasta,a van gogh painting,1.0,0.0,,,30,exp4_ga17c_compel/ga17c_4b_w1.0_seed42.png,1.62,2026-03-29 21:09:57
+exp4,4b_w1.0,GA17C,123,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(1.0, 0.0)",a humanoid robot eating pasta,a van gogh painting,1.0,0.0,,,30,exp4_ga17c_compel/ga17c_4b_w1.0_seed123.png,1.625,2026-03-29 21:09:59
+exp4,4b_w0.9,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.9, 0.1)",a humanoid robot eating pasta,a van gogh painting,0.9,0.1,,,30,exp4_ga17c_compel/ga17c_4b_w0.9_seed42.png,1.623,2026-03-29 21:10:01
+exp4,4b_w0.9,GA17C,123,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.9, 0.1)",a humanoid robot eating pasta,a van gogh painting,0.9,0.1,,,30,exp4_ga17c_compel/ga17c_4b_w0.9_seed123.png,1.621,2026-03-29 21:10:03
+exp4,4b_w0.8,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.8, 0.2)",a humanoid robot eating pasta,a van gogh painting,0.8,0.2,,,30,exp4_ga17c_compel/ga17c_4b_w0.8_seed42.png,1.624,2026-03-29 21:10:06
+exp4,4b_w0.8,GA17C,123,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.8, 0.2)",a humanoid robot eating pasta,a van gogh painting,0.8,0.2,,,30,exp4_ga17c_compel/ga17c_4b_w0.8_seed123.png,1.62,2026-03-29 21:10:08
+exp4,4b_w0.7,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.7, 0.3)",a humanoid robot eating pasta,a van gogh painting,0.7,0.3,,,30,exp4_ga17c_compel/ga17c_4b_w0.7_seed42.png,1.62,2026-03-29 21:10:10
+exp4,4b_w0.7,GA17C,123,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.7, 0.3)",a humanoid robot eating pasta,a van gogh painting,0.7,0.3,,,30,exp4_ga17c_compel/ga17c_4b_w0.7_seed123.png,1.623,2026-03-29 21:10:12
+exp4,4b_w0.6,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.6, 0.4)",a humanoid robot eating pasta,a van gogh painting,0.6,0.4,,,30,exp4_ga17c_compel/ga17c_4b_w0.6_seed42.png,1.62,2026-03-29 21:10:14
+exp4,4b_w0.6,GA17C,123,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.6, 0.4)",a humanoid robot eating pasta,a van gogh painting,0.6,0.4,,,30,exp4_ga17c_compel/ga17c_4b_w0.6_seed123.png,1.618,2026-03-29 21:10:16
+exp4,4b_w0.5,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.5, 0.5)",a humanoid robot eating pasta,a van gogh painting,0.5,0.5,,,30,exp4_ga17c_compel/ga17c_4b_w0.5_seed42.png,1.62,2026-03-29 21:10:18
+exp4,4b_w0.5,GA17C,123,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.5, 0.5)",a humanoid robot eating pasta,a van gogh painting,0.5,0.5,,,30,exp4_ga17c_compel/ga17c_4b_w0.5_seed123.png,1.616,2026-03-29 21:10:20
+exp4,4b_w0.4,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.4, 0.6)",a humanoid robot eating pasta,a van gogh painting,0.4,0.6,,,30,exp4_ga17c_compel/ga17c_4b_w0.4_seed42.png,1.62,2026-03-29 21:10:22
+exp4,4b_w0.4,GA17C,123,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.4, 0.6)",a humanoid robot eating pasta,a van gogh painting,0.4,0.6,,,30,exp4_ga17c_compel/ga17c_4b_w0.4_seed123.png,1.637,2026-03-29 21:10:24
+exp4,4b_w0.3,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.3, 0.7)",a humanoid robot eating pasta,a van gogh painting,0.3,0.7,,,30,exp4_ga17c_compel/ga17c_4b_w0.3_seed42.png,1.622,2026-03-29 21:10:26
+exp4,4b_w0.3,GA17C,123,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.3, 0.7)",a humanoid robot eating pasta,a van gogh painting,0.3,0.7,,,30,exp4_ga17c_compel/ga17c_4b_w0.3_seed123.png,1.624,2026-03-29 21:10:28
+exp4,4b_w0.2,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.2, 0.8)",a humanoid robot eating pasta,a van gogh painting,0.2,0.8,,,30,exp4_ga17c_compel/ga17c_4b_w0.2_seed42.png,1.621,2026-03-29 21:10:30
+exp4,4b_w0.2,GA17C,123,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.2, 0.8)",a humanoid robot eating pasta,a van gogh painting,0.2,0.8,,,30,exp4_ga17c_compel/ga17c_4b_w0.2_seed123.png,1.619,2026-03-29 21:10:32
+exp4,4c_a van _0.8,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.8, 0.2)",a humanoid robot eating pasta,a van gogh painting,0.8,0.2,,,30,exp4_ga17c_compel/ga17c_4c_a van _0.8_seed42.png,1.624,2026-03-29 21:10:35
+exp4,4c_a van _0.8,GA17C,123,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.8, 0.2)",a humanoid robot eating pasta,a van gogh painting,0.8,0.2,,,30,exp4_ga17c_compel/ga17c_4c_a van _0.8_seed123.png,1.622,2026-03-29 21:10:37
+exp4,4c_a van _0.5,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.5, 0.5)",a humanoid robot eating pasta,a van gogh painting,0.5,0.5,,,30,exp4_ga17c_compel/ga17c_4c_a van _0.5_seed42.png,1.623,2026-03-29 21:10:39
+exp4,4c_a van _0.5,GA17C,123,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.5, 0.5)",a humanoid robot eating pasta,a van gogh painting,0.5,0.5,,,30,exp4_ga17c_compel/ga17c_4c_a van _0.5_seed123.png,1.622,2026-03-29 21:10:41
+exp4,4c_a van _0.2,GA17C,42,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.2, 0.8)",a humanoid robot eating pasta,a van gogh painting,0.2,0.8,,,30,exp4_ga17c_compel/ga17c_4c_a van _0.2_seed42.png,1.621,2026-03-29 21:10:43
+exp4,4c_a van _0.2,GA17C,123,"[""a humanoid robot eating pasta"", ""a van gogh painting""].and(0.2, 0.8)",a humanoid robot eating pasta,a van gogh painting,0.2,0.8,,,30,exp4_ga17c_compel/ga17c_4c_a van _0.2_seed123.png,1.621,2026-03-29 21:10:45
+exp4,4c_a penc_0.8,GA17C,42,"[""a humanoid robot eating pasta"", ""a pencil sketch""].and(0.8, 0.2)",a humanoid robot eating pasta,a pencil sketch,0.8,0.2,,,30,exp4_ga17c_compel/ga17c_4c_a penc_0.8_seed42.png,1.644,2026-03-29 21:10:47
+exp4,4c_a penc_0.8,GA17C,123,"[""a humanoid robot eating pasta"", ""a pencil sketch""].and(0.8, 0.2)",a humanoid robot eating pasta,a pencil sketch,0.8,0.2,,,30,exp4_ga17c_compel/ga17c_4c_a penc_0.8_seed123.png,1.628,2026-03-29 21:10:49
+exp4,4c_a penc_0.5,GA17C,42,"[""a humanoid robot eating pasta"", ""a pencil sketch""].and(0.5, 0.5)",a humanoid robot eating pasta,a pencil sketch,0.5,0.5,,,30,exp4_ga17c_compel/ga17c_4c_a penc_0.5_seed42.png,1.628,2026-03-29 21:10:51
+exp4,4c_a penc_0.5,GA17C,123,"[""a humanoid robot eating pasta"", ""a pencil sketch""].and(0.5, 0.5)",a humanoid robot eating pasta,a pencil sketch,0.5,0.5,,,30,exp4_ga17c_compel/ga17c_4c_a penc_0.5_seed123.png,1.618,2026-03-29 21:10:53
+exp4,4c_a penc_0.2,GA17C,42,"[""a humanoid robot eating pasta"", ""a pencil sketch""].and(0.2, 0.8)",a humanoid robot eating pasta,a pencil sketch,0.2,0.8,,,30,exp4_ga17c_compel/ga17c_4c_a penc_0.2_seed42.png,1.621,2026-03-29 21:10:55
+exp4,4c_a penc_0.2,GA17C,123,"[""a humanoid robot eating pasta"", ""a pencil sketch""].and(0.2, 0.8)",a humanoid robot eating pasta,a pencil sketch,0.2,0.8,,,30,exp4_ga17c_compel/ga17c_4c_a penc_0.2_seed123.png,1.621,2026-03-29 21:10:57
+exp4,4c_a wate_0.8,GA17C,42,"[""a humanoid robot eating pasta"", ""a watercolor painting""].and(0.8, 0.2)",a humanoid robot eating pasta,a watercolor painting,0.8,0.2,,,30,exp4_ga17c_compel/ga17c_4c_a wate_0.8_seed42.png,1.623,2026-03-29 21:10:59
+exp4,4c_a wate_0.8,GA17C,123,"[""a humanoid robot eating pasta"", ""a watercolor painting""].and(0.8, 0.2)",a humanoid robot eating pasta,a watercolor painting,0.8,0.2,,,30,exp4_ga17c_compel/ga17c_4c_a wate_0.8_seed123.png,1.613,2026-03-29 21:11:01
+exp4,4c_a wate_0.5,GA17C,42,"[""a humanoid robot eating pasta"", ""a watercolor painting""].and(0.5, 0.5)",a humanoid robot eating pasta,a watercolor painting,0.5,0.5,,,30,exp4_ga17c_compel/ga17c_4c_a wate_0.5_seed42.png,1.616,2026-03-29 21:11:03
+exp4,4c_a wate_0.5,GA17C,123,"[""a humanoid robot eating pasta"", ""a watercolor painting""].and(0.5, 0.5)",a humanoid robot eating pasta,a watercolor painting,0.5,0.5,,,30,exp4_ga17c_compel/ga17c_4c_a wate_0.5_seed123.png,1.619,2026-03-29 21:11:05
+exp4,4c_a wate_0.2,GA17C,42,"[""a humanoid robot eating pasta"", ""a watercolor painting""].and(0.2, 0.8)",a humanoid robot eating pasta,a watercolor painting,0.2,0.8,,,30,exp4_ga17c_compel/ga17c_4c_a wate_0.2_seed42.png,1.629,2026-03-29 21:11:07
+exp4,4c_a wate_0.2,GA17C,123,"[""a humanoid robot eating pasta"", ""a watercolor painting""].and(0.2, 0.8)",a humanoid robot eating pasta,a watercolor painting,0.2,0.8,,,30,exp4_ga17c_compel/ga17c_4c_a wate_0.2_seed123.png,1.626,2026-03-29 21:11:09

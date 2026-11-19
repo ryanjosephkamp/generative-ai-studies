@@ -1,0 +1,11 @@
+\section{Limitations}
+
+\begin{itemize}
+\item There is one run per length and no seed. The ten first epochs are the only replicates that start from the same weights.
+\item The loss is a training-time number: measured during each epoch while the weights change, on the training images, with one random timestep and noise draw per image. The per-batch losses were not saved, and there is no held-out loss, so overfitting cannot be assessed.
+\item Each run restarts from the checkpoint with a new optimizer and a learning rate below GA7F's, so the extra epochs are measured after a restart, not as a continuation of the original training. The first-epoch result is exploratory, and its cause is untested.
+\item There are four samples per model and script, described by pixel statistics only. No sample-quality metric such as FID \cite{heusel2017}, no diversity measure, and no comparison with the training images was computed.
+\item The noise measurement used the run's generated images as stand-ins for the training images; only its relative spread can transfer, and only if the loss depends on the timestep in a similar way on the real images.
+\item The fine-tuned models were not kept, so no new samples can be drawn and the models cannot be scored with a fixed evaluation; the 120 committed samples can still be measured. The quality judgment in Section~\ref{sec:samples} is by eye, by one viewer, not blinded.
+\item Training and sampling ran on one model, one data set, one GPU, and the course's settings, including a $\beta$ schedule that starts higher than Ho et al.'s.
+\end{itemize}

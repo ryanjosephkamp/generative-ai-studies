@@ -1,0 +1,308 @@
+session 20261111T210052Z: device cuda (NVIDIA A10), torch 2.9.1+cu128, full rerun
+    shakespeare/seed0/max_iters_curve step 250/10000 held-out 6.2236 fixed-context 6.2166 train 6.0732
+    shakespeare/seed0/max_iters_curve step 500/10000 held-out 5.7560 fixed-context 5.7356 train 5.5095
+    shakespeare/seed0/max_iters_curve step 750/10000 held-out 5.4648 fixed-context 5.4404 train 5.1235
+    shakespeare/seed0/max_iters_curve step 1000/10000 held-out 5.3016 fixed-context 5.2652 train 4.8536
+    shakespeare/seed0/max_iters_curve step 1500/10000 held-out 5.1721 fixed-context 5.1368 train 4.5896
+    shakespeare/seed0/max_iters_curve step 2000/10000 held-out 5.0822 fixed-context 5.0751 train 4.4423
+    shakespeare/seed0/max_iters_curve step 3000/10000 held-out 4.9356 fixed-context 4.9055 train 4.1006
+    shakespeare/seed0/max_iters_curve step 4000/10000 held-out 4.8891 fixed-context 4.8727 train 3.8577
+    shakespeare/seed0/max_iters_curve step 5000/10000 held-out 4.8744 fixed-context 4.8400 train 3.6585
+    shakespeare/seed0/max_iters_curve step 6000/10000 held-out 4.9196 fixed-context 4.8919 train 3.4859
+    shakespeare/seed0/max_iters_curve step 8000/10000 held-out 5.0048 fixed-context 4.9843 train 3.1620
+    checkpoint shakespeare/seed0/max_iters_curve step 9003
+    shakespeare/seed0/max_iters_curve step 10000/10000 held-out 5.1688 fixed-context 5.1505 train 2.8882
+[1/189] shakespeare/seed0/max_iters_curve 201.5s held-out 5.1688 fixed-context 5.1505
+[2/189] shakespeare/seed0/n_layer=1 17.6s held-out 5.8159 fixed-context 5.8031
+[3/189] shakespeare/seed0/n_layer=2 18.8s held-out 5.5448 fixed-context 5.5243
+[4/189] shakespeare/seed0/n_layer=6 23.5s held-out 5.2786 fixed-context 5.2240
+[5/189] shakespeare/seed0/n_layer=8 26.2s held-out 5.2935 fixed-context 5.2552
+[6/189] shakespeare/seed0/n_head=1 20.6s held-out 5.5369 fixed-context 5.4933
+[7/189] shakespeare/seed0/n_head=2 20.9s held-out 5.3978 fixed-context 5.3557
+[8/189] shakespeare/seed0/n_head=8 22.1s held-out 5.3081 fixed-context 5.2560
+[9/189] shakespeare/seed0/n_embd=64 16.7s held-out 5.4717 fixed-context 5.4307
+[10/189] shakespeare/seed0/n_embd=256 33.0s held-out 5.5004 fixed-context 5.4524
+[11/189] shakespeare/seed0/n_embd=512 63.7s held-out 6.5654 fixed-context 6.5675
+[12/189] shakespeare/seed0/batch_size=8 14.4s held-out 5.7895 fixed-context 5.7275
+[13/189] shakespeare/seed0/batch_size=16 14.4s held-out 5.5138 fixed-context 5.4745
+[14/189] shakespeare/seed0/batch_size=64 37.1s held-out 5.2092 fixed-context 5.1713
+[15/189] shakespeare/seed0/block_size=32 14.3s held-out 5.3955 fixed-context 5.3681
+[16/189] shakespeare/seed0/block_size=128 37.7s held-out 5.2998 fixed-context 5.2899
+[17/189] shakespeare/seed0/block_size=256 74.8s held-out 5.5620 fixed-context 5.6399
+[18/189] shakespeare/seed0/learning_rate=0.0001 21.3s held-out 6.4562 fixed-context 6.4565
+[19/189] shakespeare/seed0/learning_rate=0.0003 21.2s held-out 5.7679 fixed-context 5.7443
+[20/189] shakespeare/seed0/learning_rate=0.003 21.3s held-out 5.4977 fixed-context 5.3995
+[21/189] shakespeare/seed0/learning_rate=0.01 21.3s held-out 6.1196 fixed-context 6.1887
+    bible/seed0/max_iters_curve step 250/10000 held-out 6.2663 fixed-context 6.2210 train 5.9444
+    bible/seed0/max_iters_curve step 500/10000 held-out 5.5669 fixed-context 5.5202 train 5.0954
+    bible/seed0/max_iters_curve step 750/10000 held-out 5.3795 fixed-context 5.3563 train 4.7842
+    bible/seed0/max_iters_curve step 1000/10000 held-out 5.3010 fixed-context 5.2532 train 4.6363
+    bible/seed0/max_iters_curve step 1500/10000 held-out 5.1521 fixed-context 5.1129 train 4.3628
+    bible/seed0/max_iters_curve step 2000/10000 held-out 5.0411 fixed-context 5.0045 train 4.1303
+    bible/seed0/max_iters_curve step 3000/10000 held-out 4.8685 fixed-context 4.8347 train 3.8227
+    bible/seed0/max_iters_curve step 4000/10000 held-out 4.7564 fixed-context 4.7061 train 3.5977
+    bible/seed0/max_iters_curve step 5000/10000 held-out 4.6908 fixed-context 4.6482 train 3.4370
+    bible/seed0/max_iters_curve step 6000/10000 held-out 4.6541 fixed-context 4.6383 train 3.2905
+    bible/seed0/max_iters_curve step 8000/10000 held-out 4.6361 fixed-context 4.5765 train 3.1013
+    checkpoint bible/seed0/max_iters_curve step 8104
+    bible/seed0/max_iters_curve step 10000/10000 held-out 4.6090 fixed-context 4.5702 train 2.9641
+[22/189] bible/seed0/max_iters_curve 218.9s held-out 4.6090 fixed-context 4.5702
+[23/189] bible/seed0/n_layer=1 18.8s held-out 5.3231 fixed-context 5.2965
+[24/189] bible/seed0/n_layer=2 20.4s held-out 5.2769 fixed-context 5.2827
+[25/189] bible/seed0/n_layer=6 26.3s held-out 5.2896 fixed-context 5.2657
+[26/189] bible/seed0/n_layer=8 29.6s held-out 5.2855 fixed-context 5.2827
+[27/189] bible/seed0/n_head=1 22.5s held-out 5.3932 fixed-context 5.3007
+[28/189] bible/seed0/n_head=2 23.0s held-out 5.3373 fixed-context 5.3004
+[29/189] bible/seed0/n_head=8 24.5s held-out 5.2684 fixed-context 5.2730
+[30/189] bible/seed0/n_embd=64 18.3s held-out 5.2814 fixed-context 5.2894
+[31/189] bible/seed0/n_embd=256 37.0s held-out 5.5324 fixed-context 5.4989
+[32/189] bible/seed0/n_embd=512 73.8s held-out 6.3442 fixed-context 6.3570
+[33/189] bible/seed0/batch_size=8 16.6s held-out 5.5135 fixed-context 5.4784
+[34/189] bible/seed0/batch_size=16 16.5s held-out 5.4039 fixed-context 5.3991
+[35/189] bible/seed0/batch_size=64 39.3s held-out 5.1890 fixed-context 5.1620
+[36/189] bible/seed0/block_size=32 16.5s held-out 5.2968 fixed-context 5.2685
+[37/189] bible/seed0/block_size=128 39.9s held-out 5.4315 fixed-context 5.3332
+[38/189] bible/seed0/block_size=256 76.8s held-out 5.2969 fixed-context 5.3534
+[39/189] bible/seed0/learning_rate=0.0001 23.2s held-out 6.3229 fixed-context 6.3224
+[40/189] bible/seed0/learning_rate=0.0003 23.2s held-out 5.5559 fixed-context 5.5465
+[41/189] bible/seed0/learning_rate=0.003 23.3s held-out 5.3099 fixed-context 5.2825
+[42/189] bible/seed0/learning_rate=0.01 23.2s held-out 5.8865 fixed-context 5.8648
+    war_of_the_worlds/seed0/max_iters_curve step 250/10000 held-out 6.9481 fixed-context 6.9424 train 6.5598
+    war_of_the_worlds/seed0/max_iters_curve step 500/10000 held-out 6.4827 fixed-context 6.4917 train 6.0017
+    war_of_the_worlds/seed0/max_iters_curve step 750/10000 held-out 6.2781 fixed-context 6.2671 train 5.4943
+    war_of_the_worlds/seed0/max_iters_curve step 1000/10000 held-out 6.3302 fixed-context 6.2650 train 5.0885
+    war_of_the_worlds/seed0/max_iters_curve step 1500/10000 held-out 6.2911 fixed-context 6.2491 train 4.5633
+    war_of_the_worlds/seed0/max_iters_curve step 2000/10000 held-out 6.3505 fixed-context 6.3084 train 4.1123
+    war_of_the_worlds/seed0/max_iters_curve step 3000/10000 held-out 6.4299 fixed-context 6.4010 train 3.4402
+    war_of_the_worlds/seed0/max_iters_curve step 4000/10000 held-out 6.6730 fixed-context 6.6424 train 2.8199
+    war_of_the_worlds/seed0/max_iters_curve step 5000/10000 held-out 6.9658 fixed-context 6.9620 train 2.3569
+    war_of_the_worlds/seed0/max_iters_curve step 6000/10000 held-out 7.3323 fixed-context 7.3718 train 1.9120
+    war_of_the_worlds/seed0/max_iters_curve step 8000/10000 held-out 8.2727 fixed-context 8.3812 train 1.1834
+    checkpoint war_of_the_worlds/seed0/max_iters_curve step 9392
+    war_of_the_worlds/seed0/max_iters_curve step 10000/10000 held-out 9.1529 fixed-context 9.3114 train 0.6854
+[43/189] war_of_the_worlds/seed0/max_iters_curve 192.7s held-out 9.1529 fixed-context 9.3114
+[44/189] war_of_the_worlds/seed0/n_layer=1 16.7s held-out 6.4756 fixed-context 6.4223
+[45/189] war_of_the_worlds/seed0/n_layer=2 17.8s held-out 6.4386 fixed-context 6.4282
+[46/189] war_of_the_worlds/seed0/n_layer=6 21.9s held-out 6.3130 fixed-context 6.2687
+[47/189] war_of_the_worlds/seed0/n_layer=8 24.2s held-out 6.2842 fixed-context 6.2411
+[48/189] war_of_the_worlds/seed0/n_head=1 19.4s held-out 6.4417 fixed-context 6.3895
+[49/189] war_of_the_worlds/seed0/n_head=2 19.6s held-out 6.4039 fixed-context 6.3658
+[50/189] war_of_the_worlds/seed0/n_head=8 20.7s held-out 6.2857 fixed-context 6.2561
+[51/189] war_of_the_worlds/seed0/n_embd=64 15.6s held-out 6.1604 fixed-context 6.1541
+[52/189] war_of_the_worlds/seed0/n_embd=256 30.9s held-out 6.6788 fixed-context 6.6243
+[53/189] war_of_the_worlds/seed0/n_embd=512 58.8s held-out 7.1547 fixed-context 7.1465
+[54/189] war_of_the_worlds/seed0/batch_size=8 10.5s held-out 6.4552 fixed-context 6.4605
+[55/189] war_of_the_worlds/seed0/batch_size=16 12.3s held-out 6.4035 fixed-context 6.4776
+[56/189] war_of_the_worlds/seed0/batch_size=64 35.8s held-out 6.3298 fixed-context 6.2923
+[57/189] war_of_the_worlds/seed0/block_size=32 12.4s held-out 6.3418 fixed-context 6.3598
+[58/189] war_of_the_worlds/seed0/block_size=128 36.3s held-out 6.2860 fixed-context 6.2475
+[59/189] war_of_the_worlds/seed0/block_size=256 73.4s held-out 6.4387 fixed-context 6.4881
+[60/189] war_of_the_worlds/seed0/learning_rate=0.0001 19.9s held-out 6.8620 fixed-context 6.8562
+[61/189] war_of_the_worlds/seed0/learning_rate=0.0003 19.9s held-out 6.5455 fixed-context 6.5193
+[62/189] war_of_the_worlds/seed0/learning_rate=0.003 20.0s held-out 6.4444 fixed-context 6.4262
+[63/189] war_of_the_worlds/seed0/learning_rate=0.01 19.9s held-out 6.9582 fixed-context 6.9505
+    shakespeare/seed1/max_iters_curve step 250/10000 held-out 6.1963 fixed-context 6.1977 train 6.0610
+    shakespeare/seed1/max_iters_curve step 500/10000 held-out 5.6974 fixed-context 5.8295 train 5.4869
+    shakespeare/seed1/max_iters_curve step 750/10000 held-out 5.4800 fixed-context 5.4404 train 5.0968
+    shakespeare/seed1/max_iters_curve step 1000/10000 held-out 5.2891 fixed-context 5.2783 train 4.8296
+    shakespeare/seed1/max_iters_curve step 1500/10000 held-out 5.2339 fixed-context 5.2279 train 4.5928
+    shakespeare/seed1/max_iters_curve step 2000/10000 held-out 5.1317 fixed-context 5.1098 train 4.4154
+    shakespeare/seed1/max_iters_curve step 3000/10000 held-out 5.0814 fixed-context 5.0556 train 4.1712
+    shakespeare/seed1/max_iters_curve step 4000/10000 held-out 4.9917 fixed-context 4.9826 train 3.8789
+    shakespeare/seed1/max_iters_curve step 5000/10000 held-out 4.9401 fixed-context 4.9091 train 3.6867
+    shakespeare/seed1/max_iters_curve step 6000/10000 held-out 4.9791 fixed-context 4.9537 train 3.5195
+    shakespeare/seed1/max_iters_curve step 8000/10000 held-out 5.0384 fixed-context 5.0255 train 3.2065
+    checkpoint shakespeare/seed1/max_iters_curve step 9014
+    shakespeare/seed1/max_iters_curve step 10000/10000 held-out 5.1627 fixed-context 5.1455 train 2.9551
+[64/189] shakespeare/seed1/max_iters_curve 200.3s held-out 5.1627 fixed-context 5.1455
+[65/189] shakespeare/seed1/n_layer=1 17.4s held-out 5.7792 fixed-context 5.7795
+[66/189] shakespeare/seed1/n_layer=2 18.6s held-out 5.4493 fixed-context 5.3892
+[67/189] shakespeare/seed1/n_layer=6 23.3s held-out 5.3207 fixed-context 5.2765
+[68/189] shakespeare/seed1/n_layer=8 25.9s held-out 5.2984 fixed-context 5.2625
+[69/189] shakespeare/seed1/n_head=1 20.4s held-out 5.3685 fixed-context 5.3506
+[70/189] shakespeare/seed1/n_head=2 20.7s held-out 5.4279 fixed-context 5.3567
+[71/189] shakespeare/seed1/n_head=8 21.9s held-out 5.2864 fixed-context 5.2623
+[72/189] shakespeare/seed1/n_embd=64 16.5s held-out 5.4877 fixed-context 5.4843
+[73/189] shakespeare/seed1/n_embd=256 32.9s held-out 5.4244 fixed-context 5.4215
+[74/189] shakespeare/seed1/n_embd=512 63.5s held-out 6.5402 fixed-context 6.5407
+[75/189] shakespeare/seed1/batch_size=8 11.6s held-out 5.7375 fixed-context 5.6818
+[76/189] shakespeare/seed1/batch_size=16 13.4s held-out 5.4677 fixed-context 5.4223
+[77/189] shakespeare/seed1/batch_size=64 37.0s held-out 5.1929 fixed-context 5.1716
+[78/189] shakespeare/seed1/block_size=32 13.5s held-out 5.3565 fixed-context 5.3219
+[79/189] shakespeare/seed1/block_size=128 37.5s held-out 5.2596 fixed-context 5.2394
+[80/189] shakespeare/seed1/block_size=256 74.6s held-out 5.5391 fixed-context 5.5461
+[81/189] shakespeare/seed1/learning_rate=0.0001 21.1s held-out 6.4533 fixed-context 6.4547
+[82/189] shakespeare/seed1/learning_rate=0.0003 21.1s held-out 5.7414 fixed-context 5.7170
+[83/189] shakespeare/seed1/learning_rate=0.003 21.1s held-out 5.2081 fixed-context 5.1610
+[84/189] shakespeare/seed1/learning_rate=0.01 21.1s held-out 6.5762 fixed-context 6.5768
+    bible/seed1/max_iters_curve step 250/10000 held-out 6.2508 fixed-context 6.2416 train 5.9082
+    bible/seed1/max_iters_curve step 500/10000 held-out 5.4872 fixed-context 5.4494 train 4.9910
+    bible/seed1/max_iters_curve step 750/10000 held-out 5.3102 fixed-context 5.2708 train 4.6797
+    bible/seed1/max_iters_curve step 1000/10000 held-out 5.2158 fixed-context 5.1782 train 4.4729
+    bible/seed1/max_iters_curve step 1500/10000 held-out 5.0352 fixed-context 4.9985 train 4.2064
+    bible/seed1/max_iters_curve step 2000/10000 held-out 4.9543 fixed-context 4.9048 train 4.0273
+    bible/seed1/max_iters_curve step 3000/10000 held-out 4.8360 fixed-context 4.7982 train 3.7602
+    bible/seed1/max_iters_curve step 4000/10000 held-out 4.7672 fixed-context 4.7242 train 3.5765
+    bible/seed1/max_iters_curve step 5000/10000 held-out 4.7194 fixed-context 4.6718 train 3.4590
+    bible/seed1/max_iters_curve step 6000/10000 held-out 4.6731 fixed-context 4.6438 train 3.3111
+    bible/seed1/max_iters_curve step 8000/10000 held-out 4.6346 fixed-context 4.5779 train 3.1199
+    checkpoint bible/seed1/max_iters_curve step 8112
+    bible/seed1/max_iters_curve step 10000/10000 held-out 4.6163 fixed-context 4.5659 train 2.9877
+[85/189] bible/seed1/max_iters_curve 218.7s held-out 4.6163 fixed-context 4.5659
+[86/189] bible/seed1/n_layer=1 18.8s held-out 5.3070 fixed-context 5.2866
+[87/189] bible/seed1/n_layer=2 20.4s held-out 5.2288 fixed-context 5.2207
+[88/189] bible/seed1/n_layer=6 26.3s held-out 5.2716 fixed-context 5.2656
+[89/189] bible/seed1/n_layer=8 29.5s held-out 5.1844 fixed-context 5.1521
+[90/189] bible/seed1/n_head=1 22.4s held-out 5.3759 fixed-context 5.3251
+[91/189] bible/seed1/n_head=2 22.9s held-out 5.1995 fixed-context 5.1537
+[92/189] bible/seed1/n_head=8 24.5s held-out 5.1553 fixed-context 5.1721
+[93/189] bible/seed1/n_embd=64 18.3s held-out 5.3272 fixed-context 5.3279
+[94/189] bible/seed1/n_embd=256 37.0s held-out 5.4243 fixed-context 5.3227
+[95/189] bible/seed1/n_embd=512 73.7s held-out 6.4021 fixed-context 6.4118
+[96/189] bible/seed1/batch_size=8 16.6s held-out 5.5462 fixed-context 5.5070
+[97/189] bible/seed1/batch_size=16 16.6s held-out 5.3502 fixed-context 5.3266
+[98/189] bible/seed1/batch_size=64 39.4s held-out 5.1106 fixed-context 5.0685
+[99/189] bible/seed1/block_size=32 16.5s held-out 5.3468 fixed-context 5.3320
+[100/189] bible/seed1/block_size=128 39.9s held-out 5.1843 fixed-context 5.1834
+[101/189] bible/seed1/block_size=256 77.1s held-out 5.2969 fixed-context 5.2735
+[102/189] bible/seed1/learning_rate=0.0001 23.4s held-out 6.3280 fixed-context 6.3288
+[103/189] bible/seed1/learning_rate=0.0003 23.4s held-out 5.5410 fixed-context 5.5262
+[104/189] bible/seed1/learning_rate=0.003 23.5s held-out 5.3704 fixed-context 5.3720
+[105/189] bible/seed1/learning_rate=0.01 23.4s held-out 6.0067 fixed-context 5.9825
+    war_of_the_worlds/seed1/max_iters_curve step 250/10000 held-out 6.9589 fixed-context 6.9509 train 6.5889
+    war_of_the_worlds/seed1/max_iters_curve step 500/10000 held-out 6.4541 fixed-context 6.4124 train 5.9752
+    war_of_the_worlds/seed1/max_iters_curve step 750/10000 held-out 6.2985 fixed-context 6.2390 train 5.4463
+    war_of_the_worlds/seed1/max_iters_curve step 1000/10000 held-out 6.2854 fixed-context 6.2478 train 5.1242
+    war_of_the_worlds/seed1/max_iters_curve step 1500/10000 held-out 6.2727 fixed-context 6.2284 train 4.6180
+    war_of_the_worlds/seed1/max_iters_curve step 2000/10000 held-out 6.2826 fixed-context 6.2308 train 4.1749
+    war_of_the_worlds/seed1/max_iters_curve step 3000/10000 held-out 6.4492 fixed-context 6.4060 train 3.3997
+    war_of_the_worlds/seed1/max_iters_curve step 4000/10000 held-out 6.7066 fixed-context 6.6966 train 2.6493
+    war_of_the_worlds/seed1/max_iters_curve step 5000/10000 held-out 7.1235 fixed-context 7.1256 train 2.0979
+    war_of_the_worlds/seed1/max_iters_curve step 6000/10000 held-out 7.6310 fixed-context 7.6366 train 1.5721
+    war_of_the_worlds/seed1/max_iters_curve step 8000/10000 held-out 8.6831 fixed-context 8.7991 train 0.8960
+    checkpoint war_of_the_worlds/seed1/max_iters_curve step 9362
+    war_of_the_worlds/seed1/max_iters_curve step 10000/10000 held-out 9.5793 fixed-context 9.7443 train 0.5580
+[106/189] war_of_the_worlds/seed1/max_iters_curve 193.4s held-out 9.5793 fixed-context 9.7443
+[107/189] war_of_the_worlds/seed1/n_layer=1 16.7s held-out 6.5304 fixed-context 6.5097
+[108/189] war_of_the_worlds/seed1/n_layer=2 17.9s held-out 6.3759 fixed-context 6.3272
+[109/189] war_of_the_worlds/seed1/n_layer=6 22.1s held-out 6.2673 fixed-context 6.2450
+[110/189] war_of_the_worlds/seed1/n_layer=8 24.5s held-out 6.2905 fixed-context 6.3165
+[111/189] war_of_the_worlds/seed1/n_head=1 19.5s held-out 6.3986 fixed-context 6.3522
+[112/189] war_of_the_worlds/seed1/n_head=2 19.8s held-out 6.3372 fixed-context 6.3162
+[113/189] war_of_the_worlds/seed1/n_head=8 20.8s held-out 6.2691 fixed-context 6.2963
+[114/189] war_of_the_worlds/seed1/n_embd=64 15.8s held-out 6.1926 fixed-context 6.1785
+[115/189] war_of_the_worlds/seed1/n_embd=256 31.0s held-out 6.6734 fixed-context 6.9088
+[116/189] war_of_the_worlds/seed1/n_embd=512 59.0s held-out 7.1573 fixed-context 7.1485
+[117/189] war_of_the_worlds/seed1/batch_size=8 13.3s held-out 6.4963 fixed-context 6.4713
+[118/189] war_of_the_worlds/seed1/batch_size=16 13.2s held-out 6.4290 fixed-context 6.7562
+[119/189] war_of_the_worlds/seed1/batch_size=64 36.0s held-out 6.1920 fixed-context 6.1402
+[120/189] war_of_the_worlds/seed1/block_size=32 13.1s held-out 6.3583 fixed-context 6.3549
+[121/189] war_of_the_worlds/seed1/block_size=128 36.5s held-out 6.3569 fixed-context 6.3342
+[122/189] war_of_the_worlds/seed1/block_size=256 73.6s held-out 6.4787 fixed-context 6.5323
+[123/189] war_of_the_worlds/seed1/learning_rate=0.0001 20.1s held-out 6.8576 fixed-context 6.8510
+[124/189] war_of_the_worlds/seed1/learning_rate=0.0003 20.0s held-out 6.4397 fixed-context 6.4294
+[125/189] war_of_the_worlds/seed1/learning_rate=0.003 20.1s held-out 6.6058 fixed-context 6.4746
+[126/189] war_of_the_worlds/seed1/learning_rate=0.01 20.1s held-out 6.9158 fixed-context 6.9113
+    shakespeare/seed2/max_iters_curve step 250/10000 held-out 6.2694 fixed-context 6.2450 train 6.1066
+    shakespeare/seed2/max_iters_curve step 500/10000 held-out 5.7126 fixed-context 5.7547 train 5.4599
+    shakespeare/seed2/max_iters_curve step 750/10000 held-out 5.4467 fixed-context 5.4214 train 5.0475
+    shakespeare/seed2/max_iters_curve step 1000/10000 held-out 5.2598 fixed-context 5.2298 train 4.7988
+    shakespeare/seed2/max_iters_curve step 1500/10000 held-out 5.1553 fixed-context 5.1348 train 4.5792
+    shakespeare/seed2/max_iters_curve step 2000/10000 held-out 5.1852 fixed-context 5.1521 train 4.4614
+    shakespeare/seed2/max_iters_curve step 3000/10000 held-out 5.0149 fixed-context 4.9917 train 4.1321
+    shakespeare/seed2/max_iters_curve step 4000/10000 held-out 4.9327 fixed-context 4.9063 train 3.8773
+    shakespeare/seed2/max_iters_curve step 5000/10000 held-out 4.9048 fixed-context 4.8814 train 3.6780
+    shakespeare/seed2/max_iters_curve step 6000/10000 held-out 4.9286 fixed-context 4.9039 train 3.4929
+    shakespeare/seed2/max_iters_curve step 8000/10000 held-out 5.0013 fixed-context 4.9783 train 3.1966
+    checkpoint shakespeare/seed2/max_iters_curve step 8985
+    shakespeare/seed2/max_iters_curve step 10000/10000 held-out 5.1107 fixed-context 5.0933 train 2.9382
+[127/189] shakespeare/seed2/max_iters_curve 201.0s held-out 5.1107 fixed-context 5.0933
+[128/189] shakespeare/seed2/n_layer=1 17.5s held-out 5.7655 fixed-context 5.7809
+[129/189] shakespeare/seed2/n_layer=2 18.8s held-out 5.3419 fixed-context 5.3024
+[130/189] shakespeare/seed2/n_layer=6 23.6s held-out 5.2632 fixed-context 5.2685
+[131/189] shakespeare/seed2/n_layer=8 26.2s held-out 5.2069 fixed-context 5.1696
+[132/189] shakespeare/seed2/n_head=1 20.6s held-out 5.6308 fixed-context 5.5689
+[133/189] shakespeare/seed2/n_head=2 20.9s held-out 5.3568 fixed-context 5.3144
+[134/189] shakespeare/seed2/n_head=8 22.1s held-out 5.2291 fixed-context 5.2051
+[135/189] shakespeare/seed2/n_embd=64 16.7s held-out 5.4480 fixed-context 5.4391
+[136/189] shakespeare/seed2/n_embd=256 33.1s held-out 5.4252 fixed-context 5.3772
+[137/189] shakespeare/seed2/n_embd=512 63.7s held-out 6.5458 fixed-context 6.5483
+[138/189] shakespeare/seed2/batch_size=8 14.2s held-out 5.8387 fixed-context 5.8212
+[139/189] shakespeare/seed2/batch_size=16 14.3s held-out 5.4143 fixed-context 5.3589
+[140/189] shakespeare/seed2/batch_size=64 37.1s held-out 5.2569 fixed-context 5.2404
+[141/189] shakespeare/seed2/block_size=32 14.3s held-out 5.3769 fixed-context 5.3658
+[142/189] shakespeare/seed2/block_size=128 37.5s held-out 5.5784 fixed-context 5.5175
+[143/189] shakespeare/seed2/block_size=256 74.6s held-out 5.5736 fixed-context 5.6218
+[144/189] shakespeare/seed2/learning_rate=0.0001 21.1s held-out 6.4545 fixed-context 6.4551
+[145/189] shakespeare/seed2/learning_rate=0.0003 21.1s held-out 5.8006 fixed-context 5.7750
+[146/189] shakespeare/seed2/learning_rate=0.003 21.1s held-out 5.3937 fixed-context 5.3426
+[147/189] shakespeare/seed2/learning_rate=0.01 21.1s held-out 6.1402 fixed-context 6.1133
+    bible/seed2/max_iters_curve step 250/10000 held-out 6.1844 fixed-context 6.4086 train 5.8412
+    bible/seed2/max_iters_curve step 500/10000 held-out 5.5298 fixed-context 5.5267 train 5.0011
+    bible/seed2/max_iters_curve step 750/10000 held-out 5.3494 fixed-context 5.4205 train 4.7187
+    bible/seed2/max_iters_curve step 1000/10000 held-out 5.1800 fixed-context 5.1788 train 4.4987
+    bible/seed2/max_iters_curve step 1500/10000 held-out 5.0104 fixed-context 4.9788 train 4.1968
+    bible/seed2/max_iters_curve step 2000/10000 held-out 4.8679 fixed-context 4.8419 train 3.9491
+    bible/seed2/max_iters_curve step 3000/10000 held-out 4.7635 fixed-context 4.7307 train 3.6775
+    bible/seed2/max_iters_curve step 4000/10000 held-out 4.6966 fixed-context 4.6770 train 3.4898
+    bible/seed2/max_iters_curve step 5000/10000 held-out 4.6582 fixed-context 4.6122 train 3.3678
+    bible/seed2/max_iters_curve step 6000/10000 held-out 4.5934 fixed-context 4.5681 train 3.2251
+    bible/seed2/max_iters_curve step 8000/10000 held-out 4.5906 fixed-context 4.5462 train 3.0512
+    checkpoint bible/seed2/max_iters_curve step 8142
+    bible/seed2/max_iters_curve step 10000/10000 held-out 4.5981 fixed-context 4.5537 train 2.9282
+[148/189] bible/seed2/max_iters_curve 218.0s held-out 4.5981 fixed-context 4.5537
+[149/189] bible/seed2/n_layer=1 18.7s held-out 5.2955 fixed-context 5.2651
+[150/189] bible/seed2/n_layer=2 20.2s held-out 5.1741 fixed-context 5.1482
+[151/189] bible/seed2/n_layer=6 26.1s held-out 5.2443 fixed-context 5.2213
+[152/189] bible/seed2/n_layer=8 29.2s held-out 5.2187 fixed-context 5.2408
+[153/189] bible/seed2/n_head=1 22.3s held-out 5.2939 fixed-context 5.2736
+[154/189] bible/seed2/n_head=2 22.8s held-out 5.2597 fixed-context 5.2258
+[155/189] bible/seed2/n_head=8 24.4s held-out 5.2299 fixed-context 5.2356
+[156/189] bible/seed2/n_embd=64 18.1s held-out 5.2642 fixed-context 5.2536
+[157/189] bible/seed2/n_embd=256 36.8s held-out 5.3652 fixed-context 5.3457
+[158/189] bible/seed2/n_embd=512 73.5s held-out 6.3667 fixed-context 6.3664
+[159/189] bible/seed2/batch_size=8 13.7s held-out 5.5460 fixed-context 5.5023
+[160/189] bible/seed2/batch_size=16 15.6s held-out 5.3911 fixed-context 5.3511
+[161/189] bible/seed2/batch_size=64 39.1s held-out 5.1757 fixed-context 5.1390
+[162/189] bible/seed2/block_size=32 15.7s held-out 5.3178 fixed-context 5.2831
+[163/189] bible/seed2/block_size=128 39.7s held-out 5.2395 fixed-context 5.2080
+[164/189] bible/seed2/block_size=256 76.8s held-out 5.1459 fixed-context 5.1093
+[165/189] bible/seed2/learning_rate=0.0001 23.2s held-out 6.3174 fixed-context 6.3173
+[166/189] bible/seed2/learning_rate=0.0003 23.2s held-out 5.5566 fixed-context 5.5412
+[167/189] bible/seed2/learning_rate=0.003 23.3s held-out 5.2808 fixed-context 5.2388
+[168/189] bible/seed2/learning_rate=0.01 23.2s held-out 6.4070 fixed-context 6.4155
+    war_of_the_worlds/seed2/max_iters_curve step 250/10000 held-out 6.9468 fixed-context 6.9403 train 6.5692
+    war_of_the_worlds/seed2/max_iters_curve step 500/10000 held-out 6.4787 fixed-context 6.4434 train 5.9900
+    war_of_the_worlds/seed2/max_iters_curve step 750/10000 held-out 6.2071 fixed-context 6.1785 train 5.4270
+    war_of_the_worlds/seed2/max_iters_curve step 1000/10000 held-out 6.2788 fixed-context 6.2895 train 5.0799
+    war_of_the_worlds/seed2/max_iters_curve step 1500/10000 held-out 6.3069 fixed-context 6.2686 train 4.6167
+    war_of_the_worlds/seed2/max_iters_curve step 2000/10000 held-out 6.2982 fixed-context 6.2621 train 4.2769
+    war_of_the_worlds/seed2/max_iters_curve step 3000/10000 held-out 6.4106 fixed-context 6.3730 train 3.4986
+    war_of_the_worlds/seed2/max_iters_curve step 4000/10000 held-out 6.5797 fixed-context 6.5736 train 2.8245
+    war_of_the_worlds/seed2/max_iters_curve step 5000/10000 held-out 6.8363 fixed-context 6.8097 train 2.3461
+    war_of_the_worlds/seed2/max_iters_curve step 6000/10000 held-out 7.2018 fixed-context 7.1956 train 1.9005
+    war_of_the_worlds/seed2/max_iters_curve step 8000/10000 held-out 8.1381 fixed-context 8.1892 train 1.1797
+    checkpoint war_of_the_worlds/seed2/max_iters_curve step 9390
+    war_of_the_worlds/seed2/max_iters_curve step 10000/10000 held-out 9.0832 fixed-context 9.2177 train 0.7405
+[169/189] war_of_the_worlds/seed2/max_iters_curve 192.7s held-out 9.0832 fixed-context 9.2177
+[170/189] war_of_the_worlds/seed2/n_layer=1 16.7s held-out 6.4933 fixed-context 6.4967
+[171/189] war_of_the_worlds/seed2/n_layer=2 17.8s held-out 6.4342 fixed-context 6.3960
+[172/189] war_of_the_worlds/seed2/n_layer=6 21.9s held-out 6.2392 fixed-context 6.1880
+[173/189] war_of_the_worlds/seed2/n_layer=8 24.2s held-out 6.3096 fixed-context 6.2681
+[174/189] war_of_the_worlds/seed2/n_head=1 19.4s held-out 6.2947 fixed-context 6.2454
+[175/189] war_of_the_worlds/seed2/n_head=2 19.6s held-out 6.2691 fixed-context 6.2291
+[176/189] war_of_the_worlds/seed2/n_head=8 20.7s held-out 6.2572 fixed-context 6.2195
+[177/189] war_of_the_worlds/seed2/n_embd=64 15.6s held-out 6.1314 fixed-context 6.1009
+[178/189] war_of_the_worlds/seed2/n_embd=256 30.8s held-out 6.5177 fixed-context 6.4455
+[179/189] war_of_the_worlds/seed2/n_embd=512 58.8s held-out 7.1186 fixed-context 7.1100
+[180/189] war_of_the_worlds/seed2/batch_size=8 10.5s held-out 6.4357 fixed-context 6.4139
+[181/189] war_of_the_worlds/seed2/batch_size=16 12.3s held-out 6.4204 fixed-context 6.3863
+[182/189] war_of_the_worlds/seed2/batch_size=64 35.8s held-out 6.3056 fixed-context 6.2732
+[183/189] war_of_the_worlds/seed2/block_size=32 12.3s held-out 6.2903 fixed-context 6.2329
+[184/189] war_of_the_worlds/seed2/block_size=128 36.3s held-out 6.3980 fixed-context 6.3607
+[185/189] war_of_the_worlds/seed2/block_size=256 73.5s held-out 6.3917 fixed-context 6.3436
+[186/189] war_of_the_worlds/seed2/learning_rate=0.0001 19.9s held-out 6.8540 fixed-context 6.8479
+[187/189] war_of_the_worlds/seed2/learning_rate=0.0003 19.9s held-out 6.5269 fixed-context 6.5093
+[188/189] war_of_the_worlds/seed2/learning_rate=0.003 19.9s held-out 6.5213 fixed-context 6.4501
+[189/189] war_of_the_worlds/seed2/learning_rate=0.01 19.9s held-out 6.9494 fixed-context 6.9139
+all 189 units done; wrote DONE.json

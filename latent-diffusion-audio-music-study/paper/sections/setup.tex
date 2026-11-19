@@ -1,0 +1,38 @@
+\section{Setup}\label{sec:setup}
+
+\subsection{Pipelines and sweeps}
+
+Table~\ref{tab:pipelines} lists the three checkpoints and the defaults of the study's script. All three ran in Hugging Face Diffusers~\cite{diffusers} in float16 and return mono audio at \N{sr}~Hz. Each checkpoint has its own autoencoder, vocoder, and text encoders (a CLAP text encoder alone in AudioLDM and MusicLDM). AudioLDM and MusicLDM pass a CLAP text embedding~\cite{wu2023clap} to the UNet as a class embedding, not through cross-attention. AudioLDM~2 conditions its UNet by cross-attention on features from FLAN-T5~\cite{chung2024} and from a GPT-2 model~\cite{radford2019} that is fed CLAP and T5 features~\cite{liu2024audioldm2}. In all three pipelines (Diffusers 0.36.0), a guidance scale of 1.0 turns classifier-free guidance off: the unconditional pass runs only when the scale is above 1. The lowest guidance setting therefore compares no guidance with guidance.
+
+\begin{table}[t]
+\caption{Pipelines, checkpoints, and the script defaults that each sweep holds fixed}
+\label{tab:pipelines}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{\input{table_pipelines.tex}}
+\end{table}
+
+Four sweeps each vary one setting: steps (Exp~2: 10, 25, 50, 100, and 200), guidance (Exp~3: 1.0, 2.0, 3.5, 5.0, and 7.5), the prompt (Exp~4), and the requested length (Exp~5: 2.5, 5, 10, 15, and 20~s). Every setting ran with seeds 42, 123, and 456, so each pipeline has 15 clips per sweep. The five prompts are a techno prompt (``Techno music with a strong, upbeat tempo and high melodic riffs''), a jazz piano prompt, an ambient synthesizer prompt, a rock guitar prompt, and the single word ``Music''. Each sweep holds the other settings at the pipeline's defaults. So MusicLDM's guidance, prompt, and length sweeps ran at 10 steps and the other two pipelines' at 100, and AudioLDM~2's clips are 10~s long where the others' are 5~s. AudioLDM's default guidance, 2.5, is not one of the guidance sweep's values.
+
+Three more experiments complete the design. Exps~1 and~6 use the defaults: Exp~1 made one clip per pipeline (unseeded in April; the MusicLDM rerun used seed 0, which no other row uses), and Exp~6 ran each pipeline twice with each seed. Exp~7 made three clips per pipeline (the techno, jazz, and ambient prompts, seed 42) at the default length and at the step count and guidance with the highest mean RMS in Exps~2 and~3. Because the default setting recurs across experiments, the \N{n_rows} result rows hold \N{n_distinct} distinct clips (AudioLDM~2 \N{n_distinct_a2}, AudioLDM \N{n_distinct_a}, MusicLDM \N{n_distinct_m}), with \N{audio_s_distinct}~s of distinct audio.
+
+\subsection{Measures}
+
+\begin{itemize}
+\item \emph{Spectral centroid} (Hz): for each 64~ms Hann frame (1,024 samples, hop 512), the magnitude-weighted mean frequency; then the mean over frames, skipping frames with no signal. It is a common measure of brightness; here, ``brighter'' and ``darker'' mean only a higher or lower centroid, since no clip was listened to.
+\item \emph{Level}: the waveform's RMS (full scale = 1), also in dBFS; and integrated loudness in LUFS, as defined in ITU-R BS.1770-4~\cite{itu1770}.
+\item \emph{Clipping}: the share of samples with $|x| \geq 0.99$ (and $\geq 0.9$). \emph{Quiet frames}: the share of 64~ms frames whose RMS is below $-60$~dBFS.
+\item \emph{Level variation}: the coefficient of variation (CV) of RMS over 32~ms frames.
+\item \emph{Pulse}: the highest normalized autocorrelation of the onset-strength envelope (librosa~\cite{mcfee2015}) at lags of 0.24 to 1.47~s, that is, 41 to 250 beats per minute (the script's 0.25 to 1.5~s, in whole 16~ms steps). On the analysis script's self-test, a 120 beats-per-minute click train scores \N{pulse_click} and white noise \N{pulse_noise}. It indicates periodic onsets in the signal, not a beat a listener would hear.
+\end{itemize}
+
+The centroid and RMS were logged as each clip was made (in April's Exp~1, only the RMS). The other measures were made afterward on the saved clips of both runs by the rerun's analysis script.
+
+\subsection{Runs}
+
+AudioLDM~2 and AudioLDM (and the original MusicLDM rows) ran on April 10, 2026, in two Colab notebook sessions; the AudioLDM~2 and AudioLDM result rows are time-stamped from \N{sessA_start} to \N{sessA_end} UTC (Exps~1 to~4) and from \N{sessB_start} to \N{sessB_end} (Exps~5 to~7). The GPU type and the library versions were not logged. MusicLDM's \N{rr_rows} rows were rerun on November 11, 2026, on an NVIDIA A10 (CUDA \N{rr_cuda}, PyTorch \N{rr_torch}~\cite{paszke2019}, Diffusers \N{rr_diffusers}, Transformers \N{rr_transformers}~\cite{wolf2020}, float16), with the checkpoint pinned at Hub revision \texttt{\N{rev_short}} (April did not log its revision) and every setting and seed read from the April result files, except Exp~1's seed. Times from the two runs come from different GPUs and are not compared.
+
+\subsection{Statistics}
+
+For each pipeline and sweep, the 15 clips form a table of three seeds by five settings. The tests are a one-way ANOVA across settings and two tests blocked by seed: an ANOVA and a Friedman test~\cite{friedman1937} with an exact permutation $p$-value. The one-way ANOVA treats the 15 clips as independent, although the same three seeds recur at every setting; the blocked ANOVA removes the differences between seeds but assumes additive effects and normal errors. With three seeds and five settings, the smallest exact Friedman $p$ is $1/\N{p_floor_n} \approx \N{p_floor}$, reached when all three seeds rank the settings in the same order. The effect sizes are $\omega^2$~\cite{olejnik2003} (which is negative when the settings spread less than seed variation alone would give) and the seeds' share of the total sum of squares. The Holm method~\cite{holm1979} adjusts each $p$-value across the \N{n_tests} tests of the same kind on the same measure (four sweeps by three pipelines). SciPy~\cite{virtanen2020} computed the ANOVA $p$-values. With three seeds, the tests have little power: an effect that does not stand out from seed variation is undetected, not shown to be absent.

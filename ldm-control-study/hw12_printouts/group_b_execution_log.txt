@@ -1,0 +1,173 @@
+
+============================================================
+[SESSION START] 2026-03-29T20:10:06.594526
+============================================================
+[GROUP B] Started: 2026-03-29 20:10:06
+[GROUP B] CUDA available: True
+[GROUP B] GPU: NVIDIA H100 80GB HBM3
+[GROUP B] VRAM: 85.0 GB
+[GROUP B] Experiments dir: /content/drive/MyDrive/kamp_hw12/hw12_experiments
+
+✅ Modules imported, console capture started.
+
+============================================================
+[GROUP B] Loading SDXL Base 1.0 (Inpaint)...
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:94: UserWarning: 
+The secret `HF_TOKEN` does not exist in your Colab secrets.
+To authenticate with the Hugging Face Hub, create a token in your settings tab (https://huggingface.co/settings/tokens), set it as secret in your Google Colab and restart your session.
+You will be able to reuse this secret in all of your notebooks.
+Please note that authentication is recommended but still optional to access public models or datasets.
+  warnings.warn(
+[GROUP B] Model loaded.
+
+[GROUP B] Exp 1: GA17B Baseline
+/usr/local/lib/python3.12/dist-packages/diffusers/pipelines/stable_diffusion_xl/pipeline_stable_diffusion_xl_inpaint.py:1001: FutureWarning: `upcast_vae` is deprecated and will be removed in version 1.0.0. `upcast_vae` is deprecated. Please use `pipe.vae.to(torch.float32)`. For more details, please refer to: https://github.com/huggingface/diffusers/pull/12619#issue-3606633695.
+  deprecate(
+[TIMER] GA17B s=0.8 n=50 seed=42: 3.317s
+[IMG] ga17b_baseline_s0.80_n50_seed42.png: ga17b_baseline_s0.80_n50_seed42.png (398.8 KB)
+
+[GROUP B] Exp 3: Inpainting parameter sweeps
+[CSV] Initialized: /content/drive/MyDrive/kamp_hw12/hw12_experiments/exp3_ga17b_inpainting/exp3_ga17b_inpainting.csv
+  [3A] Strength sweep: 6 values x 3 seeds
+[TIMER] GA17B s=0.5 n=50 seed=42: 1.161s
+[IMG] ga17b_3a_s0.50_n50_seed42.png: ga17b_3a_s0.50_n50_seed42.png (391.2 KB)
+[TIMER] GA17B s=0.5 n=50 seed=123: 1.157s
+[IMG] ga17b_3a_s0.50_n50_seed123.png: ga17b_3a_s0.50_n50_seed123.png (395.1 KB)
+[TIMER] GA17B s=0.5 n=50 seed=456: 1.174s
+[IMG] ga17b_3a_s0.50_n50_seed456.png: ga17b_3a_s0.50_n50_seed456.png (387.2 KB)
+[TIMER] GA17B s=0.6 n=50 seed=42: 1.375s
+[IMG] ga17b_3a_s0.60_n50_seed42.png: ga17b_3a_s0.60_n50_seed42.png (393.9 KB)
+[TIMER] GA17B s=0.6 n=50 seed=123: 1.386s
+[IMG] ga17b_3a_s0.60_n50_seed123.png: ga17b_3a_s0.60_n50_seed123.png (394.8 KB)
+[TIMER] GA17B s=0.6 n=50 seed=456: 1.365s
+[IMG] ga17b_3a_s0.60_n50_seed456.png: ga17b_3a_s0.60_n50_seed456.png (391.7 KB)
+[TIMER] GA17B s=0.7 n=50 seed=42: 1.579s
+[IMG] ga17b_3a_s0.70_n50_seed42.png: ga17b_3a_s0.70_n50_seed42.png (394.5 KB)
+[TIMER] GA17B s=0.7 n=50 seed=123: 1.584s
+[IMG] ga17b_3a_s0.70_n50_seed123.png: ga17b_3a_s0.70_n50_seed123.png (392.0 KB)
+[TIMER] GA17B s=0.7 n=50 seed=456: 1.562s
+[IMG] ga17b_3a_s0.70_n50_seed456.png: ga17b_3a_s0.70_n50_seed456.png (388.7 KB)
+[TIMER] GA17B s=0.8 n=50 seed=42: 1.795s
+[IMG] ga17b_3a_s0.80_n50_seed42.png: ga17b_3a_s0.80_n50_seed42.png (398.8 KB)
+[TIMER] GA17B s=0.8 n=50 seed=123: 1.859s
+[IMG] ga17b_3a_s0.80_n50_seed123.png: ga17b_3a_s0.80_n50_seed123.png (389.3 KB)
+[TIMER] GA17B s=0.8 n=50 seed=456: 1.779s
+[IMG] ga17b_3a_s0.80_n50_seed456.png: ga17b_3a_s0.80_n50_seed456.png (378.0 KB)
+[TIMER] GA17B s=0.9 n=50 seed=42: 1.971s
+[IMG] ga17b_3a_s0.90_n50_seed42.png: ga17b_3a_s0.90_n50_seed42.png (378.3 KB)
+[TIMER] GA17B s=0.9 n=50 seed=123: 1.978s
+[IMG] ga17b_3a_s0.90_n50_seed123.png: ga17b_3a_s0.90_n50_seed123.png (383.2 KB)
+[TIMER] GA17B s=0.9 n=50 seed=456: 2.022s
+[IMG] ga17b_3a_s0.90_n50_seed456.png: ga17b_3a_s0.90_n50_seed456.png (376.0 KB)
+[TIMER] GA17B s=1.0 n=50 seed=42: 2.206s
+[IMG] ga17b_3a_s1.00_n50_seed42.png: ga17b_3a_s1.00_n50_seed42.png (376.5 KB)
+[TIMER] GA17B s=1.0 n=50 seed=123: 2.259s
+[IMG] ga17b_3a_s1.00_n50_seed123.png: ga17b_3a_s1.00_n50_seed123.png (384.9 KB)
+[TIMER] GA17B s=1.0 n=50 seed=456: 2.197s
+[IMG] ga17b_3a_s1.00_n50_seed456.png: ga17b_3a_s1.00_n50_seed456.png (393.3 KB)
+  [3B] Inference steps sweep: 5 values x 2 seeds
+[TIMER] GA17B s=0.8 n=20 seed=42: 0.783s
+[IMG] ga17b_3b_s0.80_n20_seed42.png: ga17b_3b_s0.80_n20_seed42.png (392.1 KB)
+[TIMER] GA17B s=0.8 n=20 seed=123: 0.796s
+[IMG] ga17b_3b_s0.80_n20_seed123.png: ga17b_3b_s0.80_n20_seed123.png (393.2 KB)
+[TIMER] GA17B s=0.8 n=35 seed=42: 1.303s
+[IMG] ga17b_3b_s0.80_n35_seed42.png: ga17b_3b_s0.80_n35_seed42.png (392.6 KB)
+[TIMER] GA17B s=0.8 n=35 seed=123: 1.309s
+[IMG] ga17b_3b_s0.80_n35_seed123.png: ga17b_3b_s0.80_n35_seed123.png (393.0 KB)
+[TIMER] GA17B s=0.8 n=50 seed=42: 1.799s
+[IMG] ga17b_3b_s0.80_n50_seed42.png: ga17b_3b_s0.80_n50_seed42.png (398.8 KB)
+[TIMER] GA17B s=0.8 n=50 seed=123: 1.825s
+[IMG] ga17b_3b_s0.80_n50_seed123.png: ga17b_3b_s0.80_n50_seed123.png (389.3 KB)
+[TIMER] GA17B s=0.8 n=75 seed=42: 2.597s
+[IMG] ga17b_3b_s0.80_n75_seed42.png: ga17b_3b_s0.80_n75_seed42.png (395.4 KB)
+[TIMER] GA17B s=0.8 n=75 seed=123: 2.629s
+[IMG] ga17b_3b_s0.80_n75_seed123.png: ga17b_3b_s0.80_n75_seed123.png (390.7 KB)
+[TIMER] GA17B s=0.8 n=100 seed=42: 3.482s
+[IMG] ga17b_3b_s0.80_n100_seed42.png: ga17b_3b_s0.80_n100_seed42.png (389.1 KB)
+[TIMER] GA17B s=0.8 n=100 seed=123: 3.533s
+[IMG] ga17b_3b_s0.80_n100_seed123.png: ga17b_3b_s0.80_n100_seed123.png (389.4 KB)
+  [3C] Prompt specificity: 3 prompts x 2 seeds
+[TIMER] GA17B s=0.8 n=50 seed=42: 1.787s
+[IMG] ga17b_3c_minimal_s0.80_n50_seed42.png: ga17b_3c_minimal_s0.80_n50_seed42.png (394.9 KB)
+[TIMER] GA17B s=0.8 n=50 seed=123: 1.781s
+[IMG] ga17b_3c_minimal_s0.80_n50_seed123.png: ga17b_3c_minimal_s0.80_n50_seed123.png (389.6 KB)
+[TIMER] GA17B s=0.8 n=50 seed=42: 1.800s
+[IMG] ga17b_3c_default_s0.80_n50_seed42.png: ga17b_3c_default_s0.80_n50_seed42.png (398.8 KB)
+[TIMER] GA17B s=0.8 n=50 seed=123: 1.779s
+[IMG] ga17b_3c_default_s0.80_n50_seed123.png: ga17b_3c_default_s0.80_n50_seed123.png (389.3 KB)
+[TIMER] GA17B s=0.8 n=50 seed=42: 1.866s
+[IMG] ga17b_3c_detailed_s0.80_n50_seed42.png: ga17b_3c_detailed_s0.80_n50_seed42.png (397.0 KB)
+[TIMER] GA17B s=0.8 n=50 seed=123: 1.806s
+[IMG] ga17b_3c_detailed_s0.80_n50_seed123.png: ga17b_3c_detailed_s0.80_n50_seed123.png (391.6 KB)
+  [3D] Iso-budget pairs: 5 pairs x 2 seeds
+[TIMER] GA17B s=0.8 n=50 seed=42: 1.800s
+[IMG] ga17b_3d_s0.80_n50_seed42.png: ga17b_3d_s0.80_n50_seed42.png (398.8 KB)
+[TIMER] GA17B s=0.8 n=50 seed=123: 1.815s
+[IMG] ga17b_3d_s0.80_n50_seed123.png: ga17b_3d_s0.80_n50_seed123.png (389.3 KB)
+[TIMER] GA17B s=0.67 n=60 seed=42: 1.801s
+[IMG] ga17b_3d_s0.67_n60_seed42.png: ga17b_3d_s0.67_n60_seed42.png (393.7 KB)
+[TIMER] GA17B s=0.67 n=60 seed=123: 1.767s
+[IMG] ga17b_3d_s0.67_n60_seed123.png: ga17b_3d_s0.67_n60_seed123.png (392.7 KB)
+[TIMER] GA17B s=0.57 n=70 seed=42: 1.808s
+[IMG] ga17b_3d_s0.57_n70_seed42.png: ga17b_3d_s0.57_n70_seed42.png (393.5 KB)
+[TIMER] GA17B s=0.57 n=70 seed=123: 1.733s
+[IMG] ga17b_3d_s0.57_n70_seed123.png: ga17b_3d_s0.57_n70_seed123.png (396.4 KB)
+[TIMER] GA17B s=0.5 n=80 seed=42: 1.758s
+[IMG] ga17b_3d_s0.50_n80_seed42.png: ga17b_3d_s0.50_n80_seed42.png (391.0 KB)
+[TIMER] GA17B s=0.5 n=80 seed=123: 1.783s
+[IMG] ga17b_3d_s0.50_n80_seed123.png: ga17b_3d_s0.50_n80_seed123.png (393.9 KB)
+[TIMER] GA17B s=1.0 n=40 seed=42: 1.786s
+[IMG] ga17b_3d_s1.00_n40_seed42.png: ga17b_3d_s1.00_n40_seed42.png (375.0 KB)
+[TIMER] GA17B s=1.0 n=40 seed=123: 1.799s
+[IMG] ga17b_3d_s1.00_n40_seed123.png: ga17b_3d_s1.00_n40_seed123.png (384.5 KB)
+  [3E] Multi-prompt inpainting: 5 prompts x 2 seeds
+[TIMER] GA17B s=0.8 n=50 seed=42: 1.866s
+[IMG] ga17b_3e_s0.80_n50_seed42.png: ga17b_3e_s0.80_n50_seed42.png (398.8 KB)
+[TIMER] GA17B s=0.8 n=50 seed=123: 1.764s
+[IMG] ga17b_3e_s0.80_n50_seed123.png: ga17b_3e_s0.80_n50_seed123.png (389.3 KB)
+[TIMER] GA17B s=0.8 n=50 seed=42: 1.768s
+[IMG] ga17b_3e_s0.80_n50_seed42.png: ga17b_3e_s0.80_n50_seed42.png (374.7 KB)
+[TIMER] GA17B s=0.8 n=50 seed=123: 1.797s
+[IMG] ga17b_3e_s0.80_n50_seed123.png: ga17b_3e_s0.80_n50_seed123.png (370.7 KB)
+[TIMER] GA17B s=0.8 n=50 seed=42: 1.803s
+[IMG] ga17b_3e_s0.80_n50_seed42.png: ga17b_3e_s0.80_n50_seed42.png (370.2 KB)
+[TIMER] GA17B s=0.8 n=50 seed=123: 1.792s
+[IMG] ga17b_3e_s0.80_n50_seed123.png: ga17b_3e_s0.80_n50_seed123.png (385.3 KB)
+[TIMER] GA17B s=0.8 n=50 seed=42: 1.871s
+[IMG] ga17b_3e_s0.80_n50_seed42.png: ga17b_3e_s0.80_n50_seed42.png (383.0 KB)
+[TIMER] GA17B s=0.8 n=50 seed=123: 1.786s
+[IMG] ga17b_3e_s0.80_n50_seed123.png: ga17b_3e_s0.80_n50_seed123.png (370.8 KB)
+[TIMER] GA17B s=0.8 n=50 seed=42: 1.777s
+[IMG] ga17b_3e_s0.80_n50_seed42.png: ga17b_3e_s0.80_n50_seed42.png (383.1 KB)
+[TIMER] GA17B s=0.8 n=50 seed=123: 1.821s
+[IMG] ga17b_3e_s0.80_n50_seed123.png: ga17b_3e_s0.80_n50_seed123.png (375.4 KB)
+
+[GROUP B] Exp 7: Seed sensitivity (GA17B)
+[TIMER] GA17B s=0.8 n=50 seed=42: 1.788s
+[IMG] ga17b_seed_s0.80_n50_seed42.png: ga17b_seed_s0.80_n50_seed42.png (398.8 KB)
+[TIMER] GA17B s=0.8 n=50 seed=123: 1.783s
+[IMG] ga17b_seed_s0.80_n50_seed123.png: ga17b_seed_s0.80_n50_seed123.png (389.3 KB)
+[TIMER] GA17B s=0.8 n=50 seed=456: 1.828s
+[IMG] ga17b_seed_s0.80_n50_seed456.png: ga17b_seed_s0.80_n50_seed456.png (378.0 KB)
+[TIMER] GA17B s=0.8 n=50 seed=789: 1.765s
+[IMG] ga17b_seed_s0.80_n50_seed789.png: ga17b_seed_s0.80_n50_seed789.png (382.4 KB)
+[TIMER] GA17B s=0.8 n=50 seed=1024: 1.797s
+[IMG] ga17b_seed_s0.80_n50_seed1024.png: ga17b_seed_s0.80_n50_seed1024.png (387.3 KB)
+[TIMER] GA17B s=0.8 n=50 seed=2048: 1.791s
+[IMG] ga17b_seed_s0.80_n50_seed2048.png: ga17b_seed_s0.80_n50_seed2048.png (383.7 KB)
+[TIMER] GA17B s=0.8 n=50 seed=3000: 1.772s
+[IMG] ga17b_seed_s0.80_n50_seed3000.png: ga17b_seed_s0.80_n50_seed3000.png (395.5 KB)
+[TIMER] GA17B s=0.8 n=50 seed=4096: 1.804s
+[IMG] ga17b_seed_s0.80_n50_seed4096.png: ga17b_seed_s0.80_n50_seed4096.png (388.6 KB)
+[TIMER] GA17B s=0.8 n=50 seed=5555: 1.849s
+[IMG] ga17b_seed_s0.80_n50_seed5555.png: ga17b_seed_s0.80_n50_seed5555.png (399.1 KB)
+[TIMER] GA17B s=0.8 n=50 seed=9999: 1.787s
+[IMG] ga17b_seed_s0.80_n50_seed9999.png: ga17b_seed_s0.80_n50_seed9999.png (396.5 KB)
+[VRAM] Unloaded: SDXL Base 1.0 (Inpaint)
+[GROUP B] Complete.
+
+✅ Group B execution complete: 2026-03-29 20:12:46
+
+============================================================
+[SESSION END] 2026-03-29T20:12:46.099780
+============================================================

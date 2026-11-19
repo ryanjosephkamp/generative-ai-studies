@@ -1,0 +1,20 @@
+subset,arm,contrast,n,K_min,K_max,chance
+all,far,L2-L1,95,10,10,0.1
+all,far,L3-L2,59,10,10,0.1
+all,far,L4-L3,59,10,10,0.1
+all,far5,L2-L1,95,5,5,0.2
+all,far5,L3-L2,59,5,5,0.2
+all,far5,L4-L3,59,5,5,0.2
+all,fixed,L2-L1,95,10,10,0.1
+all,fixed,L3-L2,59,10,10,0.1
+all,fixed,L4-L3,59,10,10,0.1
+all,near,L3-L2,59,5,5,0.2
+all,near,L4-L3,59,5,5,0.2
+without named L3,far,L3-L2,43,10,10,0.1
+without named L3,far,L4-L3,43,10,10,0.1
+without named L3,far5,L3-L2,43,5,5,0.2
+without named L3,far5,L4-L3,43,5,5,0.2
+without named L3,fixed,L3-L2,43,10,10,0.1
+without named L3,fixed,L4-L3,43,10,10,0.1
+without named L3,near,L3-L2,43,5,5,0.2
+without named L3,near,L4-L3,43,5,5,0.2

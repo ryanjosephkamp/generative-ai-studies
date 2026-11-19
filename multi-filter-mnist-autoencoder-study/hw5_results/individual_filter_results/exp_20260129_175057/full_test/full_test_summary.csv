@@ -1,0 +1,2 @@
+filter,model_mse,model_mae,per_image_sd,per_image_min,per_image_median,per_image_max,se_of_100_image_mean,identity_mse,mean_image_mse,affine_a,affine_b,affine_input_mse,target_mean,target_global_var,target_pixel_var,share_zero,share_one,model_over_identity,model_over_affine_input,model_over_global_var,model_over_pixel_var,model_over_mean_image,n_test
+FIND_EDGES,0.028412,0.067863,0.013250,0.001776,0.026649,0.090630,0.001318,0.018066,0.073880,0.903774,-0.006177,0.016601,0.112547,0.093706,0.073839,0.868667,0.093660,1.572730,1.711431,0.303207,0.384790,0.384575,10000

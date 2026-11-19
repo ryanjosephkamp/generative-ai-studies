@@ -1,0 +1,36 @@
+\section{Pipeline and design}
+\label{sec:methods}
+
+\subsection{The pipeline}
+
+The pipeline is the course's GA14A script, extended to take its settings as parameters; with the baseline settings, it runs the same steps, by the code's own description. LangChain's PyPDF loader~\cite{chase2022,pypdf} reads a PDF one page at a time, and its recursive character splitter cuts each page into chunks of at most a given number of characters, with a target overlap between neighbors (the overlap the splitter produces differs; Section~\ref{sec:retrieval}). The embedding model BAAI/bge-small-en-v1.5~\cite{xiao2024,bgecard} encodes every chunk and the query through sentence-transformers~\cite{reimers2019}, and the pipeline keeps the \tk\ chunks with the highest cosine similarity to the query, with no index. The query is encoded without the retrieval instruction that the model's card suggests for queries; scores with the instruction were not measured. The generator is SmolLM-135M-Instruct~\cite{allal2024,smolcard}, run through the Transformers text-generation pipeline~\cite{wolf2020} on PyTorch~\cite{paszke2019}. Its configured window is \N{window} tokens (\texttt{max\_position\_embeddings}). A system prompt says the assistant answers questions about the AI Act, for every document, and the user turn is the retrieved chunks, joined by newlines, followed by the question.
+
+The code passes only the answer-token budget (\texttt{max\_new\_tokens}) to the generator. The other decoding settings were not logged; they were found afterward from the model's configuration at the revision current in March (\N{rev_gen}) and the library's defaults (in transformers \N{v_tf_cpu}, the CPU run's version; the H100 run's version was not logged, and its log messages match): sampling with temperature \N{rr_temp}, top-$k$ sampling~\cite{fan2018} over \N{rr_topk} tokens, top-$p$~\cite{holtzman2020} of \N{rr_topp} (no truncation), and bfloat16 weights. No seed was set, so a repeated run can give a different answer.
+
+The run logs, for every query, the mean, highest, and lowest similarity of the retrieved chunks, the number of chunks in the document, the length of the context and of the answer, and the retrieval and generation times. Retrieval time covers encoding the query, the similarity step, and the top-$k$ selection; generation time covers the pipeline call. The retrieved chunks themselves were not saved.
+
+\subsection{Documents}
+
+Table~\ref{tab:docs} lists the three PDFs. The \emph{2021 proposal} is the Commission's proposal for the AI Act, COM(2021) 206 final~\cite{eucom2021}. The \emph{Council text} is a January 2024 Council text of the AI Act, document 5662/24~\cite{council2024}, marked LIMITE. The \emph{KYC paper} is Egan and Heim's proposal that the US government require compute providers to run know-your-customer checks~\cite{egan2023}; its most frequent words other than stop words, in the committed text statistics, are ``\N{kyc_w1}'' (\N{kyc_c1}), ``\N{kyc_w2}'' (\N{kyc_c2}), ``\N{kyc_w3}'' (\N{kyc_c3}), and ``\N{kyc_w4}'' (\N{kyc_c4}). The download script drew it at random, with no seed, from a list of five arXiv IDs whose labels in the code match none of the five papers; only two of the five are about AI policy. Its label, which calls it a paper on foundation models and the EU AI Act, stays in the repository's folder names, file names, and \texttt{doc\_label} column. The three documents differ in topic, genre, length, and layout at once.
+
+The Council text is not public, so \N{blank_all} March answers are blank in this repository: all \N{blank_cou} answers about the Council text (\N{n_runs_doc} in each run), and \N{blank_act} answers about the 2021 proposal that each contain a run of eight or more words found in the Council text but not in the proposal. Their lengths, scores, and times are kept, and the Council runs are described here by those numbers only.
+
+\begin{table}[t]
+\centering
+\caption{The documents and their baseline scores: the mean similarity of the top 2 chunks (500 characters, overlap 100) for each query, and the mean over the three. Chunks are at the baseline chunking. H100 run.}
+\label{tab:docs}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\input{table_docs.tex}
+\end{table}
+
+\subsection{The sweep}
+
+The baseline is GA14A's setting: \tk\ 2, chunks of 500 characters with 100 characters of overlap, and 300 answer tokens. Each sweep varies one setting and holds the others at the baseline: \tk\ 1, 2, 3, 5, 7, 10, 15, and 20; chunk size 200, 300, 500, 750, 1,000, and 1,500 characters; overlap 0, 50, 100, 150, and 200 characters; and 50, 100, 200, 300, and 500 answer tokens. Every sweep includes the baseline, so each query runs \N{n_settings_q} settings, with the baseline \N{n_base_reps} times. The first query is GA14A's own, ``What are prohibited ai practices?'' (Q1), and the extension added ``What are the requirements for high-risk AI systems?'' (Q2) and ``How does the Act define transparency obligations for AI?'' (Q3). That makes \N{n_runs_doc} runs per document and \N{n_runs_hw} per machine. Overlap is fixed in characters, so in the chunk-size sweep, it is \N{ovshare_200}\% of a 200-character chunk and \N{ovshare_1500}\% of a 1,500-character one.
+
+Both runs were on March 14, 2026: one on a Colab NVIDIA H100 80GB GPU (the notebook logs the device; the libraries were installed unpinned, and their versions were not logged), and one on the CPU of a MacBook Pro (the code uses the CPU when no CUDA device is present; the chip was not logged), with the versions in \texttt{requirements.txt}.
+
+\subsection{The rerun}
+\label{sec:rerun}
+
+On November 12, 2026, the sweep was run again on an NVIDIA \N{rr_gpu} to measure the answers with prompts that fit the window and room for the answers to finish (Section~\ref{sec:answers}). It used the same documents, loader, splitter, retriever, prompt format, and queries, and the decoding settings above (now set explicitly with a logged seed for each answer), \N{seeds} seeds per setting, and both models at the revisions that were current in March (generator \N{rev_gen}, embedding model \N{rev_emb}). Besides the seeds, the GPU, the software versions, and a direct call to the generator in place of the text-generation pipeline, two things changed in the design. Retrieved chunks were added to the prompt in rank order only while the prompt left room for the whole answer budget in the \N{window}-token window. And the \tk, chunk-size, and overlap sweeps allowed \N{cap} answer tokens; the token sweep kept 50 to 500 and added \N{cap}. Each answer records whether it ended at the end token or at the budget. That gives \N{n_rr_settings} settings per document and query (the baseline counted once in each sweep as in March) and \N{n_units} answers. The rerun also rebuilt every March prompt with its own retrieval and counted it with the generator's tokenizer, and it re-encoded every March answer the same way. Its retrieval matches all \N{ret_rows_equal} March rows in context length and chunk count, with scores equal to within $\N{ret_score_diff}$. The rerun's answers are a new sample, not a repair of the March answers, and they were not scored either.

@@ -1,0 +1,43 @@
+\section{Answers}
+\label{sec:answers}
+
+\subsection{The original runs' two limits}
+
+\textbf{The token budget.} Re-encoded with the generator's tokenizer, an answer counts as stopped by the budget when it is within two tokens of it or longer (decoding and re-encoding shift counts by a few tokens). By that rule, the budget stopped most March answers at every budget but 500 (Table~\ref{tab:stops}), including \N{mb300_all} of the \N{mb300_n} answers at 300 tokens (\N{mb300_pct}\%). In the four identical baseline runs of each of the \N{mn_cells} document--query--machine cells, \N{mn_capped} of the \N{mn_answers} answers stopped at the budget, at \N{mn_capped_words} words on average, and the other \N{mn_own} were under it, at \N{mn_own_words_lo} to \N{mn_own_words_hi} words. The four lengths in a cell differ by \N{mn_range} words on average (up to \N{mn_range_max}). So the March answer lengths are censored by the budget, and they vary widely between identical runs.
+
+\textbf{The window.} With every retrieved chunk, the rebuilt March prompts at \tk\ 20 are \N{p20_lo} to \N{p20_hi} tokens long, against \N{p15_lo} to \N{p15_hi} at \tk\ 15. Two of them, the Council text's Q1 and Q3 (\N{p20_cou_q1} and \N{p20_cou_q3} tokens), are over the \N{window}-token window on their own, in both runs. Counted with their answers, \N{k20_over} of the \N{k20_rows} \tk\ 20 rows ran past the window (\N{k20_over_gpu} on the H100, \N{k20_over_cpu} on the CPU); the exception is the CPU run's 2021 proposal Q2, at \N{under_prompt} prompt tokens, \N{under_ans} answer tokens, and the end token, \N{under_seq} in all. No other row passed it; the longest \tk\ 15 sequence is \N{k15_seq_max} tokens. The library raised no error; the H100 run's log carries one warning of each kind (a prompt over the window, and a sequence that grew past it), which the library prints only once. Those \N{k20_over} answers, and their generation times, were produced partly past the window the model was configured for.
+
+\begin{table}[t]
+\centering
+\caption{Where answers stopped, by answer-token budget. March: answers within two tokens of the budget or longer, re-encoded, out of all answers at that budget (the 300-token rows include the \tk, chunk-size, and overlap sweeps). Rerun: answers that ended at the end token, answers stopped at the budget, and the median length in tokens.}
+\label{tab:stops}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\input{table_stops.tex}
+\end{table}
+
+\subsection{Answers with room to finish}
+
+In the rerun, the \N{cap}-token budget rarely bound: \N{rs_eos_768} of the \N{rs_n_768} answers at that budget (\N{rs_eos_pct}\%) ended on their own. The median length at that budget was \N{rs_med_768} tokens (Table~\ref{tab:stops}; \N{rs_medw_768} in words), \N{rs_eos_med} tokens among those that ended on their own; \N{rs_over300_pct}\% of the answers were longer than 300 tokens and \N{rs_over500_pct}\% were longer than 500. At the March budgets of 300 tokens or fewer, the rerun's answers still mostly stopped at the budget (\N{rs_cap_300} of \N{rs_n_300} at 300 tokens); at 500 tokens, \N{rs_cap_500} of \N{rs_n_500} did. Packing kept every retrieved chunk up to \tk\ 10; at \tk\ 15 and 20, it kept \N{pk_lo} or \N{pk_hi} (\N{pk_dropped} answers dropped chunks), with the longest packed prompt at \N{pk_prompt_max} tokens against a limit of \N{pk_limit}. The rerun's \tk\ 15 and 20 settings therefore give the generator the same context (the same \N{pk_lo} or \N{pk_hi} chunks) and differ only in their seeds.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=\columnwidth, height=5cm, xmin=0.5, xmax=8.5, ymin=0, ymax=800,
+  xtick={1,2,3,4,5,6,7,8}, xticklabels={1,2,3,5,7,10,15,20},
+  xlabel={\tk}, ylabel={Answer tokens},
+  xlabel style={font=\scriptsize}, ylabel style={font=\scriptsize}, tick label style={font=\scriptsize},
+  legend style={font=\scriptsize, at={(0.5,1.02)}, anchor=south, draw=none, fill=none}, legend columns=3, legend cell align=left]
+\addplot[only marks, mark=*, mark size=0.8pt, gray] coordinates {\rerunEos};
+\addplot[only marks, mark=x, mark size=2pt, black] coordinates {\rerunCap};
+\addplot[mark=-, mark size=6pt, black, thick] coordinates {\rerunMed};
+\legend{ended on its own, stopped at the budget, median}
+\end{axis}
+\end{tikzpicture}
+\caption{Rerun answer lengths in the \tk\ sweep (budget \N{cap} tokens): each of the \N{rho_k_n} answers (three documents, side by side within each \tk\ in Table~\ref{tab:docs}'s order, three queries, and three seeds) and the median at each \tk; the \tk\ values are equally spaced. At \tk\ 15 and 20, the prompt kept the same \N{pk_lo} or \N{pk_hi} chunks.}
+\label{fig:rerun}
+\end{figure}
+
+\textbf{No detectable pooled trend with the retrieval settings.} At the \N{cap}-token budget, Spearman's rank correlation~\cite{spearman1904} of answer tokens with \tk, chunk size, and overlap is \N{rho_k} ($p$ = \N{rho_k_p}, $n$ = \N{rho_k_n}), \N{rho_size} ($p$ = \N{rho_size_p}, $n$ = \N{rho_size_n}), and \N{rho_ov} ($p$ = \N{rho_ov_p}, $n$ = \N{rho_ov_n}), with two-sided $p$ from the $t$ approximation SciPy uses~\cite{virtanen2020}. Among answers that ended on their own, they are \N{rhoe_k}, \N{rhoe_size}, and \N{rhoe_ov} ($p$ = \N{rhoe_k_p}, \N{rhoe_size_p}, and \N{rhoe_ov_p}). The three tests are unadjusted, pool the documents and queries, and treat the seeds of one setting as independent. A post hoc test on \tk\ 1 to 10 alone, where nothing was packed, gives \N{rho_k10} ($p$ = \N{rho_k10_p}, $n$ = \N{rho_k10_n}). The median length by \tk\ runs from \N{rr_med_lo} to \N{rr_med_hi} tokens with no steady direction (Fig.~\ref{fig:rerun}). The spread between seeds is large: at one setting and the \N{cap}-token budget, answer length varies between seeds with an SD of \N{seed_sd_cap} tokens on average (\N{seed_sd_cap_n} seed groups; the baseline appears in each sweep), and in each baseline document--query cell (\N{bc_n} answers), the SD is \N{bc_sd_lo} to \N{bc_sd_hi}. So the pooled rank tests detect no relation between answer length and these settings at this sample size, which is not evidence that there is none: they could miss a relation that differs by document or query or does not run in one direction; with packing, the \tk\ sweep covers at most \N{pk_hi} chunks of context. Length is not quality, and nobody read the rerun's answers.
+
+\textbf{What the answers say, by reading.} In a reading of ten March answers about the 2021 proposal and the KYC paper (the H100 run's six baseline answers in the \tk\ sweep on those two documents and the CPU run's four baseline answers to the proposal's Q1; none was scored), some copy wording from the proposal's Article 5, and some add claims that are false. An H100 answer to Q3 on the KYC paper says the obligations ``are typically set out in the Act, which is a federal legislation created by the United States Congress in 2010.'' A CPU answer to Q1 on the 2021 proposal, at the baseline, places the prohibited practices ``in Article 5 of the United Nations Convention on International Trade in Endangered Species (CITES).''

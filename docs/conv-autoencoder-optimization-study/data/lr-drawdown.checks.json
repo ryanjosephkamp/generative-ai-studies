@@ -1,0 +1,53 @@
+{
+ "date": "2026-11-19",
+ "passed": 6938,
+ "failed": 0,
+ "line": "Checked November 19, 2026: 6,938 checks hold this plate's schedules, readouts, sentences, and labels to the study's script, results, own figures, and paper, and 0 failed.",
+ "groups": [
+  {
+   "name": "the schedule settings, starting rate, and epoch length are the ones scripts/kamp_hw4_3.py and the results use",
+   "passed": 18,
+   "failed": 0
+  },
+  {
+   "name": "the page's rate at every batch equals PyTorch's step-by-step update, for all five schedules",
+   "passed": 14,
+   "failed": 0
+  },
+  {
+   "name": "the sums, shares, and batch the paper prints come out of the plate's model",
+   "passed": 17,
+   "failed": 0
+  },
+  {
+   "name": "every measured value is the run's row of experiment3_results_20260123_175305.csv, as the paper prints it",
+   "passed": 43,
+   "failed": 0
+  },
+  {
+   "name": "each run's own figure is shown as committed, its panels found in its pixels, and its logged rate matches the plate's schedule every 100 batches",
+   "passed": 117,
+   "failed": 0
+  },
+  {
+   "name": "every rate and running sum the strips read out, at all 938 batches, is the schedule's, rounded here half up",
+   "passed": 4730,
+   "failed": 0
+  },
+  {
+   "name": "the sentence under the strips and the short announcement, at all 938 batches, say what the running sums are, with each branch exercised",
+   "passed": 1881,
+   "failed": 0
+  },
+  {
+   "name": "the words under each measured run and its figure say its row of the results file and what the figure shows",
+   "passed": 60,
+   "failed": 0
+  },
+  {
+   "name": "the plate stands at its marker, says what is computed and what is measured, mounts its labels, moves as it says, and its inks read in both printings",
+   "passed": 58,
+   "failed": 0
+  }
+ ]
+}

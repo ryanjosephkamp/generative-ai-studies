@@ -1,0 +1,219 @@
+{
+  "project": "multi-filter-mnist-autoencoder-study",
+  "made_by": "figures/site/make_site_figures.py",
+  "style": {
+    "fonts": "Bricolage Grotesque (opsz 14, weights 400 and 650), from docs/assets/themes/specimen/fonts",
+    "ink": {
+      "light": "#006c93",
+      "dark": "#60cbff"
+    },
+    "named_hues": {
+      "blue": {
+        "light": "#285cc2",
+        "dark": "#9bbeff"
+      },
+      "orange": {
+        "light": "#ce710d",
+        "dark": "#fca864"
+      },
+      "green": {
+        "light": "#02782e",
+        "dark": "#80d58d"
+      }
+    },
+    "background": "transparent",
+    "light_mount": "#fcfcfa",
+    "dark_mount": "#20201e"
+  },
+  "figures": [
+    {
+      "name": "filter_examples",
+      "kind": "image grid",
+      "chapter_figure": "hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/figures/filter_examples.png",
+      "source_script": "scripts/full_test_figures.py (filter_examples)",
+      "data": [
+        "hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/figures/filter_examples.png (the committed figure; the tiles are cut from it because the MNIST test images it was drawn from are not in the repository)"
+      ],
+      "outputs": {
+        "light": "filter_examples.light.webp",
+        "dark": "filter_examples.dark.webp"
+      },
+      "bytes": {
+        "light": 10504,
+        "dark": 10432
+      },
+      "check": {
+        "light": {
+          "layout_matches_committed_figure": true,
+          "panels_are_nearest_neighbor_enlargements": true,
+          "tiles": 24,
+          "expected": 24,
+          "match": true,
+          "mismatched": []
+        },
+        "dark": {
+          "layout_matches_committed_figure": true,
+          "panels_are_nearest_neighbor_enlargements": true,
+          "tiles": 24,
+          "expected": 24,
+          "match": true,
+          "mismatched": []
+        },
+        "method": "Ran filter_examples on coded stand-in images, writing to a temporary folder, to find the 24 panels (145 x 146 px, height x width), the source pixel behind every panel pixel, and which cell of the original's 3 x 8 grid of images each panel is (each cell drawn at its own gray level); outside the panels its render equals the committed figure pixel for pixel. Every committed panel is uniform within each source pixel's block, so it is an exact nearest-neighbor enlargement of a 28 x 28 image. The panels are pasted unchanged. The written file is read back, and each of the 24 cells, at the position a separate geometry function gives it, is compared with that cell's panel pixel for pixel (site_style.check_tiles, which also requires all 24)."
+      }
+    },
+    {
+      "name": "error_and_baselines",
+      "kind": "chart",
+      "chapter_figure": "hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/figures/error_and_baselines.png",
+      "source_script": "scripts/full_test_figures.py (error_and_baselines)",
+      "data": [
+        "hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/full_test_summary.csv"
+      ],
+      "colors": {
+        "blue": "trained model (circles)",
+        "orange": "input returned unchanged (solid diamonds); by day #ce710d, Chapter VIII's orange raised to chart strength (its ink, #944f04, reads as brown at marker size)",
+        "green": "a x input + b (open squares)",
+        "gray": "mean filtered training image (triangles), #66665f by day and #96968f by night",
+        "why": "the alt text says \"blue trained-model dots\", \"gray mean-image triangle\", and \"orange unchanged-input and green fitted markers\"",
+        "second cue": "orange and green also differ by marker shape and fill: a solid diamond and an open square",
+        "palette": {
+          "light": [
+            "#285cc2",
+            "#ce710d",
+            "#02782e"
+          ],
+          "dark": [
+            "#9bbeff",
+            "#fca864",
+            "#80d58d"
+          ]
+        }
+      },
+      "outputs": {
+        "light": "error_and_baselines.light.svg",
+        "dark": "error_and_baselines.dark.svg"
+      },
+      "bytes": {
+        "light": 67829,
+        "dark": 67829
+      },
+      "check": {
+        "light": {
+          "series": 4,
+          "points": 56,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "e2a26120c709c4c6c40c32053f79edbb733d7890590824393369b861b74d177c",
+          "match": true
+        },
+        "dark": {
+          "series": 4,
+          "points": 56,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "e2a26120c709c4c6c40c32053f79edbb733d7890590824393369b861b74d177c",
+          "match": true
+        },
+        "method": "Ran error_and_baselines without writing its file and compared it with the site version (site_style.compare): every series it draws (the four markers per filter), the axis limits, scales, and explicitly set ticks, each series' style against its legend entry, and every word."
+      }
+    },
+    {
+      "name": "examples_saved_models",
+      "kind": "image grid",
+      "chapter_figure": "hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/figures/examples_saved_models.png",
+      "source_script": "scripts/full_test_figures.py (examples_saved_models)",
+      "data": [
+        "hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/figures/examples_saved_models.png (the committed figure; the tiles are cut from it because the seven saved models and the MNIST test images it was drawn from are not in the repository)"
+      ],
+      "outputs": {
+        "light": "examples_saved_models.light.webp",
+        "dark": "examples_saved_models.dark.webp"
+      },
+      "bytes": {
+        "light": 29000,
+        "dark": 28708
+      },
+      "check": {
+        "light": {
+          "layout_matches_committed_figure": true,
+          "panels_are_nearest_neighbor_enlargements": true,
+          "tiles": 42,
+          "expected": 42,
+          "match": true,
+          "mismatched": []
+        },
+        "dark": {
+          "layout_matches_committed_figure": true,
+          "panels_are_nearest_neighbor_enlargements": true,
+          "tiles": 42,
+          "expected": 42,
+          "match": true,
+          "mismatched": []
+        },
+        "method": "Ran examples_saved_models on coded stand-in images, writing to a temporary folder, to find the 42 panels (145 x 146 px, height x width), the source pixel behind every panel pixel, and which cell of the original's 7 x 6 grid of images each panel is (each cell drawn at its own gray level); outside the panels its render equals the committed figure pixel for pixel. Every committed panel is uniform within each source pixel's block, so it is an exact nearest-neighbor enlargement of a 28 x 28 image. The panels are pasted unchanged. The written file is read back, and each of the 42 cells, at the position a separate geometry function gives it, is compared with that cell's panel pixel for pixel (site_style.check_tiles, which also requires all 42)."
+      }
+    },
+    {
+      "name": "normalized_error",
+      "kind": "chart",
+      "chapter_figure": "hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/figures/normalized_error.png",
+      "source_script": "scripts/full_test_figures.py (normalized_error)",
+      "data": [
+        "hw5_results/full_filter_comparison/filter_comparison_20260130_171202/full_test/full_test_summary.csv"
+      ],
+      "colors": {
+        "blue": "model MSE / mean-image MSE (circles)",
+        "orange": "model MSE / global variance (diamonds); by day #ce710d, Chapter VIII's orange raised to chart strength (its ink, #944f04, reads as brown at marker size)",
+        "gray": "the bar joining them, #66665f by day and #96968f by night",
+        "why": "the alt text says \"an orange diamond on the left to a blue dot by a gray bar\"",
+        "second cue": "circles against diamonds",
+        "palette": {
+          "light": [
+            "#285cc2",
+            "#ce710d"
+          ],
+          "dark": [
+            "#9bbeff",
+            "#fca864"
+          ]
+        }
+      },
+      "outputs": {
+        "light": "normalized_error.light.svg",
+        "dark": "normalized_error.dark.svg"
+      },
+      "bytes": {
+        "light": 64390,
+        "dark": 64390
+      },
+      "check": {
+        "light": {
+          "series": 9,
+          "points": 56,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "3691a0d165223a250c7a75ce7e92d7d20de0c67f7640c7c996bbd900657e3682",
+          "match": true
+        },
+        "dark": {
+          "series": 9,
+          "points": 56,
+          "same_series": true,
+          "same_axes": true,
+          "same_encoding": true,
+          "same_words": true,
+          "sha256": "3691a0d165223a250c7a75ce7e92d7d20de0c67f7640c7c996bbd900657e3682",
+          "match": true
+        },
+        "method": "Ran normalized_error without writing its file and compared it with the site version (site_style.compare): every series it draws (the seven bars and the two markers per filter), the axis limits, scales, and explicitly set ticks, each series' style against its legend entry, and every word."
+      }
+    }
+  ]
+}

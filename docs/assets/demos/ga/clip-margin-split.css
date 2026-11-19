@@ -1,0 +1,105 @@
+/* Chapter IX's second live plate: each arm's mean margin change set large, and a galley of every
+   photo's change, a solid rule for the true caption and leader dots for the far arm's false captions.
+   Every rule is scoped to this plate. Mono is kept for figures and readouts. */
+[data-demo="clip-margin-split"] .ms { display: flex; flex-direction: column; gap: 12px; }
+
+/* ---- controls: joined square keys, the chosen one printed solid -------------------------------- */
+[data-demo="clip-margin-split"] .ms-controls { display: flex; flex-wrap: wrap; gap: 12px 26px; align-items: flex-end; }
+[data-demo="clip-margin-split"] .ms-group { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+[data-demo="clip-margin-split"] .ms-legend { font: 500 0.72rem/1 var(--type); color: var(--ink-2); }
+[data-demo="clip-margin-split"] .ms-radios { display: flex; }
+[data-demo="clip-margin-split"] .ms-radios button {
+  all: unset; box-sizing: border-box; cursor: pointer; min-height: 42px; padding: 6px 12px; display: inline-flex; flex-direction: column;
+  justify-content: center; align-items: flex-start; gap: 2px; border: 1px solid var(--ink); color: var(--ink);
+  font: 500 0.8rem/1.15 var(--type); white-space: nowrap; transition: background-color 0.15s, color 0.15s;
+}
+[data-demo="clip-margin-split"] .ms-radios button + button { margin-left: -1px; }
+[data-demo="clip-margin-split"] .ms-radios button small { font: 400 0.68rem/1 var(--type); color: var(--ink-2); }
+[data-demo="clip-margin-split"] .ms-radios button i { font-style: normal; margin: 0 0.2em; color: var(--ink-2); }
+[data-demo="clip-margin-split"] .ms-radios button:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
+[data-demo="clip-margin-split"] .ms-radios button[aria-checked="true"] { background: var(--ink); color: var(--paper); }
+[data-demo="clip-margin-split"] .ms-radios button[aria-checked="true"] small,
+[data-demo="clip-margin-split"] .ms-radios button[aria-checked="true"] i { color: color-mix(in srgb, var(--paper) 75%, var(--ink)); }
+[data-demo="clip-margin-split"] .ms-steps button { align-items: center; min-width: 70px; }
+[data-demo="clip-margin-split"] button:focus-visible, [data-demo="clip-margin-split"] .ms-galleywrap:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+
+/* ---- the drawings --------------------------------------------------------------------------- */
+[data-demo="clip-margin-split"] .ms-hero, [data-demo="clip-margin-split"] .ms-galley { display: block; width: 100%; overflow: visible; }
+[data-demo="clip-margin-split"] .ms-hero { margin-top: 4px; }
+[data-demo="clip-margin-split"] .ms-rule, [data-demo="clip-margin-split"] .ms-line { fill: var(--ink); }
+[data-demo="clip-margin-split"] .ms-dot, [data-demo="clip-margin-split"] .ms-ldot { fill: var(--ink-2); }
+[data-demo="clip-margin-split"] .ms-ldot.is-over { fill: var(--paper-2); }
+[data-demo="clip-margin-split"] .ms-end { stroke: var(--ink); stroke-width: 2; }
+[data-demo="clip-margin-split"] .ms-lend { stroke: var(--ink-2); stroke-width: 1; }
+[data-demo="clip-margin-split"] .ms-line.is-on { fill: var(--accent-ink); }
+[data-demo="clip-margin-split"] .ms-ldot.is-on { fill: var(--accent-ink); }
+[data-demo="clip-margin-split"] .ms-ldot.is-on.is-over { fill: var(--paper-2); }
+[data-demo="clip-margin-split"] .ms-lend.is-on { stroke: var(--accent-ink); stroke-width: 2; }
+[data-demo="clip-margin-split"] .ms-pickline { stroke: color-mix(in srgb, var(--accent-ink) 30%, transparent); stroke-width: 1; }
+[data-demo="clip-margin-split"] .ms-pick { font: 500 10.5px var(--type); fill: var(--accent-ink); stroke: var(--paper-2); stroke-width: 3px; paint-order: stroke; stroke-linejoin: round; }
+[data-demo="clip-margin-split"] .ms-zero { stroke: var(--ink-2); stroke-width: 1; stroke-dasharray: 2 3; }
+[data-demo="clip-margin-split"] .ms-brace { fill: none; stroke: var(--ink-2); stroke-width: 1; }
+[data-demo="clip-margin-split"] .ms-bracel { font: italic 400 12px var(--serif); fill: var(--ink-2); }
+[data-demo="clip-margin-split"] .ms-armname { font: 750 13px var(--fat); font-variation-settings: "opsz" 14; fill: var(--ink); }
+[data-demo="clip-margin-split"] .ms-armval { font: 500 13px var(--type); fill: var(--ink); font-variant-numeric: tabular-nums; }
+[data-demo="clip-margin-split"] .ms-armval.is-in { fill: var(--paper); }
+[data-demo="clip-margin-split"] .ms-axisline { stroke: var(--ink); stroke-width: 1; }
+[data-demo="clip-margin-split"] .ms-tick { stroke: var(--ink-2); stroke-width: 0.8; }
+[data-demo="clip-margin-split"] .ms-fig { font: 400 10px var(--type); fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+[data-demo="clip-margin-split"] .ms-galleywrap { touch-action: pan-y; cursor: ns-resize; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+
+/* the key: one sample of each mark, in words */
+[data-demo="clip-margin-split"] .ms-key { margin: 0; font: 400 0.86rem/1.6 var(--serif); color: var(--ink-2); }
+[data-demo="clip-margin-split"] .ms-key span { display: inline-block; vertical-align: middle; margin: 0 6px 0 10px; }
+[data-demo="clip-margin-split"] .ms-key span:first-child { margin-left: 0; }
+[data-demo="clip-margin-split"] .ms-k-rule { width: 22px; height: 4px; background: var(--ink); }
+[data-demo="clip-margin-split"] .ms-k-dots { width: 22px; height: 4px; background: radial-gradient(circle, var(--ink-2) 0 1.6px, transparent 1.7px) 0 50% / 5px 4px repeat-x; }
+[data-demo="clip-margin-split"] .ms-k-tick { width: 2px; height: 12px; background: var(--ink-2); }
+/* Previous and Next under the galley: real buttons, 42 px tall, for a finger that cannot pick out lines 3 px apart */
+[data-demo="clip-margin-split"] .ms-step { display: flex; align-items: center; gap: 10px; margin: 2px 0 0; }
+[data-demo="clip-margin-split"] .ms-step button {
+  all: unset; box-sizing: border-box; cursor: pointer; min-height: 42px; padding: 6px 12px; display: inline-flex; align-items: center; gap: 6px;
+  border: 1px solid var(--ink); color: var(--ink); font: 500 0.8rem/1.15 var(--type); white-space: nowrap; transition: background-color 0.15s, color 0.15s;
+}
+[data-demo="clip-margin-split"] .ms-step button:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
+[data-demo="clip-margin-split"] .ms-step button:active { background: var(--ink); color: var(--paper); }
+[data-demo="clip-margin-split"] .ms-step button[aria-disabled="true"] { cursor: default; color: var(--ink-3); border-style: dashed; border-color: var(--rule-2); background: transparent; }
+[data-demo="clip-margin-split"] .ms-pos { flex: 1 1 auto; text-align: center; font: 400 0.8rem/1.2 var(--type); font-variant-numeric: tabular-nums; color: var(--ink-2); white-space: nowrap; }
+[data-demo="clip-margin-split"] .ms-axisname { margin: 0; font: italic 400 0.84rem/1.4 var(--serif); color: var(--ink-2); }
+
+/* the docket: the step's means and the study's intervals beside the photo's own changes */
+[data-demo="clip-margin-split"] .ms-docket { overflow-x: auto; border-top: 1px solid var(--ink); }
+[data-demo="clip-margin-split"] .ms-table { border-collapse: collapse; width: 100%; font: 400 0.86rem/1.3 var(--type); font-variant-numeric: tabular-nums lining-nums; }
+[data-demo="clip-margin-split"] .ms-table th, [data-demo="clip-margin-split"] .ms-table td { padding: 5px 8px; text-align: right; white-space: nowrap; }
+[data-demo="clip-margin-split"] .ms-table thead th { font: 400 0.8rem/1.2 var(--serif); color: var(--ink-2); border-bottom: 1px solid var(--rule-2); }
+[data-demo="clip-margin-split"] .ms-table thead th:first-child, [data-demo="clip-margin-split"] .ms-table tbody th { text-align: left; padding-left: 0; }
+[data-demo="clip-margin-split"] .ms-table tbody th { font: 400 0.88rem/1.3 var(--serif); color: var(--ink); }
+[data-demo="clip-margin-split"] .ms-table td:last-child, [data-demo="clip-margin-split"] .ms-photoh { color: var(--accent-ink); }
+[data-demo="clip-margin-split"] .ms-table td:nth-child(3) { color: var(--ink-2); }
+[data-demo="clip-margin-split"] .ms-table tr.ms-r-mFix th, [data-demo="clip-margin-split"] .ms-table tr.ms-r-mFix td { border-top: 1px solid var(--rule-2); }
+[data-demo="clip-margin-split"] .ms-table tr.ms-r-mFar th, [data-demo="clip-margin-split"] .ms-table tr.ms-r-mFar td { font-weight: 600; }
+
+[data-demo="clip-margin-split"] .ms-say { margin: 0; font: 400 0.95rem/1.5 var(--serif); color: var(--ink); }
+[data-demo="clip-margin-split"] .ms-sayphoto { color: var(--ink-2); min-height: 4.5em; }
+[data-demo="clip-margin-split"] .ms-status { margin: 0; min-height: 1.2em; font: italic 400 0.82rem/1.35 var(--serif); color: var(--ink-3); }
+[data-demo="clip-margin-split"] .ms-notes { border-top: 1px solid var(--rule-2); padding-top: 10px; }
+[data-demo="clip-margin-split"] .ms-notes p { margin: 0 0 0.6em; font: 400 0.84rem/1.5 var(--serif); color: var(--ink-2); }
+[data-demo="clip-margin-split"] .ms-checked { font-size: 0.78rem !important; color: var(--ink-3) !important; }
+[data-demo="clip-margin-split"] .ms-error { font: 400 0.9rem/1.4 var(--serif); color: var(--ink-2); }
+
+@media (max-width: 640px) {
+  /* on a phone, the two buttons share the width, and where the line sits is read under them */
+  [data-demo="clip-margin-split"] .ms-step { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 8px; }
+  [data-demo="clip-margin-split"] .ms-step button { justify-content: center; gap: 5px; padding: 6px 6px; font-size: 0.76rem; text-align: center; }
+  [data-demo="clip-margin-split"] .ms-pos { grid-column: 1 / -1; grid-row: 2; }
+  [data-demo="clip-margin-split"] .ms-controls { gap: 10px; }
+  [data-demo="clip-margin-split"] .ms-group { width: 100%; }
+  [data-demo="clip-margin-split"] .ms-radios button { flex: 1 1 0; min-width: 0; padding: 6px 6px; }
+  [data-demo="clip-margin-split"] .ms-table { font-size: 0.78rem; }
+  [data-demo="clip-margin-split"] .ms-table th, [data-demo="clip-margin-split"] .ms-table td { padding: 4px 4px; }
+  [data-demo="clip-margin-split"] .ms-table tbody th { font-size: 0.8rem; white-space: normal; }
+}
+[data-demo="clip-margin-split"] .ms-table.no-ci th:nth-child(3), [data-demo="clip-margin-split"] .ms-table.no-ci td:nth-child(3) { display: none; }
+[data-demo="clip-margin-split"] .ms-tablenote { margin: 6px 0 0; font: italic 400 0.8rem/1.4 var(--serif); color: var(--ink-2); }
+[data-demo="clip-margin-split"] .ms-sample { margin: -2px 0 0; font: italic 400 0.86rem/1.4 var(--serif); color: var(--ink-2); }
+[data-demo="clip-margin-split"] .ms-swap { margin: 0; font: italic 400 0.9rem/1.45 var(--serif); color: var(--accent-ink); }

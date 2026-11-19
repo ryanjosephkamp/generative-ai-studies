@@ -1,0 +1,17 @@
+\section{Experiment 1: batch size}
+\begin{table}[t]
+\caption{Experiment 1: one epoch at learning rate $10^{-4}$, course model, CPU. $^{\mathrm{a}}$Mean of the last 100 batch losses.}
+\label{tab:exp1}
+\centering\small
+\input{table_exp1.tex}
+\end{table}
+Table~\ref{tab:exp1} and Fig.~\ref{fig:exp1} show that a smaller batch gave a lower test MSE after one epoch. The test MSE was \N{e1_mse_64} at batch size 64, \N{e1_mse_128} at 128 (\N{e1_rise_128}\% higher), and \N{e1_mse_256} at 256 (\N{e1_rise_256}\% higher). The larger batches saved little time on this CPU: \N{e1_save_128}\% at 128 and \N{e1_save_256}\% at 256, with the cost per image between about \N{e1_ms_min} and \N{e1_ms_max}~ms at every size.
+
+The comparison fixes the learning rate and the single epoch, so batch size 256 also made only \N{e1_upd_256} updates against \N{e1_upd_64}, about a quarter as many. The experiment cannot show how much of the gap comes from the batch size and how much from the smaller number of updates. The only repeated setting is batch size 64 after one epoch, which Experiment~2 also ran: the two results differ by \N{pair_diff} (\N{pair_pct}\%), less than either gap, although one pair is a thin measure of run-to-run spread.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../results/figures/exp1_batch_size.png}
+\caption{Experiment 1: test MSE, training loss over the last 100 batches, training time on the CPU, and updates per batch size.}
+\label{fig:exp1}
+\end{figure}

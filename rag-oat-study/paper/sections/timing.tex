@@ -1,0 +1,36 @@
+\section{Time and hardware}
+\label{sec:time}
+
+The timing comparison uses the two March runs only. The rerun ran on another GPU, through another code path, with other budgets, so its times are not compared with them.
+
+\begin{table}[t]
+\centering
+\caption{Query times in the March runs, H100 / CPU, over each document's \N{n_runs_doc} runs (all four sweeps). Summed query time is retrieval plus generation, summed over the runs; it leaves out model loading, chunking, and embedding the chunks.}
+\label{tab:time}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\input{table_time.tex}
+\end{table}
+
+\textbf{Generation is almost all of the query time.} Retrieval averaged \N{ret_gpu_cou} to \N{ret_gpu_act}~ms per query on the H100 and \N{ret_cpu_act} to \N{ret_cpu_kyc}~ms on the CPU, most of it, by a reading of the code, spent encoding the query (the similarity step is one small matrix product). Averaged over each document's \N{n_runs_doc} runs (budgets of 50 to 500 tokens), generation took \N{gen_gpu_lo} to \N{gen_gpu_hi}~s per query on the H100 and \N{gen_cpu_lo} to \N{gen_cpu_hi}~s on the CPU, over \N{share_floor}\% of the summed query time on both (Table~\ref{tab:time}).
+
+\textbf{The GPU's advantage depends on the context length.} Over all rows, the CPU took \N{speed_lo} to \N{speed_hi} times as long, but that ratio is a mix of settings. A least-squares fit of each run's \N{fit_n_gpu} generation times on the answer's re-encoded tokens and the context length gives \N{fit_gpu_ms}~ms per token on the H100, where the context term is negligible (\N{fit_gpu_ctx_abs}~s per 1,000 characters in magnitude) ($R^2$ = \N{fit_gpu_r2}), and \N{fit_cpu_ms}~ms per token plus \N{fit_cpu_ctx}~s per 1,000 characters of context on the CPU ($R^2$ = \N{fit_cpu_r2}). Both generate a token in about the same time; only the CPU slows with the prompt. At the baseline (\tk\ 2), over the \N{bn_gpu} identical baseline rows of each run, generation took \N{bgen_gpu}~s on the H100 and \N{bgen_cpu}~s on the CPU, \N{bspeed} times as long. In the \tk\ sweep, the H100's mean ranged from \N{tk_gpu_lo} to \N{tk_gpu_hi}~s while the CPU's rose from \N{tk_cpu_1}~s at \tk\ 1 to \N{tk_cpu_20}~s at \tk\ 20, a ratio of \N{tk_ratio_1} to \N{tk_ratio_20} in mean time (Fig.~\ref{fig:time}). These ratios compare sampled answers of different lengths: at \tk\ 1, the CPU's answers averaged \N{tk1_tok_cpu} tokens against the H100's \N{tk1_tok_gpu}, and per answer token, the two took about the same time (\N{tk1_ms_cpu} and \N{tk1_ms_gpu}~ms), so the ratio below 1 there comes from shorter answers, not a faster CPU. Of the \N{diff_all}~s by which the CPU's generation time exceeds the H100's over all rows, \N{diff_k5}~s comes from the \tk\ 5 to 20 rows. The \tk\ 20 times include the answers that ran past the window.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=\columnwidth, height=4.2cm, xmin=0.5, xmax=8.5, ymin=0, ymax=12,
+  xtick={1,2,3,4,5,6,7,8}, xticklabels={1,2,3,5,7,10,15,20},
+  xlabel={\tk}, ylabel={Generation time (s)},
+  xlabel style={font=\scriptsize}, ylabel style={font=\scriptsize}, tick label style={font=\scriptsize},
+  legend style={font=\scriptsize, at={(0.03,0.97)}, anchor=north west, draw=none, fill=none}, legend cell align=left]
+\addplot[mark=square*, mark size=1.2pt, gray] coordinates {\timeCpu};
+\addplot[mark=*, mark size=1.2pt, black] coordinates {\timeGpu};
+\legend{CPU, H100}
+\end{axis}
+\end{tikzpicture}
+\caption{Mean generation time per query in the March \tk\ sweep (300-token budget; nine runs per point: three documents and three queries; the \tk\ values are equally spaced). At \tk\ 20, \N{k20_over} of the \N{k20_rows} answers ran past the generator's window.}
+\label{fig:time}
+\end{figure}
+
+\textbf{Summed query times are not run times.} Summed over all queries, retrieval and generation took \N{sum_gpu}~s (\N{sum_gpu_min} minutes) on the H100 and \N{sum_cpu}~s (\N{sum_cpu_min} minutes) on the CPU. The H100 run's notebook logs its whole run at \N{whole_gpu_s}~s (\N{whole_gpu_min} minutes), which also covers loading the models, computing the text statistics, chunking and embedding each document \N{n_embed} times (once for each pipeline the script builds), and \N{n_extra} extra baseline answers; the CPU run's whole time was not logged.
