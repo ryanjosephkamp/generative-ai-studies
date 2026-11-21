@@ -14,7 +14,7 @@ and figures.
 | [`latent-diffusion-audio-music-study`](latent-diffusion-audio-music-study/) | Music generation with three latent diffusion models |
 | [`asr-tts-generativeaudio-study`](asr-tts-generativeaudio-study/) | Speech recognition and speech synthesis |
 | [`clip-experiment`](clip-experiment/) | How CLIP ranks true and near-miss captions |
-| [`ip-adapter-study`](ip-adapter-study/) | IP-Adapter image prompts, speech recognition, and Bark |
+| [`ip-adapter-study`](ip-adapter-study/) | IP-Adapter image prompts and Bark text-to-speech |
 | [`gpt-oat-corpora-study`](gpt-oat-corpora-study/) | A small GPT trained on three texts |
 | [`rag-oat-study`](rag-oat-study/) | Retrieval-augmented generation on AI Act documents |
 
