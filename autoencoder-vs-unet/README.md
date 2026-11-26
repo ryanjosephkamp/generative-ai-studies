@@ -64,3 +64,7 @@ The models follow chapters 3 and 4 of *Hands-On Generative AI with Transformers 
 ## License
 
 The code and the two released weight files are under the MIT License.
+
+## Known issues
+
+Known issues for this study are listed in the repository's [`KNOWN-ISSUES.md`](../KNOWN-ISSUES.md#iii-autoencoder-vae-and-a-unet-without-skip-connections-on-mnist).

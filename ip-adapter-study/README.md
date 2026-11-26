@@ -55,3 +55,7 @@ Parts of the code follow chapters 8 and 9 of *Hands-On Generative AI with Transf
 ## License
 
 The code is under the MIT License. Stable Diffusion XL, IP-Adapter, Whisper, wav2vec 2.0, Bark, and MINDS-14 download at run time under their own licenses. The images were made with Stable Diffusion XL Base 1.0, whose CreativeML Open RAIL++-M license's use restrictions apply to its outputs.
+
+## Known issues
+
+Known issues for this study are listed in the repository's [`KNOWN-ISSUES.md`](../KNOWN-ISSUES.md#x-ip-adapter-settings-on-sdxl-and-bark-text-to-speech).

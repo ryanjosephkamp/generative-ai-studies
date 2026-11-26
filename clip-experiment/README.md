@@ -64,3 +64,7 @@ The assignment was written for chapter 3 of *Hands-On Generative AI with Transfo
 ## License
 
 The code is under the MIT License. The photos in `HW6_images/` come from Unsplash and are used under the Unsplash License; each photographer is credited in `HW6_images/README.md`. The CLIP checkpoints are not in the repository and are under their own licenses.
+
+## Known issues
+
+Known issues for this study are listed in the repository's [`KNOWN-ISSUES.md`](../KNOWN-ISSUES.md#ix-does-clip-score-more-specific-true-captions-higher).

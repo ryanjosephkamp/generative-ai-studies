@@ -50,3 +50,7 @@ Parts of the code follow chapter 3 of *Hands-On Generative AI with Transformers 
 ## License
 
 The code is under the MIT License, except `background_scripts/GA4E.py` (see Credits).
+
+## Known issues
+
+Known issues for this study are listed in the repository's [`KNOWN-ISSUES.md`](../KNOWN-ISSUES.md#i-training-choices-for-a-convolutional-autoencoder-on-mnist).

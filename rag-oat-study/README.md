@@ -64,3 +64,7 @@ By their model cards, BAAI/bge-small-en-v1.5 is under the MIT License and SmolLM
 ## License
 
 The code is under the MIT License. The 2021 proposal in `hw11_texts/` is not covered by it; see Credits. Model weights download from Hugging Face under their own licenses.
+
+## Known issues
+
+Known issues for this study are listed in the repository's [`KNOWN-ISSUES.md`](../KNOWN-ISSUES.md#xii-chunking-and-retrieval-settings-in-a-small-rag-pipeline).

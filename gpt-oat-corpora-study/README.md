@@ -85,3 +85,7 @@ SOFTWARE.
 ## License
 
 The code is under the MIT License; the model code adapted from nanoGPT also carries nanoGPT's notice, above. The training texts in [`hw10_training_texts/`](hw10_training_texts/) are not covered by it. The War of the Worlds was published as a book in 1898, and its author died in 1946. The King James Version is in the public domain in the United States; in England, Wales, and Northern Ireland, Cambridge University Press administers the Crown's rights in it under royal letters patent. Where the committed Bible file came from is not recorded.
+
+## Known issues
+
+Known issues for this study are listed in the repository's [`KNOWN-ISSUES.md`](../KNOWN-ISSUES.md#xi-hyperparameter-sensitivity-of-a-small-gpt-on-held-out-text).

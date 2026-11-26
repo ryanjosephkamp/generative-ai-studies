@@ -65,3 +65,7 @@ The course textbook, *Hands-On Generative AI with Transformers and Diffusion Mod
 ## License
 
 The code is under the MIT License. The three pipelines download at run time under their own licenses.
+
+## Known issues
+
+Known issues for this study are listed in the repository's [`KNOWN-ISSUES.md`](../KNOWN-ISSUES.md#vii-text-to-audio-latent-diffusion-audioldm-2-audioldm-and-musicldm).

@@ -56,3 +56,7 @@ Images: Smithsonian Institution, National Museum of Natural History, CC0.
 The code is under the MIT License. The butterfly photos are downloaded from the Hugging Face Hub at run time and are not part of this repository.
 
 The butterfly photos come from the Smithsonian National Museum of Natural History (NMNH), released through Smithsonian Open Access under CC0. `huggan/smithsonian_butterflies_subset` states no license on its card; its parent data set, `ceyda/smithsonian_butterflies`, lists CC0 1.0.
+
+## Known issues
+
+Known issues for this study are listed in the repository's [`KNOWN-ISSUES.md`](../KNOWN-ISSUES.md#iv-training-a-butterfly-diffusion-model-from-51-to-60-epochs).

@@ -56,3 +56,7 @@ No image made from these inputs is in the repository: the committed images and c
 ## License
 
 The code is under the MIT License. Model weights download from Hugging Face under their own licenses.
+
+## Known issues
+
+Known issues for this study are listed in the repository's [`KNOWN-ISSUES.md`](../KNOWN-ISSUES.md#vi-parameter-sweeps-for-five-stable-diffusion-control-methods).
