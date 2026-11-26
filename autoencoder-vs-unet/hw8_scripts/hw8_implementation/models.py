@@ -12,6 +12,7 @@ This module contains all model architecture definitions for the comparative stud
 - Standard AutoEncoder
 - Variational AutoEncoder (VAE)
 - UNet (with and without skip connections)
+- UNet without skip connections, with a linear bottleneck (UNetNoSkipLatent, added November 2026)
 """
 
 import torch

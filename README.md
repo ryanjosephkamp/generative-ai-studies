@@ -16,7 +16,7 @@ and figures.
 | [`clip-experiment`](clip-experiment/) | How CLIP ranks true and near-miss captions |
 | [`ip-adapter-study`](ip-adapter-study/) | IP-Adapter image prompts and Bark text-to-speech |
 | [`gpt-oat-corpora-study`](gpt-oat-corpora-study/) | A small GPT trained on three texts |
-| [`rag-oat-study`](rag-oat-study/) | Retrieval-augmented generation on AI Act documents |
+| [`rag-oat-study`](rag-oat-study/) | Chunking and retrieval settings on two AI Act texts and an off-topic paper |
 
 Code is under the MIT License, except the two files from the book named below. Each project's README credits its data. The autoencoder and VAE weights that `autoencoder-vs-unet` scores, 68 MB each, are attached to this repository's [release](https://github.com/ryanjosephkamp/generative-ai-studies/releases), also under the MIT License.
 
