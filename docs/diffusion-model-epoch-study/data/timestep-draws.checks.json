@@ -1,8 +1,8 @@
 {
- "date": "2026-11-19",
+ "date": "2026-11-26",
  "passed": 335,
  "failed": 0,
- "line": "Checked November 19, 2026: 335 checks hold this plate's draws, counts, labels, axis, and sentences to the six recorded evaluations, the study's summary and code, and the paper, and 0 failed.",
+ "line": "Checked November 26, 2026: 335 checks hold this plate's draws, counts, labels, axis, and sentences to the six recorded evaluations, the study's summary and code, and the paper, and 0 failed.",
  "groups": [
   {
    "name": "every draw in the plate's data is its seed's recorded timestep and image loss, in order, from seed1.npz to seed6.npz",

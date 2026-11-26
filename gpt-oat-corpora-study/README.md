@@ -28,7 +28,7 @@ The study measures which of seven hyperparameters (training iterations, layers, 
   - Bible: embedding ≈ learning rate > iterations > batch > heads ≈ context ≈ layers
   - The War of the Worlds: iterations > embedding > learning rate > layers ≈ batch ≈ context ≈ heads
 - Kendall's W over the seven ranges on the three texts is 0.857 (0.794 to 0.873 across the seeds' own losses). The fixed-context score puts the same three parameters on top on every text, with the same W.
-- The samples do not recite long passages: the longest run of words from a 10,000-step sample that appears in its own text is 3 words for Shakespeare, 6 for the Bible, and 7 for The War of the Worlds. The evidence for memorization is the gap between held-out and training loss, which on The War of the Worlds grows from 1.201 at 1,000 steps to 8.611 at 10,000.
+- The samples do not recite long passages: the longest run of words from a 10,000-step sample that appears in its own text is 3 words for Shakespeare, 6 for the Bible, and 7 for The War of the Worlds. The evidence for memorization is the training loss, which on The War of the Worlds falls to 0.661 at 10,000 steps; the gap between held-out and training loss, which grows from 1.201 at 1,000 steps to 8.611 at 10,000, shows overfitting.
 
 Limits: three seeds give wide intervals (critical value 4.30), and the intervals are not adjusted for multiplicity. Each text has one held-out block, at its end. The results are for one recipe at 3.4 to 38.4 million parameters with one tokenizer, and the one-at-a-time design cannot show interactions between parameters. Best values are picked on the same held-out set they report. The run used deterministic settings, but a repeat was not checked.
 

@@ -19,7 +19,7 @@ CLIP (Contrastive Language–Image Pre-training) scores how well a caption match
 
 The script gave OpenAI's CLIP ViT-L/14 six captions per photo, written to run from "very accurate" (position 1) to "very inaccurate" (position 6), and put all six in one softmax. Position 1 won 42 of its 100 trials. Rerunning the experiment at the pinned checkpoint reproduces every logged probability, with a largest difference of 0.0000039, so the arithmetic was right. Three things were not:
 
-- **Many "most accurate" captions did not fit.** The captions followed the labels in the photo URL list, not the photos. On one reader's look at each photo, made after the scores were known, 24 of the position-1 captions name a subject that is not there (the "zebra" is a red-eyed tree frog; the "rocket" is the Sun) and 16 more get a detail wrong. Where the caption fits, it won 38 of 60 rows; where the subject is wrong, 3 of 24. Those are rows of the log, which holds two photos twice; on distinct photos, it's 38 of 59 against 3 of 23. The split is post hoc, but the gap is large (Fisher's exact test p = 0.000024 on rows, taking the labels as given).
+- **Many "most accurate" captions did not fit.** The captions followed the labels in the photo URL list, not the photos. On one reader's look at each photo, made after the scores were known, 24 of the position-1 captions name a subject that is not there (the "zebra" is a red-eyed tree frog; the "rocket" is the Sun) and 16 more get a detail wrong. Where the caption fits, it won 38 of 60 rows; where the subject is wrong, 3 of 24; and where a detail is wrong, 1 of 16. Those are rows of the log, which holds two photos twice; on distinct photos, it's 38 of 59 against 3 of 23. The split is post hoc, but the gap is large (Fisher's exact test p = 0.000024 on rows, taking the labels as given).
 - **True captions competed.** Positions 1 to 3 were all meant to be true, so where they fit the photo, a win by position 2 means CLIP scored a less specific true caption higher, not that it picked a wrong one. On the wrong-subject rows, all three followed the same wrong label (only position 1 was labeled), and 9 of the 26 position-2 wins are there. All three true-meant captions outscored all three false-meant ones in 77 rows.
 - **Length grew with specificity.** Position 1 averaged 6.0 words against 4.6 to 3.9 for the others, and within a photo, word count and logit correlate at r = 0.43.
 
@@ -72,6 +72,12 @@ In the fixed arm, ViT-L/14's mean margin rose by +4.83 logits from L1 to L2, +1.
 
 **A check without false captions agrees.** A caption's cosine to its own photo, minus its mean cosine over all 95 photos, rises on average at every step for all three models; for ViT-L/14, it rises from L3 to L4 in 59 of 59 photos.
 
+<!-- github -->
+
+*Plate 4, live:* [Each photo's true captions, set at CLIP's score](https://ryanjosephkamp.github.io/generative-ai-studies/clip-experiment/#plate-4), a live plate on the book's site.
+
+<!-- /github -->
+
 ## Level-matched false captions overstate the effect
 
 <!-- [[figure (pop-out): study/results/figures/fig3_margin_decomposition.png, the true caption's mean logit against the best false caption's in the fixed, far, and near arms, by level, for the three models.]] -->
@@ -84,6 +90,12 @@ In the fixed arm, ViT-L/14's mean margin rose by +4.83 logits from L1 to L2, +1.
 <!-- /github -->
 
 When the false captions come from the same level as the true one, they get easier from L1 to L4 (on average, at every step for the two LAION models). In that design, 44% of ViT-L/14's margin increase from L1 to L4 comes from the false captions, not the true one (42% for ViT-B/32 and 28% for OpenAI's). Any comparison across levels with level-matched false captions needs to split the margin into its two parts.
+
+<!-- github -->
+
+*Plate 6, live:* [The margin change, split between the true caption and the false captions](https://ryanjosephkamp.github.io/generative-ai-studies/clip-experiment/#plate-6), a live plate on the book's site.
+
+<!-- /github -->
 
 ## Against unrelated captions, top-1 accuracy barely moves
 
@@ -113,7 +125,7 @@ Against its four near misses, ViT-L/14 ranked the true L4 caption first in 84 of
 
 <!-- /github -->
 
-A softmax always picks a winner. With no true caption among ten false ones, the top caption still got 0.64 of the probability on average (ViT-L/14, fixed arm). That's how a closed set works, not a calibration failure. By the study's rule, calibration was measured only where accuracy was 0.95 or below: 5 near-arm cells of 45. In all 5, the models were underconfident: ViT-L/14 at L4 was right 0.884 of the time at a mean confidence of 0.786.
+A softmax always picks a winner. With no true caption among ten false ones, the top caption still got 0.64 of the probability on average (ViT-L/14, fixed arm). That's how a closed set works, not a calibration failure. By the study's rule, calibration was measured only where accuracy was 0.95 or below: 5 near-arm cells of 45. In all 5, mean confidence was below accuracy: ViT-L/14 at L4 was right 0.884 of the time at a mean confidence of 0.786. No interval was computed for that gap.
 
 ## Model size
 

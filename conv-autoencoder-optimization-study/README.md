@@ -18,7 +18,7 @@ The study measures how much batch size, number of epochs, latent size, output ac
 
 ## Results
 
-- Batch size: test MSE was 0.0128 at batch size 64, 0.0148 at 128, and 0.0199 at 256. The learning rate and the single epoch were fixed, so batch size 256 also made about a quarter as many updates (235 against 938). On CPU, the larger batches saved little time: 593 s for the epoch at 256 against 629 s at 64.
+- Batch size: test MSE was 0.0128 at batch size 64, 0.0148 at 128, and 0.0199 at 256. The learning rate and the single epoch were fixed, so batch size 256 also made about a quarter as many updates (235 against 938), and its batch-normalization layers computed their training statistics over its larger batches. On CPU, the larger batches saved little time: 593 s for the epoch at 256 against 629 s at 64.
 - Epochs: test MSE fell from 0.0125 after one epoch to 0.0103 after two and 0.0093 after three, at about 10 minutes per epoch on CPU.
 - Output activation: a sigmoid on the decoder output lowered one-epoch test MSE from 0.0142 to 0.0093, the best of the 16 runs.
 - Latent size: a 2-dimensional latent space gave test MSE 0.0444, 3.15 times the 0.0141 of the 16-dimensional one (8 dimensions gave 0.0214).

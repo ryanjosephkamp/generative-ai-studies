@@ -4,7 +4,7 @@
 
 Chapters 8 and 9 of the course textbook (*Hands-On Generative AI with Transformers and Diffusion Models*, by Omar Sanseviero, Pedro Cuenca, Apolinário Passos, and Jonathan Whitaker, O'Reilly, 2024) show how to prompt an image model with a picture and how to generate speech. This study ran the course's scripts for both and then varied their settings. IP-Adapter lets Stable Diffusion XL (SDXL) take a reference image as well as a text prompt; 149 images vary how strongly it follows the reference, which of its attention layers the adapter acts on, the prompt, and the seed. Bark, a text-to-speech model, made 29 clips across seeds and texts. The assignment's speech recognition script (GA19B) is reported with a second assignment's in the companion speech study, `asr-tts-generativeaudio-study`.
 
-*Limitations*: There are two reference images, one prompt per sweep, and two or three seeds per setting (eight in one seed experiment). What an image shows was judged by eye, on contact sheets labeled with their settings (not blinded); the images themselves are not in the repository, except in the two committed figures. The main measures, pixel change and color-histogram overlap, say how much an image changed and how close its colors are, not what it depicts. And no one listened to Bark's clips.
+*Limitations*: There are two reference images, one prompt per sweep, and two or three seeds per setting (eight in one seed experiment). What an image shows was judged by eye, on contact sheets labeled with their settings (not blinded); the images themselves are not in the repository, except in the two committed figures. The main measures, pixel change and color-histogram overlap, say how much an image changed and how close its colors are, not what it depicts. And only two of Bark's clips were listened to, the two whose transcripts came back wrong.
 
 ## The setup
 
@@ -77,6 +77,12 @@ The GA18C setting puts a cat in a box in the painting's flat colors (by eye). Ex
 
 By eye, the setting carries the style to other prompts. A mountain landscape, an old man's portrait, a futuristic city, and a sunset over the ocean all come out in the painting's flat colors. Some of the painting's content also comes along, by eye: palm trees stand behind both old men and in a cityscape. With the photo as reference instead, the cats look photographic.
 
+<!-- github -->
+
+*Plate 4, live:* [Which attention layers change the image and its colors](https://ryanjosephkamp.github.io/generative-ai-studies/ip-adapter-study/#plate-4), a live plate on the book's site.
+
+<!-- /github -->
+
 ## By eye, a sunset prompt and the photo trade places within one step
 
 <!-- [[figure (pop-out): the paper's Fig. 3, the 4A curve: the sunset prompt with the photo, scales 0.0 to 1.0 in steps of 0.2.]] -->
@@ -113,7 +119,7 @@ Bark's generation time tracks how much audio it makes: 2.31 seconds per second o
 
 **The seed changes the clip; in one session, the same text and seed repeat it.** Across those five seeds, the clip length ran from 7.427 to 12.933 seconds (coefficient of variation 21.3%) and the RMS level varied by a factor of 6.2. Every repeat of a text and seed gave the same file, so the 29 clips are 18 distinct ones; the submitted report called Bark non-deterministic. Whether the seed changes the words Bark says was not measured.
 
-**Round trip.** Whisper-medium transcribed three clips, one per text: "Hello, how are you?" came back as "How are you?"; the technical sentence came back with 3 word errors against 13 reference words ("in PEP tensors" for "input tensors", "LARM filters" for "learned filters"); the sentence of proper nouns came back exactly. One clip each, and no one listened, so these say what Whisper wrote, not whether an error is Bark's or Whisper's.
+**Round trip.** Whisper-medium transcribed three clips, one per text: "Hello, how are you?" came back as "How are you?"; the technical sentence came back with 3 word errors against 13 reference words ("in PEP tensors" for "input tensors", "LARM filters" for "learned filters"); the sentence of proper nouns came back exactly. One clip each. Listening to the two with errors shows which model made each: the short clip has no "Hello", so Bark left it out, and the technical clip says "input tensors" and "learned filters", so Whisper misheard both.
 
 ## What this study does not show
 

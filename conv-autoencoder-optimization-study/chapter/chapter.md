@@ -40,7 +40,7 @@ The score is the mean squared error (MSE) between each test image and its recons
 
 Caveats that go with this result:
 
-- **Fewer updates.** The learning rate and the single epoch were fixed, so batch size 256 made 235 updates against 938, about a quarter as many. The experiment cannot show how much of the gap is batch size and how much is fewer updates.
+- **Fewer updates.** The learning rate and the single epoch were fixed, so batch size 256 made 235 updates against 938, about a quarter as many. The experiment cannot show how much of the gap is batch size and how much is fewer updates. Batch size also changes the model's batch normalization, which follows every convolution: in training, each of those layers normalizes with the statistics of the current batch.
 - **One repeated pair.** Batch size 64 after one epoch ran twice, once here and once as Experiment 2's first epoch. The two differ by 0.0003 (2.3%), less than either gap, but one pair is a thin measure of run-to-run spread.
 - **A CPU.** The time saving is for this CPU. It does not show that larger batches are faster in general.
 
@@ -83,7 +83,7 @@ Caveats that go with this result:
 
 **A sigmoid on the output gave the largest improvement.** The test MSE was 0.0093 against 0.0142 for the same model with a linear output, 34.5% lower and the lowest of the sixteen runs. The difference is 6.0 times the replicate range. A likely reason, which was not tested: pixels lie between 0 and 1 and most are background, a sigmoid output cannot leave that range, and a linear output has to learn it. The comparison is a sigmoid against a linear output, not against ReLU.
 
-**Latent size matters a lot.** The test MSE was 0.0444 at 2 dimensions, 0.0214 at 8, and 0.0141 at 16. The 2-dimensional run's error is 3.15 times the 16-dimensional run's, and the 8-dimensional run's is 1.52 times. These codes compress the 784 pixels by 392:1, 98:1, and 49:1. In the 2-dimensional codes of the test images (the run's own figure), the digits 0, 1, and 7 form mostly separate clusters and 6 a tight one whose edges mix with 0 and 2, while 4 and 9, and 3, 5, and 8, overlap. That reading is from the figure, not a measurement.
+**Latent size matters a lot.** The test MSE was 0.0444 at 2 dimensions, 0.0214 at 8, and 0.0141 at 16. The 2-dimensional run's error is 3.15 times the 16-dimensional run's, and the 8-dimensional run's is 1.52 times. These codes hold 392, 98, and 49 times fewer numbers than the 784 pixels. In the 2-dimensional codes of the test images (the run's own figure), the digits 0, 1, and 7 form mostly separate clusters and 6 a tight one whose edges mix with 0 and 2, while 4 and 9, and 3, 5, and 8, overlap. That reading is from the figure, not a measurement.
 
 <!-- [[figure (pop-out): idea1_2d_latent_space_visualization.png from results/exp3_20260123_175305/hw4_exp3_figs/. The 2-dimensional codes of the test set colored by digit. This is the run's own figure and cannot be redrawn.]] -->
 <!-- github -->

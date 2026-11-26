@@ -18,8 +18,8 @@ probabilities are their softmax over the K captions. Per set (draw):
 Per photo, model, level, arm, and variant (plain or padded), these are averaged
 over the draws, so the photo is the unit of analysis. Also per photo and level:
 prior_corrected_cos, the true caption's cosine to its photo minus that
-caption's mean cosine over all study photos (which removes the caption's
-text-only prior).
+caption's mean cosine over all study photos, its own included (a stand-in
+for the caption's text-only prior that depends on the photos).
 """
 
 import os

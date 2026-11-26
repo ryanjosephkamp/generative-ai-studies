@@ -39,7 +39,7 @@ Training loss of the 10,000-step run falls at every scoring step on every text a
 
 So at the baseline's batch size and context length, held-out loss reached its lowest point at 20.1 to 40.2 passes on The War of the Worlds (depending on the seed) and 33.7 on Shakespeare, and the Bible's seed mean was still falling at 22.2. That fits a reading in which passes over the text decide where training stops helping, but three texts that differ in size, genre, era, and held-out content cannot test it. On The War of the Worlds, the batch and context runs that see two or four times the baseline's tokens per step (batch 64 and contexts 128 and 256) don't fit it: their seed means are lowest at 500 to 1,000 steps, at 40.2 to 53.5 passes, against 20.1 for the baseline shape's seed mean.
 
-The samples do not show the memorization directly: the longest run of consecutive words from any 10,000-step sample (prompt excluded; words matched exactly, with punctuation and case) that appears anywhere in its own text is 3, 6, and 7 words for Shakespeare, the Bible, and The War of the Worlds. The evidence is how the gap between held-out and training loss grows with passes over the text.
+The samples do not show the memorization directly: the longest run of consecutive words from any 10,000-step sample (prompt excluded; words matched exactly, with punctuation and case) that appears anywhere in its own text is 3, 6, and 7 words for Shakespeare, the Bible, and The War of the Worlds. The evidence is the training loss, which falls to 0.661 on The War of the Worlds at 10,000 steps, while the growing gap between held-out and training loss shows overfitting.
 
 <!-- [[figure (pop-out): hw10_rerun/analysis/figures/fig5_gap_vs_passes.png, held-out minus training loss against passes over the training part, for every run and scoring step.]] -->
 <!-- github -->
@@ -120,6 +120,12 @@ Iterations, embedding size, and learning rate are the top three on every text, a
 <!-- /github -->
 
 **Does a good setting carry over?** Across the 25 configurations, Shakespeare and the Bible rank alike (Spearman's ρ 0.875), and each agrees less with The War of the Worlds (0.402 and 0.402). Most of that difference is training length, which helps the first two texts and hurts the third: without the four non-baseline iteration settings, those two correlations are 0.749 and 0.771, and Shakespeare against the Bible is 0.801. Heads, batch size, context length, and learning rate have the same best seed-mean value on all three texts, though most of those bests are within noise of the runner-up. Iterations and embedding size do not carry over: the Bible's 10,000 steps cost The War of the Worlds 2.974, and The War of the Worlds' embedding of 64 costs Shakespeare 0.186.
+
+<!-- github -->
+
+*Plate 9, live:* [How far each setting moves held-out loss](https://ryanjosephkamp.github.io/generative-ai-studies/gpt-oat-corpora-study/#plate-9), a live plate on the book's site.
+
+<!-- /github -->
 
 ## What the March study measured
 

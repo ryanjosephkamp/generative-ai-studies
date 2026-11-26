@@ -54,6 +54,12 @@ Each added chunk ranks below those already retrieved, so the mean score of the t
 
 Chunks of 200 characters gave the highest mean score of the top 2 for every document and query: 0.872 on the 2021 proposal, against 0.796 at 1,500 characters. But the 200-character chunking cuts the proposal into 3,458 chunks instead of 261, 13.2 times as many, and each is a much shorter text. The best of many short candidates can score higher whether or not it says more about the question, so the scores cannot show that short chunks retrieve better passages. Short chunks also hand the generator less: 289 characters of context at `top_k` 2 instead of 2,608.
 
+<!-- github -->
+
+*Plate 2, live:* [Many short candidates, a few long ones](https://ryanjosephkamp.github.io/generative-ai-studies/rag-oat-study/#plate-2), a live plate on the book's site.
+
+<!-- /github -->
+
 ## Overlap moves the average scores less than chunk size, and not in one direction
 
 <!-- [[table (pop-out): Table III of the paper, the change in score from overlap 0 and the realized overlap at each nominal overlap.]] -->

@@ -34,7 +34,7 @@ The number the notebook saved for each epoch is the average loss over that epoch
 
 <!-- /github -->
 
-**In most runs, the first epoch is higher than the average of the rest of that run.** That happens in 8 of the 9 runs with more than one epoch, by 8.0% on average over the nine (a mean difference of 0.0011, 95% interval 0.0002 to 0.0021; sign test p = 0.039, counting each run once). The pattern was found after looking at the data, so it's exploratory. The files cannot show why. Both readings involve the restart, a new optimizer at a learning rate ten times below the course script's: either the checkpoint's loss was at the higher level and the lower learning rate let it settle lower, or it was at the lower level and the fresh optimizer pushed it up for a while. Neither reading was tested: the per-batch losses were not saved, and the checkpoint's own loss on the training images was never measured.
+**In most runs, the first epoch is higher than the average of the rest of that run.** That happens in 8 of the 9 runs with more than one epoch, by 8.0% on average over the nine (a mean difference of 0.0011, 95% interval 0.0002 to 0.0021; sign test p = 0.039 and Wilcoxon signed-rank test p = 0.098, counting each run once). The pattern was found after looking at the data, so it's exploratory. The files cannot show why. Both readings involve the restart, a new optimizer at a learning rate ten times below the course script's: either the checkpoint's loss was at the higher level and the lower learning rate let it settle lower, or it was at the lower level and the fresh optimizer pushed it up for a while. Neither reading was tested: the per-batch losses were not saved, and the checkpoint's own loss on the training images was never measured.
 
 **After the first epoch, there is no detectable trend.** Fit one straight line per run through its later epochs, and the slope is up in 4 of 8 runs and down in the rest. The average slope is −0.000002 per epoch. That is not proof that nothing changed: the 95% interval still allows a change of −10.9% to +10.6% between epoch 52 and epoch 60. Run 10, the only run to reach epoch 60, ended at 0.0153 after values between 0.01388 and 0.01662.
 
@@ -61,6 +61,12 @@ On the stand-in images, most of that noise comes from the random timesteps. The 
 <!-- github -->
 
 *Plate 2, live:* [Draw the loss of a model that never changes](https://ryanjosephkamp.github.io/generative-ai-studies/diffusion-model-epoch-study/#plate-2), a live plate on the book's site.
+
+<!-- /github -->
+
+<!-- github -->
+
+*Plate 3, live:* [Where the noise in one loss comes from, on stand-in images](https://ryanjosephkamp.github.io/generative-ai-studies/diffusion-model-epoch-study/#plate-3), a live plate on the book's site.
 
 <!-- /github -->
 

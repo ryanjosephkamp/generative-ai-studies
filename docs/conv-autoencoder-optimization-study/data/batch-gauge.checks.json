@@ -1,8 +1,8 @@
 {
- "date": "2026-11-19",
+ "date": "2026-11-26",
  "passed": 18710,
  "failed": 0,
- "line": "Checked November 19, 2026: 18,710 checks hold every logged loss, placement, readout, and sentence on this plate to Experiment 1's and 2's logs and results and the paper, and 0 failed.",
+ "line": "Checked November 26, 2026: 18,710 checks hold every logged loss, placement, readout, and sentence on this plate to Experiment 1's and 2's logs and results and the paper, and 0 failed.",
  "groups": [
   {
    "name": "every logged loss is the plate's, in order, with the run's updates and test MSE",

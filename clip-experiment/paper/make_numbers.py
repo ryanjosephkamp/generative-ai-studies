@@ -591,6 +591,8 @@ def compute():
     N["cal_l14_acc"], N["cal_l14_conf"] = dec(float(c_["accuracy"]), 3), dec(float(c_["mean_confidence"]), 3)
     N["cal_l14_brier"], N["cal_l14_brier_ts"] = dec(float(c_["brier"]), 3), dec(float(c_["brier_ts"]), 3)
     N["cal_l14_ece"], N["cal_l14_ece_lo"], N["cal_l14_ece_hi"] = dec(float(c_["ece"]), 3), dec(float(c_["ece_lo"]), 3), dec(float(c_["ece_hi"]), 3)
+    c3 = next(r for r in meas if r["model"] == "laion-l14" and r["level"] == "L3")
+    N["cal_l14l3_brier"], N["cal_l14l3_brier_ts"] = dec(float(c3["brier"]), 4), dec(float(c3["brier_ts"]), 4)
     c_ = next(r for r in meas if r["model"] == "openai-l14" and r["level"] == "L4")
     for r in meas:
         for e in ("ece", "ece_ts"):
