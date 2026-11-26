@@ -182,6 +182,9 @@ def compute():
     N["n_l3_missing"] = str(sum(r["L3"] == "MISSING" for r in caps))
     N["n_named"] = str(sum(r["named_l3"] == "yes" for r in caps))
     N["n_l3_unnamed"] = str(int(N["n_l3"]) - int(N["n_named"]))
+    l3_by_cat = [sum(r["L3"] != "MISSING" for r in caps if r["category"] == c) for c in cfg["categories"]]
+    N["l3_cat_lo"], N["l3_cat_hi"] = str(min(l3_by_cat)), str(max(l3_by_cat))
+    N["n_l3_sex"] = str(sum(r["notes"].startswith("L3 is the sex") for r in caps))  # "a male lion", "lionesses"
     # L4 captions that add words both before and after their base noun phrase (the L3 caption, or L2 without one)
     def core(c):
         c = c[len("a photo of "):].rstrip(".")

@@ -474,7 +474,7 @@ def gen_exp4_figures():
         group_labels=prompt_labels, legend_title="Prompt")
 
     # Fig 12: Spectrogram panel — minimal vs complex prompt per pipeline
-    # Use simple_music (Minimal) and ambient_synth (High complexity)
+    # Use simple_music (Minimal) and ambient_synth (Medium complexity)
     audio_paths = []
     labels = []
     for prompt_tag in ["simple_music", "ambient_synth"]:
@@ -484,7 +484,7 @@ def gen_exp4_figures():
             fpath = audio_folder(exp_dir) / fname
             if fpath.exists():
                 audio_paths.append(fpath)
-                complexity = "Minimal" if prompt_tag == "simple_music" else "High"
+                complexity = "Minimal" if prompt_tag == "simple_music" else "Medium"
                 labels.append(f"{PIPELINE_LABEL[pipeline]} — {prompt_tag} ({complexity})")
 
     if audio_paths:

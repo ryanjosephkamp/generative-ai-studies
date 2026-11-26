@@ -8,7 +8,7 @@ When the caption is true and the false captions are held fixed, CLIP's mean scor
 \item \emph{A pilot shaped the analysis.} The primary arm and measure were chosen after a draft run (Section~\ref{sec:method}); the final run used inputs approved before it ran.
 \item \emph{Intervals.} They are conditional on these \N{n_study} photos and these captions. The caption pool is not resampled, one photo's false captions are other photos' captions, and stratifying by category, with about ten photos each, may make them slightly narrow (not measured).
 \item \emph{The floor.} All \N{fam_levels} significant level contrasts sit at the bootstrap $p$ floor, so their adjusted $p$ is a bound, $p<$~\N{holm_bound}, not a value.
-\item \emph{L3.} Only \N{n_l3} photos have an L3, so every L3 contrast is over a different, smaller set than L2$-$L1, and level means at L3 are not comparable to the others.
+\item \emph{L3.} Only \N{n_l3} photos have an L3, \N{l3_cat_lo} to \N{l3_cat_hi} per category, so every L3 contrast is over a different set than L2$-$L1, and level means at L3 are not comparable to the others.
 \item \emph{Photos.} The photos came from the original URL list, not a sample, and, by eye, mostly show one clear subject; the results may not hold for cluttered scenes. Category differences are not tested (\N{cat_vehicles} to \N{cat_nature} photos per category).
 \item \emph{Sizes.} The two sizes come from one family and also differ in patch size and training run; nothing here says how a larger model behaves.
 \item \emph{Near misses} are closer to the true caption at higher levels by construction, so the near arm cannot compare levels.

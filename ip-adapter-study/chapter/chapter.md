@@ -60,7 +60,7 @@ More steps cost time in a straight line: 0.74, 1.54, and 2.88 seconds per image 
 The GA18C setting puts a cat in a box in the painting's flat colors (by eye). Experiment 3 took that setting apart, and the images show which part matters (by eye, on two or three seeds):
 
 - **Any setting with the first block's middle layer on at scale 1.0** gives a painted cat with the painting as reference. The change from the adapter-off image is 34.8 to 43.1 (seeds 42 and 123), and the color overlap with the painting rises to 0.34 to 0.45 (three seeds).
-- **The first or third layer alone** gives a photographic cat in a cardboard box (5.5 to 17.3 from the adapter-off image, overlap 0.16 to 0.19, about the same as the adapter-off image's 0.16).
+- **The first or third layer alone** gives a photographic cat in a cardboard box (5.5 to 17.3 from the adapter-off image, overlap 0.16 to 0.19, about the same as the adapter-off image's 0.16). The first and third layers together were not run.
 - **The same middle layer one block later** gives, by eye, almost the adapter-off image (change 5.03 and 14.03).
 - **The scale on that one layer** sets the strength: photographic at 0.25, faint at 0.5 for one seed and not visible for the other, clearly painted at 0.75 and 1.0, and at 1.5, one seed's cat becomes a costumed, painted figure.
 
@@ -73,7 +73,7 @@ The GA18C setting puts a cat in a box in the painting's flat colors (by eye). Ex
 
 <!-- /github -->
 
-**Where the adapter-off image comes from.** One setting asked for the adapter on SDXL's third upsampling block. That block has no attention layers, and the Diffusers library drops such an entry without an error and sets every adapter layer to 0, so those two images are SDXL with the adapter switched off. The submitted report described a result for that block; here, it's the control. It rests on the library's code (the Colab version was not logged); the images are consistent with it (by eye, photographic cats), though the first or third layer alone also gives photographic cats.
+**Where the adapter-off image comes from.** One setting asked for the adapter on SDXL's third upsampling block. That block has no attention layers, and the Diffusers library drops such an entry without an error and sets every adapter layer to 0, so those two images are SDXL with the adapter switched off. The submitted report described a result for that block; here, it's the control. It rests on the library's code (the Colab version was not logged); the images are consistent with it (by eye, photographic cats), though the first or third layer alone also gives photographic cats. No image of the cat prompt was made with every adapter scale set to 0, which would check this directly, and seed 456 has no adapter-off image.
 
 By eye, the setting carries the style to other prompts. A mountain landscape, an old man's portrait, a futuristic city, and a sunset over the ocean all come out in the painting's flat colors. Some of the painting's content also comes along, by eye: palm trees stand behind both old men and in a cityscape. With the photo as reference instead, the cats look photographic.
 
