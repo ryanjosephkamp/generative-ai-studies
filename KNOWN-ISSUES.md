@@ -14,19 +14,19 @@ Each study has its own section, in the order of the course book's chapters; path
 
 #### KI-01. The latent-size ratios count numbers, not storage
 
-- **Status:** open since November 25, 2026. Confirmed from the committed files; not rerun.
+- **Status:** fixed November 26, 2026, in [`d8b661d`](https://github.com/ryanjosephkamp/generative-ai-studies/commit/d8b661d4d954144855f7b1ff8d27527208c31d9a).
 - **Where:** `paper/sections/exp3.tex:21` (Experiment 3, "Latent size"); `chapter/chapter.md:86`; `docs/conv-autoencoder-optimization-study/index.html:94`; the ratios come from `paper/make_numbers.py:196`. The same wording is in `autoencoder-vs-unet/paper/sections/setup.tex:4`.
-- **Observed:** The paper, chapter, and site say the 2-, 8-, and 16-number codes "compress the 784 pixels by 392:1, 98:1, and 49:1." `make_numbers.py` computes these as 784 divided by the code length, so they compare how many values the image and the code hold. No quantization, bit rate, or file size was measured, and the reconstructions are lossy (test MSE 0.0444, 0.0214, and 0.0141), so a reader can take the ratios as storage savings that the study does not show. The autoencoder-vs-unet study describes its 2-value codes the same way (512:1).
-- **Affects:** The sentence in `exp3.tex:21`, `chapter.md:86`, and the site, and the matching clause in autoencoder-vs-unet `setup.tex:4`, would say the codes reduce the 784 (or 1,024) pixel values to 2, 8, or 16 numbers, 392, 98, and 49 times fewer. No number changes.
-- **To check:** Open `paper/sections/exp3.tex:21` and `paper/make_numbers.py:196` in conv-autoencoder-optimization-study, and `autoencoder-vs-unet/paper/sections/setup.tex:4`.
+- **Observed:** The paper, chapter, and site said the 2-, 8-, and 16-number codes "compress the 784 pixels by 392:1, 98:1, and 49:1." `make_numbers.py` computes these as 784 divided by the code length, so they compare how many values the image and the code hold. No quantization, bit rate, or file size was measured, and the reconstructions are lossy (test MSE 0.0444, 0.0214, and 0.0141), so a reader could take the ratios as storage savings that the study does not show. The autoencoder-vs-unet study described its 2-value codes the same way (512:1). Both now say how many times fewer numbers the codes hold than the image has pixels.
+- **Affects:** The sentence in `exp3.tex:21`, `chapter.md:86`, and the site, and the clause in autoencoder-vs-unet `setup.tex:4`. No number changes.
+- **To check:** Read `paper/sections/exp3.tex:21` and `chapter/chapter.md:86` in conv-autoencoder-optimization-study, and `autoencoder-vs-unet/paper/sections/setup.tex:4`; the ratios come from `paper/make_numbers.py:196`.
 
 #### KI-02. The batch-size comparison also changes batch normalization, which the paper does not name
 
-- **Status:** open since November 25, 2026. Confirmed from the committed files; not rerun.
+- **Status:** fixed November 26, 2026, in [`d8b661d`](https://github.com/ryanjosephkamp/generative-ai-studies/commit/d8b661d4d954144855f7b1ff8d27527208c31d9a).
 - **Where:** `paper/sections/exp1.tex:10` (Experiment 1) and `limitations.tex:6`; `background_scripts/GA4E.py:22` and `:63-65`; `scripts/kamp_hw4_1.py:46`; `chapter/chapter.md:43`; `docs/conv-autoencoder-optimization-study/index.html:73`.
-- **Observed:** Experiment 1 says the batch-size gap cannot be separated from the number of updates (235 at batch size 256 against 938 at 64), and the limitations add that the learning rate was not scaled. The course model it trains has batch normalization after every convolution and transposed convolution, including the output layer, so batch size also sets how many images each layer's training-time normalization statistics come from. The paper, chapter, and site do not list this as a third difference between the runs.
-- **Affects:** The sentence in `exp1.tex:10` (and `chapter.md:43` and the site) that the experiment cannot separate batch size from the number of updates, and `limitations.tex:6`, would also name batch normalization. No number changes.
-- **To check:** Open `background_scripts/GA4E.py` (conv_block and conv_transpose_block) and `paper/sections/exp1.tex:10`.
+- **Observed:** Experiment 1 said the batch-size gap cannot be separated from the number of updates (235 at batch size 256 against 938 at 64), and the limitations add that the learning rate was not scaled. The course model it trains has batch normalization after every convolution and transposed convolution, including the output layer, so batch size also sets how many images each layer's training-time normalization statistics come from. The paper, chapter, and site did not list this as a third difference between the runs. Experiment 1, the chapter, the site, and the README now name it; the limitations list still names the updates and the learning rate only.
+- **Affects:** The sentence in `exp1.tex:10`, `chapter.md:43`, and the site, and `README.md:21`. No number changes.
+- **To check:** Open `background_scripts/GA4E.py` (conv_block and conv_transpose_block), then read `paper/sections/exp1.tex:10` and `chapter/chapter.md:43`.
 
 ### Methods and results
 
@@ -78,11 +78,11 @@ Each study has its own section, in the order of the course book's chapters; path
 
 #### KI-07. The summary gives only the sign test for the first-epoch effect
 
-- **Status:** open since November 25, 2026. Confirmed from the committed files; not rerun.
+- **Status:** fixed November 26, 2026, in [`d8b661d`](https://github.com/ryanjosephkamp/generative-ai-studies/commit/d8b661d4d954144855f7b1ff8d27527208c31d9a).
 - **Where:** `paper/sections/abstract.tex:1`; `chapter/chapter.md:37`; `docs/diffusion-model-epoch-study/index.html:63`; all three tests are in `paper/sections/loss.tex:21`.
-- **Observed:** In 8 of the 9 runs with two or more epochs, the first epoch's loss is above the mean of the rest of the run (mean difference 0.0011, 95% interval 0.0002 to 0.0021). The sign test gives p = 0.039, a one-sample t test p = 0.027, and the Wilcoxon signed-rank test p = 0.098. The abstract, the chapter, and the site quote only the sign test. The body of the paper gives all three and explains why the rank test is weaker: the one run in the other direction has the second-largest difference.
-- **Affects:** The parenthetical in `abstract.tex:1`, `chapter.md:37`, and the site would add that the Wilcoxon test gives p = 0.098. No number changes.
-- **To check:** Load `all_results.json`; for each run with two or more epoch_losses, take the first minus the mean of the rest, then run `scipy.stats.binomtest`, `ttest_1samp`, and `wilcoxon` on the nine differences.
+- **Observed:** In 8 of the 9 runs with two or more epochs, the first epoch's loss is above the mean of the rest of the run (mean difference 0.0011, 95% interval 0.0002 to 0.0021). The sign test gives p = 0.039, a one-sample t test p = 0.027, and the Wilcoxon signed-rank test p = 0.098. The abstract, the chapter, and the site quoted only the sign test. The body of the paper gives all three and explains why the rank test is weaker: the one run in the other direction has the second-largest difference. The abstract, the chapter, and the site now give the Wilcoxon test's p = 0.098 beside the sign test's.
+- **Affects:** The parenthetical in `abstract.tex:1`, `chapter.md:37`, and the site. No number changes.
+- **To check:** Read `paper/sections/abstract.tex:1` and `chapter/chapter.md:37`; all three tests are in `paper/sections/loss.tex:21`.
 
 ### Reproducibility
 
@@ -116,11 +116,11 @@ Each study has its own section, in the order of the course book's chapters; path
 
 #### KI-10. The README's summary leads with the test that ignores the seed pairing
 
-- **Status:** open since November 25, 2026. Confirmed from the committed files; not rerun.
+- **Status:** fixed November 26, 2026, in [`d8b661d`](https://github.com/ryanjosephkamp/generative-ai-studies/commit/d8b661d4d954144855f7b1ff8d27527208c31d9a).
 - **Where:** `README.md:3` (first paragraph), against `README.md:34` and the paper's Statistics subsection (`paper/sections/setup.tex:38`); the seed-blocked ANOVA is computed in `paper/make_numbers.py`.
-- **Observed:** The README's first paragraph says that the prompt was the only setting whose effect on the spectral centroid had a one-way ANOVA p below 0.05 after Holm adjustment. The paper notes that the one-way ANOVA treats each sweep's 15 clips as independent, although the same three seeds recur at every setting. With the seed as a block, guidance also falls below 0.05 after Holm adjustment for AudioLDM 2 (p 0.00012, against 0.067 one-way) and for MusicLDM (p 0.0089, against 1.0 one-way). Steps and length stay above 0.05 under every test. The README gives the blocked values in its Results list (line 34), and the chapter gives them too; the first paragraph does not.
-- **Affects:** The summary sentence in `README.md:3`, which would say that the answer depends on the test. The abstract also states the one-way result first, but it gives AudioLDM 2's blocked value in the next sentence. No number changes.
-- **To check:** Compare `README.md` lines 3 and 34. Read `gd_a2_c_pah`, `gd_a2_c_pbh`, `gd_m_c_pah`, and `gd_m_c_pbh` in `paper/numbers.tex`, or recompute both ANOVAs from `hw15_experiments/consolidated_metrics.csv`.
+- **Observed:** The README's first paragraph said only that the prompt was the only setting whose effect on the spectral centroid had a one-way ANOVA p below 0.05 after Holm adjustment. The paper notes that the one-way ANOVA treats each sweep's 15 clips as independent, although the same three seeds recur at every setting. With the seed as a block, guidance also falls below 0.05 after Holm adjustment for AudioLDM 2 (p 0.00012, against 0.067 one-way) and for MusicLDM (p 0.0089, against 1.0 one-way). Steps and length stay above 0.05 under every test. The README gives the blocked values in its Results list (line 34), and the chapter gives them too; the first paragraph now adds the blocked result for guidance.
+- **Affects:** The summary sentence in `README.md:3`. The abstract states the one-way result first, but it gives AudioLDM 2's blocked value in the next sentence. No number changes.
+- **To check:** Read `README.md:3` and compare it with `README.md:34` and with `gd_a2_c_pbh` and `gd_m_c_pbh` in `paper/numbers.tex`.
 
 ### Methods and results
 
@@ -158,27 +158,27 @@ Each study has its own section, in the order of the course book's chapters; path
 
 #### KI-14. The "prior-corrected cosine" is a centering over the 95 study photos, not a text prior
 
-- **Status:** open since November 25, 2026. Confirmed from the committed files; not rerun.
+- **Status:** fixed November 26, 2026, in [`d8b661d`](https://github.com/ryanjosephkamp/generative-ai-studies/commit/d8b661d4d954144855f7b1ff8d27527208c31d9a).
 - **Where:** `README.md:27`; the Measures subsection (`paper/sections/methods.tex:36`) and `paper/sections/results.tex:26`; `study/score.py:19-22` and `:100-111`.
-- **Observed:** The measure is the true caption's cosine to its photo minus that caption's mean cosine over all 95 study photos, the caption's own photo included (`score.py:110`). The paper defines it this way. The name, and the docstring in `score.py` ("which removes the caption's text-only prior"), suggest a correction for how likely the caption is on its own; a mean over these 95 photos only approximates that, and its value depends on which photos are in the pool. The README uses the name without the definition.
-- **Affects:** The name in `README.md:27`, `paper/sections/methods.tex:36`, and `paper/sections/results.tex:26`, and the docstring in `study/score.py`. No number changes.
-- **To check:** Read `prior_corrected` in `study/score.py` (lines 100 to 111) and compare it with the README's wording.
+- **Observed:** The measure is the true caption's cosine to its photo minus that caption's mean cosine over all 95 study photos, the caption's own photo included (`score.py:110`). The paper defines it this way. The name, and the docstring in `score.py`, which said it "removes the caption's text-only prior", suggested a correction for how likely the caption is on its own; a mean over these 95 photos only approximates that, and its value depends on which photos are in the pool. The README used the name without the definition. It now gives the definition, own photo included, and the docstring calls the mean a stand-in for a text-only prior; the name is unchanged.
+- **Affects:** The definition in `README.md:27` and the docstring in `study/score.py`. No number changes.
+- **To check:** Read `prior_corrected` in `study/score.py` (lines 100 to 111) and compare it with `README.md:27`.
 
 #### KI-15. "Underconfident" is stated for all five measured cells; in two, the gap is within the noise
 
-- **Status:** open since November 25, 2026. Confirmed from the committed files; not rerun.
-- **Where:** The abstract, the calibration paragraph of Results (`paper/sections/results.tex:61`, with Table V), the Conclusion (`paper/sections/conclusion.tex:3`), `README.md:37`, and `chapter/chapter.md:116`; data in `study/results/scores/per_photo.csv` and `study/results/tables/calibration.csv`.
-- **Observed:** These five places say the models were underconfident in all five cells where calibration was measured (all near-arm cells at L3 or L4). The support given is that mean confidence is below accuracy in each and that every fitted temperature is below 1; intervals are given for the ECE, not for the gap between accuracy and confidence. Bootstrapping that gap over photos (10,000 resamples, stratified by category) gives ViT-B/32 L4 +0.112 [0.056, 0.165], ViT-L/14 L3 +0.020 [−0.030, 0.067] (55 of 59 right, mean confidence 0.912), ViT-L/14 L4 +0.099 [0.042, 0.154], OpenAI L3 +0.128 [0.074, 0.181], and OpenAI L4 +0.059 [−0.023, 0.138], so zero is inside the interval in two cells. The fitted temperature is below 1 in every cross-validation fold of all five cells (0.30 to 0.78), which points the same way but has no interval. In the ViT-L/14 L3 cell, temperature scaling lowers the ECE but raises the Brier score (0.0493 to 0.0504); the text quotes only the ViT-L/14 L4 Brier score, which falls (0.097 to 0.082).
-- **Affects:** The "underconfident" sentences in the five places, which would say that mean confidence was below accuracy in all five cells and clearly so in three, and the Brier clause in `paper/sections/results.tex:61`. No reported number changes; an interval for the gap would be added.
+- **Status:** fixed November 26, 2026, in [`d8b661d`](https://github.com/ryanjosephkamp/generative-ai-studies/commit/d8b661d4d954144855f7b1ff8d27527208c31d9a).
+- **Where:** The abstract, the calibration paragraph of Results (`paper/sections/results.tex:61`, with Table V), the Conclusion (`paper/sections/conclusion.tex:3`), `README.md:37`, and `chapter/chapter.md:128`; data in `study/results/scores/per_photo.csv` and `study/results/tables/calibration.csv`.
+- **Observed:** These five places said the models were underconfident in all five cells where calibration was measured (all near-arm cells at L3 or L4). The support given is that mean confidence is below accuracy in each and that every fitted temperature is below 1; intervals are given for the ECE, not for the gap between accuracy and confidence. Bootstrapping that gap over photos (10,000 resamples, stratified by category) gives ViT-B/32 L4 +0.112 [0.056, 0.165], ViT-L/14 L3 +0.020 [−0.030, 0.067] (55 of 59 right, mean confidence 0.912), ViT-L/14 L4 +0.099 [0.042, 0.154], OpenAI L3 +0.128 [0.074, 0.181], and OpenAI L4 +0.059 [−0.023, 0.138], so zero is inside the interval in two cells. The fitted temperature is below 1 in every cross-validation fold of all five cells (0.30 to 0.78), which points the same way but has no interval. In the ViT-L/14 L3 cell, temperature scaling lowers the ECE but raises the Brier score (0.0493 to 0.0504); the text quoted only the ViT-L/14 L4 Brier score, which falls (0.097 to 0.082). The five places now say that mean confidence was below accuracy; the Results paragraph, the README, and the chapter add that the gap has no interval, and the Results paragraph gives both Brier scores.
+- **Affects:** The five places, and the Brier clause in `paper/sections/results.tex:61`. No reported number changes; the intervals above are not in the study.
 - **To check:** From `study/results/scores/per_photo.csv` (arm `near`, variant `plain`), compute mean `top1` minus mean `top_prob` per model and level, with a bootstrap over photos; read `brier`, `brier_ts`, `temperature_min`, and `temperature_max` in `study/results/tables/calibration.csv`.
 
 #### KI-16. The result for the 16 captions with a wrong detail is computed but not reported
 
-- **Status:** open since November 25, 2026. Confirmed from the committed files; not rerun.
+- **Status:** fixed November 26, 2026, in [`d8b661d`](https://github.com/ryanjosephkamp/generative-ai-studies/commit/d8b661d4d954144855f7b1ff8d27527208c31d9a).
 - **Where:** "Captions that did not fit" in the section on the original experiment (`paper/sections/original.tex:14`), `README.md:14`, and the chapter's bullet (`chapter/chapter.md:22`); `paper/numbers.tex` (`o_det_wins`, `o_det_p1`); the labels in `paper/make_numbers.py:43-57`.
-- **Observed:** The section says that, on the paper's labels, 24 of the 100 position-1 captions name a subject not in the photo and 16 more get a stated detail wrong. It gives the result for the 60 fitting rows (38 wins, mean probability 52.6%) and the 24 wrong-subject rows (3 wins, 12.5%), but not for the 16 detail-wrong rows, so the stated wins add to 41 of the 42. `paper/numbers.tex` computes them (`o_det_wins` = 1, `o_det_p1` = 15.8), and neither the paper, the README, nor the chapter prints them. Recomputed from `results/results.csv` with the typed labels: 1 win in 16, mean position-1 probability 15.8%, close to the wrong-subject rows. Like the rest of the split, this rests on labels made after the scores were seen.
-- **Affects:** `paper/sections/original.tex:14`, `README.md:14`, and `chapter/chapter.md:22`, which would add the detail-wrong result. No printed number changes.
-- **To check:** Read `o_det_wins` and `o_det_p1` in `paper/numbers.tex`, or count Prompt 1 wins in `results/results.csv` for the `DETAIL_WRONG` set in `paper/make_numbers.py`.
+- **Observed:** The section said that, on the paper's labels, 24 of the 100 position-1 captions name a subject not in the photo and 16 more get a stated detail wrong. It gave the result for the 60 fitting rows (38 wins, mean probability 52.6%) and the 24 wrong-subject rows (3 wins, 12.5%), but not for the 16 detail-wrong rows, so the stated wins added to 41 of the 42. `paper/numbers.tex` computes them (`o_det_wins` = 1, `o_det_p1` = 15.8), and neither the paper, the README, nor the chapter printed them. Recomputed from `results/results.csv` with the typed labels: 1 win in 16, mean position-1 probability 15.8%, close to the wrong-subject rows. Like the rest of the split, this rests on labels made after the scores were seen. The paper, the README, and the chapter now give it.
+- **Affects:** `paper/sections/original.tex:14`, `README.md:14`, and `chapter/chapter.md:22`. No printed number changes.
+- **To check:** Read `paper/sections/original.tex:14`, then `o_det_wins` and `o_det_p1` in `paper/numbers.tex`, or count Prompt 1 wins in `results/results.csv` for the `DETAIL_WRONG` set in `paper/make_numbers.py`.
 
 ### Methods and results
 
@@ -246,11 +246,11 @@ Each study has its own section, in the order of the course book's chapters; path
 
 #### KI-23. The growing gap between held-out and training loss is called the evidence for memorization
 
-- **Status:** open since November 25, 2026. Confirmed from the committed files; not rerun.
+- **Status:** fixed November 26, 2026, in [`d8b661d`](https://github.com/ryanjosephkamp/generative-ai-studies/commit/d8b661d4d954144855f7b1ff8d27527208c31d9a).
 - **Where:** `README.md:31`; Section "Training length and held-out loss", paragraph "Samples" (`paper/sections/curves.tex:23`); `chapter/chapter.md:42`; the same sentence on the study's site page (`docs/gpt-oat-corpora-study/index.html:62`).
-- **Observed:** On The War of the Worlds, the seed-mean gap between held-out and training loss grows from 1.201 at 1,000 steps to 8.611 at 10,000 steps (held-out loss 9.272, training loss 0.661, at 267.7 passes over the training part), and the longest run of words from a 10,000-step sample that appears in its own text is 3, 6, and 7 words on the three texts. A gap that grows while training loss falls shows overfitting: the model fits the training part more closely and the held-out part worse. The text names that gap as the evidence for memorization; the measure closer to memorization is the training loss itself, 0.661 nats per token (a perplexity of about 1.9).
-- **Affects:** "The evidence for memorization is the gap between held-out and training loss" (`README.md:31`), "the evidence for memorization is how the gap between held-out and training loss grows with passes over the text" (`curves.tex:23`), and "The evidence is how the gap between held-out and training loss grows" (`chapter.md:42`). No number changes.
-- **To check:** In `hw10_rerun/analysis/tables/curves.csv`, take the rows with `run` = `max_iters_curve` and `text` = `war_of_the_worlds` and average `heldout_loss`, `train_loss`, and `gap` over the three seeds at steps 1,000 and 10,000.
+- **Observed:** On The War of the Worlds, the seed-mean gap between held-out and training loss grows from 1.201 at 1,000 steps to 8.611 at 10,000 steps (held-out loss 9.272, training loss 0.661, at 267.7 passes over the training part), and the longest run of words from a 10,000-step sample that appears in its own text is 3, 6, and 7 words on the three texts. A gap that grows while training loss falls shows overfitting: the model fits the training part more closely and the held-out part worse. The text named that gap as the evidence for memorization; the measure closer to memorization is the training loss itself, 0.661 nats per token (a perplexity of about 1.9). The README, the paper, the chapter, and the site now name the training loss as the evidence and the growing gap as overfitting.
+- **Affects:** `README.md:31`, `paper/sections/curves.tex:23`, `chapter/chapter.md:42`, and the site. No number changes.
+- **To check:** Read those three lines. In `hw10_rerun/analysis/tables/curves.csv`, take the rows with `run` = `max_iters_curve` and `text` = `war_of_the_worlds` and average `heldout_loss`, `train_loss`, and `gap` over the three seeds at steps 1,000 and 10,000.
 
 ## XII. Chunking and retrieval settings in a small RAG pipeline
 
@@ -282,9 +282,9 @@ Each study has its own section, in the order of the course book's chapters; path
 
 #### KI-26. Five chapter files skip the numbers of live plates they do not link
 
-- **Status:** open since November 25, 2026. Confirmed from the committed files; not rerun.
-- **Where:** `gpt-oat-corpora-study/chapter/chapter.md:118` and `:131` (Plate 8, then Plate 10); `rag-oat-study/chapter/chapter.md:38` and `:94` (Plate 1, then Plate 3); `ip-adapter-study/chapter/chapter.md:56` and `:85` (Plate 3, then Plate 5); `diffusion-model-epoch-study/chapter/chapter.md:63` and `:74` (Plate 2, then Plate 4); `clip-experiment/chapter/chapter.md:63`, `:82`, and `:95` (Plates 3, 5, and 7); against each study's page in `docs/`.
-- **Observed:** Each of these studies' site pages has live plates that its chapter file, the version GitHub shows, neither shows nor links: Plate 9, "How far each setting moves held-out loss" (GPT); Plate 2, "Many short candidates, a few long ones" (RAG); Plate 4, "Which attention layers change the image and its colors" (IP-Adapter); Plate 3, "Where the noise in one loss comes from, on stand-in images" (diffusion epochs); and Plates 4 and 6 (CLIP). The chapters' other live plates have a link line ("Plate 3, live:" and the like), so on GitHub the numbering skips with no mention of the missing plate. The other seven chapters link every live plate.
+- **Status:** fixed November 26, 2026, in [`d8b661d`](https://github.com/ryanjosephkamp/generative-ai-studies/commit/d8b661d4d954144855f7b1ff8d27527208c31d9a).
+- **Where:** The chapter files of `gpt-oat-corpora-study` (Plate 9), `rag-oat-study` (Plate 2), `ip-adapter-study` (Plate 4), `diffusion-model-epoch-study` (Plate 3), and `clip-experiment` (Plates 4 and 6), against each study's page in `docs/`.
+- **Observed:** Each of these studies' site pages has live plates that its chapter file, the version GitHub shows, neither showed nor linked: Plate 9, "How far each setting moves held-out loss" (GPT); Plate 2, "Many short candidates, a few long ones" (RAG); Plate 4, "Which attention layers change the image and its colors" (IP-Adapter); Plate 3, "Where the noise in one loss comes from, on stand-in images" (diffusion epochs); and Plates 4 and 6 (CLIP). The chapters' other live plates have a link line ("Plate 3, live:" and the like), so on GitHub the numbering skipped with no mention of the missing plate. The other seven chapters link every live plate. Each of the six plates now has its link line.
 - **Affects:** The five chapter files only; the site pages and the papers are complete.
 - **To check:** `grep -n "Plate [0-9]" <study>/chapter/chapter.md` against `grep -o 'Plate [0-9]*, live' docs/<study>/index.html`.
 
