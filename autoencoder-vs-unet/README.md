@@ -65,6 +65,8 @@ The models follow chapters 3 and 4 of *Hands-On Generative AI with Transformers 
 
 The code and the two released weight files are under the MIT License.
 
+The 12 UNets trained in the November 11, 2026 follow-up runs (`hw8_experiments/unet_skip_study_20261111/units/*/model.pt`) are under the MIT License as well.
+
 ## Known issues
 
 Known issues for this study are listed in the repository's [`KNOWN-ISSUES.md`](../KNOWN-ISSUES.md#iii-autoencoder-vae-and-a-unet-without-skip-connections-on-mnist).
